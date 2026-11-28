@@ -48,6 +48,15 @@ from .config import (
 )
 from .extract import extract_header_block
 from .segment import segment_document
+from .deputy_cv_parser import (
+    PARLIAMENTARY_GROUP_SOURCES,
+    build_cv_fallback_url,
+    extract_affiliations_from_cv_text,
+    extract_birth_date_from_cv,
+    extract_birth_place_from_cv,
+    extract_name_from_cv_text,
+    load_deputies_cv_cache,
+)
 from .utils import (
     ensure_dir,
     read_text,
@@ -3824,6 +3833,158 @@ def reconstruct_all_metadata(
             if w.get("wikipedia") and not pdata.get("wikipedia"):
                 pdata["wikipedia"] = w["wikipedia"]
 
+    # 3a. Enrich discovered persons & sources from the 5 Parliamentary Group webpages,
+    # deputy profile pages (/deputet/<id>), and deputy CV PDFs (kuvendi_deputies_cvs.json)
+    cv_cache = load_deputies_cv_cache(meta_p)
+    for gp_src in PARLIAMENTARY_GROUP_SOURCES:
+        sources[gp_src["source_id"]] = {
+            "source_id": gp_src["source_id"],
+            "publisher": "Kuvendi i Shqipërisë",
+            "url": gp_src["url"],
+            "document_date": "2025-09-12",
+            "retrieval_timestamp": RETRIEVAL_TIMESTAMP,
+            "locator": f"Struktura -> Grupet Parlamentare -> {gp_src['name']}",
+            "raw_excerpt": f"Lista e anëtarëve të grupit parlamentar: {gp_src['name']}",
+            "checksum": "",
+            "reliability": "Verified",
+        }
+
+    # Map person_id -> extracted CV affiliations to add in Step 4
+    cv_extracted_affiliations: Dict[str, List[Tuple[Dict[str, str], str, str]]] = {}
+
+    def _enrich_person_from_cv_record(
+        raw_fn: str,
+        raw_sn: str,
+        atesi: str,
+        api_bdate: str,
+        api_bplace: str,
+        cv_url: str,
+        cv_text: str,
+        deputy_page_url: str = "",
+        group_page_url: str = "",
+    ) -> Optional[str]:
+        cv_fn, cv_sn = extract_name_from_cv_text(cv_text)
+        fn_use = raw_fn or cv_fn
+        sn_use = raw_sn or cv_sn
+        pid, fn_can, sn_can, _ = resolve_canonical_person_name(f"{fn_use} {sn_use}")
+        if not pid or not fn_can or not sn_can:
+            return None
+
+        cv_bdate = extract_birth_date_from_cv(cv_text) if cv_text else ""
+        valid_api_bdate = ""
+        if api_bdate and len(api_bdate) >= 4 and api_bdate[:4].isdigit():
+            byear = int(api_bdate[:4])
+            if 1930 <= byear <= 2005:
+                valid_api_bdate = api_bdate
+
+        # Prefer full YYYY-MM-DD from CV, then valid API birth_date, then year-only CV birth_date
+        if cv_bdate and len(cv_bdate) == 10:
+            best_bdate = cv_bdate
+        elif valid_api_bdate:
+            best_bdate = valid_api_bdate
+        else:
+            best_bdate = cv_bdate
+
+        cv_bplace = extract_birth_place_from_cv(cv_text) if cv_text else ""
+        api_bplace_clean = (api_bplace or "").strip()
+        if api_bplace_clean.isupper():
+            api_bplace_clean = api_bplace_clean.title()
+        best_bplace = cv_bplace or api_bplace_clean
+
+        pat_clean = (atesi or "").strip()
+        if pat_clean and pat_clean[0].islower():
+            pat_clean = pat_clean[0].upper() + pat_clean[1:]
+
+        src_id = f"SRC_CV_{pid.replace('AL_PERS_', '')}" if cv_url else "SRC_KUV_GRUPET"
+        if cv_url:
+            sources[src_id] = {
+                "source_id": src_id,
+                "publisher": "Kuvendi i Shqipërisë",
+                "url": cv_url.replace(" ", "%20"),
+                "document_date": "2025-09-12",
+                "retrieval_timestamp": RETRIEVAL_TIMESTAMP,
+                "locator": deputy_page_url or group_page_url or "Kuvendi Deputy CV PDF",
+                "raw_excerpt": f"Jetëshkrimi / CV zyrtare e deputetit {fn_can} {sn_can}",
+                "checksum": "",
+                "reliability": "Verified",
+            }
+
+        p_entry = discovered_persons.setdefault(
+            pid,
+            {
+                "person_id": pid,
+                "forename": fn_can,
+                "surname": sn_can,
+                "patronymic_raw": pat_clean,
+                "sex": "",
+                "birth_date": best_bdate,
+                "birth_place": best_bplace,
+                "education": "",
+                "occupation": "",
+                "wikidata_id": "",
+                "wikipedia": "",
+                "source_id": src_id,
+                "source_locator": cv_url.replace(" ", "%20") if cv_url else (deputy_page_url or group_page_url or "Kuvendi MP Registry"),
+                "review_status": "confirmed",
+                "value_state": "stated",
+                "reliability": "Verified",
+            },
+        )
+        if pat_clean and not p_entry.get("patronymic_raw"):
+            p_entry["patronymic_raw"] = pat_clean
+        if best_bdate and (not p_entry.get("birth_date") or (len(p_entry.get("birth_date", "")) < 10 and len(best_bdate) == 10)):
+            p_entry["birth_date"] = best_bdate
+        if best_bplace and not p_entry.get("birth_place"):
+            p_entry["birth_place"] = best_bplace
+
+        if cv_text:
+            is_fem = p_entry.get("sex") == "F"
+            affs = extract_affiliations_from_cv_text(cv_text, is_female=is_fem)
+            if affs:
+                loc_str = cv_url.replace(" ", "%20") if cv_url else (deputy_page_url or "Kuvendi Deputy CV")
+                for a_item in affs:
+                    cv_extracted_affiliations.setdefault(pid, []).append((a_item, src_id, loc_str))
+        return pid
+
+    for d_rec in cv_cache.get("deputies", []):
+        _enrich_person_from_cv_record(
+            raw_fn=d_rec.get("emer", ""),
+            raw_sn=d_rec.get("mbiemer", ""),
+            atesi=d_rec.get("atesi", ""),
+            api_bdate=d_rec.get("birth_date_api", ""),
+            api_bplace=d_rec.get("vendlindje_api", ""),
+            cv_url=d_rec.get("cv_url", ""),
+            cv_text=d_rec.get("cv_text", ""),
+            deputy_page_url=d_rec.get("deputy_page_url", ""),
+            group_page_url=d_rec.get("group_page_url", ""),
+        )
+
+    for pid_key, a_rec in cv_cache.get("all_matched_anetaret", {}).items():
+        extra_cv = cv_cache.get("extra_cvs", {}).get(pid_key, {})
+        _enrich_person_from_cv_record(
+            raw_fn=a_rec.get("emer", ""),
+            raw_sn=a_rec.get("mbiemer", ""),
+            atesi=a_rec.get("atesi", ""),
+            api_bdate=a_rec.get("birth_date_api", ""),
+            api_bplace=a_rec.get("vendlindje_api", ""),
+            cv_url=extra_cv.get("cv_url", ""),
+            cv_text=extra_cv.get("cv_text", ""),
+            deputy_page_url=f"https://www.parlament.al/deputet/{a_rec['deputy_uuid']}" if a_rec.get("deputy_uuid") else "",
+        )
+
+    for pid_key, extra_cv in cv_cache.get("extra_cvs", {}).items():
+        if pid_key in discovered_persons:
+            p_obj = discovered_persons[pid_key]
+            _enrich_person_from_cv_record(
+                raw_fn=p_obj["forename"],
+                raw_sn=p_obj["surname"],
+                atesi=p_obj.get("patronymic_raw", ""),
+                api_bdate=p_obj.get("birth_date", ""),
+                api_bplace=p_obj.get("birth_place", ""),
+                cv_url=extra_cv.get("cv_url", ""),
+                cv_text=extra_cv.get("cv_text", ""),
+            )
+
     # 3b. Run automatic fuzzy/phonetic deduplication across all discovered persons
     baseline_person_ids = set(VERIFIED_BASELINE_PERSONS.keys()) | set(KNOWN_MP_GROUPS_AND_ROLES.keys())
     person_freq: Dict[str, int] = {}
@@ -4076,6 +4237,50 @@ def reconstruct_all_metadata(
                 source_locator=f"Official roster: {srole}",
                 reliability="Verified",
             )
+
+    # 4b-2. Add executive and local-government affiliations extracted from deputy CV PDFs
+    for pid, cv_aff_list in sorted(cv_extracted_affiliations.items()):
+        if pid in auto_merged:
+            pid = auto_merged[pid][0]
+        for a_item, cv_src_id, cv_loc in cv_aff_list:
+            oid = a_item["org_id"]
+            crole = a_item["role"]
+            desc_en = a_item["description"]
+            desc_sq = a_item["description_sq"]
+            rclass = a_item.get("roster_class", "cabinet" if crole == "minister" else "leadership")
+            fdate = a_item["from_date"]
+            tdate = a_item.get("to_date", "")
+            _add_direct_aff(
+                person_id=pid,
+                org_id=oid,
+                role=crole,
+                description_sq=desc_sq,
+                description=desc_en,
+                roster_class=rclass,
+                from_date=fdate,
+                to_date=tdate,
+                role_name_sq=desc_sq,
+                role_name_en=desc_en,
+                source_id=cv_src_id,
+                source_locator=f"{cv_loc} ({a_item.get('raw_excerpt', '')[:100]})",
+                reliability="Verified",
+            )
+            if crole == "minister" and oid.startswith("AL_ORG_GOV_") and oid != "AL_ORG_GOV":
+                _add_direct_aff(
+                    person_id=pid,
+                    org_id="AL_ORG_GOV",
+                    role="minister",
+                    description_sq=desc_sq,
+                    description=desc_en,
+                    roster_class="cabinet",
+                    from_date=fdate,
+                    to_date=tdate,
+                    role_name_sq=desc_sq,
+                    role_name_en=desc_en,
+                    source_id=cv_src_id,
+                    source_locator=f"{cv_loc} ({a_item.get('raw_excerpt', '')[:100]})",
+                    reliability="Verified",
+                )
 
     # 4c. Add dated single-day observation affiliations for invited guests / officials from transcript headers
     # (Section 9: "An observation on a single day supports that day only.")

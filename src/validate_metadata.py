@@ -348,10 +348,16 @@ def run_all_validations(
     for ret_oid in RETIRED_ORG_IDS:
         assert ret_oid not in orgs, f"Retired org ID {ret_oid} is still active in orgs.csv"
 
-    # 3b. Adea Pirdeni worked example (Section 2, 3, 4 & Dependencies Spec)
+    # 3b. Adea Pirdeni & Jorida Tabaku & Arian Ndoja CV / Parliamentary Group extraction checks
     assert "AL_PERS_AdeaPirdeni" in persons
     pirdeni = persons["AL_PERS_AdeaPirdeni"]
-    assert pirdeni.birth_date == "1983-10-01" and pirdeni.birth_place == "Tiranë"
+    assert pirdeni.birth_date == "1983-10-01" and pirdeni.birth_place == "Tiranë" and pirdeni.patronymic_raw == "Luan"
+    assert "AL_PERS_JoridaTabaku" in persons
+    tabaku = persons["AL_PERS_JoridaTabaku"]
+    assert tabaku.birth_date == "1979-07-01" and tabaku.patronymic_raw == "Hasan"
+    assert "AL_PERS_ArianNdoja" in persons
+    ndoja = persons["AL_PERS_ArianNdoja"]
+    assert ndoja.birth_date == "1977-08-11" and ndoja.patronymic_raw == "Zef"
     pirdeni_orgs = {(a.org_id, a.from_date, a.basis) for a in pirdeni.affiliations}
     assert ("AL_ORG_GOV_MJ", "2020-09", "direct") in pirdeni_orgs, "Missing month-precision 2020-09 AL_ORG_GOV_MJ role for Adea Pirdeni"
     assert ("AL_ORG_GOV", "2020-09", "direct") in pirdeni_orgs, "Missing AL_ORG_GOV Minister of Justice role for Adea Pirdeni"
