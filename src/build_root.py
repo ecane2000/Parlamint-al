@@ -86,19 +86,79 @@ def build_root_corpus_tei(
     # fileDesc
     fileDesc = ET.SubElement(teiHeader, q("fileDesc"))
     titleStmt = ET.SubElement(fileDesc, q("titleStmt"))
-    ET.SubElement(titleStmt, q("title"), {"type": "main", xml_attr("lang"): "sq"}).text = (
-        "Korpusi parlamentar shqiptar ParlaMint-AL"
-    )
     ET.SubElement(titleStmt, q("title"), {"type": "main", xml_attr("lang"): "en"}).text = (
         "Albanian parliamentary corpus ParlaMint-AL"
     )
-    respStmt = ET.SubElement(titleStmt, q("respStmt"))
-    ET.SubElement(respStmt, q("resp"), {xml_attr("lang"): "sq"}).text = "Përgatitur nga"
-    ET.SubElement(respStmt, q("resp"), {xml_attr("lang"): "en"}).text = "Prepared by"
-    ET.SubElement(respStmt, q("name")).text = "ParlaMint-AL"
+    ET.SubElement(titleStmt, q("title"), {"type": "main", xml_attr("lang"): "sq"}).text = (
+        "Albanian parliamentary corpus ParlaMint-AL"
+    )
+    ET.SubElement(titleStmt, q("title"), {"type": "sub", xml_attr("lang"): "en"}).text = (
+        "Shorthand records of the plenary sittings, parliamentary, the parliamentary committee meetings, "
+        "of the Albanian parliament, terms 10 - terms 11 (2021 - 2027)"
+    )
+    ET.SubElement(titleStmt, q("title"), {"type": "sub", xml_attr("lang"): "sq"}).text = (
+        "Procesverbale të sesioneve plenare, mbledhjeve të komisioneve parlamentare, etj. "
+        "të Kuvendit të Shqipërisë, legjislatura 10-11 (2021 - 2027)"
+    )
+
+    ET.SubElement(
+        titleStmt,
+        q("meeting"),
+        {"n": "10", "corresp": "#NR", "ana": "#parla.uni #parla.term #NR.X"},
+    )
+    ET.SubElement(
+        titleStmt,
+        q("meeting"),
+        {"n": "11", "corresp": "#NR", "ana": "#parla.uni #parla.term #NR.XI"},
+    )
+
+    # respStmt 1: Edmond Cane
+    respStmt_ec = ET.SubElement(titleStmt, q("respStmt"))
+    ET.SubElement(
+        respStmt_ec,
+        q("persName"),
+        {"ref": "https://orcid.org/0000-0002-8236-2704"},
+    ).text = "Edmond Cane"
+    for r_text in (
+        "Project set-up and methodology",
+        "Data retrieval, TEI corpus encoding",
+        "XSLT transformations",
+        "Manual curation",
+        "Metadata and translation",
+        "Compute utterance topics",
+    ):
+        ET.SubElement(respStmt_ec, q("resp"), {xml_attr("lang"): "en"}).text = r_text
+
+    # respStmt 2: Edmond Cane & Kristina Ogreni for UD annotation
+    respStmt_ud = ET.SubElement(titleStmt, q("respStmt"))
+    ET.SubElement(
+        respStmt_ud,
+        q("persName"),
+        {"ref": "https://orcid.org/0000-0002-8236-2704"},
+    ).text = "Edmond Cane"
+    ET.SubElement(respStmt_ud, q("persName")).text = "Kristina Ogreni"
+    ET.SubElement(respStmt_ud, q("resp"), {xml_attr("lang"): "en"}).text = "UD annotation"
+
+    # respStmt 3: Ilirjan Margjeka & Nikolin Prenga for NER Annotation
+    respStmt_ner = ET.SubElement(titleStmt, q("respStmt"))
+    ET.SubElement(respStmt_ner, q("persName")).text = "Ilirjan Margjeka"
+    ET.SubElement(respStmt_ner, q("persName")).text = "Nikolin Prenga"
+    ET.SubElement(respStmt_ner, q("resp"), {xml_attr("lang"): "en"}).text = "NER Annotation"
+
+    # respStmt 4: Brikena Liko for Machine Translation
+    respStmt_mt = ET.SubElement(titleStmt, q("respStmt"))
+    ET.SubElement(respStmt_mt, q("persName")).text = "Brikena Liko"
+    ET.SubElement(respStmt_mt, q("resp"), {xml_attr("lang"): "en"}).text = (
+        "Machine Translation: translation into English"
+    )
+
     funder = ET.SubElement(titleStmt, q("funder"))
-    ET.SubElement(funder, q("orgName"), {xml_attr("lang"): "sq"}).text = "CLARIN ERIC"
-    ET.SubElement(funder, q("orgName"), {xml_attr("lang"): "en"}).text = "CLARIN ERIC"
+    ET.SubElement(funder, q("orgName"), {xml_attr("lang"): "sq"}).text = (
+        "Agjensia Kombëtare e Kërkimit Shkencor (AKKSHI)"
+    )
+    ET.SubElement(funder, q("orgName"), {xml_attr("lang"): "en"}).text = (
+        "Agjensia Kombëtare e Kërkimit Shkencor (AKKSHI)"
+    )
 
     # editionStmt
     editionStmt = ET.SubElement(fileDesc, q("editionStmt"))

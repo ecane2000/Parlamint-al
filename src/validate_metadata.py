@@ -524,6 +524,35 @@ def run_all_validations(
     included_components: List[Path] = []
     if root_xml.exists():
         r_root = ET.parse(root_xml).getroot()
+        # Validate root fileDesc/titleStmt metadata requirements
+        r_title_stmt = r_root.find(f".//{{{TEI_NS}}}fileDesc/{{{TEI_NS}}}titleStmt")
+        assert r_title_stmt is not None, "Missing fileDesc/titleStmt in ParlaMint-AL.xml"
+        r_titles = [
+            (t.attrib.get(f"{{{XML_NS}}}lang", ""), (t.text or "").strip())
+            for t in r_title_stmt.findall(f"{{{TEI_NS}}}title")
+        ]
+        assert ("en", "Albanian parliamentary corpus ParlaMint-AL") in r_titles
+        assert ("sq", "Albanian parliamentary corpus ParlaMint-AL") in r_titles
+        assert (
+            "en",
+            "Shorthand records of the plenary sittings, parliamentary, the parliamentary committee meetings, of the Albanian parliament, terms 10 - terms 11 (2021 - 2027)",
+        ) in r_titles
+        assert (
+            "sq",
+            "Procesverbale të sesioneve plenare, mbledhjeve të komisioneve parlamentare, etj. të Kuvendit të Shqipërisë, legjislatura 10-11 (2021 - 2027)",
+        ) in r_titles
+        r_meetings = [
+            (m.attrib.get("n"), m.attrib.get("corresp"), m.attrib.get("ana"))
+            for m in r_title_stmt.findall(f"{{{TEI_NS}}}meeting")
+        ]
+        assert ("10", "#NR", "#parla.uni #parla.term #NR.X") in r_meetings
+        assert ("11", "#NR", "#parla.uni #parla.term #NR.XI") in r_meetings
+        r_funder_names = [
+            (o.text or "").strip()
+            for o in r_title_stmt.findall(f".//{{{TEI_NS}}}funder/{{{TEI_NS}}}orgName")
+        ]
+        assert "Agjensia Kombëtare e Kërkimit Shkencor (AKKSHI)" in r_funder_names
+
         for inc in r_root.findall(f".//{{{XI_NS}}}include"):
             href = inc.attrib.get("href", "")
             target_p = tei_p / href

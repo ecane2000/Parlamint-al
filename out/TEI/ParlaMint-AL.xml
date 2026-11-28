@@ -3,16 +3,38 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Korpusi parlamentar shqiptar ParlaMint-AL</title>
         <title type="main" xml:lang="en">Albanian parliamentary corpus ParlaMint-AL</title>
+        <title type="main" xml:lang="sq">Albanian parliamentary corpus ParlaMint-AL</title>
+        <title type="sub" xml:lang="en">Shorthand records of the plenary sittings, parliamentary, the parliamentary committee meetings, of the Albanian parliament, terms 10 - terms 11 (2021 - 2027)</title>
+        <title type="sub" xml:lang="sq">Procesverbale të sesioneve plenare, mbledhjeve të komisioneve parlamentare, etj. të Kuvendit të Shqipërisë, legjislatura 10-11 (2021 - 2027)</title>
+        <meeting n="10" corresp="#NR" ana="#parla.uni #parla.term #NR.X" />
+        <meeting n="11" corresp="#NR" ana="#parla.uni #parla.term #NR.XI" />
         <respStmt>
-          <resp xml:lang="sq">Përgatitur nga</resp>
-          <resp xml:lang="en">Prepared by</resp>
-          <name>ParlaMint-AL</name>
+          <persName ref="https://orcid.org/0000-0002-8236-2704">Edmond Cane</persName>
+          <resp xml:lang="en">Project set-up and methodology</resp>
+          <resp xml:lang="en">Data retrieval, TEI corpus encoding</resp>
+          <resp xml:lang="en">XSLT transformations</resp>
+          <resp xml:lang="en">Manual curation</resp>
+          <resp xml:lang="en">Metadata and translation</resp>
+          <resp xml:lang="en">Compute utterance topics</resp>
+        </respStmt>
+        <respStmt>
+          <persName ref="https://orcid.org/0000-0002-8236-2704">Edmond Cane</persName>
+          <persName>Kristina Ogreni</persName>
+          <resp xml:lang="en">UD annotation</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Ilirjan Margjeka</persName>
+          <persName>Nikolin Prenga</persName>
+          <resp xml:lang="en">NER Annotation</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Brikena Liko</persName>
+          <resp xml:lang="en">Machine Translation: translation into English</resp>
         </respStmt>
         <funder>
-          <orgName xml:lang="sq">CLARIN ERIC</orgName>
-          <orgName xml:lang="en">CLARIN ERIC</orgName>
+          <orgName xml:lang="sq">Agjensia Kombëtare e Kërkimit Shkencor (AKKSHI)</orgName>
+          <orgName xml:lang="en">Agjensia Kombëtare e Kërkimit Shkencor (AKKSHI)</orgName>
         </funder>
       </titleStmt>
       <editionStmt>
