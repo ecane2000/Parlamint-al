@@ -214,8 +214,8 @@ ORG_TYPE_LABELS: Dict[str, Tuple[str, str]] = {
 }
 
 ROLE_BILINGUAL_LABELS: Dict[str, Tuple[str, str]] = {
-    "head": ("Chairperson / Head", "Kryetar/e"),
-    "deputyHead": ("Deputy Chairperson / Vice-Chair", "Zëvendëskryetar/e / Nënkryetar/e"),
+    "head": ("Chairperson", "Kryetar/e"),
+    "deputyHead": ("Vice Chairperson", "Zëvendëskryetar/e / Nënkryetar/e"),
     "member": ("Member", "Anëtar/e"),
     "minister": ("Minister", "Ministër/re"),
     "mayor": ("Mayor", "Kryetar/e Bashkie"),
@@ -224,6 +224,28 @@ ROLE_BILINGUAL_LABELS: Dict[str, Tuple[str, str]] = {
     "speaker": ("Speaker", "Folës/e"),
     "staff": ("Parliamentary Staff", "Staf i Kuvendit"),
 }
+
+
+def get_role_bilingual_labels(role: str, org_id: str) -> Tuple[str, str]:
+    """
+    Compute (role_en, role_sq) for a given role and org_id:
+    - role == 'head' and org_id == 'AL_ORG_PARL' -> role_en = 'Speaker'
+    - role == 'deputyHead' and org_id == 'AL_ORG_PARL' -> role_en = 'DeputySpeaker'
+    - role == 'head' and org_id.startswith('AL_ORG_PARL_') -> role_en = 'Chairperson'
+    - role == 'deputyHead' and org_id.startswith('AL_ORG_PARL_') -> role_en = 'Vice Chairperson'
+    """
+    r_en, r_sq = ROLE_BILINGUAL_LABELS.get(role, (role.title(), role))
+    if role == "head":
+        if org_id == "AL_ORG_PARL":
+            r_en = "Speaker"
+        elif org_id.startswith("AL_ORG_PARL_"):
+            r_en = "Chairperson"
+    elif role == "deputyHead":
+        if org_id == "AL_ORG_PARL":
+            r_en = "DeputySpeaker"
+        elif org_id.startswith("AL_ORG_PARL_"):
+            r_en = "Vice Chairperson"
+    return r_en, r_sq
 
 
 # ---------------------------------------------------------------------------
@@ -537,7 +559,7 @@ CANONICAL_ORGS: List[Dict[str, str]] = [
         "review_status": "confirmed",
         "reliability": "Verified",
     },
-    # Parliamentary Groups (AL_ORG_PARL_GP_*, parent_org_id = AL_ORG_PARL)
+    # Parliamentary Groups (AL_ORG_PARL_GP_*, double dependency: AL_ORG_PARL + represented party/parties)
     {
         "org_id": "AL_ORG_PARL_GP_PS",
         "org_type": "parliamentaryGroup",
@@ -545,7 +567,7 @@ CANONICAL_ORGS: List[Dict[str, str]] = [
         "name_full": "Grupi Parlamentar i Partisë Socialiste",
         "name_en": "Parliamentary Group of the Socialist Party",
         "orientation": "centre-left",
-        "parent_org_id": "AL_ORG_PARL",
+        "parent_org_id": "AL_ORG_PARL;AL_ORG_PS",
         "remit": "Official parliamentary group of the Socialist Party in Kuvendi (PartyMembershipEntailingGroup)",
         "remit_sq": "Grupi parlamentar zyrtar i Partisë Socialiste në Kuvend",
         "country": "AL",
@@ -561,7 +583,7 @@ CANONICAL_ORGS: List[Dict[str, str]] = [
         "name_full": "Grupi Parlamentar i Partisë Demokratike",
         "name_en": "Parliamentary Group of the Democratic Party",
         "orientation": "centre-right",
-        "parent_org_id": "AL_ORG_PARL",
+        "parent_org_id": "AL_ORG_PARL;AL_ORG_PD",
         "remit": "Official parliamentary group of the Democratic Party in Kuvendi (PartyMembershipEntailingGroup)",
         "remit_sq": "Grupi parlamentar zyrtar i Partisë Demokratike në Kuvend",
         "country": "AL",
@@ -577,7 +599,7 @@ CANONICAL_ORGS: List[Dict[str, str]] = [
         "name_full": "Grupi Parlamentar i Partisë së Lirisë",
         "name_en": "Parliamentary Group of the Freedom Party",
         "orientation": "centre-left",
-        "parent_org_id": "AL_ORG_PARL",
+        "parent_org_id": "AL_ORG_PARL;AL_ORG_PL",
         "remit": "Official parliamentary group of the Freedom Party in Kuvendi (PartyMembershipEntailingGroup)",
         "remit_sq": "Grupi parlamentar zyrtar i Partisë së Lirisë në Kuvend",
         "country": "AL",
@@ -593,7 +615,7 @@ CANONICAL_ORGS: List[Dict[str, str]] = [
         "name_full": "Grupi Parlamentar “Aleanca për Ndryshim”",
         "name_en": "Parliamentary Group 'Alliance for Change'",
         "orientation": "centre-right",
-        "parent_org_id": "AL_ORG_PARL",
+        "parent_org_id": "AL_ORG_PARL;AL_ORG_PR;AL_ORG_PAA;AL_ORG_PBDNJ",
         "remit": "Multi-party parliamentary group in Kuvendi (non-party-entailing mixed group)",
         "remit_sq": "Grup parlamentar shumëpartiak në Kuvend (Aleanca për Ndryshim)",
         "country": "AL",
@@ -3987,7 +4009,7 @@ def reconstruct_all_metadata(
         if key in seen_direct_keys:
             return
         seen_direct_keys.add(key)
-        r_en, r_sq = ROLE_BILINGUAL_LABELS.get(role, (role.title(), role))
+        r_en, r_sq = get_role_bilingual_labels(role, org_id)
         desc_sq_clean = (description_sq or role_name_sq or r_sq).strip()
         desc_en_clean = (description or role_name_en or _translate_description_to_en(desc_sq_clean, role, org_id)).strip()
         rname_sq_clean = (role_name_sq or desc_sq_clean).strip()
@@ -4405,9 +4427,50 @@ def reconstruct_all_metadata(
         },
     ]
 
-    # Enrich CANONICAL_ORGS with bilingual org_type_en, org_type_sq, and remit_sq
+    # Enrich CANONICAL_ORGS with general dependency rules (single & double parent dependencies)
+    # and bilingual org_type_en, org_type_sq, and remit_sq:
+    # 1. All AL_ORG_GOV_* belong to AL_ORG_GOV.
+    # 2. All AL_ORG_PARL_* belong to AL_ORG_PARL.
+    # 3. All AL_ORG_PARL_GP_<PARTY> have a double dependency: AL_ORG_PARL and AL_ORG_<PARTY>
+    #    (plus any additional represented parties from representing/GroupPartyEntailment relations).
+    org_id_set = {o["org_id"] for o in CANONICAL_ORGS}
+    represented_parties_by_gp: Dict[str, List[str]] = {}
+    for rel in CANONICAL_ORG_RELATIONS:
+        if rel.get("relation_type") in ("representing", "GroupPartyEntailment"):
+            act_gp = rel.get("active_org_id", "")
+            pas_party = rel.get("passive_org_id", "")
+            if act_gp.startswith("AL_ORG_PARL_GP_") and pas_party in org_id_set:
+                lst = represented_parties_by_gp.setdefault(act_gp, [])
+                if pas_party not in lst:
+                    lst.append(pas_party)
+
     for o in CANONICAL_ORGS:
+        oid = o["org_id"]
         ot = o.get("org_type", "")
+        parents: List[str] = [
+            p.strip()
+            for p in re.split(r"[;\s,]+", o.get("parent_org_id") or "")
+            if p.strip()
+        ]
+        if oid.startswith("AL_ORG_GOV_") and oid != "AL_ORG_GOV":
+            if "AL_ORG_GOV" not in parents:
+                parents.insert(0, "AL_ORG_GOV")
+        elif oid.startswith("AL_ORG_PARL_") and oid != "AL_ORG_PARL":
+            if "AL_ORG_PARL" not in parents:
+                parents.insert(0, "AL_ORG_PARL")
+            if oid.startswith("AL_ORG_PARL_GP_"):
+                suffix = oid.replace("AL_ORG_PARL_GP_", "")
+                cand_party = f"AL_ORG_{suffix}"
+                if cand_party in org_id_set and cand_party not in parents:
+                    parents.append(cand_party)
+                for rep_p in represented_parties_by_gp.get(oid, []):
+                    if rep_p not in parents:
+                        parents.append(rep_p)
+        elif ot in ("independentInstitution", "localGovernment"):
+            parents = []
+
+        o["parent_org_id"] = ";".join(parents)
+
         t_en, t_sq = ORG_TYPE_LABELS.get(ot, (ot, ot))
         o["org_type_en"] = t_en
         o["org_type_sq"] = t_sq
@@ -4460,7 +4523,7 @@ def reconstruct_all_metadata(
             p_desc_sq = raw_t or ROLE_BILINGUAL_LABELS.get(p_role, (p_role, p_role))[1]
             p_desc_en = _translate_description_to_en(p_desc_sq, p_role, p_oid) if raw_t else ROLE_BILINGUAL_LABELS.get(p_role, (p_role, p_role))[0]
 
-        r_en, r_sq = ROLE_BILINGUAL_LABELS.get(p_role, (p_role.title(), p_role))
+        r_en, r_sq = get_role_bilingual_labels(p_role, p_oid)
         part["org_id"] = p_oid
         part["role"] = p_role
         part["role_en"] = r_en

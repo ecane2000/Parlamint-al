@@ -373,25 +373,41 @@ def run_all_validations(
     assert "AL_ORG_PARL" in dule_inferred_orgs, "M1 failed to infer Parliament membership for GP_AN member Vangjel Dule"
     assert len(dule_inferred_orgs) == 1, f"M2 must not infer party membership from multi-party group GP_AN: {dule_inferred_orgs}"
 
-    # 3c-2. Verify organizational hierarchy & parent_org_id rules
+    # 3c-2. Verify organizational hierarchy & single/double parent_org_id rules
     assert "AL_ORG_GOV" in orgs and not orgs["AL_ORG_GOV"].parent_org_id
     assert "AL_ORG_PARL" in orgs and not orgs["AL_ORG_PARL"].parent_org_id
     for oid, o_obj in orgs.items():
+        parents = [
+            p.strip()
+            for p in (o_obj.parent_org_id or "").replace(",", ";").replace(" ", ";").split(";")
+            if p.strip()
+        ]
+        for p in parents:
+            assert p in orgs, f"Organization {oid} references unknown parent_org_id {p!r}"
         if o_obj.org_type == "ministry":
             assert oid.startswith("AL_ORG_GOV_"), f"Ministry {oid} must start with AL_ORG_GOV_"
-            assert o_obj.parent_org_id == "AL_ORG_GOV", f"Ministry {oid} must have parent_org_id == AL_ORG_GOV"
-        elif o_obj.org_type in ("parliamentaryBody", "committee", "parliamentaryGroup"):
-            assert oid.startswith("AL_ORG_PARL_"), f"Parliamentary body/committee/group {oid} must start with AL_ORG_PARL_"
-            assert o_obj.parent_org_id == "AL_ORG_PARL", f"{oid} must have parent_org_id == AL_ORG_PARL"
+            assert parents == ["AL_ORG_GOV"], f"Ministry {oid} must have parent_org_id == AL_ORG_GOV (got {parents})"
+        elif o_obj.org_type in ("parliamentaryBody", "committee"):
+            assert oid.startswith("AL_ORG_PARL_"), f"Parliamentary body/committee {oid} must start with AL_ORG_PARL_"
+            assert parents == ["AL_ORG_PARL"], f"{oid} must have parent_org_id == AL_ORG_PARL (got {parents})"
             if o_obj.org_type == "committee":
                 assert oid.startswith("AL_ORG_PARL_COM_"), f"Committee {oid} must start with AL_ORG_PARL_COM_"
-            elif o_obj.org_type == "parliamentaryGroup":
-                assert oid.startswith("AL_ORG_PARL_GP_"), f"Parliamentary group {oid} must start with AL_ORG_PARL_GP_"
+        elif o_obj.org_type == "parliamentaryGroup":
+            assert oid.startswith("AL_ORG_PARL_GP_"), f"Parliamentary group {oid} must start with AL_ORG_PARL_GP_"
+            assert "AL_ORG_PARL" in parents, f"Parliamentary group {oid} must belong to AL_ORG_PARL (got {parents})"
+            assert len(parents) >= 2, (
+                f"Parliamentary group {oid} must have double dependency (AL_ORG_PARL and its political party, got {parents})"
+            )
+            suffix = oid.replace("AL_ORG_PARL_GP_", "")
+            if f"AL_ORG_{suffix}" in orgs:
+                assert f"AL_ORG_{suffix}" in parents, (
+                    f"Parliamentary group {oid} must also belong to AL_ORG_{suffix} (got {parents})"
+                )
         elif o_obj.org_type == "independentInstitution":
-            assert not o_obj.parent_org_id, f"Independent institution {oid} must have no parent_org_id"
+            assert not parents, f"Independent institution {oid} must have no parent_org_id"
         elif o_obj.org_type == "localGovernment":
             assert oid.startswith("AL_ORG_LOCGOV_"), f"Local government {oid} must start with AL_ORG_LOCGOV_"
-            assert not o_obj.parent_org_id, f"Local government {oid} must have no parent_org_id"
+            assert not parents, f"Local government {oid} must have no parent_org_id"
         assert o_obj.name_full and o_obj.name_en, f"Organization {oid} must have both Albanian (name_full) and English (name_en) names"
         assert o_obj.org_type_en and o_obj.org_type_sq, f"Organization {oid} must have bilingual org_type_en and org_type_sq"
 
@@ -405,6 +421,17 @@ def run_all_validations(
         for a_row in aff_reader:
             assert a_row.get("role") and a_row.get("role_en") and a_row.get("role_sq"), f"Missing bilingual role in {a_row}"
             assert a_row.get("description") and a_row.get("description_sq"), f"Missing bilingual description in {a_row}"
+            r_val = a_row["role"]
+            o_val = a_row["org_id"]
+            ren_val = a_row["role_en"]
+            if r_val == "head" and o_val == "AL_ORG_PARL":
+                assert ren_val == "Speaker", f"Expected role_en='Speaker' for head of AL_ORG_PARL, got {ren_val!r}"
+            elif r_val == "deputyHead" and o_val == "AL_ORG_PARL":
+                assert ren_val == "DeputySpeaker", f"Expected role_en='DeputySpeaker' for deputyHead of AL_ORG_PARL, got {ren_val!r}"
+            elif r_val == "head" and o_val.startswith("AL_ORG_PARL_"):
+                assert ren_val == "Chairperson", f"Expected role_en='Chairperson' for head of {o_val}, got {ren_val!r}"
+            elif r_val == "deputyHead" and o_val.startswith("AL_ORG_PARL_"):
+                assert ren_val == "Vice Chairperson", f"Expected role_en='Vice Chairperson' for deputyHead of {o_val}, got {ren_val!r}"
 
     # 3d. Guest speaker test (Besnik Dervishi on 2025-10-06)
     res_guest = resolve_speaker_for_date(

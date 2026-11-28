@@ -536,13 +536,20 @@ def build_listOrg(
             ET.SubElement(ev, q("label"), {xml_attr("lang"): "sq"}).text = "Legjislatura XI e Kuvendit të Shqipërisë"
             ET.SubElement(ev, q("label"), {xml_attr("lang"): "en"}).text = "Legislature XI of the Parliament of Albania"
 
-        if org.parent_org_id and org.parent_org_id in valid_org_ids:
-            lr = ET.SubElement(o_el, q("listRelation"))
-            ET.SubElement(lr, q("relation"), {
-                "name": "subpart",
-                "active": f"#{org.org_id}",
-                "passive": f"#{org.parent_org_id}",
-            })
+        if org.parent_org_id:
+            parent_ids = [
+                pid.strip()
+                for pid in org.parent_org_id.replace(",", ";").replace(" ", ";").split(";")
+                if pid.strip() and pid.strip() in valid_org_ids
+            ]
+            if parent_ids:
+                lr = ET.SubElement(o_el, q("listRelation"))
+                for pid in parent_ids:
+                    ET.SubElement(lr, q("relation"), {
+                        "name": "subpart",
+                        "active": f"#{org.org_id}",
+                        "passive": f"#{pid}",
+                    })
 
     # Encode corpus-level organization relations (coalition, opposition, representing) per Section 10
     if org_relations:

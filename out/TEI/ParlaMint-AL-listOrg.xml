@@ -428,6 +428,9 @@
     <orgName full="abb">GP AN</orgName>
     <listRelation>
       <relation name="subpart" active="#AL_ORG_PARL_GP_AN" passive="#AL_ORG_PARL" />
+      <relation name="subpart" active="#AL_ORG_PARL_GP_AN" passive="#AL_ORG_PR" />
+      <relation name="subpart" active="#AL_ORG_PARL_GP_AN" passive="#AL_ORG_PAA" />
+      <relation name="subpart" active="#AL_ORG_PARL_GP_AN" passive="#AL_ORG_PBDNJ" />
     </listRelation>
   </org>
   <org xml:id="AL_ORG_PARL_GP_PD" role="parliamentaryGroup" ana="#orientation.centre-right">
@@ -436,6 +439,7 @@
     <orgName full="abb">GP PD</orgName>
     <listRelation>
       <relation name="subpart" active="#AL_ORG_PARL_GP_PD" passive="#AL_ORG_PARL" />
+      <relation name="subpart" active="#AL_ORG_PARL_GP_PD" passive="#AL_ORG_PD" />
     </listRelation>
   </org>
   <org xml:id="AL_ORG_PARL_GP_PL" role="parliamentaryGroup" ana="#orientation.centre-left">
@@ -444,6 +448,7 @@
     <orgName full="abb">GP PL</orgName>
     <listRelation>
       <relation name="subpart" active="#AL_ORG_PARL_GP_PL" passive="#AL_ORG_PARL" />
+      <relation name="subpart" active="#AL_ORG_PARL_GP_PL" passive="#AL_ORG_PL" />
     </listRelation>
   </org>
   <org xml:id="AL_ORG_PARL_GP_PS" role="parliamentaryGroup" ana="#orientation.centre-left">
@@ -452,6 +457,7 @@
     <orgName full="abb">GP PS</orgName>
     <listRelation>
       <relation name="subpart" active="#AL_ORG_PARL_GP_PS" passive="#AL_ORG_PARL" />
+      <relation name="subpart" active="#AL_ORG_PARL_GP_PS" passive="#AL_ORG_PS" />
     </listRelation>
   </org>
   <org xml:id="AL_ORG_PARL_SECR_BFA" role="parliamentaryBody">
