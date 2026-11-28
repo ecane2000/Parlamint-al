@@ -352,9 +352,11 @@ def run_all_validations(
     assert "AL_PERS_AdeaPirdeni" in persons
     pirdeni = persons["AL_PERS_AdeaPirdeni"]
     assert pirdeni.birth_date == "1983-10-01" and pirdeni.birth_place == "Tiranë" and pirdeni.patronymic_raw == "Luan"
+    assert pirdeni.cv_url == "https://kuvendiwebfiles.blob.core.windows.net/webfiles/202511101433301595Adea%20Pirdeni%20%28Jeteshkrimi%29.pdf"
     assert "AL_PERS_JoridaTabaku" in persons
     tabaku = persons["AL_PERS_JoridaTabaku"]
     assert tabaku.birth_date == "1979-07-01" and tabaku.patronymic_raw == "Hasan"
+    assert tabaku.cv_url == "https://kuvendiwebfiles.blob.core.windows.net/webfiles/joridatabaku_file_cv1.pdf"
     assert "AL_PERS_ArianNdoja" in persons
     ndoja = persons["AL_PERS_ArianNdoja"]
     assert ndoja.birth_date == "1977-08-11" and ndoja.patronymic_raw == "Zef"

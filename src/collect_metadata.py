@@ -3606,12 +3606,15 @@ def reconstruct_all_metadata(
                     "occupation": (row.get("occupation") or "").strip(),
                     "wikidata_id": wk,
                     "wikipedia": wp,
+                    "cv_url": (row.get("cv_url") or "").strip(),
                     "source_id": row.get("source_id") or "SRC_KUV_STRUKTURA",
                     "source_locator": row.get("source_locator") or "Kuvendi MP Registry",
                     "review_status": "confirmed",
                     "value_state": "stated",
                     "reliability": "Verified",
                 })
+                if (row.get("cv_url") or "").strip() and not existing_entry.get("cv_url"):
+                    existing_entry["cv_url"] = (row.get("cv_url") or "").strip()
                 if sex and not existing_entry.get("sex"):
                     existing_entry["sex"] = sex
                 if wk and not existing_entry.get("wikidata_id"):
@@ -3895,12 +3898,13 @@ def reconstruct_all_metadata(
         if pat_clean and pat_clean[0].islower():
             pat_clean = pat_clean[0].upper() + pat_clean[1:]
 
-        src_id = f"SRC_CV_{pid.replace('AL_PERS_', '')}" if cv_url else "SRC_KUV_GRUPET"
-        if cv_url:
+        clean_cv_url = cv_url.strip().replace(" ", "%20") if cv_url else ""
+        src_id = f"SRC_CV_{pid.replace('AL_PERS_', '')}" if clean_cv_url else "SRC_KUV_GRUPET"
+        if clean_cv_url:
             sources[src_id] = {
                 "source_id": src_id,
                 "publisher": "Kuvendi i Shqipërisë",
-                "url": cv_url.replace(" ", "%20"),
+                "url": clean_cv_url,
                 "document_date": "2025-09-12",
                 "retrieval_timestamp": RETRIEVAL_TIMESTAMP,
                 "locator": deputy_page_url or group_page_url or "Kuvendi Deputy CV PDF",
@@ -3923,13 +3927,16 @@ def reconstruct_all_metadata(
                 "occupation": "",
                 "wikidata_id": "",
                 "wikipedia": "",
+                "cv_url": clean_cv_url,
                 "source_id": src_id,
-                "source_locator": cv_url.replace(" ", "%20") if cv_url else (deputy_page_url or group_page_url or "Kuvendi MP Registry"),
+                "source_locator": clean_cv_url if clean_cv_url else (deputy_page_url or group_page_url or "Kuvendi MP Registry"),
                 "review_status": "confirmed",
                 "value_state": "stated",
                 "reliability": "Verified",
             },
         )
+        if clean_cv_url:
+            p_entry["cv_url"] = clean_cv_url
         if pat_clean and not p_entry.get("patronymic_raw"):
             p_entry["patronymic_raw"] = pat_clean
         if best_bdate and (not p_entry.get("birth_date") or (len(p_entry.get("birth_date", "")) < 10 and len(best_bdate) == 10)):
@@ -4790,7 +4797,7 @@ def reconstruct_all_metadata(
         meta_p / "persons.csv",
         [
             "person_id", "forename", "surname", "patronymic_raw", "sex", "birth_date", "birth_place",
-            "education", "occupation", "wikidata_id", "wikipedia", "source_id", "source_locator",
+            "education", "occupation", "wikidata_id", "wikipedia", "cv_url", "source_id", "source_locator",
             "review_status", "value_state", "reliability",
         ],
         sorted(discovered_persons.values(), key=lambda x: (x["surname"], x["forename"])),

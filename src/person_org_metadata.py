@@ -90,6 +90,7 @@ class PersonMetadata:
     occupation: Optional[str] = None
     wikidata_id: Optional[str] = None
     wikipedia: Optional[str] = None
+    cv_url: Optional[str] = None
     source_id: Optional[str] = None
     source_locator: Optional[str] = None
     review_status: str = "confirmed"
@@ -251,6 +252,7 @@ def load_persons_csv(path: Path | str) -> Dict[str, PersonMetadata]:
             occ = (row.get("occupation") or "").strip() or None
             wikidata = (row.get("wikidata_id") or row.get("wikidata") or "").strip() or None
             wiki = (row.get("wikipedia") or "").strip() or None
+            cv_url = (row.get("cv_url") or "").strip() or None
 
             persons[pid] = PersonMetadata(
                 person_id=pid,
@@ -265,6 +267,7 @@ def load_persons_csv(path: Path | str) -> Dict[str, PersonMetadata]:
                 occupation=occ,
                 wikidata_id=wikidata,
                 wikipedia=wiki,
+                cv_url=cv_url,
                 source_id=(row.get("source_id") or "").strip() or None,
                 source_locator=(row.get("source_locator") or "").strip() or None,
                 review_status=review_status,
