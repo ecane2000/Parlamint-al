@@ -124,7 +124,7 @@ def build_root_corpus_tei(
         "Data retrieval, TEI corpus encoding",
         "XSLT transformations",
         "Manual curation",
-        "Metadata and translation",
+        "Metadata",
         "Compute utterance topics",
     ):
         ET.SubElement(respStmt_ec, q("resp"), {xml_attr("lang"): "en"}).text = r_text
