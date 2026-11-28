@@ -325,6 +325,9 @@ def run_pipeline(
     meta_p = Path(metadata_dir)
 
     if crawl_first:
+        print(f"[*] Stage: Refreshing Parliamentary Group rosters and deputy CV PDFs into {meta_p}...")
+        from .deputy_cv_parser import crawl_and_cache_deputy_cvs
+        crawl_and_cache_deputy_cvs(meta_p)
         print(f"[*] Stage: Crawling and downloading fresh PDFs (limit={limit or 100}) to {RAW_DIR}...")
         crawl_to_txt(limit=limit or 100)
         print(f"[*] Stage: Cleaning raw text files from {PATH_INBOX_RAW} -> {inbox_p}...")

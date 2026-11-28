@@ -593,12 +593,177 @@ def extract_affiliations_from_cv_text(cv_text: str, is_female: bool = False) -> 
     return extracted
 
 
-def load_deputies_cv_cache(metadata_dir: Path) -> Dict:
-    """Load the cached parliamentary group rosters and deputy CV data from metadata/kuvendi_deputies_cvs.json."""
+def _normalize_ascii_slug(s: str) -> str:
+    s = s.replace("ë", "e").replace("Ë", "e").replace("ç", "c").replace("Ç", "c")
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode("ascii")
+    return re.sub(r"[^a-z0-9]", "", s.lower())
+
+
+def crawl_and_cache_deputy_cvs(metadata_dir: Path | str) -> Dict:
+    """
+    Automatically crawl the 5 Parliamentary Group structure pages on parlament.al
+    (via https://kuvendiapi.azurewebsites.net/api/strukturat/<id>), each deputy's
+    profile (/api/anetaret/<id>), the global CV repository (/api/dokumentet),
+    and the fallback CV pattern (<namesurname>_file_cv1.pdf), extract plain text
+    from every PDF using pdfminer, and save the updated cache to
+    metadata/kuvendi_deputies_cvs.json.
+    """
+    import concurrent.futures
+    import csv
+    import io
+    import urllib.parse
+    import urllib.request
+    from datetime import datetime, timezone
+    from zoneinfo import ZoneInfo
+    from pdfminer.high_level import extract_text
+    from pdfminer.layout import LAParams
+
+    meta_p = Path(metadata_dir)
+    headers = {"User-Agent": "Mozilla/5.0", "Accept": "application/json"}
+
+    def _fetch_json(url: str):
+        req = urllib.request.Request(url, headers=headers)
+        with urllib.request.urlopen(req, timeout=25) as r:
+            return json.loads(r.read().decode("utf-8", errors="ignore"))
+
+    def _fetch_pdf_str(url: str) -> str:
+        parsed = urllib.parse.urlsplit(url)
+        path_unquoted = urllib.parse.unquote(parsed.path)
+        path_quoted = urllib.parse.quote(path_unquoted, safe="/")
+        safe_url = urllib.parse.urlunsplit((parsed.scheme, parsed.netloc, path_quoted, parsed.query, parsed.fragment))
+        try:
+            req = urllib.request.Request(safe_url, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                if r.status == 200:
+                    data = r.read()
+                    if data.startswith(b"%PDF"):
+                        laparams = LAParams(line_margin=1.5, char_margin=2.0, word_margin=0.1)
+                        with io.BytesIO(data) as stream:
+                            return extract_text(stream, laparams=laparams) or ""
+        except Exception:
+            return ""
+        return ""
+
+    def _convert_api_ditlindje(dt_str: Optional[str]) -> str:
+        if not dt_str:
+            return ""
+        try:
+            dt = datetime.fromisoformat(dt_str.replace("Z", ""))
+            if dt.year < 1900 or dt.year > 2015:
+                return ""
+            if dt.hour in (22, 23):
+                dt_utc = dt.replace(tzinfo=timezone.utc)
+                dt_tirane = dt_utc.astimezone(ZoneInfo("Europe/Tirane"))
+                return dt_tirane.strftime("%Y-%m-%d")
+            return dt.strftime("%Y-%m-%d")
+        except Exception:
+            return ""
+
+    deputies_by_id: Dict[str, Dict] = {}
+    for gp in PARLIAMENTARY_GROUP_SOURCES:
+        struct_id = gp["structure_id"]
+        gdata = _fetch_json(f"https://kuvendiapi.azurewebsites.net/api/strukturat/{struct_id}")
+        for m in gdata.get("anetaret", []):
+            mid = m["id"]
+            deputies_by_id[mid] = {
+                "deputy_uuid": mid,
+                "deputy_page_url": f"https://www.parlament.al/deputet/{mid}",
+                "group_structure_id": struct_id,
+                "group_page_url": gp["url"],
+                "group_org_id": gp["org_id"],
+                "group_name": gp["name"],
+                "emer": (m.get("emer") or "").strip(),
+                "atesi": (m.get("atesi") or "").strip(),
+                "mbiemer": (m.get("mbiemer") or "").strip(),
+                "ditlindje_raw": m.get("ditlindje"),
+                "birth_date_api": _convert_api_ditlindje(m.get("ditlindje")),
+                "vendlindje_api": (m.get("vendlindje") or "").strip(),
+                "email": (m.get("email") or "").strip(),
+                "qarku": m.get("qarku"),
+                "partia": (m.get("partia") or "").strip(),
+            }
+
+    cv_docs = _fetch_json(
+        "https://kuvendiapi.azurewebsites.net/api/dokumentet?$filter=tipdokumentid%20eq%20b7c74fe0-ebd8-4504-be0d-b535c188b1ba&$top=1000"
+    )
+
+    def _process_deputy(mid: str, dinfo: Dict) -> Tuple[str, Dict]:
+        detail = _fetch_json(f"https://kuvendiapi.azurewebsites.net/api/anetaret/{mid}")
+        dinfo["vendlindje_api"] = (detail.get("vendlindje") or dinfo["vendlindje_api"] or "").strip()
+        dinfo["atesi"] = (detail.get("atesi") or dinfo["atesi"] or "").strip()
+        cv_urls: List[str] = []
+        for doc in detail.get("dokumentat") or []:
+            t_emer = ((doc.get("tipDokument") or {}).get("emer") or "").upper()
+            u = (doc.get("url") or "").strip()
+            if u and (t_emer == "CV" or u.lower().endswith(".pdf")):
+                if u not in cv_urls:
+                    cv_urls.append(u)
+        slug = _normalize_ascii_slug(f"{dinfo['emer']}{dinfo['mbiemer']}")
+        sn_slug = _normalize_ascii_slug(dinfo["mbiemer"])
+        for doc in cv_docs:
+            fn_raw = (doc.get("FileName") or doc.get("fileName") or "").strip()
+            u_raw = (doc.get("Url") or doc.get("url") or "").strip()
+            f_slug = _normalize_ascii_slug(re.sub(r"\.(pdf|docx?)$", "", fn_raw, flags=re.I))
+            if slug in f_slug or (len(sn_slug) >= 5 and sn_slug in f_slug and _normalize_ascii_slug(dinfo["emer"])[:3] in f_slug):
+                if u_raw and u_raw not in cv_urls:
+                    cv_urls.append(u_raw)
+        fb_url = build_cv_fallback_url(dinfo["emer"], dinfo["mbiemer"])
+        if fb_url not in cv_urls:
+            cv_urls.append(fb_url)
+
+        dinfo["cv_url"] = ""
+        texts: List[str] = []
+        for cu in cv_urls:
+            t = _fetch_pdf_str(cu)
+            if t.strip() and t.strip() not in texts:
+                if not dinfo["cv_url"]:
+                    dinfo["cv_url"] = cu
+                texts.append(t.strip())
+        dinfo["cv_text"] = "\n\n".join(texts)
+        return mid, dinfo
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=12) as ex:
+        for fut in concurrent.futures.as_completed([ex.submit(_process_deputy, m, d) for m, d in deputies_by_id.items()]):
+            mid, dinfo = fut.result()
+            deputies_by_id[mid] = dinfo
+
+    out_payload = {
+        "group_pages": PARLIAMENTARY_GROUP_SOURCES,
+        "deputies": list(deputies_by_id.values()),
+        "all_matched_anetaret": {},
+        "extra_cvs": {},
+    }
+    cache_path = meta_p / "kuvendi_deputies_cvs.json"
+    cache_path.write_text(json.dumps(out_payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    return out_payload
+
+
+def load_deputies_cv_cache(metadata_dir: Path, refresh: bool = False) -> Dict:
+    """
+    Load the cached parliamentary group rosters and deputy CV data from
+    metadata/kuvendi_deputies_cvs.json, or crawl live from parlament.al if
+    refresh=True or if the cache file does not exist yet.
+    """
     cache_path = Path(metadata_dir) / "kuvendi_deputies_cvs.json"
-    if cache_path.exists():
+    if not refresh and cache_path.exists():
         try:
             return json.loads(cache_path.read_text(encoding="utf-8"))
         except Exception:
-            return {}
-    return {}
+            pass
+    try:
+        return crawl_and_cache_deputy_cvs(metadata_dir)
+    except Exception:
+        return {}
+
+
+if __name__ == "__main__":
+    import argparse
+    from .config import PATH_METADATA
+
+    ap = argparse.ArgumentParser(description="Crawl and parse Parliamentary Group rosters and deputy CV PDFs")
+    ap.add_argument("--metadata_dir", default=str(PATH_METADATA), help="Path to metadata directory")
+    ap.add_argument("--refresh", action="store_true", help="Re-crawl parlament.al and download fresh CV PDFs")
+    args = ap.parse_args()
+    data = load_deputies_cv_cache(Path(args.metadata_dir), refresh=args.refresh)
+    deps = data.get("deputies", [])
+    print(f"[OK] Loaded {len(deps)} deputies ({sum(1 for d in deps if d.get('cv_text'))} with extracted CV PDF text).")
