@@ -1,0 +1,361 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-06-03-8" xml:lang="sq" ana="#parla.sitting #reference">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2025-06-03</title>
+        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2025-06-03</title>
+        <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
+        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <respStmt>
+          <resp xml:lang="sq">Përgatitur nga</resp>
+          <resp xml:lang="en">Prepared by</resp>
+          <name>ParlaMint-AL</name>
+        </respStmt>
+        <funder>
+          <orgName xml:lang="sq">CLARIN ERIC</orgName>
+          <orgName xml:lang="en">CLARIN ERIC</orgName>
+        </funder>
+      </titleStmt>
+      <editionStmt>
+        <edition>5.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="42" xml:lang="sq">42 fjalime</measure>
+        <measure unit="speeches" quantity="42" xml:lang="en">42 speeches</measure>
+        <measure unit="words" quantity="4761" xml:lang="sq">4761 fjalë</measure>
+        <measure unit="words" quantity="4761" xml:lang="en">4761 words</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>Kuvendi i Shqipërisë; CLARIN ERIC</publisher>
+        <idno type="URI" subtype="handle">http://hdl.handle.net/11356/2004</idno>
+        <availability status="free">
+          <licence>https://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="sq">Ky punim publikohet nën licencën Creative Commons Attribution 4.0 International License (CC BY 4.0).</p>
+          <p xml:lang="en">This work is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).</p>
+        </availability>
+        <date when="2026-08-28">2026-08-28</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title type="main" xml:lang="sq">Procesverbal i Kuvendit të Shqipërisë</title>
+          <idno type="URI">https://kuvendiwebfiles.blob.core.windows.net/webfiles/202506241249203900Procesverbali i mbledhjes KPJ - 3 qershor 2025 pj2.pdf</idno>
+          <date when="2025-06-03">2025-06-03</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="sq">ParlaMint-AL: korpus i krahasueshëm i seancave parlamentare, i përputhshëm me ParlaMint v5.</p>
+        <p xml:lang="en">ParlaMint-AL: comparable parliamentary corpus of Albania, conforming to ParlaMint v5.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="text" occurs="1" />
+          <tagUsage gi="body" occurs="1" />
+          <tagUsage gi="div" occurs="1" />
+          <tagUsage gi="note" occurs="1" />
+          <tagUsage gi="u" occurs="42" />
+          <tagUsage gi="seg" occurs="173" />
+          <tagUsage gi="vocal" occurs="5" />
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="address">Kuvendi i Shqipërisë</name>
+          <name type="city">Tiranë</name>
+          <name type="country" key="AL">Albania</name>
+          <date when="2025-06-03">2025-06-03</date>
+        </setting>
+      </settingDesc>
+      <langUsage>
+        <language ident="sq" xml:lang="sq">shqip</language>
+        <language ident="en" xml:lang="en">English</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-08-28">: Initial conversion to ParlaMint 5.0 TEI XML.<name>ParlaMint-AL</name></change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#reference">
+    <body>
+      <div type="debateSection">
+        <u xml:id="ParlaMint-AL_2025-06-03-8.u1" ana="#regular" who="#AL_PERS_FlorianSemani">
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg1">zëvendësministër i Financave</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-06-03-8.u2" ana="#regular" who="#AL_PERS_ArjanaDyrmishi">
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg2">drejtore në Drejtorinë e Politikave Tatimore, në Ministrinë e Financave</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-06-03-8.u3" ana="#regular" who="#AL_PERS_EnkeledaHitaj">
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg3">përfaqësuese e Drejtorisë së Përgjithshme të Doganave</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-06-03-8.u4" ana="#regular" who="#AL_PERS_VjosanaNeziri">
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg4">përfaqësuese e Drejtorisë së Përgjithshme të Doganave</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-06-03-8.u5" ana="#chair" who="#AL_PERS_MimiKodheli">
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg5">Vazhdojmë me diskutimet për projektligjin “Për ratifikimin e marrëveshjes ndërmjet Bashkimit Europian dhe Republikës së Shqipërisë, për pjesëmarrjen e Republikës së Shqipërisë në programin e Bashkimit “Doganat”, për bashkëpunim në fushën e doganave”. Ne jemi komision për dhënie mendimi dhe relator është kolegu Xhafaj. Ju lutem, të thirret kolegu Xhafaj, si relator!</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg6">Ndërkohë, të ftuar kemi zëvendësministrin Florian Semani.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg7">Mirë se vjen, zoti Semani!</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg8">Po ashtu, zonjën Dyrmishi, drejtore në Drejtorinë e Politikave Tatimore.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg9">Mirë se vjen Arjana! Njohje e vjetër dhe eksperte e rëndësishme e kësaj fushe.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg10">Nga Drejtoria e Përgjithshme të Doganave, a kemi njerëz të ftuar apo nuk është e nevojshme të kemi?</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg11">Në rregull.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg12">Zoti zëvendësministër, ju lutem, dy fjalë për projektligjin. Fjala për ju.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-06-03-8.u6" ana="#regular" who="#AL_PERS_FlorianSemani">
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg13">Patjetër!</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg14">E nderuar kryetare,</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg15">Të nderuar anëtarë,</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg16">Qëllimi i këtij projektligji është ratifikimi i marrëveshjes ndërmjet Bashkimit Europian dhe Republikës së Shqipërisë, për pjesëmarrjen e Republikës së Shqipërisë në programin e Bashkimit “Doganat”, për bashkëpunim në fushën e doganave”. Për të arritur objektivat programi ofron mbështetje në disa forma, duke përfshirë, së pari, trajnime dhe zhvillim profesional; organizim të kurseve të trajnimit dhe seminareve për stafin e doganave për të përmirësuar aftësitë dhe njohuritë e tyre.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg17">Së dyti, shkëmbim informacioni dhe praktika të mira, si krijimin e platformave dhe rrjeteve për ndarjen e informacionit dhe përvojave ndërmjet autoriteteve doganore.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg18">Së treti, zhvillimin dhe zbatimin e sistemeve të përbashkëta të IT-së dhe, së katërti, projekte të përbashkëta operacionale, ku përfshihen iniciativa që synojnë adresimin e sfidave specifike, si kontrabanda, mashtrimet doganore dhe shkeljet e tjera të lidhura me tregtinë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg19">Në vendet përfituese të programit “Doganat” përfshihen të gjitha shtetet anëtare të Bashkimit Europian. Përveç tyre, vende të tjera që janë në proces anëtarësimi ose kanë marrëveshje bashkëpunimi me BE-në mund të marrin pjesë në program, pas përmbushjes së kushteve të caktuara dhe ratifikimit të marrëveshjeve përkatëse.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg20">Ju faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-06-03-8.u7" ana="#chair" who="#AL_PERS_MimiKodheli">
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg21">Kolegu Xhafaj, fjala për ju.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-06-03-8.u8" ana="#regular" who="#AL_PERS_EtjenXhafaj">
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg22">Faleminderit, zonja kryetare!</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg23">Faleminderit zëvendësministrit për shpjegimin e tij!</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg24">Të gjithë ne, si anëtarë të këtij komisioni, e dimë që si pjesë e anëtarësimit të Shqipërisë në Bashkimin Europian, përveç të tjerave, Bashkimi Europian është edhe një bashkim ekonomik, edhe një bashkim fiskal. Rrjedhimisht, kjo marrëdhënie zhvillohet në të gjitha fushat, duke qenë se jemi duke kaluar edhe një pjesë të mirë të marrëveshjeve që kanë lidhje me mënyrat e financimit të IPA III.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg25">Kjo marrëveshje për bashkëpunim në programin e bashkimit të doganave (me fokus bashkëpunimin në fushën e doganave), ka nisur në prill të vitit 2013. Kjo marrëveshje është një shtesë, le të themi, e cila vijon procesin e anëtarësimit për unionin fiskal.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg26">Vlera totale e kontributit të Shqipërisë deri në vitin 2027, që është edhe periudha që mbulohet nga ky program, është 164 385 euro, të cilat do të ndahen në tarifën e pjesëmarrjes dhe në kontributin operacional, i cili dhe do të mbulojë një sërë shpenzimesh të këtij mekanizmi mbështetës, që është miratuar nga Shqipëria me vendimin e 29 janarit të këtij viti, pra të vitit 2025.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg27">Synimi kryesor, siç e tha edhe zëvendësministri, është që të kemi një bashkëpunim, si dhe të garantohet siguria brenda unionit për të mbrojtur Bashkimin Europian nga tregtia e padrejtë dhe e paligjshme, duke lehtësuar njëkohësisht aktivitetin e ligjshëm të biznesit. Përtej trajnimeve dhe programeve të ndryshme që do të zhvillohen, pra workshopet, vizitat studimore dhe të tjera, gjithashtu, synimi kryesor është që ne të kemi edhe një aderim në ato që janë mekanizmat e mbikëqyrjes dhe menaxhimit financiar të fondeve të alokuara nga Bashkimi Europian, nga Gjykata Europiane e Audituesve, OLAF-i dhe nga Komisioni Europian.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg28">Gjithashtu, synimi është të sigurohemi që, ndërsa Shqipëria avancon në procesin e integrimit europian, të kemi edhe një integrim institucional, veçanërisht në atë që është një nga institucionet kryesore sa i përket mbledhjes së të ardhurave dhe sigurimit të tregtisë së lirë brenda Unionit Europian, që është administrata doganore. Për këto arsye, ftoj të gjithë kolegët ta miratojmë një zëri këtë marrëveshje!</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg29">Shumë faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-06-03-8.u9" ana="#chair" who="#AL_PERS_MimiKodheli">
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg30">Faleminderit, kolegu Xhafaj!</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg31">Nëse mundem, kam dy pyetje për ju.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg32">Ne po kalojmë, me shumë të drejtë, një set të rëndësishëm projektligjesh që lidhen me ratifikimin e marrëveshjeve të financimit, përgjithësisht, midis Bashkimit Europian dhe shtetit shqiptar, qeverisë shqiptare. Kjo gjë do të thotë që rriten kontributet e pjesëmarrjes së Shqipërisë, për shkak të këtyre marrëveshjeve. Di që ka një projektim afatmesëm dhe afatgjatë buxhetor që lidhet qoftë me borxhin, qoftë me shpenzimet për pjesëmarrjen e Shqipërisë, jo vetëm në zbatimin e këtyre marrëveshjeve, por edhe më shumë se kaq. A ka një përllogaritje? Këtu e kam me të dy ju, sepse të dy jeni përfaqësues të Ministrisë së Financave. Edhe zonja Dyrmishi edhe ju, zoti zëvendësministër, mund të më jepni një përgjigje më të saktë. A ka një tendencë përllogaritjeje të saktë që lidhet me kontributin, qoftë të tarifave pjesëmarrëse, qoftë të kontributit operacional të buxhetit të shtetit në raport me zbatim e këtyre marrëveshjeve, që garanton mosrritjen e borxhit apo rritjen e shpenzimeve operacionale përtej limiteve të parashikuara, përpara se të hynim në këtë proces intensiv? Kjo është pyetja e parë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg33">Pyetja e dytë. A ka një mekanizëm që mbikëqyr Drejtorinë e Doganave në raport me mënyrën se si do të zbatohet kjo marrëveshje, meqenëse doganat janë përfituese, nga këndvështrimi i Ministrisë së Financave? Nuk e di nëse isha e qartë me pyetjet që bëra.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg34">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-06-03-8.u10" ana="#regular" who="#AL_PERS_FlorianSemani">
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg35">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg36">Ishit shumë e qartë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg37">Në lidhje me pyetjen e parë, dua të theksoj se për shtesën ose ngarkesën që mund të ketë kjo marrëveshje në borxhin e shtetit shqiptar, është një shumë e vogël, 165 000 euro, diçka e tillë.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-06-03-8.u11" ana="#chair" who="#AL_PERS_MimiKodheli">
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg38">Nuk e kisha fjalën vetëm për këtë marrëveshje.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-06-03-8.u12" ana="#regular" who="#AL_PERS_FlorianSemani">
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg39">Patjetër.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-06-03-8.u13" ana="#chair" who="#AL_PERS_MimiKodheli">
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg40">Ju thashë që ka një set projektligjesh.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-06-03-8.u14" ana="#regular" who="#AL_PERS_FlorianSemani">
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg41">Do ta zgjeroja, por e nisa me këtë pikë dhe pastaj mund...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-06-03-8.u15" ana="#chair" who="#AL_PERS_MimiKodheli">
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg42">Jo, të lutem!</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg43">Atëherë, para pak minutash ne sapo kaluam projektligjin për ratifikimin e marrëveshjes së financimit ndërmjet Republikës së Shqipërisë dhe Komisionit Europian lidhur me Instrumentin e Asistencës së Paraanëtarësimit, që është IPA III, dhe vetëm një projektligj është 29 milionë euro.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg44">Kështu që, nuk flas për këtë kontribut që është ndër më minimalistët, flas në përgjithësi, meqenëse dje dhe sot kemi miratuar projektligje, dhe do ta vazhdojmë ta bëjmë këtë, sepse jemi jo vetëm përfitues shumë të mirë, por duhet të jemi dhe njerëz që përgjigjen për këtë gjë. Duke u përgjigjur për këtë gjë, mundësia për të rritur borxhin mund të jetë eminente. Edhe mund të mos jetë, por pyeta nëse ka një vlerësim nga ana juaj.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-06-03-8.u16" ana="#regular" who="#AL_PERS_FlorianSemani">
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg45">Jeni shumë e qartë. Unë e kuptova kontekstin që në fillim, por përgjigjen më të saktë për këtë mund ta jepte zëvendësministrja tjetër, zonja Erjona Bejleri, e cila ka në varësi drejtorinë e buxhetin. Megjithatë, në mungesë të saj mund të them që ka një përllogaritje dhe ka një plan afatmesëm në lidhje me mënyrën se si adresohet, nëpërmjet të ardhurave të buxhetit shqiptar, edhe ngarkesa fiskale që vjen nga marrëdhëniet që e kemi me Bashkimin Europian. Kjo i është adresuar drejtorisë së buxhetit, në programin e buxhetit, pra të gjitha ngarkesat dhe risqet fiskalë që bashkëlidhen me të. Kjo ishte në vija të përgjithshme. Nëse keni pyetje më të detajuara, mund të futem në detaje, por kjo ishte në vija të përgjithshme, sa i përket pyetjes së parë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg46">Sa i përket pyetjes së dytë, ju falënderoj për këtë pyetje! Ne kemi krijuar një komitet drejtues në Ministrinë e Financave, që ka lidhje me programin e MSA-së për të ardhurat afatmesme. Unë jam kryetari i këtij komiteti dhe një nga anëtarët e tij është edhe drejtori i Përgjithshëm i Doganave. Në këtë komitet, në një mënyrë ose në tjetrën, jepet një raportim i detajuar për mënyrën se si faktorizohen të ardhurat përgjatë vitit e të tjera.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg47">Edhe Arjana mund të ndërhyjë në këtë pikë, pasi, të paktën për këtë projektligj, është e caktuar edhe një ndërhyrje nga Bashkimi Europian në qoftë se do të ketë ndonjë adresim për probleme të caktuara në doganat shqiptare.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg48">Arjana mund të japë shpjegime më të detajuara në lidhje me këtë çështje.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-06-03-8.u17" ana="#regular" who="#AL_PERS_ArjanaDyrmishi">
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg49">Faleminderit, zonja kryetare!</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg50">Lidhur me pyetjen e parë, për vlerësimin e pagesës së këtyre fee-ve, në kuadër të programeve europiane dhe ndikimin e tyre në borxhin tatimor, dëshiroj t’ju informoj se në tërësi synimi është që ne të jemi një net receiver nga fondet BE-së. Pra, ne marrim më shumë fonde nga BE-ja kundrejt realizmit të disa objektivave dhe parashikimeve të një fee-je ose të një kontributi nga ana e programeve të ndryshme ekonomike në buxhetin e shtetit. Thënë kjo, edhe në negociatat kryesore, që do të bëhen, të kapitullit 33, ne do të ndajmë sa kontributivë do të jemi në buxhetin e Bashkimit Europian. Aty Shqipëria do të vlerësojë të gjitha të ardhurat, fondet që merren nga programe të ndryshme të Bashkimit Europian, për të gjithë kapitujt, kundrejt asaj që ne kontribuojmë nga buxheti i shtetit. Aty mund të na lindë edhe nevoja për një periudhë tranzitore derisa ne jemi neto, pra më shumë të marrim sesa të japim dhe të mos ndikohet pjesa e qëndrueshmërisë fiskale. Për momentin nuk kemi indicie që këto marrëveshje ndikojnë në borxhin tatimor. Ministria e Financave vazhdon me strategjinë afatmesme të uljes së borxhit tatimor, sipas parametrave. Pra, nuk kanë si të ndikojnë, sepse ne marrim më shumë, pra edhe në Planin e Rritjes ne marrim më shumë sesa buxhetojmë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg51">Lidhur me pyetjen e ndikimit të Ministrisë së Financave në zbatimin e programit “Doganat”, ky nuk është një program i ri. Sikurse e tha edhe relatori, Shqipëria i është bashkuar programit të Bashkimit Europian për doganat që në vitin 2013. Ne kemi pasur një marrëveshje për periudhën 2014-2020. Marrëveshja që po kalojmë sot është një marrëveshje standarde që Komisioni Europian ua ofron të gjitha vendeve të Ballkanit Perëndimor, në mënyrë të tillë që administratat doganore të fillojnë të përgatiten, të kenë njohuritë e nevojshme si nga ana e procedurave doganore, ashtu edhe nga ana e IT-së, për t’u njohur me sistemet europiane në mënyrë që ta bëjnë më të thjeshtë tranzicionin dhe kooperimin kur të jemi vende anëtare. Kështu që, kjo është një marrëveshje në vijim të marrëveshjes së mëparshme. Procedura e kërkon që do një ratifikim sipas kushteve tona të brendshme. Pra, administrata jonë doganore ka një eksperiencë në zbatimin e këtij programi, sepse ka të bëjë me trajnime, aktivitete dhe pjesëmarrje në grante të ndryshme të projekteve të BE-së. Kuptohet, administrata doganore është institucion në varësi të Ministrisë së Financave dhe raporton në mënyrë të vazhdueshme për zbatimin e kësaj marrëveshjeje, por edhe nënkomitetet e formateve të ndryshme që ne kemi me Komisionin Europian, vijimi i asistencës ose pjesëmarrja e Shqipërisë në këto programe, janë pjesë e diskutimeve dhe e raportimeve.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg52">E rëndësishme për këtë marrëveshje është fakti që ne tashmë jemi pjesë e kësaj marrëveshjeje dhe kjo bën të mundur që administrata jonë doganore të mbajë lidhje me rrjetin e komunikimit të përbashkët, pasi është shumë i rëndësishëm për procesin ku ndodhemi për aderimin në Konventën e Transitit të Përbashkët me Bashkimin Europian.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg53">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-06-03-8.u18" ana="#chair" who="#AL_PERS_MimiKodheli">
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg54">Zonja Dyrmishi, nuk i heq asnjë presje asaj që thoni ju dhe ekspertizës suaj, me të cilën bie totalisht dakord, por kurioziteti im, mbase, më çoi t’ju pyesja, pasi ka disa indikatorë. Sepse janë para të taksapaguesve të Bashkimit Europian dhe para të taksapaguesve shqiptarë, pavarësisht se ky është një projekt në vazhdim dhe do të jetë në vazhdim për shumë kohë, derisa të gjitha gjërat të barazohen. Madje, njerëzit do të kenë gjithmonë nevojën për t’u trajnuar, sepse është në vetë rotacionin shoqëror që dikush me ekspertizë del në pension, vjen një i ri që duhet të trajnohet, që të jetë në nivelin e atyre që ikin. Kjo është krejt normale.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg55">Pyetja ime kishte të bënte me këta indikatorë, pasi ka disa indikatorë. Për sa kohë Bashkimi Europian jep para në mënyrë që know-how, dija, ekspertiza, të mund të jetë e barabartë në të gjitha vendet, në pikat kufitare, doganore të Bashkimit Europian, edhe meqenëse Shqipëria përgatitet për të bërë këtë hap të rëndësishëm, a ka brenda strukturave tona ose ministrisë suaj një strukturë e cila i vlerëson indikatorët që kërkohen, që të mund të arrihen, për shkak të parave që jepen? Ky ishte interesimi im, sepse kuptoj pozitivitetin. Arsyeja pse vijnë gjithë këto para, duhet që edhe publiku shqiptar ta ketë të qartë këtë gjë, është sepse ne i kemi bërë detyrat e shtëpisë dhe ne kemi mbërritur në atë stad, ku e kemi merituar që këto para të vijnë. Janë vazhdim projektesh apo janë projekte të reja, nuk është çështje e kësaj tryeze diskutimi. Problemi është që ne duhet të dimë se paratë që po shpenzojmë do të mbërrijnë ekzaktësisht atje ku na kërkohet nga Bashkimi Europian.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg56">A ka një strukturë që vlerëson (meqë flasim për doganat, sepse kjo mund të jetë e vlefshme prej çdo strukturë tjetër) indikatorët, treguesit e vlerësimit, të nivelit të përgatisje, know-how-t, të dijes, se ku mbërrijmë ne nëpërmjet këtyre marrëveshjeve dhe këtyre parave që shpenzohen?</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg57">Nëse ka, mirë. Nëse nuk ka dhe duhet që këtë raportim, në raportimin total, ne ta bëjmë në delegacion, kjo është një gjë, sepse raportohet për të gjitha fushat, raportohet edhe për doganat, edhe për këdo tjetër. Dua thjesht dhe vetëm që mekanizmi të kuptohet edhe nga publiku. Problemi është: në rregull, ne jemi shumë të sqaruar, këtu jemi një Komisionin e Jashtëm, ratifikohet marrëveshja, shihet nëse marrëveshja është konform të gjitha konventave dhe marrëveshjeve ku aderon Shqipëria, por procesi është më shumë se i rëndësishëm. E theksoj: ndoshta është procesi më i rëndësishëm dhe këto projektligje që ne kalojmë sot në këtë komision janë mbase projektligjet më të rëndësishme të historisë moderne shqiptare. Më lejoni ta them këtë gjë, por problemi është që ne duhet të jemi shumë të ndërgjegjshëm, që e gjithë kjo para që i injektohet ekonomisë shqiptare, që i injektohet administratës shqiptare, të mund të ketë efikasitet maksimal. Sepse, para se ne t’u themi atyre që jemi baras me ju, duhet t’i themi vetes: po, ne jemi të bindur që e meritojmë katërçipërisht të jemi për dy vjet anëtarë, pasi të kemi hapur dhe mbyllur kapitujt dhe të mund të fillojmë të hyjmë, siç edhe kemi hyrë, në procesin më të rëndësishëm të historisë, të bërjes anëtarë të Bashkimit Europian me të drejta të plota. Kjo është shumë e rëndësishme, që edhe ju, kur vini të shpjegoni përtej relacionit, me qëllim që edhe publiku të mund të jetë i informuar për këtë gjë, por që edhe ne të kuptojmë në çfarë procesi kemi hyrë dhe si do ta mbyllim këtë proces me sukses.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-06-03-8.u19" ana="#regular" who="#AL_PERS_FlorianSemani">
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg58">Faleminderit edhe një herë për pyetjen!</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg59">Në fakt, në vija të përgjithshme u përpoqa të përgjigjesha më parë, por ne kemi një projekt që quhet Strategjia Afatmesme e të Ardhurave, që është miratuar me VKM dhjetorin e shkuar. Në atë strategji ne kemi 9 prioritete dhe 3 shtylla që janë miradministrimi doganor, politikat fiskale dhe sistemi tatimor. Gjithashtu, është krijuar edhe një komitet, siç e përmenda më parë, të cilin e drejtoj unë, ku ka edhe disa anëtarë, duke përfshirë edhe drejtorin e Drejtorisë së Përgjithshme të Doganave.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-06-03-8.u20" ana="#chair" who="#AL_PERS_MimiKodheli">
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg60">Pra, ky komiteti jep vlerësimin?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-06-03-8.u21" ana="#regular" who="#AL_PERS_FlorianSemani">
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg61">Po, bën vlerësimin dhe raportimi bëhet çdo dy muaj. Ne jemi mbledhur dy herë deri tani. Ai është institucion vlerësimi, indikatorët vlerësohen çdo dy muaj dhe bëhet një raport i përgjithshëm, që kalohet në instanca më të larta për verifikim.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg62">MTRS-i është raport i brendshëm, por kalohet...</seg>
+          <vocal type="interruption">
+            <desc>Kryetarja e komisionit flet pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg63">Më lejoni ta ripërsëris, pasi mendova se ishte e qartë...</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg64">Jo, jo, është krijuar një komitet që nxjerr raport, por Drejtoria e Tatimeve dhe ajo e Doganave... Ky raport ezaurohet brenda Ministrisë së Financave.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg65">Patjetër, por, ju lutem, duhet të kuptoni diçka: unë jam përgjegjës për dy kapituj negociues, kapitullin 16 “Tatimet” dhe kapitullin 29 “Doganat” dhe i gjithë raporti që ezaurohet brenda Ministrisë së Financave, reflektohet edhe në raportimet që ne bëjmë, pra për kapitujt 16 dhe 29.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg66">Gjithçka është një proces tejet transparent.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg67">Ju kuptoj.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg68">Po, në Bruksel.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-06-03-8.u22" ana="#chair" who="#AL_PERS_MimiKodheli">
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg69">Pra, raportimi shkon në Bruksel. Më mirë se kaq nuk mund të kishim.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg70">Greta, të lutem, herën tjetër, se kemi edhe projektligjin tjetër dhe flasim më mirë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg71">Jo, jo, zëvendësministër, tani jam krejt e qartë, ndoshta e kisha të pakët informacionin.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-06-03-8.u23" ana="#regular" who="#AL_PERS_FlorianSemani">
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg72">Ju kërkoj shumë ndjesë, sepse janë shumë detaje teknike të vetë marrëveshjes...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-06-03-8.u24" ana="#chair" who="#AL_PERS_MimiKodheli">
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg73">Nuk keni pse kërkoni ndjesë.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-06-03-8.u25" ana="#regular" who="#AL_PERS_FlorianSemani">
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg74">Duhej të isha më i qartë.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-06-03-8.u26" ana="#chair" who="#AL_PERS_MimiKodheli">
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg75">Jo, jo, pa problem fare, besoj që problemi ishte imi që nuk e kapa që në moment që ky raportim shkon direkt edhe në Bruksel.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-06-03-8.u27" ana="#regular" who="#AL_PERS_FlorianSemani">
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg76">Patjetër.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-06-03-8.u28" ana="#chair" who="#AL_PERS_MimiKodheli">
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg77">Mirë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg78">E hedhim në votim. Kush është dakord në parim me projektligjin? Kundër? Nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg79">Abstenim? Nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg80">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg81">Vazhdojmë me votimin nen për nen.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg82">Neni 1. Kundër? Nuk ka. Abstenim? Nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg83">E konsideroj të miratuar.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg84">Neni 2. Kundër? Nuk ka. Abstenim? Nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg85">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg86">E hedhim projektligjin në votim në tërësi. Kundër? Nuk ka. Abstenim? Nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg87">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg88">Shumë faleminderit, zotërinj përfaqësues të Ministrisë së Financave, dhe punë të mbarë, sepse keni një punë tejet voluminoze, të cilën unë besoj se ju dini ta mbani mbi supet tuaja!</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg89">Kështu që, vetëm të mira ju uroj dhe suksese në punë!</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg90">Faleminderit, zoti zëvendësministër!</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg91">Faleminderit, zonja Dyrmishi!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-06-03-8.u29" ana="#regular" who="#AL_PERS_FlorianSemani">
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg92">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg93">Mbyllet pika 3 e rendit të ditës Sekretari Etjen Xhafaj Përgjegjësja e Shërbimit të Redaktorëve Koordinatori i Komisionit Euzheni Pengili Iridion Bahiti</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg94">REPUBLIKA E SHQIPËRISË</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg95">KUVENDI</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg96">Komisioni për Politikën e Jashtme</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg97">PROCESVERBAL</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg98">Tiranë, më 3.6.2025, ora 10:00</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg99">Drejton mbledhjen:</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-06-03-8.u30" ana="#chair" who="#AL_PERS_MimiKodheli">
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg100">kryetare e komisionit</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg101">Rendi i ditës:</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg102">Shqyrtimi i projektligjit “Për ratifikimin e marrëveshjes për bashkëpunimin mbi sigurinë dhe mbështetjen afatgjatë ndërmjet Republikës së Shqipërisë dhe Ukrainës” (Komision për dhënie mendimi)</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg103">Marrin pjesë:</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg104">Mimi Kodheli, Blendi Klosi, Etjen Xhafaj, Niko Peleshi, Hatixhe Konomi, Klodiana Spahiu, Petro Koçi, Etilda Gjonaj, Bardhyl Kollçaku, Greta Bardeli, Tritan Shehu, Agron Gjekmarkaj, Ilirjan Pendavinji dhe Enslemvera Zake.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg105">Mungojnë:</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg106">Tomor Alizoti, Lavdrim Krrashi, Kreshnik Çollaku, Vangjel Dule dhe Shpëtim Idrizi.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg107">Të ftuar:</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-06-03-8.u31" ana="#regular" who="#AL_PERS_EndritYzeiraj">
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg108">zëvendësministër për Evropën dhe Punët e Jashtme.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-06-03-8.u32" ana="#regular" who="#AL_PERS_ShpresaShahaj">
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg109">drejtoreshë e Drejtorisë së të Drejtës Ndërkombëtare, Detit dhe Traktateve në Ministrinë për Evropën dhe Punët e Jashtme.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-06-03-8.u33" ana="#regular" who="#AL_PERS_GazmendBarbullushi">
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg110">drejtor i Drejtorisë së Përgjithshme të Çështjeve Politike dhe Strategjike në Ministrinë për Evropën dhe Punët e Jashtme.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-06-03-8.u34" ana="#regular" who="#AL_PERS_ArditÇollaku">
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg111">drejtor i Përgjithshëm i Drejtorisë Rregullatore dhe Përputhshmërisë në Fushën e Mbrojtjes në Ministrinë e Mbrojtjes.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg112">Nënkolonel Florenc Mihali – këshilltar ligjor i Shefit të Shtabit të Përgjithshëm të Forcave të Armatosura</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-06-03-8.u35" ana="#chair" who="#AL_PERS_MimiKodheli">
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg113">Kalojmë te projektligji i tretë.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg114">Vijojmë me projektligjin e tretë “Për ratifikimin e marrëveshjes për bashkëpunimin mbi sigurinë dhe mbështetjen afatgjatë ndërmjet Republikës së Shqipërisë dhe Ukrainës”, për të cilin jemi komision për dhënie mendimi dhe relator kemi kolegun Kollçaku.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg115">Të ftuar për të diskutuar rreth këtij projektligji kemi zotërinjtë përfaqësues të Ministrisë për Evropën dhe Punët e Jashtme dhe ata të Ministrisë së Mbrojtjes.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg116">Kemi zëvendësministrin Yzeiraj.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg117">Mirë se vini, zoti zëvendësministër, kënaqësi që ju kemi sërish në komisionin tonë!</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg118">Gjithashtu, kemi ambasador Barbullushin dhe zonjën Shahaj, respektivisht drejtor i Përgjithshëm i Çështjeve Politike dhe Strategjike, dhe drejtoreshë e Drejtorisë së të Drejtës Ndërkombëtare, Detit dhe Traktateve, të cilëve u uroj mirëseardhjen!</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg119">Ndërkohë, Ministria e Mbrojtjes përfaqësohet nga zoti Çollaku, drejtor i Përgjithshëm i Drejtorisë Rregullatore dhe Përputhshmërisë në Fushën e Mbrojtjes, mirë se vjen, Ardit, si dhe Nënkolonel Mihalin, me detyrë këshilltar ligjor pranë shefit të Shtabit të Përgjithshëm të Forcave të Armatosura!</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg120">Mirë se vini, Nënkolonel!</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg121">Atëherë, zoti zëvendësministër, ju lutem, dy fjalë për këtë marrëveshje të rëndësishme.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg122">Fjala për ju.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-06-03-8.u36" ana="#regular" who="#AL_PERS_EndritYzeiraj">
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg123">Faleminderit, zonja kryetare!</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg124">Të nderuar deputetë,</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg125">Sot kam nderin të kërkoj me shumë mirësjellje, edhe para jush, miratimin e projektligjit “Për ratifikimin e marrëveshjes për bashkëpunimin mbi sigurinë dhe mbështetjen afatgjatë ndërmjet Republikës së Shqipërisë dhe Ukrainës”, një iniciativë të përbashkët të Ministrisë për Evropën dhe Punët e Jashtme dhe Ministrisë së Mbrojtjes dhe një marrëveshje që vjen në vijim të mbështetjes dhe angazhimit të vazhdueshëm që Shqipëria ka pasur sa i përket konfliktit Rusi-Ukrainë, që, siç besoj e dini, Shqipëria që në fillim ka qenë një nga kundërshtuesit dhe denoncuesit e agresionit të paprovokuar rus në Ukrainë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg126">Situata politike dhe ushtarake në Ukrainë vazhdon të jetë e komplikuar.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg127">Përgjatë gjithë frontit, megjithëse me ngadalësi dhe humbje të madhe njerëzore dhe materiale, Rusia po avancon dhe ka një përpjekje dhe angazhim të vazhdueshëm të komunitetit ndërkombëtar për t’i qëndruar pranë Ukrainës në këtë moment.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg128">Shqipëria deri tani ka pasur një rol aktiv në këtë proces, qoftë në marrëdhëniet bilaterale, ku ne kemi pasur një sërë bashkëpunimesh të vazhduara me Ukrainën, kemi firmosur edhe disa marrëveshje gjatë kësaj periudhe dyvjeçare, qoftë në fushën ekonomike, qoftë në fushën e mbrojtjes, por kemi pasur një rol aktiv edhe në marrëdhëniet shumëpalëshe. E kemi mbështetur këtë pozicion sa i përket mbrojtjes së integritetit territorial të Ukrainës, qoftë në BE, qoftë në NATO, por, mbi të gjitha, në Këshillin e Sigurimit të OKB-së, ku Shqipëria pati një mandat dyvjeçar të suksesshëm.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg129">Për sa i përket anës ligjore të kësaj marrëveshjeje, ne gjykojmë që është një marrëveshje në përputhje qoftë me Kushtetutën, qoftë me ligjin tonë për marrëveshjet ndërkombëtare, qoftë me të drejtën ndërkombëtare dhe nuk kërkon ndryshime të mëtejshme në legjislacionin tonë të brendshëm.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg130">Për sa u përket objektivave dhe qëllimeve që kjo marrëveshje ka, ato janë të ndara në pesë pika. Pika e parë dhe më e rëndësishme është bashkëpunimi në fushën e sigurisë dhe mbrojtjes, ku parashtrohen kushtet për të pasur një bashkëpunim të mëtejshëm qoftë sa i përket fushës së industrisë ushtarake, qoftë edhe mbrojtjes në sulmet hibride, pra sa u përket sulmeve kibernetike dhe të tjera. Por, ndërkohë, marrëveshja shkon edhe më tej se kaq: ka kolona sa i përket bashkëpunimit politik dhe llogaridhënies së mëtejshme në konfliktin Rusi-Ukrainë, ka një kolonë sa i përket ndihmës humanitare dhe zhvillimit ekonomik, reagimeve të mëtejshme ndaj përshkallëzimit të mundshëm rus e kështu me radhë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg131">Kjo marrëveshje, në fakt, ndjek llojin dhe modelin e marrëveshjeve që kanë firmosur deri tashmë dhe e kanë miratuar edhe vende të ngjashme, vende partnere me Ukrainën dhe Shqipërinë, si Britania, Gjermania, Franca, Belgjika e të tjerë. Pra, në njëfarë mënyre përmes kësaj marrëveshjeje Shqipëria riangazhohet, ashtu siç ka qenë deri më sot, për ta mbështetur Ukrainën në këtë moment të vështirë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg132">Ne gjykojmë që kjo marrëveshje e ripozicionon Shqipërinë në politikën e jashtme në mbrojtje të integritetit territorial të Ukrainës, ndaj për këtë arsye, me shumë mirësjellje, kërkojmë miratimin e saj.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-06-03-8.u37" ana="#chair" who="#AL_PERS_MimiKodheli">
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg133">Faleminderit, zoti zëvendësministër!</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg134">Ka ndonjë koment nga përfaqësuesit e Ministrisë së Mbrojtjes? Nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg135">Në rregull.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg136">Fjalën e ka kolegu Bardhyl Kollçaku.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-06-03-8.u38" ana="#regular" who="#AL_PERS_BardhylKollçaku">
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg137">Faleminderit, zonja kryetare!</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg138">Duke i falënderuar edhe përfaqësuesit e Ministrisë për Evropën dhe Punët e Jashtme dhe ata të Mbrojtjes për këtë iniciativë ligjore, është e vërtetë se Parlamenti pak më shumë se tre vjet më parë, në mënyrë unanime, miratoi një rezolutë në mbështetje të sovranitetit dhe tërësisë territoriale të Ukrainës dhe në mbrojtje të parimeve të së drejtës ndërkombëtare, në të njëjtën kohë duke e dënuar agresionin brutal të paprecedentë të Federatës Ruse ndaj Ukrainës.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg139">Ky agresion është pak të thuhet se ka shkaktuar shumë viktima, shumë dhembje dhe, për fat të keq, vazhdon akoma. Ne jemi krenarë që populli shqiptar, qeveria e Republikës së Shqipërisë dhe Kuvendi janë rreshtuar në mbrojtje të së drejtës ndërkombëtare dhe sigurisë europiane, jo vetëm në kuadrin e përfaqësimit tonë, siç e tha edhe zëvendësministri, në Këshillin e Sigurimit në OKB, në arenën diplomatike, në OSBE, por edhe në marrëdhëniet dypalëshe me vetë Ukrainën.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg140">Këtu kam parasysh asistencën në fushën e mbrojtjes dhe të sigurisë, kontributin në grupin e kontaktit të vendeve të NATO-s dhe mbi 50 vendeve të tjera, një format ky që funksionon edhe sot, por edhe duke mbështetur dhe miratuar sanksionet ndaj Rusisë dhe shumë masa të tjera shtrënguese.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg141">Nuk dua të futem në detajet e marrëveshjes, por në pesë fushat kryesore prevalon fusha e mbrojtjes dhe ajo e sigurisë, si dhe ajo diplomatike, pa lënë pas edhe ekonominë dhe parandalimin e shkallëzimit të konfliktit jo vetëm në Ukrainë, por edhe në vende të tjera, pasi pyetja që rëndom shtrohet sot është: kush e ka radhën, nëse i lihet dorë Rusisë të triumfojë në Ukrainë, e cila, për fat të keq, mban sot të pushtuar mbi 20% të territorit të Ukrainës?</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg142">Natyrisht, kur themi se është një marrëveshje kuadër dhe afatgjatë, kam parasysh dhe inkurajoj, sidomos Ministrinë e Mbrojtjes, në përputhje edhe me legjislacionin që kemi miratuar disa muaj më parë, të shohë mundësinë e finalizimit të nënshkrimit të marrëveshjes dypalëshe, sidomos në fushën e industrisë ushtarake të bashkëpunimit të ndërsjellë midis dy vendeve, të mbështetjes së përgatitjes së pranimit të Forcave të Rezistencës Ukrainase, jo vetëm në kuadrin e Aleancës së NATO-s, por edhe mundësitë dypalëshe, pasi çdo përshkallëzim i konfliktit përtej kufijve të Ukrainës është një rrezik serioz për Aleancën, është një rrezik serioz për rajonin tonë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg143">Ndaj ne duhet të jemi bashkë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg144">Mendoj që, ashtu siç kemi miratuar së bashku disa vite më parë rezolutën, edhe deputetët e opozitës që nuk janë, për fat të keq, në këtë komision, do të bashkohen në seancën e ditës së enjte për ta miratuar bashkërisht këtë projektmarrëveshje, pasi kjo e fundit është në përputhje jo vetëm me Kushtetutën dhe ligjin “Për marrëveshjet ndërkombëtare”, por edhe me aspiratat, kontributin dhe angazhimin e Shqipërisë në kuadrin e NATO-s, në kuadrin e Bashkimit Europian, ku ne synojmë të angazhohemi dhe të integrohemi së shpejti, si dhe në integrimin rajonal.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg145">Kështu që, ftoj komisionin ta miratojmë së bashku këtë projektmarrëveshje.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg146">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-06-03-8.u39" ana="#chair" who="#AL_PERS_MimiKodheli">
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg147">Faleminderit, zoti Kollçaku!</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg148">Ka pyetje ose komente nga kolegët?</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg149">Një pyetje kam unë: në dijeninë time, ne, ndërkohë, e kemi ndihmuar Ukrainën, nën suazën e NATO-s? Apo jo, zoti Kollçaku? Vazhdojmë ta ndihmojmë. Kjo marrëveshje vjen si nevojë e formalizimit të kësaj marrëdhënieje? Sepse nuk na ka penguar kjo marrëveshje për ta bërë këtë gjë, pasi Shqipëria e bën këtë gjë si anëtare e NATO-s dhe më shumë se kaq, në dijeninë time.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg150">Domethënë, nevoja lind për shkak të formalizimit të këtij veprimi? Sepse ne e kemi bërë veprimin pa pasur nevojë ta kemi këtë marrëveshje. Kemi asistuar...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-06-03-8.u40" ana="#regular" who="#AL_PERS_ArditÇollaku">
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg151">Përshëndetje, zonja kryetare!</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg152">Pikërisht, në përgjigje të pyetjes suaj, ky instrument juridik ka për qëllim formalizimin dhe thellimin e bashkëpunimit mes dy vendeve tona dhe pikërisht në fushat si ajo e sigurisë kombëtare dhe ndërkombëtare, mbrojtjes së përbashkët sa u përket aftësive mbrojtëse (dhe këtu hyn pikërisht ajo që përmendi Gjenerali pak më parë sa i përket industrisë ushtarake, që tashmë është bërë realitet në vendin tonë); sigurisë kibernetike dhe shkëmbimit të informacionit, për të cilën jo më larg se dje u tha se tashmë Shqipëria do të ketë një komandë të shtuar sa i përket sigurisë kibernetike. Dhe dimensioni i rindërtimit dhe stabiliteti pas luftës janë synimet për përmirësimin e situatës jo vetëm politike, por edhe asaj social-ekonomike të Ukrainës.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg153">Domethënë, është një nga angazhimet konkrete që Shqipëria ka marrë si një vend nënshkrues i Deklaratës së G7-ës, për garanci dhe siguri afatgjatë për Ukrainën, dhe përbën një hap të domosdoshëm për zbatimin e detyrimeve që rrjedhin nga ajo deklaratë.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-06-03-8.u41" ana="#regular" who="#AL_PERS_EndritYzeiraj">
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg154">Dua të shtoj edhe diçka: ndihma që ne i kemi dhënë Ukrainës deri më sot është kryesisht e bazës materiale, ndërkohë që marrëveshja hap disa suaza për bashkëpunim më të gjerë sesa kaq edhe në të ardhmen.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg155">Ukraina është një vend që gjatë kësaj periudhe ka avancuar goxha në industrinë ushtarake dhe po kërkon thellim të bashkëpunimeve edhe me vende të tjera dhe, ndërkohë, mbulohen edhe fusha të tjera, të cilat nuk kanë qenë deri tani pjesë e asistencës, që janë sulmet kibernetike, ato kimike e të tjera.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg156">Ndërkohë, edhe nga pjesa e planit politik, marrëveshja vendos një kuadër për thellimin e bashkëpunimit dhe për mbështetjen afatgjatë që vendi duhet të ketë në të ardhmen.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-06-03-8.u42" ana="#chair" who="#AL_PERS_MimiKodheli">
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg157">Mirë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg158">Shikoj që jemi gati për votim, kemi edhe kuorumin e nevojshëm...</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg159">Jo, jo, dua t’ju komplimentoj edhe për prezencën, edhe për seriozitetin me të cilin keni sjellë për ratifikim këtë marrëveshje për të cilën besoj, edhe në emër të komisionit, e gjykojmë të një rëndësie të veçantë!</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg160">E hedhim në votim në parim projektligjin “Për ratifikimin e marrëveshjes për bashkëpunimin mbi sigurinë dhe mbështetjen afatgjatë ndërmjet Republikës së Shqipërisë dhe Ukrainës”. Kush është dakord me projektligjin? Kundër? Nuk ka. Abstenim? Nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg161">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg162">Vazhdojmë me votimin nen për nen.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg163">Neni 1. Kush është dakord? Kundër? Nuk ka. Abstenim? Nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg164">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg165">Neni 2. Kush është dakord? Kundër? Nuk ka. Abstenim? Nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg166">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg167">E hedhim në votim në tërësi. Kush është dakord? Kundër? Nuk ka. Abstenim? Nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg168">E konsideroj të miratuar.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg169">Faleminderit, përfaqësues të Ministrisë për Evropën dhe Punët e Jashtme, dhe të Ministrisë së Mbrojtjes dhe punë të mbarë!</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg170">Mbledhjen e konsideroj të mbyllur.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg171">Shihemi ditën e enjte.</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg172">Faleminderit, kolegë!</seg>
+          <seg xml:id="ParlaMint-AL_2025-06-03-8.seg173">Sekretari Etjen Xhafaj</seg>
+          <note type="comment">MBYLLET MBLEDHJA</note>
+        </u>
+      </div>
+    </body>
+  </text>
+</TEI>

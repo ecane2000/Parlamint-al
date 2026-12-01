@@ -1,0 +1,325 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2026-01-23-2" xml:lang="sq" ana="#parla.sitting #reference">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2026-01-23</title>
+        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2026-01-23</title>
+        <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
+        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <respStmt>
+          <resp xml:lang="sq">Përgatitur nga</resp>
+          <resp xml:lang="en">Prepared by</resp>
+          <name>ParlaMint-AL</name>
+        </respStmt>
+        <funder>
+          <orgName xml:lang="sq">CLARIN ERIC</orgName>
+          <orgName xml:lang="en">CLARIN ERIC</orgName>
+        </funder>
+      </titleStmt>
+      <editionStmt>
+        <edition>5.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="28" xml:lang="sq">28 fjalime</measure>
+        <measure unit="speeches" quantity="28" xml:lang="en">28 speeches</measure>
+        <measure unit="words" quantity="3988" xml:lang="sq">3988 fjalë</measure>
+        <measure unit="words" quantity="3988" xml:lang="en">3988 words</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>Kuvendi i Shqipërisë; CLARIN ERIC</publisher>
+        <idno type="URI" subtype="handle">http://hdl.handle.net/11356/2004</idno>
+        <availability status="free">
+          <licence>https://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="sq">Ky punim publikohet nën licencën Creative Commons Attribution 4.0 International License (CC BY 4.0).</p>
+          <p xml:lang="en">This work is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).</p>
+        </availability>
+        <date when="2026-08-28">2026-08-28</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title type="main" xml:lang="sq">Procesverbal i Kuvendit të Shqipërisë</title>
+          <idno type="URI">https://kuvendiwebfiles.blob.core.windows.net/webfiles/202605191311247228Procesverbal KEPF - 23.01.2026.pdf</idno>
+          <date when="2026-01-23">2026-01-23</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="sq">ParlaMint-AL: korpus i krahasueshëm i seancave parlamentare, i përputhshëm me ParlaMint v5.</p>
+        <p xml:lang="en">ParlaMint-AL: comparable parliamentary corpus of Albania, conforming to ParlaMint v5.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="text" occurs="1" />
+          <tagUsage gi="body" occurs="1" />
+          <tagUsage gi="div" occurs="1" />
+          <tagUsage gi="note" occurs="1" />
+          <tagUsage gi="u" occurs="28" />
+          <tagUsage gi="seg" occurs="181" />
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="address">Kuvendi i Shqipërisë</name>
+          <name type="city">Tiranë</name>
+          <name type="country" key="AL">Albania</name>
+          <date when="2026-01-23">2026-01-23</date>
+        </setting>
+      </settingDesc>
+      <langUsage>
+        <language ident="sq" xml:lang="sq">shqip</language>
+        <language ident="en" xml:lang="en">English</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-08-28">: Initial conversion to ParlaMint 5.0 TEI XML.<name>ParlaMint-AL</name></change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#reference">
+    <body>
+      <div type="debateSection">
+        <u xml:id="ParlaMint-AL_2026-01-23-2.u1" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg1">Mirëmëngjesi të gjithëve!</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg2">Fillojmë mbledhjen e Komisionit për Ekonominë, Punësimin dhe Financat, meqenëse plotësohet kuorumi.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg3">Siç jeni njoftuar edhe në postën elektronike, sot në rendin e ditës kemi 3 ratifikim marrëveshjesh, për të cilat jemi komision përgjegjës, pra i diskutojnë në cilësinë e komisionit përgjegjës: shqyrtimi i projektligjit “Për aderimin e Republikës së Shqipërisë në Traktatin për Pronësinë Intelektuale, Burimet Gjenetike dhe Njohuritë Tradicionale të lidhura me to, bërë në Gjenevë më 24 maj të vitit 2024”; shqyrtimi i projektligjit “Për ratifikimin e vendimit nr. 5/2024 të Komitetit të Përbashkët të Marrëveshjes së Tregtisë së Lirë të Europës Qendrore “Për aspektet tregtare të të drejtave të pronësisë intelektuale””; shqyrtimi i projektligjit “Për ratifikimin e marrëveshjes ndërmjet Këshillit të Ministrave të Republikës së Shqipërisë dhe qeverisë së Republikës së Italisë për bashkëpunimin strategjik në kujdesin shëndetësor, energjinë, mjedisin, industrinë e sigurisë dhe mbrojtjes, menaxhimin e migracionit, arsimin, inovacionin, diasporën, transformimin ekonomik dhe rritjen inteligjente”.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg4">Fillojmë me çështjen e parë të rendin e ditës, për të cilën do t’ia kaloj fjalën zotit Martin Kajo, zëvendësministër.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg5">Zoti Martin, ju lutem, na bëni një përshkrim për dobinë e ratifikimit të traktatit për vendin tonë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg6">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-01-23-2.u2" ana="#regular" who="#AL_PERS_MartinKajo">
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg7">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg8">E nderuar zonja kryetare,</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg9">Të nderuar deputetë,</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg10">Sot po paraqesim për shqyrtim projektligjin “Për aderimin e Republikës së Shqipërisë në Traktatin për Pronësinë Intelektuale, Burimet Gjenetike dhe Njohuritë Tradicionale të lidhura me to, bërë në Gjenevë më 24 maj 2024”.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg11">Projektligji që propozojmë është një akt me domethënie të drejtpërdrejtë për mënyrën se si një shtet modern mbron pasuritë e veta natyrore, kulturore dhe njohuritë tradicionale nën një ekonomi globale, që mbështetet gjithnjë e më shumë tek inovacioni, kërkimi shkencor dhe pronësia intelektuale.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg12">Traktati që po diskutojmë sot adreson një problem real dhe të njohur të sistemit ndërkombëtar të patentave, rastet kur janë dhënë patenta për shpikje, që bazohen në burime gjenetike ose në njohuri tradicionale pa transparencë për origjinën e këtyre burimeve dhe pa njohje të kontributit të komuniteteve ose vendeve burimore.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg13">Ky është një debat që ka zgjatur për më shumë se dy dekada në nivel ndërkombëtar dhe që ka përfunduar me konsensus në Organizatën Botërore të Pronësisë Intelektuale. Vetë fakti që ky traktat u miratua me konsensus, tregon rëndësinë dhe balancën që synohet të vendoset mes inovacionit dhe mbrojtjes së burimeve.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg14">Traktati vendos një kërkesë deklarimi në aplikimet për patentë, kur shpikjet pretendohet që bazohen në burime gjenetike ose në njohuri tradicionale të lidhura me to. Traktati nuk ndalon patentat, nuk pengon kërkimin shkencor, nuk penalizon inovacionin apo biznesin, përkundrazi, rrit cilësinë, besueshmërinë dhe ndershmërinë e sistemit të pronësisë intelektuale. Ai synon të shmangë dhënien e patentave për shpikje, që në thelb nuk janë as të reja dhe as inovative, por janë ripërdorime ose riinterpretim i njohurive ekzistuese tradicionale ose i burimeve biologjike të njohura prej kohësh.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg15">Për Shqipërinë ky aderim ka një rëndësi të veçantë, ne jemi një vend me biodiversitet të pasur me tradita bujqësore, mjekësore dhe kulturore, të trashëguara ndër breza, me njohuri lokale, që janë përdorur dhe ruajtur nga komunitetet për dekada, madje shekuj. Ky traktat na ndihmon që këto pasuri të mos përvetësohen padrejtësisht, por të jenë pjesë e një sistemi të drejtë ndërkombëtar, ku transparenca dhe njohja e origjinës janë primet themelore.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg16">Nga ana tjetër, aderimi i Shqipërisë në këtë traktat forcon më tej sistemin tonë të pronësisë intelektuale, rrit besueshmërinë e tij dhe e vendos vendin tonë në të njëjtin nivel standardesh me vendet që kanë sisteme të konsoliduara të mbrojtjes së inovacionit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg17">Aderimi në këtë traktat nuk krijon detyrime financiare për buxhetin e shtetit, nuk cenon sovranitetin ligjor të Republikës së Shqipërisë dhe zbatohet përmes institucioneve ekzistuese të pronësisë industriale, pa pasur nevojë për struktura të reja apo kosto shtesë administrative. Në të njëjtën kohë ai vendos standarde më të qarta dhe më të përgjegjshme në sistemin e patentave, duke sjellë përfitime konkrete, si: detyrimin për shpalljen e origjinës së burimeve gjenetikë në aplikimet për patentë, rritjen e kujdesit ligjor para patentimit përmes dokumentimit të përdorimit të materialeve biologjike dhe njohurive tradicionale, forcimin e marrëdhënieve të besimit ndërmjet subjekteve private dhe vendeve nga komunitete burimore, si dhe krijimin e një klime më të qëndrueshme dhe më të besueshme për investimet afatgjata në kërkim, inovacion dhe zhvillim.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg18">Për këto arsye propozohet miratimi i projektligjit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg19">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-01-23-2.u3" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg20">Faleminderit, zoti Kajo!</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg21">Zoti Qose, keni fjalën si relator.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-01-23-2.u4" ana="#regular" who="#AL_PERS_AdiQose">
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg22">Faleminderit, zonja kryetare!</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg23">I nderuar zëvendësministër,</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg24">Përfaqësues të ministrisë, Projektligji që po shqyrtojmë ka për qëllim aderimin e Republikës së Shqipërisë në Traktatin për Pronësinë Intelektuale, Burimet Gjenetike dhe Njohuritë Tradicionale të lidhura me to, bërë në Gjenevë më 24 maj të 2024-ës. Qëllimi i këtij traktati është të rrisë transparencën, cilësinë dhe efikasitetin e sistemit të patentave, duke siguruar që shpikjet e bazuara në burime gjenetike ose njohuri tradicionale të trajtohen në mënyrë të drejtë e të përgjegjshme, si dhe të shmanget dhënia e patentave gabimisht për shpikje, që nuk janë as të reja dhe as inovative.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg25">Me aderimin vendoset një detyrim i qartë për zbulimin e informacionit në aplikimet për patentë, kur shpikja lidhet me burime gjenetike ose njohuri tradicionale, duke deklaruar origjinën e tyre ose burimin përkatës. Ky detyrim nuk ka fuqi prapavepruese dhe nuk prek aplikimet e depozituara para hyrjes në fuqi të traktatit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg26">Projektligji është në përputhje me Kushtetutën dhe me ligjin “Për marrëveshjet ndërkombëtare”, nuk parashikon efekte financiare shtesë në buxhetin e shtetit dhe për zbatimin ngarkohen institucionet përgjegjëse në fushën e ekonomisë dhe pronësisë industriale.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg27">Në përfundim, aderimi në këtë traktat forcon sigurinë juridike në fushën e pronësisë intelektuale, rrit besueshmërinë e sistemit të patentave dhe i jep zë Shqipërisë dhe të drejtë vote në zhvillimin dhe zbatimin e këtij instrumenti ndërkombëtar.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg28">Për këto arsye do t’u rekomandoja kolegëve ta votojnë këtë projektligj.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg29">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-01-23-2.u5" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg30">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg31">A ka kush nga kolegët pyetje ose diskutime? Nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg32">Kalojmë në proces votimi.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg33">Kush është dakord në parim me projektligjin “Për ratifikimin e aderimit të Republikës së Shqipërisë në Traktatin për Pronësinë Intelektuale, Burimet Gjenetike dhe Njohuritë Tradicionale të lidhura me to, bërë më 24 maj të 2024-ës”. 7 vota pro. Kundër? Abstenim?</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg34">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg35">Neni 1. Pro? Kundër? Abstenim?</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg36">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg37">Neni 1. Pro? Kundër? Abstenim?</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg38">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg39">Kush është dakord me projektligjin në tërësi?</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg40">Të gjithë dakord.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg41">Faleminderit shumë, zoti Kajo, për durimin dhe prezantimin që bëtë!</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg42">Punë të mbarë!</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg43">Sekretare e Komisionit Zamira Sinaj Përgjegjësja e Sektorit të Redaktorëve Euzheni Pengili Koordinator i Komisionit Elvi Prifti</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg44">REPUBLIKA E SHQIPËRISË</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg45">KUVENDI</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg46">Komisioni për Ekonominë, Punësimin dhe Financat</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg47">PROCESVERBAL</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg48">Tiranë, më 23.1.2026, ora 10:00</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg49">Drejton mbledhjen:</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-01-23-2.u6" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg50">kryetare e Komisionit</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg51">Rendi i ditës:</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg52">Shqyrtimi, në cilësinë e komisionit përgjegjës, i projektligjit “Për ratifikimin e vendimit nr. 5/2024 të Komitetit të Përbashkët të Marrëveshjes së Tregtisë së Lirë të Evropës Qendrore “Për aspektet tregtare të të drejtave të pronësisë intelektuale””.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg53">Marrin pjesë:</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg54">Milva Ekonomi, Antoneta Dhima, Adi Qose, Elton Korreshi, Briseida Çakërri, Edmond Haxhinasto dhe Admir Kadeli.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg55">Mungojnë:</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg56">Erion Braçe, Bujar Leskaj, Igli Cara, Besart Xhaferi, Zamira Sinaj, Enno Bozdo dhe Ledina Alolli.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg57">Të ftuar:</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-01-23-2.u7" ana="#regular" who="#AL_PERS_EnkelejdMusabelliu">
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg58">zëvendësministër i Ekonomisë dhe Inovacionit</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-01-23-2.u8" ana="#regular" who="#AL_PERS_AlketaVejseli">
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg59">drejtoreshë në Drejtorinë e Çështjeve të Tregtisë së Jashtme në Ministrinë e Ekonomisë dhe Inovacionit</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-01-23-2.u9" ana="#regular" who="#AL_PERS_RudinaBollano">
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg60">drejtoreshë e Përgjithshme në Drejtorinë e Përgjithshme të Pronësisë Industriale në Ministrinë e Ekonomisë dhe Inovacionit</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-01-23-2.u10" ana="#regular" who="#AL_PERS_DorianaSuli">
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg61">përgjegjëse e Sektorit të Pritjes dhe Informacionit në Drejtorinë e Përgjithshme të Pronësisë Industriale në Ministrinë e Ekonomisë dhe Inovacionit</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-01-23-2.u11" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg62">Kalojmë te pika tjetër e rendit të ditës, te shqyrtimi i projektligjit “Për ratifikimin e vendimit nr. 5/2024 të Komitetit të Përbashkët të Marrëveshjes së Tregtisë së Lirë të Europës Qendrore “Për aspektet tregtare të të drejtave të pronësisë intelektuale””.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg63">Për këtë projektligj kemi ftuar zotin Enkelejd Musabelliu, zëvendësministër i Ekonomisë dhe Inovacionit, zonjën Alketa Vejseli, përfaqësuese e Drejtorisë së Çështjeve të Tregtisë së Jashtme, si dhe zonjat Rudina Bollano dhe Darian Suli.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg64">Fjala është për ju, zoti Musabelliu, dhe më pas për zotin Qose, relator i çështjes.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-01-23-2.u12" ana="#regular" who="#AL_PERS_EnkelejdMusabelliu">
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg65">Shumë faleminderit, e nderuar kryetare!</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg66">Të nderuar deputetë,</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg67">Jemi sot para këtij komisioni për projektligjin “Për ratifikimin e vendimit nr. 5/2024 të Komitetit të Përbashkët të Marrëveshjes së Tregtisë së Lirë të Europës Qendrore “Për aspektet tregtare të të drejtave të pronësisë intelektuale””.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg68">Nëpërmjet këtij vendimi synohet miratimi i një kuadri ligjor rajonal për aspekte të tregtisë, që lidhen me pronësinë intelektuale, cili ka si qëllim të përcaktojë një standard minimal të mbrojtjes së të drejtave të pronësisë intelektuale në fusha të ndryshme të saj.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg69">Zbatimi i këtij vendimi bëhet pa cenuar të drejtat dhe detyrimet që palët kanë marrë, në kuadër të marrëveshjeve të tjera ndërkombëtare në fushën e pronësisë intelektuale, duke garantuar koherencën me angazhimet ekzistuese ndërkombëtare. Një element shumë i rëndësishëm i këtij vendimi lidhet me shterimin e të drejtave të pronësisë intelektuale për sa u përket dizenjove industriale dhe markave tregtare.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg70">Sipas këtij parimi, pasi një produkt është hedhur ligjërisht në treg nga mbajtësi i së drejtës ose nga një person i autorizuar prej tij, mbajtësi i së drejtës nuk mund ta ndalojë tregtimin e mëtejshëm të atij produkti, përveç disa rasteve specifike, siç është ndryshimi apo dëmtimi i produktit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg71">Më zbatimin e këtij vendimi në të gjitha vendet anëtare të CEFTA-s do të arrihen një sërë përparësish, si: fortësimi i mbrojtjes dhe zbatimi i të drejtave të pronësisë intelektuale në nivel rajonal; harmonizimi i këtyre standardeve nëpërmjet palëve të CEFTA-s, çka krijon një bazë të përbashkët rregullatore dhe siguron zbatim të njëjtë të rregullave për mbrojtjen dhe zbatimin e të drejtave të pronësisë intelektuale në të gjitha vendet e CEFTA-ës; një trajtim jodiskriminues për bizneset. Rregullimi i parimit të shterimit të të drejtave për dizenjot industriale dhe markave tregtare është një hap përpara, pasi tashmë dizenjot industriale dhe markat tregtare, përveç brenda kufijve të Republikës së Shqipërisë, do të kenë të njëjtën mbrojtje edhe në vendet anëtare të CEFTA-s. Gjithashtu, ky vendim do të përcaktojë edhe detyrimin e çdo pale që të sigurojë një mbrojtje efektive të informacionit të pazbuluar në harmonizim të plotë me marrëveshjet e OBT-së për sa u përket aspekteve të tregtisë në lidhje me pronësinë intelektuale, apo ai që njihet si neni 39 i TRIPS-it.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg72">Një element tjetër shumë i rëndësishëm i këtij vendimi të Komitetit të Përbashkët të CEFTA-s lidhet edhe me faktin se do të këtë tashmë një bashkëpunim në nivel rajonal, të koordinuar nga sekretariati i CEFTA-s për sa u përket zyrave kombëtare të të gjashtë vendeve anëtare të CEFTA-s për sa u takon zyrave kombëtare të lidhura me pronësinë intelektual.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg73">Është shumë e rëndësishme të përmendim se do të këtë edhe një sërë aktivitetesh të ngritjes së kapaciteteve, që do të koordinohen nga vetë sekretariati i CEFTA-s. Për efekt të këtij prezantimi është shumë e rëndësishme të theksojmë që ky projektligj nuk ka asnjë kosto financiare për buxhetin e shtetit. Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-01-23-2.u13" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg74">Shumë faleminderit, zoti Musabelliu!</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg75">Zoti Qose, keni fjalën.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-01-23-2.u14" ana="#regular" who="#AL_PERS_AdiQose">
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg76">Faleminderit, kryetare!</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg77">I nderuar zëvendësministër,</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg78">Sot paraqesim vendimin nr. 5 të vitit 2024 të Komunitetit të Përbashkët të CEFTA-s për aspektet tregtare të të drejtave të pronësisë intelektuale, të miratuar më 9 tetor 2024.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg79">Po rendis avantazhet që ka ky vendim.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg80">Më këtë ratifikim synohet të forcohet bashkëpunimi nëpërmjet palëve të CEFTA-s dhe të nxitet harmonizimi i legjislacionit me rregullat e BE-së në masën më të madhe të mundshme. Në vendim kërkohet mbrojtje e përshtatshme dhe efektshme e të drejtave të pronësisë intelektuale në linjë me standardet ndërkombëtare, veçanërisht TRIPS-in, dhe lidhet me prioritetet e tregut të përbashkët rajonal; vendos standarde minimale për mbrojtjen dhe zbatimin e këtyre të drejtave, duke lënë hapësirë që çdo palë të aplikojë dhe mbrojë më gjerë, kur e gjykon të nevojshme; garantohet parimi i mosdiskriminimit për personat nga palët e tjera të CEFTA-s, duke rritur sigurinë juridike për bizneset dhe krijuesit në tregun rajonal. Një element praktik është parimi i shterimit të të drejtave për markat tregtare, dizajnet industriale, që lehtësojnë qarkullimin e produkteve të vendosura ligjërisht në treg nga mbajtësi i së drejtës ose i autorizuari nëpërmjet palëve.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg81">Sipas relacionit, nuk ka efekte financiare në buxhetin e shtetit. Në përfundim dua t’ju them se ky ratifikim forcon mbrojtjen e pronësisë intelektuale dhe krijon kushte më të sigurta për inovacionin në tregti, për këtë arsye do t’ju rekomandoja miratimin e këtij projektligji.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg82">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-01-23-2.u15" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg83">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg84">A keni pyetje ose diskutime? Nuk keni.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg85">Atëherë, kalojmë në proces votimi.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg86">Kush është dakord në parim me projektligjin “Për ratifikimin e vendimit nr. 5/2024 të Komitetit të Përbashkët të Marrëveshjes së Tregtisë së Lirë të Europës Qendrore “Për aspektet tregtare të të drejtave të pronësisë intelektuale””? Të gjithë jemi dakord.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg87">Kemi nevojë të bëjmë dy ndryshime tek trupi i projektligjit për arsye të teknikës legjislative. Duhet shtuar pas fjalës “vendosi” fjala “neni 1”.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg88">Kush është dakord me këtë ndryshim? Të gjithë janë dakord.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg89">Neni 1. Pro? Kundër? Abstenim?</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg90">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg91">Duhet të shtojmë për arsye të teknikës legjislative edhe fjalën “neni 2”.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg92">Kush është dakord.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg93">Të gjithë janë dakord.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg94">Neni 2? Pro? Kundër? Abstenim?</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg95">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg96">Kalojmë në miratimin në tërësi të këtij projektligji.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg97">Pro? Kundër? Abstenim?</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg98">Të shtatë janë dakord.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg99">Faleminderit shumë, zoti Musabelliu!</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg100">Sekretare e Komisionit Zamira Sinaj Koordinator i Komisionit Elvi Prifti Përgjegjësja e Sektorit të Redaktorëve Euzheni Pengili</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg101">REPUBLIKA E SHQIPËRISË</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg102">KUVENDI</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg103">Komisioni për Ekonominë, Punësimin dhe Financat</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg104">PROCESVERBAL</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg105">Tiranë, më 23.1.2026, ora 10:00</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg106">Drejton mbledhjen:</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-01-23-2.u16" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg107">kryetare e Komisionit</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg108">Rendi i ditës:</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg109">Shqyrtimi, në cilësinë e komisionit përgjegjës, i projektligjit “Për ratifikimin e marrëveshjes ndërmjet Këshillit të Ministrave të Republikës së Shqipërisë dhe qeverisë së Republikës së Italisë për bashkëpunimin strategjik në kujdesin shëndetësor, energjinë, mjedisin, industrinë e sigurisë dhe mbrojtjes, menaxhimin e migracionit, arsimin, inovacionin, diasporën, transformimin ekonomik dhe rritjen inteligjente”.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg110">Marrin pjesë:</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg111">Milva Ekonomi, Antoneta Dhima, Adi Qose, Elton Korreshi, Briseida Çakërri, Edmond Haxhinasto dhe Admir Kadeli.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg112">Mungojnë:</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg113">Erion Braçe, Bujar Leskaj, Igli Cara, Besart Xhaferi, Zamira Sinaj, Enno Bozdo dhe Ledina Alolli.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg114">Të ftuar:</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-01-23-2.u17" ana="#regular" who="#AL_PERS_EnkelejdMusabelliu">
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg115">zëvendësministër i Ekonomisë dhe Inovacionit</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-01-23-2.u18" ana="#regular" who="#AL_PERS_AnilaMuka">
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg116">drejtoreshë në Drejtorinë e Integrimit, Koordinimit, Marrëveshjeve dhe Asistencës në Ministrinë e Ekonomisë dhe Inovacionit</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-01-23-2.u19" ana="#regular" who="#AL_PERS_DorisPasha">
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg117">përgjegjëse e Sektorit të Bashkëpunimit, Marrëveshjeve dhe Kontratave</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-01-23-2.u20" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg118">Kalojmë te projektligji “Për ratifikimin e marrëveshjes ndërmjet Këshillit të Ministrave të Republikës së Shqipërisë dhe qeverisë së Republikës së Italisë për bashkëpunimin strategjik në kujdesin shëndetësor, energjinë, mjedisin, industrinë e sigurisë dhe mbrojtjes, menaxhimin e migracionit, arsimin, inovacionin, diasporën, transformimin ekonomik dhe rritjen inteligjente”.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg119">Për këtë projektligj kemi ftuar zotin Musabelliu, që është zëvendësministër i Ministrisë së Ekonomisë dhe Inovacionit, shoqërohet nga zonja Anila Muka, drejtoreshë në Drejtorinë e Integrimit Koordinimit, Marrëveshjeve dhe Asistencës, si dhe nga zonja Doris Pasha, përgjegjëse e Sektorit të Bashkëpunimit, Marrëveshjeve dhe Kontratave.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg120">Fjala për ju, zoti Musabelliu!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-01-23-2.u21" ana="#regular" who="#AL_PERS_EnkelejdMusabelliu">
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg121">Shumë faleminderit, e nderuar kryetare!</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg122">Sot, përveç protokollit shtesë të CEFTA-s, paraqesim edhe ratifikimin e një marrëveshjeje shumë të rëndësishme të Këshillit të Ministrave të Republikës së Shqipërisë dhe qeverisë së Republikës së Italisë, e cila lidhet me bashkëpunimin strategjik në një sërë fushash, ku përmendim: kujdesin shëndetësor, energjinë, mjedisin, industrinë e sigurisë dhe mbrojtjes, menaxhimin e migracionit, arsimin, inovacionin, diasporën, transformimin ekonomik dhe rritjen inteligjente.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg123">Kjo marrëveshje është konceptuar si një marrëveshje kuadër mes qeverive të të dyja vendeve, në zbatim të së cilës do të lidhen një sërë marrëveshjesh të tjera, sipas fushave specifike që sapo përmenda, dhe do të zbatohen një numër shumë i madh projektesh, në bashkëpunim me institucione të ndryshme të të dyja qeverive. Ratifikimi i domosdoshëm për hyrjen e saj në fuqi dhe është në përputhje me nenet 78 dhe 83 dhe 121 të Kushtetutës, si dhe përbën një hap shumë të rëndësishëm në forcimin e marrëdhënieve dypalëshe dhe në mbështetjen e procesit të integrimit europian të vendit tonë. kësaj marrëveshjeje është i Me këtë projektligj synohet të krijohet një partneritet afatgjatë dhe të qëndrueshëm me një shtet anëtar të BE-së dhe një nga aleatët më të rëndësishëm në Bashkimin Europian. Gjithashtu do të mundësohet shfrytëzimi e përvojës italiane në hartimin dhe zbatimin e politikave publike në të gjitha këto fusha që u përmendën dhe hap mundësi konkrete për zhvillimin e projekteve të përbashkëta, transferimin e teknologjive dhe dijes, krijimin e infrastrukturave të përbashkëta kërkimore dhe rritjen e mobilitetit të qytetarëve, studentëve dhe profesionistëve.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg124">Një aspekt tjetër po aq i rëndësishëm i kësaj marrëveshjeje ka të bëjë me mbështetjen dhe integrimin e diasporës shqiptare në shtetin italian.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg125">Nëpërmjet përfshirjes së fushave shumë të rëndësishme, si: energjia, siguria inovacioni e me radhë, marrëveshja kontribuon në mënyrë të drejtpërdrejtë në promovimin e zhvillimit të qëndrueshëm ekonomik, digjitalizimit dhe shkëmbimit të praktikave më të mira, duke reflektuar qasjen gjithëpërfshirëse të qeverisë ndaj zhvillimit kombëtar dhe rajonal. Duke qenë një marrëveshje kuadër, kjo marrëveshje nuk ka efekte financiare domosdoshmërisht, por marrëveshjet e tjera, që do të lidhen ndërmjet institucioneve të ndryshme shqiptare dhe italiane, në zbatim të kësaj marrëveshjeje, mund të kenë efekte financiare.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg126">Nëpërmjet marrëveshjes hapen mundësi reale për nxitjen e investimeve, modernizimin industrial dhe përfshirjen e bizneseve shqiptare, veçanërisht ndërmarrjet e vogla dhe të mesme, në zinxhirin europian të vlerës.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg127">Në marrëveshje nuk parashikon trajtim preferencial për subjektet e huaja, por parashikon zbatimin e plotë të rregullave të konkurrencës, prokurimit publik dhe ndihmës shtetërore, sipas legjislacionit shqiptar dhe atij italian.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg128">Për sa u përket ndikimeve më të rëndësishme ose përfitimeve më të mëdha, kjo marrëveshje do të kontribuojë në krijimin e vendeve të reja të punës, rritjen e cilësisë së punësimit dhe zhvillimin e aftësive profesionale në sektorë me vlerë të shtuar të ekonomisë sonë, si: energjia, infrastruktura, industria e me radhë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg129">Për monitorimin e kësaj marrëveshjeje dhe për zbatimin e saj do të krijohet një komitet i përbashkët ndërmjet dy qeverive, i cili do të bëjë përzgjedhjen, identifikimin e fushave specifike, e projekteve specifike, përzgjedhjen e këtyre projekteve dhe më pas nënshkrimin e marrëveshjeve apo përcaktimin e modaliteteve të tjera, që do të bëhen në zbatim të projektit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg130">Në përfundim, duke qenë një instrument shumë strategjik zhvillimi, që synon rritjen ekonomike, punësimin dhe modernizimin, ju ftoj të gjithëve ta miratoni këtë marrëveshje.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg131">Jemi të hapur për çdo pyetje apo sqarim që mund të keni.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg132">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-01-23-2.u22" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg133">Zoti Kadeli, fjala për ju.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-01-23-2.u23" ana="#regular" who="#AL_PERS_AdmirKadeli">
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg134">Faleminderit, zonja kryetare!</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg135">Përpara se të filloj me relatimin, më lejoni t’i uroj këtij komisioni të nderuar sesion të mbarë dhe punë të palodhshme!</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg136">Të nderuar kolegë, projektligji që kemi sot për shqyrtim ka si objekt ratifikimin e një marrëveshjeje strategjike mes Republikës së Shqipërisë dhe Republikës së Italisë, nëpërmjet së cilës synohet vendosja e një kuadri gjithëpërfshirës dhe afatgjatë bashkëpunimi në disa nga sektorët më të rëndësishëm për zhvillimin ekonomik, social dhe institucional të vendit tonë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg137">Nga pikëpamja kushtetuese dhe ligjore, projektligji është propozuar nga Këshilli i Ministrave në përputhje të plotë me nenin 81, pika 1, dhe nenin 100 të Kushtetutës së Republikës së Shqipërisë dhe me ligjin nr. 43/2016 “Për marrëveshjet ndërkombëtare në Republikën e Shqipërisë”. Ai ndjek të gjitha procedurat e parashikuara nga Kushtetuta dhe Rregullorja e Kuvendit, si dhe shoqërohet me dokumentacionin përkatës ligjor dhe shpjegues.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg138">Marrëveshja është nënshkruar në Romë më 13 nëntor të 2025-ës dhe është miratuar në parim nga Këshilli i Ministrave, duke reflektuar vullnetin politik për thellimin e marrëdhënieve dypalëshe, me një nga partnerët më të rëndësishëm strategjikë të Shqipërisë si në planin rajonal, ashtu edhe në atë europian.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg139">Qëllimi kryesor i kësaj marrëveshjeje është krijimi i një kuadri të qëndrueshëm bashkëpunimi në 13 fusha prioritare, si: energjia, mjedisi, siguria dhe mbrojtjen, migracionin, infrastrukturën, kujdesin shëndetësor, arsimin, inovacioni, agrobiznesi, turizmin e qëndrueshëm dhe angazhimin e diasporës dhe shkëmbimin kulturor.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg140">Në aspektin ekonomik dhe zhvillimor, marrëveshja paraqet një qasje të integruar, që synon modernizimin e sektorëve kyçë të ekonomisë, forcimin e kapaciteteve institucionale dhe përafrimin e mëtejshëm të Shqipërisë me standardet e Bashkimit Europian. I rëndësishëm është bashkëpunimi në energjinë e rinovueshme dhe sigurinë energjetike, zhvillimin e infrastrukturave strategjike, nxitjen e inovacionit dhe transformimin ekonomik inteligjent.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg141">Një vlerë e shtuar e kësaj marrëveshjeje është përfshirja e fortë e diasporës, jo vetëm si komunitet kulturor, por si faktor aktiv zhvillimi përmes platformave të dedikuara, shkëmbimeve akademike, njohjes së kualifikimeve dhe ruajtjes së identitetit gjuhësor e kulturor të brezave të rinj.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg142">Nga pikëpamja institucionale, në marrëveshje parashikohet krijimin e një komiteti të përbashkët bashkëpunimi, i cili do të shërbejë si mekanizëm koordinues dhe monitorues për zbatimin efektiv të projekteve dhe iniciativave që do të rrjedhin nga kjo marrëveshje kuadër.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg143">Zbatimi konkret do të realizohet përmes marrëveshjeve të veçanta zbatuese, të cilat do të miratohen rast pas rasti në përputhje me legjislacionin në fuqi.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg144">Për sa u përket efekteve financiare, është e rëndësishme të theksohet se kjo marrëveshje në këtë fazë nuk krijon detyrime të drejtpërdrejta buxhetore për shtetin shqiptar, çdo angazhim financiar eventual do të përcaktohet në marrëveshjet zbatuese specifike, duke respektuar parimet e transparencës, tavanet buxhetore dhe kontrollin parlamentar.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg145">Të nderuar kolegë,</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg146">Në përfundim, duke vlerësuar se projektligji është në përputhje të plotë me Kushtetutën dhe legjislacionin në fuqi, si dhe krijon edhe një kornizë strategjike me ndikim të gjerë zhvillimor dhe forcon më tej partneritetin me Republikën e Italisë, vlerësoj se ky projektligj meriton mbështetjen e komisionit dhe ju ftoj ta votojmë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg147">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-01-23-2.u24" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg148">Faleminderit, zoti Kadeli!</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg149">Kush ka pyetje ose diskutime?</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg150">Zonja Dhima ka një pyetje.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-01-23-2.u25" ana="#regular" who="#AL_PERS_AntonetaDhima">
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg151">Faleminderit, zonja kryetare!</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg152">Falënderoj zëvendësministrin për relatimin e kësaj marrëveshjeje, një marrëveshje shumë e rëndësishme, që ka të bëjë me bashkëpunimin strategjik në fushën e shërbimeve kryesore, që janë: shëndetësia, energjia, mjedisi, siguria dhe shumë sektorë të tjerë, si dhe ka të bëjë me përmbushjen e objektivave strategjikë të qeverisë shqiptare për zhvillimin e marrëdhënieve të fqinjësisë së mirë mes Italisë dhe Shqipërisë. Në vijim të qëllimit dhe të objektivave të kësaj marrëveshjeje, unë kam disa pyetje: cilat janë përfitimet konkrete për qytetarët shqiptarë nga kjo marrëveshje kuadër?</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg153">Së dyti, në cilat fusha parashikohen rezultate më të shpejta, që këto rezultate të jenë të matshme?</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg154">Çfarë roli konkret do të ketë diaspora shqiptare ose, më saktë, të gjithë emigrantët shqiptarë, të cilët prej vitesh jetojnë dhe punojnë në Itali, nga zbatimi i kësaj marrëveshjeje?</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg155">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-01-23-2.u26" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg156">Faleminderit, zonja Dhima!</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg157">Zoti Musabelliu.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-01-23-2.u27" ana="#regular" who="#AL_PERS_EnkelejdMusabelliu">
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg158">Shumë faleminderit, për pyetjen!</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg159">Është shumë e rëndësishme të sqarojmë se kjo marrëveshje, siç e thamë, është një marrëveshje kuadër, që përcakton një kornizë shumë konkrete bashkëpunimi ndërmjet dy qeverive.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg160">Për sa u përket përfitimeve konkrete, fushave specifike apo rolit që do të ketë diaspora, u takon institucioneve shqiptare që të identifikojnë projekte konkrete zbatimi dhe këto projekte t’ia propozojnë pastaj komitetit të përbashkët që do të krijohet. Me miratimin, nga ana e këtij komiteti, qeveria fqinje do të këtë detyrimin që të përcaktojë institucionin e vet që do të jetë counterpart-i i institucionit shqiptar që ka propozuar projektin, dhe bashkërisht do të përcaktojnë edhe modalitetet e zbatimit të këtij projekti.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg161">Në këtë fazë që jemi, kjo përcakton kornizën e bashkëpunimit, përcakton qartë që bashkëpunimi do të jetë frytdhënës dhe me rezultate konkrete, por është në dorë të institucioneve shqiptare, të secilës ministri apo të institucioneve të tjera, sipas fushës së tyre të përgjegjësisë, që të identifikojnë projektet konkrete, specifike dhe t’ia propozojnë këto projekte komitetit, që më pas të përzgjidhet counterpart-i nga qeveria italiane dhe të nisë edhe zbatimi i projekteve.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg162">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-01-23-2.u28" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg163">Pra, kjo funksionon si një marrëveshje kuadër në këtë rast dhe gjerat zhvillohen hap pas hapi sipas sektorëve.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg164">A keni pyetje të tjera ose diskutime? Nuk keni.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg165">Unë besoj se e kemi të gjithë të qartë që nga vizita GtoG e qeverisë shqiptare në Itali lindi kjo marrëveshje, kështu që është e domosdoshme për fqinjësinë e mirë dhe bashkëpunimin, ndërkohë edhe për të çuar më tej integrimin, ndaj na duhen këto gjëra, sepse janë shumë të rëndësishme.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg166">Kalojmë në proces votimi.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg167">Kush është dakord në parim me projektligjin “Për ratifikimin e marrëveshjes ndërmjet Këshillit të Ministrave të Republikës së Shqipërisë dhe qeverisë së Republikës së Italisë për bashkëpunimin strategjik në kujdesin shëndetësor, energjinë, mjedisin, industrinë e sigurisë dhe mbrojtjes, menaxhimin e migracionit, arsimin, inovacionin, diasporën, transformimin ekonomik dhe rritjen inteligjente”? Të gjithë dakord.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg168">Neni 1? Pro? Kundër? Abstenim?</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg169">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg170">Neni 2? Pro? Kundër? Abstenim?</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg171">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg172">Te neni 3 bëhet një ndryshim për teknikë legjislative, shtohet fjala “neni 3”.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg173">Kush është dakord me ndryshimin?</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg174">Dakord.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg175">Neni 3? Pro? Kundër? Abstenim?</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg176">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg177">Kush është dakord me miratimin në tërësi të projektligjit?</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg178">Të gjithë dakord.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg179">Të gjitha marrëveshjet që diskutuam sot do të bëhen gati për të kaluar në seancë plenare, që është ditën e martë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg180">Shumë faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-23-2.seg181">Ditën e mirë!</seg>
+          <note type="comment">MBYLLET MBLEDHJA</note>
+        </u>
+      </div>
+    </body>
+  </text>
+</TEI>

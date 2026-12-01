@@ -1,0 +1,774 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2026-05-04-11" xml:lang="sq" ana="#parla.sitting #reference">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2026-05-04</title>
+        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2026-05-04</title>
+        <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
+        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <respStmt>
+          <resp xml:lang="sq">Përgatitur nga</resp>
+          <resp xml:lang="en">Prepared by</resp>
+          <name>ParlaMint-AL</name>
+        </respStmt>
+        <funder>
+          <orgName xml:lang="sq">CLARIN ERIC</orgName>
+          <orgName xml:lang="en">CLARIN ERIC</orgName>
+        </funder>
+      </titleStmt>
+      <editionStmt>
+        <edition>5.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="77" xml:lang="sq">77 fjalime</measure>
+        <measure unit="speeches" quantity="77" xml:lang="en">77 speeches</measure>
+        <measure unit="words" quantity="14430" xml:lang="sq">14430 fjalë</measure>
+        <measure unit="words" quantity="14430" xml:lang="en">14430 words</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>Kuvendi i Shqipërisë; CLARIN ERIC</publisher>
+        <idno type="URI" subtype="handle">http://hdl.handle.net/11356/2004</idno>
+        <availability status="free">
+          <licence>https://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="sq">Ky punim publikohet nën licencën Creative Commons Attribution 4.0 International License (CC BY 4.0).</p>
+          <p xml:lang="en">This work is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).</p>
+        </availability>
+        <date when="2026-08-28">2026-08-28</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title type="main" xml:lang="sq">Procesverbal i Kuvendit të Shqipërisë</title>
+          <idno type="URI">https://kuvendiwebfiles.blob.core.windows.net/webfiles/202609170900425494Komisioni për Çështjet e Brendshme dhe të Mbrojtjes 4.5.2026.pdf</idno>
+          <date when="2026-05-04">2026-05-04</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="sq">ParlaMint-AL: korpus i krahasueshëm i seancave parlamentare, i përputhshëm me ParlaMint v5.</p>
+        <p xml:lang="en">ParlaMint-AL: comparable parliamentary corpus of Albania, conforming to ParlaMint v5.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="text" occurs="1" />
+          <tagUsage gi="body" occurs="1" />
+          <tagUsage gi="div" occurs="1" />
+          <tagUsage gi="note" occurs="2" />
+          <tagUsage gi="u" occurs="77" />
+          <tagUsage gi="seg" occurs="347" />
+          <tagUsage gi="vocal" occurs="61" />
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="address">Kuvendi i Shqipërisë</name>
+          <name type="city">Tiranë</name>
+          <name type="country" key="AL">Albania</name>
+          <date when="2026-05-04">2026-05-04</date>
+        </setting>
+      </settingDesc>
+      <langUsage>
+        <language ident="sq" xml:lang="sq">shqip</language>
+        <language ident="en" xml:lang="en">English</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-08-28">: Initial conversion to ParlaMint 5.0 TEI XML.<name>ParlaMint-AL</name></change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#reference">
+    <body>
+      <div type="debateSection">
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u1" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg1">Mirëdita!</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg2">Fillojmë mbledhjen e komisionit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg3">Mbledhjen e deklaroj të hapur, pasi kuorumi është sipas kërkesave ligjore.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg4">Në rend të ditës sot kemi këto çështje:</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg5">Pika e parë: miratimi i programit të punimeve të komisionit për periudhën 4 - 22 maj 2026;</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg6">Pika e dytë: shqyrtimi i projektligjit “Për ratifikimin e marrëveshjes ndryshuese nr. 2, me shkëmbim të letrash, të marrëveshjes së financimit, ndërmjet Republikës së Shqipërisë, përfaqësuar nga Këshilli i Ministrave i Republikës së Shqipërisë, Malit të Zi dhe Komisionit Evropian, për programin IPA të bashkëpunimit ndërkufitar Mali i Zi – Shqipëri 2021 - 2027, ratifikuar me ligjin nr.9/2024”.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg7">Pika e tretë: diskutimi në parim i projektligjit “Për identifikimin elektronik, shërbimet e besuara dhe portofolin e identitetit digjital”.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg8">Fillimisht të votojmë kalendarin.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg9">Kush është dakord me kalendarin? Kundër? Nuk ka. Abstenim? Nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg10">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg11">Përpara se të fillojmë shqyrtimin e projektligjit të parë, dua të informoj komisionin se me shkresën me numër protokolli 180/2, datë 24.4.2026, është paraqitur një kërkesë nga katër deputetë, si dhe me shkresën me numër protokolli 18/3, datë 24.4.2026, është paraqitur një kërkesë nga tre deputetë. Të dyja kërkesat lidhen me zhvillimin e seancave dëgjimore.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg12">Kërkesa e parë është për një seancë dëgjimore me drejtoreshën e Përgjithshme të Agjencisë së Zhvillimit të Territorit, zonjën Adelaida Roka, lidhur me procedurat e ndjekura për verifikimin e dokumentacionit të pranuar dhe komunikimin ndërinstitucional me subjektet zhvilluese për projekte me vlerë të lartë investimi.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg13">Kërkesa e dytë lidhet me një seancë dëgjimore me administratorin e shoqërisë “Kajo”, zotin Ardi Veliu, lidhur me shqetësimet e banorëve të Babrrusë për punimet që po kryhen pranë banesave të tyre, në një sipërfaqe toke që pretendohet se është vënë në dispozicion të kësaj shoqërie, si dhe për pretendimin se objekti që po ndërtohet nuk përmbush standardet e transparencës dhe të qartësisë që kërkon ligji për aktivitete me ndikim të drejtpërdrejtë në sigurinë publike, pronën private dhe jetën e komunitetit lokal.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg14">Lidhur me të dyja kërkesat, në radhë të parë, ato nuk plotësojnë kushtet formale të kërkuara nga Rregullorja e Kuvendit. Neni 36 i Rregullores parashikon se seanca dëgjimore kërkohet nga të paktën 1/3-ta e të gjithë anëtarëve të komisionit. Në rastin konkret, komisioni përbëhet nga 14 deputetë, kështu që kërkohen të paktën 5 deputetë për të legjitimuar kërkesën. Pra, në të dyja rastet, numri prej 5 firmash nuk është arritur.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg15">Po ashtu, dua të cilësoj se ndër firmëtarët ka edhe anëtarë zëvendësues të komisionit. Anëtarët zëvendësues, sipas Rregullores, shërbejnë vetëm për zëvendësim gjatë mbledhjeve kur ka mungesa të anëtarëve të përhershëm, ndaj nuk legjitimohen për të firmosur kërkesa të kësaj natyre. Kjo është vërejtja e parë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg16">Sidoqoftë, edhe në një interpretim logjik të Rregullores, nëse do të përfshinim anëtarët zëvendësues në mënyrë hipotetike, atëherë duhet të llogaritet kuorumi i plotë i komisionit (anëtarët e përhershëm plus zëvendësuesit), i cili në rastin konkret shkon në 22 anëtarë. Në këtë rast do të kërkoheshin të paktën 7 firma për të legjitimuar thirrjen e seancës dëgjimore. Këto janë vërejtjet si të meta nga pikëpamja formale për të dyja kërkesat e paraqitura në komision, ndaj si të tilla nuk mund të procedojmë me këto seanca dëgjimore.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg17">Gjithsesi, dua t’ju bëj me dije se duhet të vendosim edhe një lloj standardi. Nëse për kërkesën lidhur me administratorin e shoqërisë “Kajo” seanca dëgjimore legjitimohet plotësisht nga pikëpamja e përmbajtjes, pasi bëhet fjalë për një agjenci që operon në një nga sektorët që mbulon komisioni ynë, në lidhje me drejtoreshën e AZHT-së kjo kërkesë nuk legjitimohet, sepse nuk është një agjenci në sektorin që ne mbulojmë. AZHT-ja është thjesht një agjenci administrative që nuk merret me veting apo me verifikim të burimeve financiare të kujtdo qoftë, por thjesht shqyrton nga pikëpamja urbane nëse plotësohen kushtet për dhënien e një lejeje të caktuar.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg18">Kjo është përtej atyre kërkesave formale që nuk janë realizuar, thjesht për ta vendosur si standard dhe për të qenë plotësisht transparent me komisionin.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg19">Përfundimisht, duke qenë se nuk është plotësuar numri i nevojshëm i firmave për thirrjen e një seance dëgjimore sipas Rregullores (përkatësisht sipas nenit 39 të saj), nuk mund të procedojmë me seancat dëgjimore në vijim.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg20">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg21">Po, zoti Balliu.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u2" ana="#regular" who="#AL_PERS_KlevisBalliu">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg22">Faleminderit, kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg23">Unë jam informuar nga administrata e këtij komisioni se duhet të ishin katër firma dhe kemi mbledhur katër firma. Siç e interpretuat edhe ju vetë, në mungesë të anëtarëve të komisionit vijnë zëvendësuesit. Në rastin konkret, në mungesë të anëtarëve (ku njëri ka qenë i përjashtuar dhe tjetri me shërbim jashtë vendit), kanë firmosur zëvendësuesit, të cilët kanë të njëjtën të drejtë vote kur zëvendësojnë anëtarët e përhershëm.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg24">Për sa i përket ndarjes së dy çështjeve të ngritura, nuk është e vërtetë: ato janë që të dyja çështje sigurie shumë të rëndësishme. Raportet e miqve tanë ndërkombëtarë tregojnë se pastrimi i parave në ndërtim në Shqipëri është një nga problemet themelore të vendit tonë, ku pastrohen paratë e karteleve ndër më të rrezikshmet në Evropë. Ndaj, ajo është pa diskutim çështje e sigurisë, përpos faktit se ka shkatërruar tregun ekonomik duke ua bërë të pamundur qytetarëve blerjen e një shtëpie. Sot një qytetari shqiptar i duhen, sipas edhe raportit të fundit të Bankës Botërore, rreth 75 vite për të blerë një shtëpi. Pra, në këtë aspekt, është pa diskutim çështje e sigurisë ekonomike, por edhe e sigurisë së jetës. Mjafton të shohim se nga konfiskimet e fundit të bëra nga institucionet e drejtësisë lidhur me organizatën kriminale të AKSH-it, sekuestrimet janë përgjithësisht në prona e pasuri të paluajtshme, ku, siç thotë edhe Departamenti i Shtetit, pastrohen paratë e drogës. E vetmja gjë që është kërkuar për drejtoreshën është të informojë se si është kjo procedurë, sepse kemi parë se, sipas një interpelance të zhvilluar në Kuvend, u anuluan 26 kulla në mënyrë shumë të çuditshme nga institucionet tuaja.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg25">Pra, të dyja kërkesat janë legjitime. Unë e kuptoj pse kërkesa për AZHT-në është problematike (jo vetëm te ky komision, por në çdo komision), sepse bëhet fjalë për kulla që i firmos vetë Edi Rama.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg26">Por mbase keni të drejtë: meqë i firmos ai, këtu duhet thirrur ai vetë dhe do të kujdesemi ta thërrasim personin që i firmos. Mirëpo, nëse do të ndiqni këtë ide dhe këtë interpretim, atëherë ju hidhet poshtë çdo gjë tjetër që keni bërë sot, përfshirë interpelancat ku Edi Rama ia delegon përgjegjësinë dikujt tjetër, ndërkohë që përgjegjësi është ai vetë. Nëse do të shohim vetëm personin direkt, atëherë personi direkt që ka firmë direkte mbi kullat është vetë shoku Edvin. Ndaj, në këtë aspekt, do të duhej ta rishikonit pak interpretimin që i keni bërë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg27">Gjithsesi, ne nuk e kemi problem: nëse ju doni 5 firma, ne do t’i bëjmë 5; nëse doni 6, do t’i bëjmë 6. Por në rastin konkret ka qenë administrata e këtij komisioni që na ka informuar se duhen 4 firma. Ndërkaq, firmat e zëvendësuesve patjetër që legjitimohen, sepse, ashtu siç legjitimohet vota dhe e drejta e tyre për të votuar, legjitimohet edhe firma në mungesë të anëtarëve të përhershëm të komisionit.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u3" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg28">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg29">Ndoshta jeni keqkuptuar me shërbimet e komisionit, sepse ato ju kanë thënë që duhen katër anëtarë për të thirrur një mbledhje komisioni, pra duhet 1/4-ta, ndërsa për të thirrur një seancë dëgjimore...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg30">Dakord, po e sqaroj edhe për anëtarët e tjerë, për kolegët e tjerë. Pra, për të thirrur një mbledhje komisioni kërkohet 1/4-ta e anëtarëve të komisionit, ndërsa për të thirrur një seancë dëgjimore kërkohet 1/3-ta e anëtarëve të komisionit. Pra, që të jemi të qartë te kjo pikë. Gjithsesi, kaq për informacion.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg31">Vazhdojmë me rendin e ditës.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg32">Kalojmë në shqyrtimin e projektligjit “Për ratifikimin e marrëveshjes ndryshuese nr. 2, me shkëmbim të letrash, të marrëveshjes së financimit, ndërmjet Republikës së Shqipërisë, përfaqësuar nga Këshilli i Ministrave i Republikës së Shqipërisë, Malit të Zi dhe Komisionit Evropian, për programin IPA të bashkëpunimit ndërkufitar Mali i Zi – Shqipëri 2021 - 2027, ratifikuar me ligjin nr.9/2024”.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg33">Të ftuar janë: zonja Enkelejda Muçaj, zëvendësministre e Infrastrukturës dhe Energjisë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg34">Mirë se keni ardhur, zonja zëvendësministre!</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg35">Gjithashtu, të ftuar janë: zonja Eridana Çano, drejtoreshë e Përgjithshme e SASPAC-ut; zonja Valbona Kosova, përgjegjëse sektori në Drejtorinë e Konvergjencës dhe Kohezionit me BE-në në SASPAC; zoti Rando Kote, përgjegjës sektori në Drejtorinë e Konvergjencës dhe Kohezionit me BE-në në SASPAC; zonja Anthea Kushti, këshilltare e drejtorit të Përgjithshëm të SASPAC-ut, si dhe zoti Klevin Plaku, këshilltar i drejtorit të Përgjithshëm të SASPAC-ut.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg36">Mirë se keni ardhur!</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg37">Relatore për këtë çështje është deputetja, zonja Olta Xhaçka. Atëherë, pa humbur kohë, t’u japim fjalën nismëtarëve, pastaj relatores dhe pastaj të tjerëve sipas radhës për pyetje e diskutime.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg38">Fjala është për ju!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u4" ana="#regular" who="#AL_PERS_EridanaÇano">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg39">Përshëndetje të gjithëve!</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg40">I nderuar zoti kryetar,</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg41">Të nderuar deputetë, anëtarë të komisionit,</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg42">Ju falënderoj për mundësinë për të paraqitur sot nismën e projektligjit “Për ratifikimin e marrëveshjes ndryshuese nr. 2, përmes shkëmbimit të letrave, të Marrëveshjes së Financimit ndërmjet Republikës së Shqipërisë, Republikës së Malit të Zi dhe Komisionit Evropian, në kuadër të programit IPA të bashkëpunimit ndërkufitar Mali i Zi – Shqipëri 2021–2027, ratifikuar më herët me ligjin nr. 9/2024”.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg43">Kjo nismë ka një karakter kryesisht juridik e procedural dhe synon garantimin e një baze të plotë e të qëndrueshme ligjore për vijimin e zbatimit të programit. Ndryshimi nr. 2 i marrëveshjes së financimit lidhet kryesisht me përditësimin e dispozitave të kushteve të veçanta, me synim thjeshtimin e procedurave për miratimin e angazhimeve buxhetore të ardhshme. Konkretisht, ai parashikon kalimin nga praktika e shkëmbimit të letrave ndërmjet Komisionit Evropian dhe përfituesve të IPA III (në këtë rast Shqipëria dhe Mali i Zi), në një procedurë më të drejtpërdrejtë njoftimi me shkrim nga Komisioni për miratimin e angazhimeve financiare vjetore, transhi i fundit i të cilave pritet të lëvrohet në vitin 2027.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg44">Duke qenë se ky program zbatohet në modalitetin e menaxhimit indirekt, i cili karakterizohet nga një shkallë e lartë autonomie në zbatim, hyrja në fuqi e këtij ndryshimi përbën një zhvillim pozitiv jo vetëm në aspektin menaxherial, por dëshmon edhe një pjekuri të madhe institucionale të të dy vendeve pjesëmarrëse në zbatimin e programeve të bashkëpunimit territorial. Ky zhvillim përfaqëson një hap të rëndësishëm drejt rritjes së efikasitetit administrativ dhe dëshmon besimin e rritur të Komisionit Evropian ndaj strukturave koordinuese e zbatuese të programit në të dyja vendet tona, Shqipëri dhe Mal të Zi.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg45">Nga pikëpamja përmbajtësore, ky ndryshim nuk cenon objektivin apo qëllimin e marrëveshjes së financimit të ratifikuar më parë, por përkundrazi, konsolidon më tej kuadrin ligjor e institucional për zbatimin sa më efektiv të tij.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg46">Shkurtimisht, për anëtarët e nderuar të komisionit, IPA 2021–2027 synon promovimin e marrëdhënieve të fqinjësisë së mirë, mbështetjen e procesit të integrimit evropian, si dhe zhvillimin social, ekonomik e territorial të zonave ndërkufitare përmes zhvillimit të turizmit të bazuar në trashëgiminë kulturore e natyrore dhe në mbrojtjen e mjedisit. Programi ndodhet aktualisht në ciklin e tretë të zbatimit, pra është IPA III, i cili financohet nga Bashkimi Evropian me një buxhet total prej 13,79 milionë eurosh, ku 85% financohen nga BE-ja dhe pjesa tjetër nga vetë vendet anëtare.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg47">Në muajt në vijim pritet të nënshkruhen kontratat e para për projektet e thirrjes së parë të IPA III.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg48">Kjo thirrje ka një rëndësi mjaft të veçantë, pasi përfshin një buxhet prej 7,5 milionë eurosh dhe i kushton vëmendje të shtuar përfshirjes së institucioneve publike në konsorciumet aplikuese. Gjithashtu, parashikohet që në kuadër të kësaj thirrjeje të financohen rreth 15 projekte. Pas kontraktimit të këtyre projekteve, programi parashikon shpalljen e një thirrjeje të re në gjysmën e dytë të vitit 2027, me një buxhet të pritshëm prej rreth 4 milionë eurosh.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg49">Dua t’ju ftoj ta vlerësoni pozitivisht këtë nismë dhe të mbështesni miratimin e projektligjit për ratifikimin e marrëveshjes ndryshuese nr. 2.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg50">Shumë faleminderit për vëmendjen!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u5" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg51">Faleminderit, zonja Çano!</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg52">Nëse nuk ka diçka për të shtuar edhe zonja zëvendësministre, po ia kalojmë fjalën relatores së projektligjit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg53">Fjala për zonjën Xhaçka.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u6" ana="#regular" who="#AL_PERS_OltaXhaçka">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg54">Të nderuar kolegë, Komisioni për Çështjet e Brendshme dhe të Mbrojtjes shqyrton projektligjin për ratifikimin e marrëveshjes ndryshuese nr. 2, përmes shkëmbimit të letrave, të Marrëveshjes së Financimit ndërmjet Republikës së Shqipërisë, Republikës së Malit të Zi dhe Komisionit Evropian për programin IPA të bashkëpunimit ndërkufitar Mali i Zi – Shqipëri 2021–2027, në cilësinë e komisionit për dhënie mendimi, bazuar në nenet 32–36 të Rregullores së Kuvendit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg55">Ky projektligj mbështetet në kuadrin kushtetues e ligjor për marrëveshjet ndërkombëtare dhe lidhet drejtpërdrejt me zbatimin e programit IPA III. Qëllimi i tij është ratifikimi i një marrëveshjeje ndryshuese me natyrë teknike, e cila synon të përmirësojë mënyrën e administrimit të fondeve dhe të rrisë efikasitetin në zbatimin e projekteve ndërkufitare.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg56">Konkretisht, siç e parashtroi edhe drejtoresha, ndryshimet e propozuara synojnë thjeshtimin e procedurave administrative, përshpejtimin e procesit të angazhimeve financiare, rritjen e efektivitetit në përdorimin e fondeve të Bashkimit Evropian dhe forcimin e bashkëpunimit ndërmjet Shqipërisë dhe Malit të Zi. Programi në fjalë përfaqëson një mundësi të rëndësishme financimi, me një buxhet total prej 13,7 milionë eurosh, i fokusuar në zhvillimin ekonomik, social dhe mjedisor të zonave kufitare. Ai përfshin një gamë të gjerë përfituesish, duke nxitur bashkëpunimin ndërinstitucional dhe partneritetin ndërkufitar si element kyç në procesin e integrimit evropian.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg57">Nga këndvështrimi financiar, projektligji sjell përfitime të drejtpërdrejta për vendin tonë, ndërkohë që kërkon vetëm një nivel të kufizuar bashkëfinancimi. Duke qenë se ndryshimet kanë karakter teknik dhe synojnë përmirësimin e procedurave pa ndryshuar përmbajtjen thelbësore të marrëveshjes, vlerësoj se projektligji duhet mbështetur dhe për këtë arsye propozoj miratimin e tij.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg58">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u7" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg59">Faleminderit, zonja Xhaçka!</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg60">Atëherë kalojmë në pyetje dhe diskutime. Vazhdojmë me traditën që kemi krijuar, që të bëjmë diskutime e pyetje dhe pastaj t’ia japim fjalën nismëtarit. Kush e do fjalën nga kolegët? Nuk ka. Është e qartë, pasi te marrëveshjet, si gjithmonë, kemi konsensus. Dakord!</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg61">Atëherë, meqë nuk ka pyetje dhe diskutime, po kalojmë në votimin e projektligjit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg62">E hedhim në votim në parim projektligjin.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg63">Kush është dakord në parim? Dakord të gjithë. Kundër? Nuk ka. Abstenim? Nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg64">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg65">Kalojmë në votimin nen për nen.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg66">Neni 1. Pro? Të gjithë dakord. Kundër? Nuk ka. Abstenim? Nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg67">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg68">Neni 2. Pro? Të gjithë dakord. Kundër? Nuk ka. Abstenim? Nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg69">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg70">E hedhim në votim në tërësi.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg71">Kush është dakord? Kundër? Nuk ka. Abstenim? Nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg72">Miratohet në tërësi projektligji.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg73">Faleminderit, zonja Çano!</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg74">Kalojmë në pikën tjetër të rendit të ditës, pas një pushimi 5-minutësh, sa të vijë zonja zëvendësministre.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg75">Sa është ora?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg76">Atëherë, ritakohemi në orën 13:00, meqë zëvendësministrja është njoftuar të vijë në komision në orën 13:00.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg77">REPUBLIKA E SHQIPËRISË</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg78">KUVENDI</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg79">Komisioni për Çështjet e Brendshme dhe të Mbrojtjes</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg80">PROCESVERBAL</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg81">Tiranë, më 04.05.2026, ora 13:00</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg82">Drejton mbledhjen:</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u8" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg83">kryetar i Komisionit</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg84">Rendi i ditës:</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg85">Diskutimi në parim i projektligjit “Për identifikimin elektronik, shërbimet e besuara dhe portofolin e identitetit digjital”.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg86">Marrin pjesë:</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg87">Bledar Çuçi, Olta Xhaçka, Klevis Balliu, Hysen Buzali, Aurora Mara, Agron Malaj, Besnik Brahimi, Bujar Rexha, Ilirian Pendavinji dhe Isuf Çelaj.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg88">Mungojnë:</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg89">Erald Kapri, Elisa Spiropali, Flamur Noka dhe Fatmir Mediu.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg90">Të ftuar:</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u9" ana="#regular" who="#AL_PERS_EnkelejdaMuçaj">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg91">zëvendësministre e Ministrisë së Infrastrukturës dhe Energjisë</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u10" ana="#regular" who="#AL_PERS_BledarKazia">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg92">drejtor i Përgjithshëm i Autoritetit Kombëtar për Sigurinë Kibernetike</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u11" ana="#regular" who="#AL_PERS_IrmaDroboniku">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg93">zëvendësdrejtore e Përgjithshme e Autoritetit Kombëtar për Sigurinë Kibernetike</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u12" ana="#regular" who="#AL_PERS_ArjonaBello">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg94">përgjegjëse e Sektorit të Politikave dhe Legjislacionit të Sigurisë Kibernetike</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u13" ana="#regular" who="#AL_PERS_ArgenaPrendi">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg95">përgjegjëse e Sektorit të Certifikimit dhe Konformitetit</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u14" ana="#regular" who="#AL_PERS_OljtianaBeçi">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg96">specialiste në Sektorin e Certifikimit dhe Konformitetit.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u15" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg97">Vazhdojmë mbledhjen e komisionit me pikën e tretë të rendit të ditës të miratuar.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg98">Kishim diskutimin në parim të projektligjit “Për identifikimin elektronik, shërbimet e besuara dhe portofolin e identitetit digjital”.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg99">Për këtë projektligj të ftuar janë: zonja Enkelejda Muçaj, zëvendësministre e Infrastrukturës dhe Energjisë; zonja Blerta Rama, zëvendësministre e Ekonomisë dhe Inovacionit...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg100">Dakord, le të na bashkohet më vonë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg101">Zoti Bledar Kazia, drejtor i Përgjithshëm i Autoritetit Kombëtar për Sigurinë Kibernetike; zonja Argena Prendi, përgjegjëse e Sektorit të Certifikimit dhe Konformitetit; zonja Oljtiana Beçi, specialiste në Sektorin e Certifikimit dhe Konformitetit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg102">Mirë se keni ardhur!</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg103">Atëherë, pa humbur kohë, t’u japim fjalën nismëtarëve. Kush do ta marrë fjalën nga ju?</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg104">Atëherë zonja Muçaj, fjala është për ju!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u16" ana="#regular" who="#AL_PERS_EnkelejdaMuçaj">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg105">Të nderuar anëtarë të komisionit, Kemi kënaqësinë që, bashkë me kolegët e Ministrisë së Ekonomisë dhe Inovacionit, të Autoritetit Kombëtar për Sigurinë Kibernetike, si dhe të Agjencisë Kombëtare të Shoqërisë së Informacionit, të paraqesim para jush një projektligj i cili unifikon legjislacionin ekzistues në Republikën e Shqipërisë për identifikimin elektronik, shërbimet e besuara dhe nënshkrimin elektronik. Përveç unifikimit, këtij kuadri i shtohet një element mjaft i rëndësishëm: mundësia për të pasur në Shqipëri një portofol të identitetit digjital, si pjesë e nismës së Bashkimit Evropian dhe Komisionit Evropian, i cili e ka marrë këtë nismë në kuadër të gjithë asaj që përbën transformimin digjital, një proces i cili po ndiqet në rang evropian si një mënyrë për të rritur konkurrueshmërinë dhe avantazhin e të gjithë Bashkimit Evropian, ku Shqipëria ka qëllimin të mund të anëtarësohet shpejt në raport me të gjitha ato subjekte dhe vende të tjera të botës, për të krijuar pikërisht një avantazh i cili ka të bëjë me mundësimet e reja të karakterit teknologjik për zhvillimin ekonomik, social dhe patjetër të sistemeve e të politikës në të gjithë territorin e Shqipërisë, po ashtu si në BE.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg106">Të nderuar, në fakt janë dy rregullore të Bashkimit Evropian të cilat përafrohen nëpërmjet këtij akti në mënyrë të plotë. Do të donim ta cilësonim si pjesë të angazhimit që qeveria e Republikës së Shqipërisë, në bashkëpunim me ju të nderuar, pra me Kuvendin e Republikës së Shqipërisë, ka në kuadër të agjendës së reformave (pra reformave strukturore që Republika e Shqipërisë po kryen në raport me atë çka përbën revolucionin digjital në Shqipëri dhe në Bashkimin Evropian), pikërisht rregulloren në lidhje me identifikimin elektronik, shërbimet e besuara për transaksionet elektronike në tregun e brendshëm, si dhe rregulloren e vitit 2024. Pra, ndodhemi përpara një akti përafrues, i cili është absolutisht, të themi, më i fundit edhe për Bashkimin Evropian lidhur me krijimin e identitetit digjital evropian.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg107">Të nderuar, ky akt, përveçse synon krijimin e një kuadri të plotë e të unifikuar legjislativ me të tre komponentët që përmendëm: shërbimet e besuara, identifikimin elektronik dhe nënshkrimin elektronik, si dhe gjithçka që përfshin paketa e autentifikimit dhe e certifikimit të shërbimit elektronik në Shqipëri, sjell gjithashtu edhe produktin e portofolit të identitetit digjital. Ky portofol në Shqipëri do t’u mundësojë shtetasve, subjekteve dhe palëve publike apo private një mundësi të re. Do të donim të saktësonim në këtë komision të nderuar që nuk ndodhemi përpara një detyrimi të çfarëdollojshëm, por përpara një mundësie ku, duke përdorur një pajisje fundore elektronike, si celularin apo pajisje të tjera, ata mund të kryejnë një sërë veprimesh që lidhen me biznesin e tyre, me sistemet bankare dhe me ndërveprimin kontraktor që mund të kenë me njëri-tjetrin, pra, një mundësi më shumë për të qenë në platformë. Siç edhe do ta diskutojmë, ky ligj, në relacionin e tij mjaft të detajuar (të cilin për ekonomi kohe nuk po e cekim, të nderuar), në më shumë se 80 nene përcakton standardet e reja e të përmirësuara që do të zbatohen si për shërbimet e besuara, ashtu edhe për identifikimin elektronik në Republikën e Shqipërisë. Çdo gjë është në harmoni me kodet ekzistuese për mbrojtjen e të dhënave personale, si dhe me Kodin e Komunikimeve Elektronike në Republikën e Shqipërisë, që rregullon pikërisht çështjen e ofrimit të rrjeteve dhe të shërbimeve nga operatorët të cilët ofrojnë rrjete dhe shërbime elektronike në këtë vend. Po ashtu, mundësia për të pasur edhe portofolin e identitetit digjital sjell një risi, duke e pasuruar portofolin e produkteve të cilat do t’u mundësojnë qytetarëve, pra enteve publike-private dhe individëve, një akses më të përshpejtuar, më të sigurt e më me integritet për të marrë shërbime më të sigurta, më eficiente në shoqërinë digjitale dhe, mbi të gjitha, remote, pra jo duke qenë fizikisht në vendin ku synohet ofrimi i shërbimit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg108">Pra, të nderuar, në këtë kuptim ne do të donim të bënim këtë prezantim të parë në lidhje me këto objektiva që ju i keni të paraqitura në mënyrë shumë të detajuar në aktet tuaja. Këto akte në fakt synojnë jo vetëm akses në shërbime, por siguri, integritet e eficiencë në ofrimin e tyre, si dhe sigurisht një parashtrim në lidhje me përfitimet që shtetasit e subjektet shqiptare do të mund të kenë, jo vetëm në raport me tregun e tyre të brendshëm, por sidomos me standardet e reja të ndërveprueshmërisë (interoperabilitetit) me të gjitha entitetet e rajonit dhe të Bashkimit Evropian.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg109">Në këtë kuptim, Shqipëria vendoset në të njëjtin nivel ligjor dhe rregullator me Bashkimin Evropian dhe vendet e tjera të rajonit, për të mundësuar krijimin e asaj platforme të përbashkët evropiane.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg110">Në këtë platformë, të gjitha palët e interesuara (ato që certifikojnë, ato që autentifikojnë, si dhe ato që marrin e shkëmbejnë shërbime), mund të kenë garancinë dhe sigurinë për shërbime eficiente e cilësore, si dhe të arrijnë objektivat e tyre në këtë proces.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg111">Të nderuar, patjetër që ky proces vjen edhe me një angazhim financiar të veçantë, pasi qoftë çështja e ofrimit të shërbimit në kuptimin e platformave dhe përmirësimit të tyre, qoftë edhe në kuptimin e certifikimit apo akreditimit (pra të gjithë atyre trupave të cilat do të vijnë në ndihmë të këtij procesi për të gjitha palët e interesuara, në mënyrë që futja në transaksion të jetë e certifikuar në standardet ISO për sa i përket ofrimit të shërbimeve), por edhe të gjithë operatorët sot aktualë, por edhe ata që do të vijnë me interesin për të qenë operatorë për shërbimin e besuar, edhe për pjesën e identifikimit elektronik, apo për atë që do të jetë nesër ndërveprimi në platformën e identitetit digjital, të mund të jenë të gjithë përmbushës dhe përputhës me atë çka është standardi më i mirë. Dëshirojmë ta cilësojmë në këtë komision, i cili merret me çështjet e sigurisë, pra edhe e ka sensibilitetin e vet parimor, se ky standard sigurohet nga autoriteti ynë rregullator dhe mbikëqyrës, që në kuptim të ligjit është Autoriteti Kombëtar për Sigurinë Kibernetike. Ky autoritet, ashtu si sot, por me detyra akoma më të zhvilluara dhe upgraded në përputhje me produktet e reja për të cilat po flasim, do të mund të garantojë sigurinë për të gjithë operatorët, përdoruesit, pra të gjithë ata që janë takeholders-at e tregut të atyre që ofrojnë dhe marrin shërbimin në fushën digjitale. Po flas ndoshta edhe pak në emër të koleges së Ministrisë së Ekonomisë, zonjës Rama, duke evidentuar se e gjitha kjo është, pa asnjë dyshim, një përfitim i jashtëzakonshëm për tregun, për ekonominë dhe për konkurrueshmërinë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg112">Në këtë kohë të transformimit digjital, ku jeta zhvillohet në fushën ekonomike, politike e digjitale, ky proces përbën një vlerë jashtëzakonisht të shtuar për sa u përket mundësive, kapaciteteve, talenteve dhe gjithçka që ekosistemi ynë ekonomik, politik e social në Shqipëri do të mund t’i ofrojë tregut të Bashkimit Evropian, në përpjekje për të qenë pjesë e tregut unik të shërbimeve digjitale evropiane.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg113">Mbetemi të hapur, sigurisht, dhe nëse edhe drejtori, Bledari, do të shtojë diçka në lidhje me aktin, do të ishte kënaqësi nëse kryetari dhe ju do të na e jepnit këtë mundësi.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u17" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg114">A përfunduat, zonja Muçaj?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u18" ana="#regular" who="#AL_PERS_EnkelejdaMuçaj">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg115">Po, unë përfundova.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg116">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u19" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg117">Faleminderit, zonja zëvendësministre!</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg118">Në qoftë se zoti Kazia ka diçka për të shtuar në lidhje me këtë gjë si pjesë e diskutantëve.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u20" ana="#regular" who="#AL_PERS_BledarKazia">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg119">Thjesht dua të bëj një përmbledhje të shkurtër se çfarë është portofoli digjital dhe çfarë risish sjell. Nuk do t’ju marr shumë kohë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg120">Faleminderit, zoti kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg121">Atëherë, një nga risitë më të rëndësishme që sjell ky projektligj është portofoli i identitetit digjital, i cili do të ofrohet pa pagesë për qytetarët. Për herë të parë në kuadrin tonë ligjor parashikohet një mjet identifikimi elektronik që nuk e kemi pasur më parë, i sigurt, praktik dhe gjithëpërfshirës, i cili u lejon përdoruesve të ruajnë, të menaxhojnë dhe të vërtetojnë në mënyrë të sigurt të dhënat e identifikimit personal dhe të vërtetimeve elektronike të atributeve, si: letërnjoftimi, leja e drejtimit, diplomat e të tjera.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg122">Kjo vlen jo vetëm për përdorim kombëtar, por edhe brenda territorit të Bashkimit Evropian.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg123">Gjithashtu, portofoli do t’u mundësojë përdoruesve të nënshkruajnë me anë të nënshkrimeve elektronike të kualifikuara apo të vulosin me vula elektronike të kualifikuara. Konkretisht, portofoli u mundëson qytetarëve dhe subjekteve të ruajnë e të ndajnë të dhënat e tyre të identifikimit dhe vërtetimin e atributeve me konfirmim të vetë përdoruesit. Pra, përdoruesi do të duhet të konfirmojë vetë të dhënat që do të ndajë me një entitet tjetër në bazë të shërbimit që përdor, me mundësinë për të zgjedhur se cilat të dhëna dëshiron të ndajë. Përmes pajisjeve të sigurta të integruara në portofolin digjital, përdoruesi mund të nënshkruajë e të vulosë elektronikisht dokumente, të ketë akses në çdo veprimtari që kryen me të, si dhe të ndërveprojë edhe në modalitetin offline në nivel ndërkufitar, pra remote, pa qenë detyrimisht i lidhur me internetin. Në përgjithësi, këto janë risitë kryesore që sjell portofoli i identitetit digjital.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg124">Sa i përket projektligjit që po diskutojmë, ky është një hapi i radhës në zgjerimin e kuadrit ligjor ekzistues për identifikimin elektronik, si një transpozim i plotë i rregulloreve eIDAS dhe eIDAS 2 të Bashkimit Evropian. Përmes tij zgjerohet gama e shërbimeve të besuara që nuk parashikoheshin më parë, si dhe zgjerohen kompetencat e mbikëqyrjes për Autoritetin Kombëtar për Sigurinë Kibernetike. Këtë doja të theksoja e të shtoja në vijimësi të fjalës që mbajti zëvendësministrja.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg125">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u21" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg126">Faleminderit, zoti Kazia!</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg127">Atëherë fjalën po e marr unë në cilësinë e relatorit të projektligjit dhe sigurisht që, ashtu siç e thanë edhe nismëtarët në lidhje me projektligjin “Për identifikimin elektronik, shërbimet e besuara dhe portofolin e identitetit digjital”, ky është një legjislacion shumë i rëndësishëm për dy arsye.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg128">E para, sepse bën unifikimin e rregullave që lidhen me identifikimin elektronik dhe shërbimet digjitale që ofrohen në Shqipëri, si dhe krijon një bazë ligjore në përputhje 100% me direktivën e Bashkimit Evropian. Kjo do të mundësojë që të jemi në të njëjtin sistem me vendet anëtare të Bashkimit Evropian dhe të ndërveprojmë si një vend i vetëm. Përveç detyrimeve që kemi për përafrimin e ligjeve me ato të Bashkimit Evropian dhe integrimin e Shqipërisë në BE, ky është një moment shumë i rëndësishëm për modernizimin e shtetit në përgjithësi. Kjo për dy arsye: e para, sepse krijon mundësinë për të lehtësuar shërbimet për qytetarin që ndërvepron me administratën publike; dhe e dyta, për të lehtësuar ndërveprimet që biznesi do të bëjë nëpërmjet tyre për të rritur më shumë eficiencën në veprimtarinë e vet. Kjo pastaj vjen paralelisht me mekanizmat që ngrihen për të garantuar një terren sa më të sigurt. Kështu që mendoj se ky është një legjislacion shumë i rëndësishëm. Besoj se këto legjislacione edhe në botë janë relativisht të reja krahasuar me natyrën legjislative të shteteve perëndimore dhe sigurisht që pësojnë ndryshime nën dinamikën e zhvillimit të vrullshëm që ka pësuar teknologjia.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg129">Unë mendoj se, duke qenë të përputhur 100% me rregulloren e Bashkimit Evropian të eIDAS-it, pra Electronic Identification and Trust Services, që është një rregullore që e ka sot BE-ja, edhe ne, duke u përafruar 100% me këtë, jemi në një terren ku mund të ndërveprojmë. Biznesi dhe qytetarët shqiptarë do të mund të ndërveprojnë nëpërmjet identifikimit elektronik edhe në vendet e Bashkimit Evropian. Pra, ky proces ka një rëndësi shumë të madhe, sidomos duke iu përgjigjur zhvillimeve të dukshme të teknologjisë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg130">Gjithsesi, ligji parashikon disa investime, sidomos në rritjen e sigurisë së infrastrukturës që duhet ngritur për të rritur më shumë sigurinë për ofrimin e këtyre shërbimeve. Është një sfidë, sigurisht, por është parashikuar një investim i domosdoshëm prej 703 milionë lekësh në 10 vite. Mendoj se një vlerë prej 70 milionë lekësh në vit, një kosto mesatare për të ngritur infrastrukturën, sidomos nga pikëpamja e sigurisë së këtij sistemi, është plotësisht e përballueshme nga buxheti i shtetit, ashtu siç rezulton edhe nga relacioni. Këto janë shpenzime të domosdoshme, sepse duhen marrë certifikatat ISO (pra duhet që sistemi të ketë certifikatën ISO) për të plotësuar kërkesat e asaj rregulloreje të BE-së që përmenda pak më parë, pra eIDAS.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg131">Nga ana tjetër, duke qenë një sistem që do të japë shërbime, sigurisht që vetë do të krijojë edhe të ardhura, të cilat mendoj dhe besoj se, në mos në fazën fillestare, në vazhdimësi do të shërbejnë edhe për të përballuar mbajtjen e mirëmbajtjen e sistemit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg132">Kështu që besoj se, si përfundim, edhe për të mos përsëritur ato që thanë nismëtarët e projektligjit, kjo është një reformë strategjike e cila jo vetëm përmbush detyrimet e Shqipërisë në lidhje me procesin e integrimit evropian, por krijon bazat për një administratë publike më efikase, më transparente dhe më të orientuar drejt qytetarit, duke e afruar vendin tonë me standardet dhe praktikat më të avancuara evropiane.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg133">Kështu që unë, në cilësinë e relatorit, i ftoj të gjithë kolegët ta votojnë këtë projektligj si një nga momentet shumë të rëndësishme në përgjigje të zhvillimit të teknologjisë, për të krijuar një bazë ligjore sa më solide, qoftë për të shfrytëzuar zhvillimin e teknologjisë, qoftë për t’u mbrojtur nga çdo rrezik që mund të sjellë ai.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg134">Ju faleminderit dhe tani kalojmë në pyetje e diskutime nga kolegët.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg135">Zoti Balliu, fjala për ju.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u22" ana="#regular" who="#AL_PERS_KlevisBalliu">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg136">Faleminderit, kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg137">Është dëgjuar shpesh këto kohë shprehja se “po afrohemi me Bashkimin Evropian” apo “po i bëjmë ligjet për Bashkimin Evropian”. Në rastin tonë, ne po i përafrojmë ligjet me BE-në, por kemi edhe disa shtesa. Nuk e di, sepse në BE nuk ka "Ergys Agas". Nuk e di se sa nga ju e kanë takuar Ergys Agasin, nëse ka qenë pjesë e këtyre institucioneve apo nëse ka kryer takime. Për shembull, bashkëshorti i drejtoreshës së Drejtorisë Kibernetike ishte shoferi i Agasit; nuk e di se si i keni ju marrëdhëniet me këtë eksponent.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg138">Së dyti, ju këtu keni përfshirë edhe AKSHI-n, që tanimë njihet zyrtarisht si një organizatë kriminale. Sa të sigurta janë të dhënat personale të qytetarëve shqiptarë kur janë në dorën e një organizate kriminale? S'janë aspak të sigurta! Ne e kemi parë se si dolën të gjitha: që nga paga e çdo qytetari shqiptar, te llogaritë e tyre bankare, shkollat ku kishin fëmijët, apo nëse kishin ose jo kredi. Dolën deri edhe të dhënat për të gjitha hetimet që kryen Policia e Shtetit dhe ato të agjentëve të Shërbimit Informativ, emrat e tyre me numra telefoni, duke u rrezikuar kështu edhe jeta. Përpos faktit që nëpërmjet AKSHI-t u transferuan edhe pronat. Prona ishte e dikujt, merrej e kalonte në emër të dikujt tjetër dhe pastaj vinte një nga kartelet e thoshte: “Mos bëj zë, merr këtë 50 mijë eurosh dhe shko, këput qafën!”. Dhe tani ne vijmë këtu e bëjmë sikur nuk ka ndodhur gjë dhe po themi që po vazhdojnë t'u marrim qytetarëve të gjithë informacionin e të dhënat e tyre personale. A ka ndonjë nga ju këtu që seriozisht thotë se kjo nuk mund të ndodhë kurrë më? Ndërkohë që vetëm para dy javësh hakeruan Kuvendin dhe të gjithë deputetëve na hakeruan e-mail-et! Si vini e thoni që kjo tani do të jetë e sigurt? Ku e bazoni këtë siguri kaq të madhe?</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg139">Çfarë ka ndryshuar gjatë këtyre tre javëve që s'ishte më parë? Çfarë keni bërë, ndonjë zbulim të ri?</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg140">Pastaj, tregu i shërbimeve të besuara është de facto monopol këtu në Shqipëri, nuk ka ndonjë institucion tjetër të pavarur. Ofruesi i kualifikuar i shërbimit të besuar është AKSHI, është Ergys Agasi.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg141">Tek ai do t’i besojmë prapë ne të dhënat personale? Si mund të pranohet një gjë e tillë? Është një institucion i tërë i kalbur kokë e këmbë! Hyjnë e dilnin kartelet, karteli i Çopjave kishte marrë 12 prokurime; një biznesmen u mor peng, u dërgua te Suel Çela dhe u torturua atje derisa të tërhiqej nga ankimimet. A janë këta ata që do të kujdesen për informacionet? Si mund ta lejojmë ne këtë? Unë s'e kuptoj! Nuk e di, sepse një gjë është politika, por kjo është thjesht absurde. Unë s'di të ketë as socialistë e as demokratë që mund të jenë dakord me këtë. Sinqerisht nuk e besoj dot që mund të ketë. Është një institucion i kapur e i zhytur, që është në hetim aktualisht nga ajo drejtësia për të cilën vetë qeveria thotë se është më e papara dhe më e jashtëzakonshmja që kemi bërë. Edhe ata po thonë që kjo është gjendja!</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg142">Ndaj një pronari medie janë bërë dy atentate deri tani; para dy ditësh i hodhën biznesin me tritol sepse mban nga mëngjesi deri në darkë çështjen e AKSHI-t. Një ditë pasi ai nxjerr një dosje të re të AKSHI-t me Ergys Agasin, atij i fusin tritolin brenda në biznes. Zero hetim ka pasur dhe zero hetim do të ketë!</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg143">Pronari i MCN TV-së, që s'është ndonjë televizion dashamirës për opozitën apo për PD-në, se thonë pastaj "jo, po e ke politike", por nuk ka lidhje politika! Ai është një televizion që i bie opozitës sa herë të dojë. Por është absurde: ai godet AKSHI-n dhe i vjen tritoli. Dhe ju thoni tani që informacionet tona, të qytetarëve shqiptarë, t'ua japim këtyre? E keni shkruar ju këtë. Si mundet ta pranojmë ne këtë?.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg144">Autoriteti Kombëtar për Sigurinë Kibernetike (AKSK-ja) emërohet rregullator dhe mbikëqyrës, shumë mirë, ndërsa AKSHI del si operator i pritshëm i portofolit. Prapë të dyja këto janë të qeverisë!</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg145">Kush do t'i monitorojë? Ju do të monitoroni veten këtu? Hajde të krijohet njëherë tregu, të ketë operatorë të pavarur që nuk varen të gjithë nga qeveria, e pastaj të shohim e të bëhet avash-avash, se këto janë ligje.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg146">Ashtu siç e tha edhe vetë kryetari, me shumë të drejtë, ky është një projektligj shumë i rëndësishëm dhe këto janë çështje shumë të rëndësishme. Bota po investon triliona për sigurinë kibernetike sepse ajo është e ardhmja; sulmet aty do të na vijnë, siç edhe na kanë ardhur. Ne jemi një vend që e kemi vuajtur, nuk e di a është nga Irani apo jo, dhe e kam këtë pyetje tjetër: në qoftë se e dini ju, a na ka sulmuar Irani? Se disa thonë që një pjesë e sulmeve vjen nga brenda. Këto hakerimet i kemi nga Irani apo i kemi nga brenda? Ne edhe këtë duhet ta dimë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg147">Por të thuash që ne e kemi kapacitetin të monitorojmë veten, kur si shtet jemi përgjegjës që të dhënat personale të qytetarëve shqiptarë kanë dalë rrugëve, dhe aq më tepër që kemi vënë në rrezik jetën e agjentëve tanë që punojnë për të mbrojtur vendin, pasi u publikuan emrat dhe gjithçka tjetër, nuk është normale të vihet këtu, të bëjmë sikur nuk ka ndodhur asgjë e të përmendni prapë AKSHI-n! Prit të mbarojnë hetimet, të pastrohet ai vend nga ata kriminelë që e kanë kapur e të rivendosen ata drejtorë. A e drejton akoma Mirlinda Karçanaj aty, apo ka vënë dikë tjetër të vetën? Se është si me thënë për Belindën, që “ka ikur Belinda”, por gjërat mbeten njëlloj.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg148">Të jemi më seriozë të paktën për këtë, se kjo është çështje e sigurisë kombëtare! Sigurinë kibernetike bota po e merr mjaft seriozisht. Në qoftë se ju doni ta kaloni me shprehjen “hajde se po bëhet për ligjet e BE-së”, por ligjet e BE-së nuk kanë Ergys Agas, nuk kanë as Suel Çelën që të marrë peng biznesmenë, nuk kanë as Çopja që të marrin prokurimet e as KPP që t’u kthejë vendimet kur të dojë. Ata kanë ligje që i zbatojnë! Pastaj edhe te projektligji ka një problem, sepse edhe vetë ju e thoni: te neni 6 thuhet "ngritja e të paktën një portofoli". Pse nuk e vendosni në ligj, për shembull, që duhet të ketë më shumë se dy, tre apo katër? Sepse ju i jepni mundësinë që të jetë vetëm një!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg149">Po pra, po jepet mundësia për “të paktën një”. Nëse e lëmë me “të paktën një” dhe krijohet vetëm një, ti e ke plotësuar ligjin. Thotë: “Të paktën një është bërë, të paktën një e kemi bërë.”</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg150">Çështja është që të përcaktohet në ligj më shumë: të jenë tre, të jenë katër, vendoseni në ligj!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg151">Nuk mund të bëhet një ligj ku mund të jetë vetëm një operator.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg152">Më falni, por ju po dilni garantë duke i dhënë mundësinë për ta centralizuar edhe këtë. Dhe po ju them: jeni të fundit që duhet të merreni me centralizimin e kësaj!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg153">AKSHI-n nuk e ka bërë dikush tjetër; a ka ndodhur ndonjëherë kjo në ndonjë vend tjetër? Jo, nuk ka ndodhur me asnjë vend! Të vjen ai e i thotë drejtoreshës "merre prokurimin", e çojnë nga 2 milionë euro në 4 milionë euro, tek ato videot ku kanë nxjerrë gjysmën e qeverisë!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u23" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg154">Këto janë çështje të prokurorisë.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u24" ana="#regular" who="#AL_PERS_KlevisBalliu">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg155">Po çfarë çështje të prokurorisë?! Këto janë çështje që kanë dalë gjithandej! A do ta mohojmë edhe këtë që ka dalë me video? “Merre”, i thotë asaj, “nga 2 milionë çoje në 4 milionë”. Ajo sikur punonte për Agasin dhe jo sikur ishte drejtoreshë! Kjo është kriminale, a është normale kjo?! Do t’ia japim prapë të gjithë informacionin e qytetarëve shqiptarë AKSHI-t? Si t'ia japim atij, që t'u marrin tokën?! Siç ia morën atij atje në Borsh: ia morën tokën atje, shkon ta denoncojë e i thonë “jo, se na del këtu që tokën e ka dikush tjetër, nuk je ti pronar i tokës”. Se ia kanë ndërruar te ky digjitalizimi i madh që u sollëm ne njerëzve! Kjo është absurde! Me ata do ta zgjidhim këtë? As ju e as unë nuk e zgjidhim dot atë pjesë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg156">Hajde ta bëjmë me ligj e ta shikojmë avash-avash. Pse është gjithë ky nxitim? Të marrim edhe ekspertë të huaj, të presim njëherë të pastrohet ai institucion, sepse nga hetimet janë gjetur 10 persona, por hetimet vazhdojnë e mund të dalin 20 të tjerë. Nëse përfshihen ata 20 të tjerët këtu te ky projektligj, do të mbetet prapë pa u pastruar atje. Të presim mbylljen e hetimeve, të bëhet puna siç është për t'u bërë dhe pastaj të vazhdojmë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg157">Përveç këtij propozimi që bëra unë, pyetja tjetër që dua t’i përgjigjeni është: a ka pasur ndonjëherë ndonjëri prej jush kontakt me Ergys Agasin, po apo jo? Thjesht këtë përgjigje dua.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg158">Ka lidhje për mua, se pyetjen e vendos unë.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u25" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg159">Dakord!</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg160">Atëherë, kush ka pyetje nga kolegët e tjerë, që t’i grumbullojmë?</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg161">Po, zoti Pendavinji.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u26" ana="#regular" who="#AL_PERS_IlirjanPendavinji">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg162">Faleminderit, kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg163">Faleminderit edhe hartuesve të projektligjit, i cili, siç e thanë edhe parafolësit, është një ligj vërtet shumë i rëndësishëm për pozicionin ku është Shqipëria, por edhe në stadin në të cilin po hedhim hapa dhe ato objektiva që i kemi vendosur vetes për futjen në Bashkimin Evropian, për afrimin e legjislacionit (të paktën anën burokratike) të jetë kjo këtu.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg164">Ky është një nga ligjet më të rëndësishme në këtë pjesën e zhvillimit të teknologjisë dhe unë, në ndryshim nga kolegu parafolës, mendoj se nuk jemi duke u nxituar me këtë ligj. Përkundrazi, besoj se janë ndjekur të gjitha hapat e nevojshëm për krijimin e një ligji: atë që kërkon ligji, konsultimin publik, konsultimin me ofruesit e këtyre shërbimeve e ku e di unë. Pyetja ime e parë, për të konfirmuar këtë, është: cilat janë fazat që kanë kaluar për hartimin e këtij projektligji?</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg165">Pyetja tjetër që kam, meqenëse edhe profesionin e edukimin e kam në pjesën e mjekësisë, shikoj që neni 23 flet për aksesin për personat me aftësi të kufizuara dhe me nevoja të veçanta: si do të kenë mundësi që të aplikojnë edhe personat me aftësi të kufizuara, por edhe të moshuarit, të cilët sot ne e dimë që kanë vështirësi në përdorimin e teknologjive dhe telefonave celularë? Çfarë nevojitet në këtë stad ku po ecën bota? A kemi ndonjë afat kohor kur do të bëhet i mundur aplikacioni që qytetarët shqiptarë ta kenë këtë lloj shërbimi dhe ta zotërojnë? Mbase duhet konfirmuar edhe njëherë, juve e thatë, por unë dua t’ju bëj pyetje: a do të ketë pagesë për qytetarët?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg166">Ju e thatë, por doja që ta përsërisnit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg167">Regjistrimi në këto regjistra dhe në këto pajisje a do të jetë online apo do të duhet të vijnë në këtë institucion? Ku mund të ketë mundësi ta hapë një i moshuar ose një person me aftësi ndryshe, që s’mundet as të nisë aplikimin?</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg168">Shqetësimi që ngriti edhe kolegu për pjesën e ruajtjes së të dhënave, sepse vërtet është shumë sensitive ruajtja e të dhënave: në qoftë se unë humbas telefonin ose mundet që të më hakohet, a mundet t’i kthejë të dhënat? Si ruhen të dhënat? Si bëhet e mundur ruajtja e të dhënave? Të dhënat e mia ruhen në një server apo ruhen vetëm në telefonin tim celular? Cila është pjesa që i ruan të gjitha këto?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg169">Kur do të bëhet e mundur që unë të kem mundësi të aplikoj për ta hapur këtë wallet, portofolin tim?</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg170">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u27" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg171">Faleminderit, zoti Pendavinji!</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg172">Zoti Kapri, kishit ndonjë gjë? Dakord, fjala për ju atëherë, që ta bëjmë një këtej dhe një andej.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg173">Më pas fjala për zotin Vëngu, pastaj zoti Rexha…</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg174">Zoti Vëngu, atëherë fjala për ju, se do kohë zoti Kapri për t’u përgatitur.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u28" ana="#regular" who="#AL_PERS_PirroVengu">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg175">Faleminderit, kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg176">Do të përpiqem ta rikthej pak bisedën te vargu i mendimeve dhe te çfarë thanë parafolësit, ta rikthejmë në shinat ku e meriton. Identifikimi digjital besoj se është gur themeli i çdo republike që përpiqet të transformojë qoftë ekonominë e saj, qoftë edhe shërbimet publike që ofron në ekonominë digjitale. Ndaj nuk duhet nënvlerësuar rëndësia e këtij projektligji. Ky është elementi i parë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg177">Elementi i dytë, për të gjitha sa u tha nga parafolësit, shqetësime që lidhen me mbrojtjen e të dhënave, kryesisht me rreziqet apo kërcënimet e natyrës kibernetike, duhet të kuptojmë se kemi të bëjmë me transpozim të plotë, 100%, të të dyja rregulloreve. Rregulloret, të nderuar kolegë, nuk janë instrumente opsionale. Rregulloret janë instrumente detyruese, të cilat zbatohen një më një dhe nuk kanë fare të bëjnë me mënyrën se si një qeveri apo një tjetër, apo një forcë politike apo një tjetër, i konsideron këto tema.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg178">Elementi tjetër që ia vlen të theksohet, prandaj e nënvizoj çështjen e dy rregulloreve: Bashkimi Evropian sot është i vetmi grupim politik apo fuqi ndërkombëtare e cila, në themel të asaj që konsideron ekonomi digjitale, ka mbrojtjen e të dhënave si një politikë të përhershme dhe me detyra e përcaktime shumë të forta. Shpeshherë akuzohet madje sepse, duke mbrojtur shumë të dhënat individuale në botën digjitale, kufizon edhe disa të drejta apo rritjen ekonomike. Pra, këtu nuk është fare shqetësim çështja se apo përafrojmë mjaftueshëm apo jo dhe a po ndërmarrim gjënë e duhur. Unë besoj se po ndërmarrim gjënë e duhur.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg179">Ne jetojmë në kohën e republikave teknologjike, ku shpeshherë bota digjitale dhe furia që ajo angazhon në transformimet ekonomike apo në jetën e qytetarëve dhe të familjeve nënkuptojnë më shumë kaos, më shumë pasiguri. Këtu kemi dy rregullore me një rreptësi shumë të madhe, të cilat do t’i sigurojnë një zhvillim të qëndrueshëm këtij tregu në vendin tonë. Dhe po kaloj te një pyetje shumë specifike për panelin, e drejtuar nga dy zëvendësministret edhe nga titullarja e KSK-së, dhe përfitoj nga rasti t’ju uroj edhe suksese në detyrën e re. Do të doja të kuptoja më shumë, sepse çdo transformim i kësaj natyre nënkupton edhe vlerën e investimit (kryetari e përmendi për shtetin), se cila është vlera e investimit që do të duhet të ndërmarrë privati, detyrimisht duke ndërvepruar me këtë portofol digjital shtetëror? A duhet të ndërmarrë edhe privati, bankat, sektori bankar, sektorët e shërbimeve digjitale, investime? Në çfarë përmasash do të jenë këto investime, sepse besoj se edhe zbatimi i ligjit do të vijë me faza dhe do të kërkojë edhe një moment përshtatjeje?</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg180">Ju falënderoj!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u29" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg181">Faleminderit, zoti Vëngu!</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg182">Atëherë, zoti Kapri, jeni gati apo të kalojmë prapë...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg183">Dakord, fjala për ju.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u30" ana="#regular" who="#AL_PERS_EraldKapri">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg184">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg185">Kam edhe unë një shqetësim në parim dhe sigurisht dua të ngre edhe disa pyetje, zoti kryetar.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg186">Ndonëse ky është një projektligj që vjen edhe në kuadër të përafrimit të legjislacionit që ne bëjmë me Bashkimin Evropian, dhe sigurisht që Shqipëria ka nevojë për rregullime të tilla, problemi është se jemi në momentin më të gabuar. Për çfarë arsyeje e them këtë gjë? Siguria e të dhënave sot është shqetësimi më thelbësor që ka çdo vend i përparuar. Ne e dimë se në dhjetëvjeçarin e ardhshëm nuk do të jenë më as nafta, as gazi e as dielli, por do të jenë të dhënat ato që do të kenë rëndësi parësore për ekonomitë botërore, për shkak të ndikimit të inteligjencës artificiale, të proceseve të punës, të investimeve që bëhen e të gjitha me radhë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg187">Problemi është se ne, duke e ditur këtë gjë, shkojmë e përfundojmë në një skandal të tillë si ai i AKSH-it, i cili është ende në hetim dhe ku ne ende nuk i dimë të plota pasojat që kanë ndodhur nga ky skandal, sepse hetimet vazhdojnë atje. Kemi parë pjesën kriminale të ekspozuar fillimisht, por nuk kemi parë ende dëmin që ata kanë bërë konkretisht. Ata menaxhonin sisteme që janë miniera ari, e thoshin vetë ata në përgjime: “kemi miniera ari”.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg188">Pra, si do të bëjmë ne një projektligj për një identitet digjital ku shqiptarët mund të marrin shërbime nesër duke qenë në largësi, ndërkohë që ne ende nuk kemi një përgjigje: a janë të sigurta të dhënat e qytetarëve shqiptarë apo jo? Që ju i keni në një server unë e di, por a kemi garancinë që nuk i kanë të tjerët? Nuk e kemi këtë garanci. Ndaj edhe bërja e këtij projektligji në këtë moment është e gabuar për të qenë të vërtetë. Nuk po hyj te e gjithë pjesa kriminale, se e përmendi kolegu Balliu, unë po flas për pjesën se si duhet t’i mbrojmë ne qytetarët nga aspekti i mbrojtjes së të dhënave. Ju nuk na jepni dot një përgjigje sot se çfarë të dhënash kanë marrë ata me vete dhe se si mund të keqpërdoren ato nesër. Nuk e kemi këtë përgjigje. Kur ta kishim këtë përgjigje, atëherë po, mund të diskutonim për një projektligj të tillë, i cili sigurisht është i nevojshëm për Shqipërinë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg189">Tjetër: ky projektligj sjell kosto të shtuara, veçanërisht për biznesin. I pashë tarifat që keni vendosur dhe problemi është se këto nuk janë kosto të pakta, veçanërisht për bizneset e vogla, duke ditur se te ne shumica e bizneseve në Shqipëri janë biznese të vogla.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg190">Së dyti, shifra e gjobave që ju keni parashikuar, nuk e di nga e keni marrë si praktikë, duket shumë e lartë, e papërballueshme ndoshta. Pashë një gjobë aty, gati 100 milionë lekë të vjetra, madje kishte edhe më tepër në mos gaboj...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg191">100 milionë lekë gjobë...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg192">Po, deri në 100 milionë. Unë mendoj se duhet saktësuar pjesa e gjobës, sepse jo çdo njeri mund të bëjë një shkelje të ngjashme.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg193">E fundit, për shkak se jemi në një vend në Mesdhe, për shkak edhe të rrjetit që ne mundësojmë te përdorimi, veçanërisht të teknologjisë së lartë të 5G-së, ne e kemi humbur prej vitesh atë avantazh fatkeqësisht. Pra, ne i kemi shpërndarë frekuencat nëpër televizione dhe nuk i kemi përdorur frekuencat për përdorim të zgjerimit të rrjetit 5G. Duke qenë se shqiptarët janë përdorues shumë të mirë të teknologjisë së internetit dhe dëshirojnë të investojnë në teknologji, qeveria është bërë pengesë në këtë aspekt fatkeqësisht. Pra, është bërë pengesë, nuk e ka kapur atë ritëm. Një vend i vogël si yni, përmes teknologjisë, do të krijonte një avantazh të theksuar. Por ne, nga njëra pikëpamje, nuk e kemi kapur atë avantazh, ndërsa nga ana tjetër kemi humbur besueshmërinë në ruajtjen e të dhënave dhe menaxhimin e tyre.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg194">Së treti, më e rëndësishmja është se jemi vonë, realisht jemi shumë të vonë.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg195">Jo tani, dëgjo, ky projektligj duhej miratuar të paktën, unë mendoj, 10 vite përpara.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg196">Jo një sekondë, si parim... Në 2024-ën, dakord, i bie 3 vite, por...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg197">E di që është bërë nënshkrimi elektronik që herët. Ma kujtoni pak, kur është bërë?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg198">Po, në vitin 2008.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg199">Tani, problemi është se (unë e përmenda edhe nga risitë e avantazhit teknologjik që ne kemi pasur) ne kemi humbur trenat njëri pas tjetrit. Por problemi është këtu: sa të besueshëm jeni ju si qeveri, kur ende vazhdojnë hetimet për një skandal që ka të bëjë me marrjen e të dhënave, ndërkohë që ju parashikoni një projektligj për të rregulluar menaxhimin e tyre? Pra, pa dhënë një garanci që të dhënat e shqiptarëve janë të sigurta, ne nuk mund t’jua japim votën për një projektligj të tillë, sepse i bie që ato të dhëna mund t’i përdorë krimi i organizuar nesër, ose më keq akoma, një shtet i huaj ose një vend keqdashës me shqiptarët.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg200">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u31" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg201">Faleminderit, zoti Kapri!</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg202">Zoti Rexha, fjala për ju.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u32" ana="#regular" who="#AL_PERS_BujarRexha">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg203">Faleminderit, zoti kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg204">Falënderoj edhe përfaqësuesit e qeverisë, të cilët e shpjeguan me detaje ky projektligj, dhe unë jam shumë dakord që ka ardhur koha dhe është momenti që ta miratojmë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg205">Unë kisha vetëm dy pyetje. Pyetja e parë është në lidhje me kompetencat që ju jep ky projektligj: cilat janë kompetencat e shtuara që i jepen agjencisë suaj në këtë projektligj? Dhe pyetja e dytë është për sa u përket kostove: a keni parashikuar, a keni bërë ndonjë preventivë për investimet që do të bëhen në software dhe hardware? A janë këto kosto të qeverisë apo do të ketë bashkëpunim me kompani private?</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg206">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u33" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg207">Faleminderit, zoti Rexha!</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg208">Atëherë, nga kolegët shikoj që zoti Malaj kërkon fjalën.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u34" ana="#regular" who="#AL_PERS_AgronMalaj">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg209">I nderuar kryetar, unë kisha pyetje në lidhje me atë se a do të ketë zyra informuese për pjesën e moshës së tretë dhe kategorive të ndryshme të personave me aftësi të kufizuar? Pra, si do t’i orientojnë, se kemi pasur goxha probleme edhe me e-Albania-n, për t’i mësuar më shumë?</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg210">E dyta, të them të drejtën, është e habitshme që sa herë vijmë në komision (unë jam dakord njëherë me projektligjin), por është e njëjta muzikë, i njëjti refren, të njëjtat fjalë dëgjojmë në komision nga kolegët e opozitës! Tani, ju keni një gjë shumë të mirë: bëni edhe policin, edhe prokurorin, edhe gjyqtarin, vetëm fajtorin nuk e bëni ju. Kjo është shumë e habitshme, ku çdo gjë që duhet të bëhet, që ka progres, nuk e lini pa e nxjerrë nga ajo kornizë, me të njëjtët emra, me të njëjtët njerëz. Tani, në qoftë se doni të bëni prokurorin, lëreni pjesën e deputetit: ikni atje, bëni prokurorin, vazhdoni në sistemin e drejtësisë, zgjidhini ato gjëra! Lëreni gjërat e drejtësisë t’i marrë drejtësia. Nuk kemi nevojë këtu të dëgjojmë sa herë kemi komisione e sa herë kemi projektligje të njëjtat histori. Jeni dakord apo nuk jeni dakord? Kaq, është e thjeshtë!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg211">Unë e kam në përgjithësi, se jeni të gjithë njësoj, se një refren keni, jeni të gjithë një muzikë, i bëni një melodie, një refreni, vetëm bëni një gjë: ia bashkëngjitni njëri-tjetrit, “i thashë unë, i tha ky tjetri”.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg212">Po lëre tani! Jeni dakord, nuk jeni dakord, kaq. Ju pëlqen, nuk ju pëlqen... Jo po ky, jo AKSHI, jo kjo, jo vajti këtu... Po lërjani drejtësisë të bëjë punën e saj! Lëreni drejtësinë të bëjë punën e saj, të mbarojë drejtësia, pastaj vazhdoni ju! Se po t’i hapim ne ato fletët tona t'i shfletojmë, do të dalim tek ajo pjesa juaj që keni kaq shumë zullume, sa s'e keni idenë.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg213">Po do të vijë koha që do t'i hapim, patjetër o burrë! Se ju keni një gjë, a e di çfarë keni ju?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg214">E kam për opozitën, se ju e keni si metodë këtë që: shpif, shpif se diçka do të mbetet; flit, flit aty se do ta dëgjojnë këta dhe diçka do të mbetet. Lëreni drejtësinë të vazhdojë punën e saj! Pastaj këtu jemi për të tjera gjëra: për projektligjin a jemi dakord, a ka problematika me qytetarët, a ka ndonjë diçka që nuk shkon me pjesën e menaxhimit apo të organizimit... Dakord, shumë mirë! Te pjesa e kostove, e gjobave, dhe nuk ka nevojë të flasim “jo ky, jo ai, jo ajo”, Klevis, se po të hapim atë dosjen tënde dhe të atyre të tjerëve që ke ti, kemi pafund. Kaq kisha.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u35" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg215">Po, zoti Balliu.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg216">Nuk ta përmendi emrin ty, vetëm zotit Balliu.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u36" ana="#regular" who="#AL_PERS_KlevisBalliu">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg217">Edhe unë, të them të drejtën, të njëjtin refren dëgjoj gjithmonë: sa herë vidhni ju, fajin e kemi ne! Por problemi është këtu: ne nuk jemi kundër, se unë e mora fjalën për t'i thënë edhe ish-ministrit që ne nuk jemi kundër projektligjit për digjitalizimin, ne e kemi filluar këtë gjë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg218">Ne po thoshim që kemi një problem: ne nuk japim dot as garancinë minimale për të dhënat personale. Dhe këtu po ju kujtoj prillin e vitit 2021, ku 910 mijë qytetarëve të Tiranës u dolën në publik të dhënat elektorale, preferencat politike dhe informacionet konfidenciale, përfshirë numrat e identifikimit personal, rrogën dhe çdo përzgjedhje për zgjedhjet elektorale.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg219">Po, është bërë publike!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg220">Për 910 mijë qytetarë që u dolën të dhënat personale, pse nuk e keni parë ju këtë? Është publike, o zotëri! Është publike, në media është publike, është nxjerrë publike.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg221">Në qoftë se ju thoni që kjo s’ka ndodhur, jam dakord...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg222">A mund të mbaroj pak? Se po thatë që kjo nuk ka ndodhur pastaj, jemi shumë mirë, por ta mbaroj pak.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg223">Në dhjetor 2021, 637 mijë e 138 qytetarë panë se si u bënë publike pagat, ID-të dhe të dhënat e punës në një dokument Microsoft Excel të qarkulluar në programin e komunikimit WhatsApp.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg224">Në tetor 2022, sistemi MEMEX, sistemi kriminal i Policisë së Shtetit, u hakerua duke ekspozuar 105 mijë skedarë hetimesh.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg225">Në nëntor 2022, 600 oficerë të inteligjencës shqiptare u ekspozuan me emra, e-mail-e dhe numra telefoni.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg226">Në mars të vitit 2026, mediat raportuan se të dhënat e shqiptarëve janë në shitje sipas FBI-së, ku të dhënat e e-Albania mund të kushtojnë 0.05 bitcoin (rreth 3 mijë euro ishte në atë kohë bitcoini), ndërsa databaza e kartave të ID-së të shqiptarëve kushtonte 0.01 bitcoin, rreth 600 euro.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg227">Pra, këtë kemi...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg228">Kjo është nga FBI-ja!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg229">Jo nuk e thotë, kjo ishte nga FBI-ja!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg230">Një sekondë tani!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg231">Ju jeni të besueshëm!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg232">Po, ju jeni shumë të besueshëm, ju që thatë se Mirlinda Karçanaj s’ka shtëpi e katandi, s’ka makinë e shkreta, por na doli me katër apartamente Mirlinda, na doli me jaht, me helikopterë!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg233">Po, ju jeni shumë të besueshëm! Ju jeni të besueshëm shumë, që na e nxorët shkretën gati sa nuk filluat një GoFundMe për Mirlinda Karçanajn, shkoni t'i jepni edhe ndonjë lek si grup parlamentar se nuk ka shtëpi, por na doli se e ka 6 mijë euro metrin te stadiumi shtëpinë Mirlinda, apo jo?</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg234">Tani, problemi që keni ju nuk është te denoncimet tona, problemi juaj është tek të vërtetat tona.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg235">Ju thatë që mund të hetoni... Po ju e keni pushtetin! A e keni bërë drejtësinë? Hetoni! Kush ju tha juve të mos hetoni? Bëni çfarë të doni, hetoni nga mëngjesi deri në darkë! Po çfarë të hetoni ju? Ju jeni njëri më i zhytur se tjetri!</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg236">Ju vini pas gjithë kësaj që ka bërë dhe thoni: “Hajde t’ia japim AKSHI-t edhe një herë të dhënat personale!”, sikur nuk i dini. Fakti që bëni sikur nuk i dini ju bën bashkëpunëtorë në atë krim të AKSHI-t, se bëni sikur nuk i dini! Kur i mbroni është edhe më keq akoma, se e ke me video, o zotëri! Nuk ka nevojë të më dëgjosh mua, por shko hapi sytë te videoja dhe shikoje aty se si i thotë: “Merri nga 2 milionë euro, bëji 4 milionë euro dhe jepja Beqirit!”.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u37" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg237">Zoti Balliu, ju lutem.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u38" ana="#regular" who="#AL_PERS_KlevisBalliu">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg238">Po si ka mundësi, o zotëri, që nuk thua asgjë për këtë dhe thua që ky është mashtrim? Mashtrim është kjo, që 910 mijë qytetarëve u janë marrë të dhënat personale...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u39" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg239">A ka mundësi, një minutë? Agron, të lutem shumë! Të thashë: një minutë!</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg240">Zoti Balliu, një minutë...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u40" ana="#regular" who="#AL_PERS_KlevisBalliu">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg241">Në rastin konkret, asnjë nga këto këtu nuk mund t’i quani ju të pavërteta, sepse edhe kryeministri juaj i ka kthyer përgjigje. Pra, këtyre çështjeve që po ngremë ne këtu i ka kthyer përgjigje kryeministri juaj, këtyre 910 mijë qytetarëve! Po ju, kur kapeni, nuk dini çfarë të thoni pastaj dhe vini e thoni se fajin e ka opozita. Ashtu bëjeni, vazhdojeni “fajin e ka opozita!". Por Ergys Agasin nuk e njeh opozita, e njihni ju! Fajin e ka opozita, por atij Beqirit ia jepni ju prokurimet, sepse unë nuk kam lidhje, nuk jap dot tender! Unë sot nuk jap dot tender. Kur të vijë radha për të dhënë tender, ai, ky e tjetri, atëherë do të shkoni t’i vini para përgjegjësisë!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg242">Po ju jeni hajdutë zyrtarë, o zotëri!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg243">Ti je hajdut zyrtar, o zotëri! Ti e di vetë! Ti prandaj i nxjerr këto, se ti e di vetë!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg244">Ti, more, të gjithë jeni...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u41" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg245">A ka mundësi ta mbyllni mikrofonin</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg246">Pesë minuta pushim.</seg>
+          <note type="comment">Rifillon mbledhja pa pushimit.</note>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u42" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg247">Mirë, rifillojmë atëherë me seancën e pyetjeve dhe diskutimeve. Atëherë, përfundoni zoti Balliu, se jua dhashë fjalën për replikë.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u43" ana="#regular" who="#AL_PERS_KlevisBalliu">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg248">Siç po ju thosha, të gjitha këto të cilat kanë ndodhur janë fakt i pakundërshtueshëm! Sa do që të hidheni përpjetë, nuk ndryshon, dhe ju e dini më mirë se ne që kanë ndodhur. Çfarë garancie keni ju që sot t’ia jepni po të njëjtit institucion që i ka bërë këto, që këto të mos ndodhin më?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u44" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg249">Mirë, faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg250">Atëherë, përpara se të fillojmë me përgjigjet, nja dy konsiderata të miat nga çfarë më tërhoqi vëmendjen nga diskutimi, sidomos i kolegëve të opozitës.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg251">Dua t’ju kujtoj që kërcënimet kibernetike janë prezente sot në çdo sekondë në të gjithë botën. Në të gjithë botën merren masa që të mos ketë dezinformime për këto lloj kërcënimesh, sepse kalojmë pastaj në kërcënime hibride. Kështu që do t'ju tërhiqja vëmendjen që për çdo referencë apo çdo të dhënë që ju parashtroni këtu, të ketë një referencë zyrtare, sepse na dëgjon publiku dhe është e mira që të flasim me gjëra që janë zyrtare. Gjithsesi, është e drejta juaj e fjalës! Kjo ishte një vërejtje si kryetar komisioni.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg252">Unë kam për detyrë t'ju bëj me dije se (sa për dijeni edhe të kolegëve) sot në Shqipëri ekosistemi kibernetik shqiptar sulmohet 28,8 herë në minutë. Pra, që të kuptoni se çfarë është sot bota kibernetike!</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg253">Shqipëria botërisht ka marrë vlerësimin që nga viti 2021, ku ne u përballëm me sulmin më masiv kibernetik në sistemet publike. Ai sulm ka qenë nga Irani, sepse është e vërtetuar tashmë nga ekspertët më të mirë ndërkombëtarë që u angazhuan në atë kohë, me katër burime nga Irani: dy nga qeveria drejtpërdrejt dhe dy nga hakerë ndërkombëtarë të paguar, që njihen tashmë në botë. Që nga viti 2021 ka pësuar një transformim kolosal për sa i takon sigurisë kibernetike. Unë nuk dua fare të kundërshtoj kolegët e opozitës me ato të dhëna që përmendën këtu, por dua të flas sepse ju përmendni ato, ne përmendim të tjerat. Shqiptari duhet të jetë i qetë dhe nga e merr sigurinë? Nga një arbitër ndërkombëtar.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg254">Kush është arbitër ndërkombëtar sot për sigurinë kibernetike? Dy janë indekset: është Unioni Ndërkombëtar i Telekomunikacionit (ITU), i cili në vitin 2024 e ka ngritur Shqipërinë me 23 pozicione falë të gjitha masave që ne kemi marrë në lidhje me sigurinë kibernetike. Është shumë e rëndësishme që të mos dezinformojmë për sigurinë kibernetike, sepse është shumë sensitive.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg255">E dyta është Indeksi Ndërkombëtar i Sigurisë Kibernetike (ky është më i rëndësishmi) që quhet NCSI dhe që realizohet nga e-GA, i cili vjet e ka renditur Shqipërinë në vendin e 15-të globalisht me 85 pikë, me një rritje prej 39 pozicionesh për tre vjet. Dhe këto nuk janë të dhënat tona, nuk janë të dhëna që i ka Partia Socialiste apo qeveria shqiptare; janë të dhëna që i nxjerr indeksi ku i referohet sot e gjithë bota për sa i takon sigurisë kibernetike.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg256">Në vitin 2026, sot që flasim, ky indeks e ka renditur në vendin e 10-të në botë për sigurinë...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg257">Të 9-tën? Unë e di të 10-tin, por si duket ka ndonjë upgrade tjetër që është ky i fundit...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg258">Jo, të NCSI-së, dhe me një rritje nga vendi i 54-të në vendin e 9-të. Tani, këto janë të dhëna që vijnë nga burime 100% të besueshme, që i beson gjithë bota sot e i merr si referencë. Nuk është më thjesht çështje e qeverisë; jo, është çështje e bankave, është çështje e sektorit të energjisë, prajanë shumë çështje sensitive që lidhen me sigurinë e një vendi. Ky indeks ndërkombëtar na ka renditur të 10-tët. Tani ju thoni: Dakord, ju keni retorikën tuaj, ne kemi tonën (nëpërmjet Agonit, i cili sot ishte pak më emocional se herët e tjera), por unë po u referohem indekseve botërore dhe ja ku është arbitri, i cili thotë se Shqipëria është në vendin e 9-të sot që flasim për sigurinë kibernetike. Tani, kjo është siguria që duhet të marrin qytetarët, kjo është siguria që duhet të marrin bankat, kjo është siguria që duhet të marrë biznesi, kjo është siguria që duhet të marrë sektori i energjisë, kjo është siguria që duhet të marrë sektori i telekomunikacionit, pra çdo sektor që është në botën digjitale sot, që operon në botën digjitale sot dhe që kërcënohet me afërsisht 29 sulme në minutë nga hakerat kibernetikë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg259">Kështu që duhet të jemi shumë të kujdesshëm, sepse, siç thashë, këto kalojnë në kërcënime hibride, që është sot një nga shqetësimet më të mëdha që ka bota perëndimore dhe bota e zhvilluar. Kështu që doja të bëja disa sqarime duke iu referuar jo statistikave të qeverisë, por indekseve ndërkombëtare.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg260">Tani, fjala është për ju, për t’ju përgjigjur me radhë. Ju lutem shumë, përgjigjuni për...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg261">Dakord, prandaj unë thashë që të më sjellësh referencën.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg262">Dakord, prandaj të kërkova paragrafin.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u45" ana="#regular" who="#AL_PERS_KlevisBalliu">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg263">Unë ta thashë pra.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u46" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg264">Dakord, të dëgjova...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u47" ana="#regular" who="#AL_PERS_KlevisBalliu">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg265">Po, që të jemi në rregull, se ju thatë që ne nuk po i referohemi. FBI-ja nuk është departament i opozitës që jua ka nxjerrë në shitje të dhënat e shqiptarëve pasi dolën këtu! Se tani unë dua të sqaroj këtë gjë: ju po thoni që këto nuk janë të vërteta, mbase, nëse nuk janë të vërteta, dakord, tërhiqem unë. Pra, ju po thoni që këto nuk kanë ndodhur?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u48" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg266">Sigurisht që nuk kanë ndodhur! Po të them për dosjet kriminale që ti the, unë kam qenë Ministër i Brendshëm, nuk ka asgjë të vërtetë!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u49" ana="#regular" who="#AL_PERS_KlevisBalliu">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg267">Që këtyre 910 mijë qytetarëve nuk u kanë dalë të dhënat dhe rrogat në media, nuk ka ndodhur kjo?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u50" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg268">Po të jap një përgjigje. Unë nuk e di nëse ka ndodhur apo nuk ka ndodhur. Unë i referohem asaj që thonë indekset ndërkombëtare. Tani, për sigurinë...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u51" ana="#regular" who="#AL_PERS_KlevisBalliu">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg269">Ju keni qenë ministër i Brendshëm!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u52" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg270">Po, dhe të jap me garanci të plotë: asgjë nga ato që the për dosjet kriminale nuk është e vërtetë dhe kjo përbën kërcënim hibrid, sepse është dezinformim në lidhje me një gjë shumë sensitive.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u53" ana="#regular" who="#AL_PERS_KlevisBalliu">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg271">Më falni, për sistemin MEMEX thoni, por a nuk është e vërtetë që është arrestuar Eni Qirjako për shitjen e të dhënave të sistemit MEMEX?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u54" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg272">Ti the që është hakeruar sistemi MEMEX, por nuk është e vërtetë që është hakeruar sistemi MEMEX, ta jap me përgjegjësi të plotë publike, të sfidoj këtu publikisht si ish-Ministër i Brendshëm!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u55" ana="#regular" who="#AL_PERS_KlevisBalliu">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg273">Ju thoni që këto nuk janë të vërteta...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u56" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg274">Dhe po them që ato nuk janë të vërteta përderisa nuk i referohen një të dhëne zyrtare kombëtare ose ndërkombëtare. Gazetave sa të duash, të thashë, ti ke të drejtën tënde. Por të tërhoqa vëmendjen që kujdes me këto gjëra, sepse janë shumë sensitive për sigurinë kombëtare! Nuk është problemi tek retorika politike; ne mund të bëjmë retorikë politike këtu sa të duash. Prandaj nuk u mora me asnjë të dhënë të qeverisë, u mora me indeksin ndërkombëtar, pra ata që na monitorojnë, ata që japin siguri sot. Sepse edhe ligji që do të miratojmë sot do të shkojë në një platformë ku do të ndërkomunikojmë në mënyrë digjitale me sistemet e Evropës, dhe ata nuk janë aq budallenj sa të na fusin ne të pasigurt atje, që ne pastaj ta bëjmë pis sistemin atje! Pra, nuk janë budallenj.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u57" ana="#regular" who="#AL_PERS_KlevisBalliu">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg275">Edhe një herë...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u58" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg276">Pikërisht prandaj ngrihen këto indekse ndërkombëtare, që të krijojnë një bazë sigurie.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u59" ana="#regular" who="#AL_PERS_KlevisBalliu">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg277">Ai është një raport që keni bërë ju, nuk ka asnjë indeks! Aty është raporti që keni bërë ju nga grupi parlamentar dhe i keni nxjerrë vetë këto të dhëna. Tani, ne kemi nxjerrë këto të dhëna...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u60" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg278">NCSI-ja, është indeksi global!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u61" ana="#regular" who="#AL_PERS_KlevisBalliu">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg279">Në qoftë se ju thoni që këto që po themi ne këtu janë të pavërteta, atëherë ma shpjegoni ju se si ka mundësi që edhe Kryeministri u është përgjigjur edhe rrogave që dolën nga analistët e gjithë njerëzve të njohur në Shqipëri, kreditë e tyre që dolën rrugëve, pra të gjitha këto të dhëna që ne po thoshim e që ju thoni që s’është e vërtetë, a nuk ka ndodhur kjo?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u62" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg280">Atëherë, edhe një herë, faleminderit! E dëgjova, unë t’u përgjigja drejtpërdrejt.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg281">Zoti Balliu, unë t’u përgjigja vetëm për MEMEX-in dhe për atë jua jap me garanci të plotë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg282">Atëherë, fjala është për ju. Besoj se i keni marrë shënim të gjitha pyetjet e kolegëve.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg283">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u63" ana="#regular" who="#AL_PERS_BledarKazia">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg284">Faleminderit, zoti kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg285">Kam mbajtur shënime, faktikisht janë shumë pyetje, dhe do t'ju përgjigjem brenda fushës së veprimit të institucionit që unë përfaqësoj.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg286">Sa të sigurta janë të dhënat? - ishte pyetja e parë që bëri zoti deputet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg287">Në vitin 2024 janë transpozuar 22 direktiva, si dhe po në vitin 2024 është transpozuar GDPR-i, që është për mbrojtjen e të dhënave personale, si dhe direktiva NIS 2 është transpozuar në ligjin nr. 25/2024 “Për sigurinë kibernetike”. Këto janë dy direktiva të Bashkimit Evropian që janë transpozuar të plota në legjislacionin shqiptar. Duke filluar nga viti 2024, duke u nisur si nga ligji për sigurinë kibernetike, ashtu edhe nga ligji për mbrojtjen e të dhënave personale, operatorët e klasifikuar si operatorë të infrastrukturave të rëndësishme dhe kritike kanë disa masa shtesë (të cilat ne i quajmë baseline), të cilat do të duhet t’i plotësojnë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg288">Autoriteti Kombëtar për Sigurinë Kibernetike është autoritet rregullator dhe monitorues për sa u përket infrastrukturave të klasifikuara si të rëndësishme dhe kritike.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg289">Për sa i përket projektligjit në fjalë, ofruesit e këtyre shërbimeve (qoftë aktualë, qoftë edhe të rinjtë që do të jenë) automatikisht do të klasifikohen si operatorë të infrastrukturave kritike dhe do t’i nënshtrohen legjislacionit në fuqi për sigurinë kibernetike.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg290">Për sa u përket shërbimeve të besuara, që ju thatë se është monopol. Siç e përmendët pak më poshtë në fjalën tuaj, ligji parashikon që do të jetë minimumi një ofrues i shërbimeve të besuara. Pra, minimumi do të jetë një, por mund të ketë edhe entitete private ose publike, të cilat mund të aplikojnë.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg291">E kemi detyrim nga rregullorja eIDAS 2 që të kemi të paktën një ofrues të shërbimeve të besuara të portofolit digjital. Në momentin që do të ketë të interesuar të tjerë, qoftë publikë, qoftë edhe privatë, janë të mirëseardhur të aplikojnë për certifikim pranë Autoritetit Kombëtar për Sigurinë Kibernetike. Do t’i nënshtrohen të gjithë legjislacionit në fuqi dhe detyrimeve që ky legjislacion parashikon dhe në rast se i përmbushin detyrimet, patjetër që do t’u jepet certifikimi për të operuar. Në rast se jo, atëherë do t’iu lihen rekomandime.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg292">Për sa i përket rolit të AKSK-së si autoritet rregullator dhe...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg293">Momentalisht është vetëm AKSHI, por kjo nuk përjashton ofrues të tjerë. Duke filluar nga...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg294">Ligji thotë “minimumi një”, sepse është paracaktuar për të përmbushur detyrimet që na ngarkon rregullorja e IDAS 2. Momentalisht është vetëm AKSHI ai që i përmbush këto detyrime dhe duhet patjetër që të kemi një ofrues. Kjo në asnjë rast nuk ndalon operatorët e tjerë të interesuar që të paraqiten për t’u certifikuar për të ofruar këtë shërbim, pra në asnjë rast.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg295">Për sa i përket rolit rregullator dhe mbikëqyrës të Autoritetit Kombëtar për Sigurinë Kibernetike (AKSK), ky ligj i shton një rol tjetër AKSK-së: monitorimin e këtyre ofruesve të shërbimeve.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg296">Për sa i përket sigurisë së të dhënave, i gjithë portofoli në vetvete do të ndërtohet, ose është duke u ndërtuar, me parimin privacy by design. Pra, në çdo hap e në çdo rresht, pjesa e privatësisë dhe e sigurisë së të dhënave është kyçe. Përdoruesit kanë kontroll të plotë mbi të dhënat e tyre dhe mund të ndajnë, siç e përmenda edhe në fjalën hapëse, vetëm ato të dhëna që ata mendojnë se duhet t’i ndajnë, në varësi të shërbimit që përdorin. Nuk janë të detyruar në asnjë rast që të ndajnë të gjitha të dhënat me ofruesin e shërbimit. Portofoli ofrohet në një skemë të nivelit të lartë të sigurisë dhe certifikohet nga organe ndërkombëtare të vlerësimit të konformitetit, siç e parashikon edhe projektligji për të cilin po diskutojmë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg297">Gjithashtu, secili person ka akses të plotë në log-et, i cili shfaq të gjithë veprimtarinë që ai ka kryer nëpërmjet portofolit të tij digjital. Në rast se qytetarët kanë ankesa që lidhen me të dhënat personale, duhet t’i drejtohen Komisionerit për të Drejtën e Informimit dhe Mbrojtjen e Të Dhënave Personale; ndërsa nëse ankesat lidhen me sigurinë kibernetike, ata i drejtohen Autoritetit Kombëtar për Sigurinë Kibernetike (AKSK), i cili është organi monitorues dhe mbikëqyrës. Në rastet kur ka komprometim të sigurisë, AKSK-ja e ka kompetencën ta pezullojë në mënyrë të menjëhershme portofolin digjital.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg298">Për sa i përket pretendimit se projektligji po miratohet me ngut, po i përgjigjem edhe pyetjes që bëri deputeti tjetër: drafti i parë i projektligjit është publikuar në faqen zyrtare të Autoritetit Kombëtar për Sigurinë Kibernetike që në dhjetor të vitit 2024. Ai u është nënshtruar të gjitha hapave të nevojshme, që nga hartimi i draftit të parë, konsolidimi, konsultimi publik, tryezat me aktorët e interesuar, e deri te vlerësimi nga Komisioni Evropian. Komisioni nuk ka pasur asnjë kundërshtim me këtë projektligj, por ka dhënë mbështetjen dhe vlerësimin maksimal.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg299">Për sa u përket fazave të hartimit të projektligjit që u kërkua, besoj se sapo i përmenda: ka qenë viti 2024 kur ka filluar puna për ligjin dhe jemi aktualisht në maj të vitit 2026 që po e diskutojmë në këtë komision. Procesi ka përfshirë hartimin e draftit fillestar, publikimin e tij, konsultimin publik dhe tryezat me palët e interesuara. Disa komente nga palët e interesuara dhe nga konsultimi publik janë marrë parasysh dhe janë reflektuar deri në momentin që erdhëm te kjo formë e projektligjit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg300">Në lidhje me personat me aftësi të kufizuara dhe aksesin në portofolin digjital, duhet theksuar se çdo gjë është mbi bazë vullnetare. Asnjë nuk është i detyruar ta përdorë portofolin digjital, pra, si personat fizikë, ashtu edhe personat juridikë e përdorin portofolin në mënyrë vullnetare.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg301">Për sa u përket personave me aftësi të kufizuara, por edhe moshës së tretë që u përmend pak më përpara, do të mendohet në një fazë tjetër.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg302">Po, patjetër, në momentin që do të ndërtohet aplikacioni, ai do të ndërtohet mbi bazën e parimeve të qasjes, sepse tashmë është kusht aksesi nga personat me aftësi të kufizuara apo me aftësi ndryshe.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg303">Sa i përket afatit kohor, aplikacioni do të fillojë të marrë formë dhe të publikohet pas miratimit të ligjit, pasi janë disa rregulla dhe kritere të parashikuara në ligj që aplikacioni për përdorim të gjerë do të duhet t’i përmbushë. Në qoftë se humbet device, pyetja që bëtë ju, ku bëhet ruajtja e të dhënave personale? Sa u përket të dhënave personale të secilit përdorues ato ruhen në device (pra jo në server, por në pajisjen tuaj); ndërsa sa u përket të dhënave mbi ofruesit dhe shërbimet që ky ofrues ofron ruhen në serverat e ofruesit përkatës, institucion publik në këtë rast.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg304">Për sa i përket vlerës së investimit që privati do të duhet të ndërmarrë, është parashikuar një afat 3-vjeçar për ofruesit privatë që do të duan të ofrojnë këtë shërbim. Gjatë këtyre 3 viteve ata do të duhet të plotësojnë të gjitha kriteret që parashikon projektligji. Kostoja varet nga infrastruktura (nëse ata e kanë infrastrukturën ekzistuese apo do ta ndërtojnë infrastrukturën e re nga fillimi) gjë që ne nuk e dimë, pasi nuk e dimë cilët do të jenë ofruesit dhe nuk mund ta parashikojmë një vlerë të tillë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg305">Risia që sjell i gjithë ky projektligj ka të bëjë me ndërveprimin, të cilin e kërkon edhe Bashkimi Evropian. Aktualisht, pas miratimit të ligjit, do të duhet të lidhim marrëveshje me vendet e Ballkanit Perëndimor për shërbimet e besuara dhe për njohjen e ndërsjellë të portofolit digjital. Aktualisht jemi në tratativa me Malin e Zi për të arritur një marrëveshje dhe besoj se do ta ezaurojmë edhe këtë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg306">Për sa u përket tarifave, ato që parashikohen në projektligj janë tarifa për operatorët që do të ofrojnë shërbimet e besuara dhe jo për përdoruesit e portofolit digjital. Pra, 20 mijë lekë të vjetra në rastet kur regjistrohen për herë të parë dhe 10 mijë lekë për çdo kontroll që bëhet nga ana e institucionit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg307">Për sa i përket pjesës së gjobave, ato shkojnë deri në 100 milionë lekë dhe vendosen në proporcion me shkeljen që do të bëjë ofruesi. Edhe ky nen është i përafruar me rregulloren eIDAS 2. Për sa i përket pjesës së 5G-së...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u64" ana="#regular" who="#AL_PERS_EnkelejdaMuçaj">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg308">Me lejen tuaj, kryetar, më lejoni të përgjigjem unë për këtë, ju lutem!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u65" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg309">Po.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u66" ana="#regular" who="#AL_PERS_EnkelejdaMuçaj">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg310">Ishte një pyetje që kishte të bënte me çështjen e lirimit të brezit 700 MHz për ofrimin e shërbimit 5G. Me të drejtë u diskutua fakti se operatorët televizivë sot e kësaj dite, pavarësisht se janë informuar qysh herët në kohë, pra prej më shumë se 10 vitesh, e dinë se ka një vendim të qartë në nivelin e Bashkimit Evropian në lidhje me çështjen e frekuencave. Aty është komunikuar nevoja që brezi 700 MHz të mund të përdoret nga telefonia e lëvizshme për shërbimet 5G.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg311">Në fakt, për shkak të një ndërveprimi që ne kemi pasur me operatorët, pikërisht për të mundësuar realizimin e interesave të tyre të ligjshme që lidhen me shpërblimin e drejtë në raport me transferimin që ata duhet të bëjnë nga njëri brez frekuencash në tjetrin, lind nevoja që ne të kemi një koordinim institucional, si dhe përballueshmëri nga pikëpamja financiare të kësaj kostoje që do të dalë nga buxheti i shtetit. Pra, këto do të jenë para të taksapaguesve shqiptarë që duhet t’u paguhen këtyre operatorëve të komunikimeve audiovizive, të cilët janë shumë të rëndësishëm, sigurisht, për ekosistemin e të drejtave dhe të lirive në Shqipëri.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg312">Është marrë kohë dhe është marrë konsulencë nga Bashkimi Evropian. Javën që vjen ne mendojmë se, pas një diskutimi që është bërë edhe në konsultimin publik (projektligji ka qenë në konsultim publik në dy momente të ndryshme kohore dhe ka pasur diskutime me operatorët për mundësinë e kalimit të tyre nga ky rrjet me një shifër të caktuar pas metodologjisë që konsulentët e BE-së kanë sjellë për efekt të përcaktimit të shifrës finale), do të kemi një përfundim në grupin e punës ndërinstitucional që drejtohet nga zëvendëskryeministrja, pikërisht për të mundësuar miratimin e këtij ligji dhe vijimin më tej me lirimin e brezit. Por do të donim të saktësonim një element shumë të rëndësishëm: shërbimet 5G janë tashmë të lançuara në Shqipëri dhe ndërkohë ofrohen për 30% të territorit nga operatorët e telefonisë së lëvizshme. Sigurisht, ky brez do t’u mundësojë atyre mbulim më të gjerë, veçanërisht në rrugët kombëtare, me të gjitha kapacitetet që ofron brezi 700 MHz, duke pasur si parashikueshmëri se lirimi i plotë i brezit nga operatorët televizivë në fillim të vitit 2027 do të mundësojë përdorimin e tij nga operatorët e telefonisë së lëvizshme, pra dy operatorë shumë të rëndësishëm.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg313">Më falni, cili tender?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg314">Patjetër që brezi jepet përkundrejt një shpërblimi, gjë e cila është e përcaktuar në legjislacionin e Republikës së Shqipërisë, i cili realizohet mbi bazën e një procedure të menaxhuar nga Autoriteti i Komunikimeve Elektronike dhe Postare në bashkëpunim me ministrinë, mbështetur në vlerësimin që bën vetë ky autoritet dhe mbi bazën e një konsultimi që është tashmë i standardizuar që nga viti 2008 në Republikën e Shqipërisë për tregun e komunikimeve elektronike, si një nga tregjet më të liberalizuara dhe më mirë të rregulluara në vend.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg315">Kështu që, në këtë kuptim, do të donim të jepnim këtë update në lidhje me 5G-në dhe me këtë brez. Me siguri do të shihni edhe komunikimin publik që do të vijë sa i përket shpërblimit të drejtë për operatorët televizivë, i cili shpresojmë të jetë ai i duhuri, me qëllim që të vijmë në këtë Kuvend për të diskutuar projektligjin që do t’i hapë rrugë shfrytëzimit dhe ofrimit të shërbimit në brez të gjerë. Pra, pikërisht në brezin e duhur, pasi 5G-ja është sot operacionale në pjesën më të madhe të qyteteve, në pjesën urbane, përveç zonave të cilat kërkojnë një mbulim më të gjerë. Pra, 5G-ja është tashmë një realitet që ne e prekim çdo ditë në Shqipëri.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg316">Gjithashtu, lidhur me çështjen e gjobave apo masave që përmendi drejtori i AKSK-së, pikërisht shkalla e rëndësisë së shkeljes është ajo që përcakton masën e penalitetit. Ajo masë nuk është vendosur aty për t’u vjelë me çdo kusht nga operatorët, por shërben pikërisht për të garantuar përgjigjen e një pjese të mirë të pyetjeve që ju me të drejtë parashtruat këtu. Siguria kibernetike e atij niveli në të gjitha sistemet</seg>
+          <vocal type="interruption">
+            <desc>dhe pavarësisht nga faktori njeri, pasi shumë prej elementeve që janë pjesë e diskutimit publik lidhen me ndërhyrjen njerëzore</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg317">do të mund të realizohet pikërisht duke vendosur në ligj një element deterrence dhe pengues. Ky element nuk vendoset për t’u marrë paratë subjekteve, por për t’i bërë me dije gjithsecilit se, nëse do të verifikohen shkelje në ofrimin e këtyre shërbimeve, kjo është barra që sektori publik kërkon të përballohet. Në këtë kuptim, duke e rritur standardin dhe duke e zbatuar atë si në nivelin e sistemeve elektronike e të rrjeteve, ashtu edhe të njerëzve që janë të përfshirë në to, bëhet e mundur që gjithçka të baraspeshohet. Pra, gjoba nuk është për të penalizuar biznesin apo ofruesit e shërbimeve, por për t’i udhëzuar ata të tregojnë kujdes. Kjo bëhet me qëllim që të mos përballemi me atë lloj barre për të cilën po diskutojmë sot, të shkaktuar pikërisht nga gabimet njerëzore, ndërhyrjet e paautorizuara apo vulnerabilitetit të sistemeve për të cilat po punohet, siç e tha edhe kryetari në mënyrë mjaft të zgjeruar këtu.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg318">Ju faleminderit edhe një herë për mundësinë për të diskutuar sot!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u67" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg319">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg320">Besoj se pyetjet u ezauruan.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u68" ana="#regular" who="#AL_PERS_BledarKazia">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg321">Nuk e di në qoftë se deputetët kanë ndonjë koment apo diçka tjetër që nuk u mbulua.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u69" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg322">Zoti Balliu nuk ka marrë përgjigje. Çfarë kishit, zoti Balliu?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u70" ana="#regular" who="#AL_PERS_KlevisBalliu">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg323">E para, kur ju thashë për nxitimin, e kisha për konsultimin. Sepse gjatë konsultimit që keni bërë keni pasur ankesa dhe kërkesa (edhe nga BKT-ja, edhe nga palë të tjera) për enkriptim më të fortë, autentifikim me shumë faktorë, auditim të rregullit të sigurisë, testim të penetrimit, mbrojtje nga sulmet DDoS dhe për një rol më të fortë të Komisionerit për të Drejtat e Informimit. Lidhur me këtë, ju keni thënë se i jeni referuar ligjit që keni tani, por nuk i keni kthyer përgjigje në kuptimin se çfarë do të bëni për këtë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg324">Ju thashë për kohën, sepse e keni bërë në 20 ditë. Pra, nga data 3 qershor deri më datën 30 qershor 2025 ju ka zgjatur konsultimi (20 ditë pune) dhe më datat 26 dhe 27 qershor keni bërë takimin me grupet e interesit. Tani, për një projektligj me 82 nene, me kaq shumë problematika e me kaq rëndësi të madhe, si pak kohë duket, sidomos duke i shtuar këtu edhe aktet nënligjore që do të miratohen për 24 muaj ose më pak. Prandaj ju themi ne se është pak shpejt.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg325">Pjesa tjetër ku u referuam është se ju keni futur këtu një institucion i cili është në hetim. Në qoftë se do të marrësh këtë institucion, që është i vetmi aktualisht, siç e thatë ju vetë, ka një problem pse duhet t’ia jepni prapë atij. Ti nuk e di sa do të zgjasë hetimi: ai mund të dalë i pafajshëm, por mund të dalë edhe i gjithi i zhytur kokë e këmbë, e ndërkohë ti ia ke dhënë atyre aty brenda të gjithë fuqinë, siç thatë se është kaq e rëndësishme për sigurinë kombëtare.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u71" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg326">Dakord!</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg327">Atëherë ky ishte një shqetësim që bëhet dhe...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u72" ana="#regular" who="#AL_PERS_KlevisBalliu">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg328">Edhe për pyetjen lidhur me Agasin, a e keni takuar ndonjëherë? Gjithsecili nga ju, kush e ka takuar?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u73" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg329">Nuk je i detyruar të përgjigjesh për gjërat personale.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u74" ana="#regular" who="#AL_PERS_KlevisBalliu">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg330">Po dua ta di, a e njihni apo nuk e njihni?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u75" ana="#regular" who="#AL_PERS_KlevisBalliu">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg331">Po dua ta di, ai njeri është përfshirë pikërisht në këtë vend dhe unë dua ta di.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u76" ana="#regular" who="#AL_PERS_EnkelejdaMuçaj">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg332">Shumë të nderuar, në fakt duam të bëjmë një saktësim shumë të thjeshtë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg333">Rregulloret janë përafruar plotësisht, që do të thotë se ato nuk lënë hapësirë për interpretime, dhe në këtë kuptim ne nuk po kryejmë një veprimtari e cila ka qenë apo mund të jetë ndonjëherë pjesë e diskutimeve të këtij lloji. Pra, sa i përket momentit dhe çfarë kemi realizuar me këtë akt (qoftë në nxitim apo në konsultim, siç thoni ju), rregulloret janë përkthyer motamot dhe përshtatur me të njëjtin standard të nivelit evropian që po zbatojmë në Shqipëri. Çdo lloj ndërhyrjeje që ju me të drejtë po përmendni në raport me ata që do të jenë nesër përfaqësuesit, aplikuesit apo ofruesit e shërbimeve, lidhur me këto standarde të rritura, e para, gjen zgjidhje në legjislacionin në fuqi të Republikës së Shqipërisë. Kjo sepse Autoriteti, në momentin që ka kryer konsultimet e para, ka përcaktuar se po merret standardi sipas atij që ka aplikuar Bashkimi Evropian. Kjo nuk do të thotë se GDPR-ja apo Kodi për Mbrojtjen e të Dhënave Personale (i cili është ndërkohë më i fundit dhe ka qenë pjesë e debateve të jashtëzakonshme në Shqipëri për efekt të zbatimit dhe standardit) përjashtohet, pra është pjesë e diskutimit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg334">E dyta, fakti që normalisht janë bërë këto komente dhe ne mendojmë se praktikisht kjo do të jetë pjesë e analizës së vazhdueshme që do të bëjë Autoriteti në raport me këto shqetësime (që do të duhet të realizohen nëpërmjet sistemeve, standardeve dhe certifikimeve ISO që do të vijnë) sepse ata për këtë thonë: “Më shtrëngon mundësinë që praktikisht të dhënat personale të mos vijnë aty.” Dhe përgjigja ka qenë: “E kam tashmë pjesë të procesit nëpërmjet akteve të mia nënligjore”, sepse rregullorja është motamot. Pra, edhe në Bashkimin Evropian sot, i nderuar deputet, zbatohet siç është. Pra, nuk është se çdo vend merr, shton e heq elemente; ajo zbatohet ashtu siç është sepse vendos standardin më të lartë në lidhje me sigurinë, operacionalitetin dhe ofrimin e shërbimit. Pra, nuk është se ne kemi rënë në standard për ndonjë arsye. Na kanë ardhur operatorët në diskutim dhe kanë thënë: pse nuk e ke vendosur këtë standard?. Pra, jemi realisht në rregull në lidhje me këtë komponent.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg335">Çfarë do të ndodhë, shumë të nderuar, në raport me çështjen e AKSHI-t që ju përmendët dhe të gjithë argumentin i cili është një diskutim publik që sot bëhet në raport me njerëzit, individët dhe personat që janë pjesë e institucioneve të Republikës së Shqipërisë? Besoj se ndajmë totalisht të njëjtin qëndrim për një moment: institucionet e Republikës së Shqipërisë nuk janë emrat që i drejtojnë ato. Institucionet janë pjesë e një kontributi dhe investimi të gjatë shekullor në të cilin ne ndodhemi ndër vite, të cilat formësohen në procese të jashtëzakonshme zgjedhjesh, si dhe nëpërmjet forumeve e elementeve politike, sociale dhe ekonomike të këtij vendi. Që do të thotë, AKSHI ka qenë dhe mbetet një investim shumë i rëndësishëm i qeverive të Republikës së Shqipërisë në kohë. Është një institucion i cili është themeluar që në vitin 1996, nëse nuk gaboj, pra një institucion i cili ka mbrojtur dhe përfaqëson sot...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg336">Ju lutem, sepse më folët për AKSHI-n! Fjala AKSHI e vendosur aty...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg337">Mund ta kem keqkuptuar, do të më falni nëse e kam unë gabim.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg338">Kur ju thoni AKSHI, duhet të kuptojmë një gjë; ashtu si kur themi qeveria e Republikës së Shqipërisë, duhet të kuptojmë një gjë: nuk mund t’i vendosim në situata të vështira institucionet e këtij vendi. Ato janë të nderuara dhe mbeten institucione që zbatojnë politikat e rëndësishme të të gjitha qeverive të Republikës së Shqipërisë në kohë, pikërisht për të mundësuar atë që ka ardhur sot: ofrimin e shërbimeve në një formë e cila merr edhe vlerësimin ndërkombëtar. Duhet ta ndajmë këtë nga çfarëdolloj problematike individuale, ku nesër, siç thatë edhe ju, mund të vijë pafajshmëria ose diçka tjetër do të dojë të shkojë te njerëzit, të cilët në kohë, patjetër, nuk janë pjesë e një certifikimi absolut të institucionit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg339">Nëse mund ta plotësoj edhe atë që tha kryetari në një moment, është shumë e rëndësishme të kuptohet: institucioni sot përbën një nga arritjet më të rëndësishme të një politike dhjetëravjeçare të qeverive të Republikës së Shqipërisë, për të mundësuar një akses më të lartë, më efikas e të gjitha.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg340">Të nderuar, po flasim për vitin 2006, mos të themi edhe që në vitin 1990. Pra, është një institucion që i ka burimet shumë herët në kohë, si pjesë e një politike dhjetëravjeçare që ndiqet. Në këtë kuptim, besoj se kam mbështetjen tuaj jo vetëm për këtë ligj, që përbën një akt përafrimi të pastër që çon në standardin e kërkuar, por është edhe materializim i një memorieje historike të të gjitha qeverive të cilat kërkojnë çfarë? Patjetër, standarde më të larta njerëzore në ushtrimin e detyrave të tyre, për të cilat po punojmë të gjithë. Jemi të gjithë përpara jush, të vendosur në atë që është monitorimi dhe verifikimi juaj në çdo sekondë të detyrave tona. Sigurisht, organet e tjera ligjzbatuese do të duan të monitorojnë e të verifikojnë sa herë të duan se sa me përputhshmëri e kryejmë veprimtarinë tonë. Por ama, ju lutem, të ruajmë integritetin e institucioneve të Republikës së Shqipërisë në sytë e shtetasve shqiptarë! Ato duhet t’i mbështesim si institucione për të arritur objektivat e tyre të rëndësishme. Kjo do të thotë se një agjenci aq e rëndësishme, ku janë investuar fonde të konsiderueshme të taksapaguesve shqiptarë në shërbim të tyre dhe të biznesit, duhet mbështetur për të rritur standardin e për t’u përmirësuar akoma më shumë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg341">Ndërkohë po vij te një element gjithashtu përmbajtësor: sot AKSHI drejtohet nga ish-drejtori i Agjencisë sonë të Sigurisë Kibernetike dhe në këtë kuptim vijon mbarëvajtja e veprimtarisë së këtij institucioni në mënyrën më të mirë të mundshme. Ju lutem, monitoroni! Kjo do të thotë se, çfarëdo qëndrimi që ju do të keni (pasi qeveria shqiptare nuk është këtu për të thënë që te ne nuk ka gabime apo mosperformancë) përkundrazi, monitorimi juaj i vazhdueshëm do të na mundësojë që për çfarëdo lloj problematike të vihemi në dijeni në kohë reale dhe të mund të reagojmë me përgjegjshmërinë që konsiderojmë se na karakterizon.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg342">Shumë faleminderit realisht për mbështetjen tuaj në këtë proces!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-05-04-11.u77" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg343">Faleminderit, zonja zëvendësministre!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg344">Është personale ajo...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg345">Atëherë, nëse nuk ka ndonjë gjë tjetër, shumë faleminderit për të gjitha diskutimet dhe për të gjitha pyetjet! Nuk do ta kalojmë sot në votim, sepse duhet të presim mendimet nga komisionet e tjera dhe nesër do të mblidhemi për ta votuar nen për nen.</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg346">Shumë faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-05-04-11.seg347">Këtu e deklaroj të mbyllur mbledhjen.</seg>
+          <note type="comment">MBYLLET MBLEDHJA</note>
+        </u>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2026-04-21-3" xml:lang="sq" ana="#parla.committee.standing #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2026-04-21-3" xml:lang="sq" ana="#parla.sitting #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Bujqësinë, Ushqimin dhe Zhvillimin Rural, 2026-04-21</title>
-        <title type="main" xml:lang="en">Parliament of Albania, Committee on Agriculture, Food and Rural Development, 2026-04-21</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2026-04-21</title>
+        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2026-04-21</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL_COM_BUZH" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
+        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -21,10 +21,10 @@
         <edition>5.0</edition>
       </editionStmt>
       <extent>
-        <measure unit="speeches" quantity="11" xml:lang="sq">11 fjalime</measure>
-        <measure unit="speeches" quantity="11" xml:lang="en">11 speeches</measure>
-        <measure unit="words" quantity="3889" xml:lang="sq">3889 fjalë</measure>
-        <measure unit="words" quantity="3889" xml:lang="en">3889 words</measure>
+        <measure unit="speeches" quantity="129" xml:lang="sq">129 fjalime</measure>
+        <measure unit="speeches" quantity="129" xml:lang="en">129 speeches</measure>
+        <measure unit="words" quantity="12716" xml:lang="sq">12716 fjalë</measure>
+        <measure unit="words" quantity="12716" xml:lang="en">12716 words</measure>
       </extent>
       <publicationStmt>
         <publisher>Kuvendi i Shqipërisë; CLARIN ERIC</publisher>
@@ -39,7 +39,7 @@
       <sourceDesc>
         <bibl>
           <title type="main" xml:lang="sq">Procesverbal i Kuvendit të Shqipërisë</title>
-          <idno type="URI">https://kuvendiwebfiles.blob.core.windows.net/webfiles/202610091130091982Procesverbal datë 21.4.2026%2C ora 10%3B45.pdf</idno>
+          <idno type="URI">https://kuvendiwebfiles.blob.core.windows.net/webfiles/202609161247303352Komisioni i Edukimit 21.04.2026.pdf</idno>
           <date when="2026-04-21">2026-04-21</date>
         </bibl>
       </sourceDesc>
@@ -54,9 +54,10 @@
           <tagUsage gi="text" occurs="1" />
           <tagUsage gi="body" occurs="1" />
           <tagUsage gi="div" occurs="1" />
-          <tagUsage gi="note" occurs="2" />
-          <tagUsage gi="u" occurs="11" />
-          <tagUsage gi="seg" occurs="80" />
+          <tagUsage gi="note" occurs="4" />
+          <tagUsage gi="u" occurs="129" />
+          <tagUsage gi="seg" occurs="391" />
+          <tagUsage gi="vocal" occurs="116" />
         </namespace>
       </tagsDecl>
     </encodingDesc>
@@ -81,108 +82,1005 @@
   <text ana="#reference">
     <body>
       <div type="debateSection">
-        <u xml:id="ParlaMint-AL_2026-04-21-3.u1" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg1">Mirëdita!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg2">Të nderuar kolegë deputetë,</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg3">Fillojmë mbledhjen e Komisionit për Bujqësinë, Ushqimin dhe Zhvillimin Rural.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg4">Në rendin e ditës së mbledhjes së sotme kemi projektligjin “Për lirinë e vendosjes dhe ofrimit të shërbimeve në Republikën e Shqipërisë”, nismë e deputetes Anila Denaj dhe e Këshillit të Ministrave.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg5">Komisioni ynë është për dhënie mendimi. Relatore është kolegia Kiduina Zaka.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg6">Ky projektligj erdhi si fillim si propozim i koleges Denaj, më pas Këshilli i Ministrave solli variantin e tij, i cili tashmë është i përbashkët me kolegen Denaj.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg7">Kështu që, duke pritur kolegen Denaj, ne do t’ua japim të drejtën e prezantimit përfaqësuesve të Ministrisë së Ekonomisë dhe Inovacionit, ekip i cili përbëhet nga zonja Olta Manjani, zëvendësministre e Ekonomisë dhe Inovacionit, zonja Mejviz Bajollari, drejtoreshë e Përgjithshme në këtë institucion; Anxhela Bushati, drejtoreshë e Politikave të Nxitjes së Biznesit;</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg8">Enea Beqiri, këshilltar dhe Alba Rexha, këshilltare.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg9">Pra, fjalën e ka përfaqësuesja e Këshillit të Ministrave për të paraqitur projektligjin, pastaj kolegia Zaka do të bëjë komentet e saj.</seg>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u1" ana="#regular" who="#AL_PERS_EvisKushi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg1">Mirëdita, të nderuar kolegë!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg2">Meqenëse, kuorumi plotësohet, fillojmë mbledhjen e Komisionit për Edukimin, Shkencën dhe Sportet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg3">Sot na kanë ardhur dy kërkesa.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg4">Në bazë të nenit 32, pika 2, të Rregullores së Kuvendit, së pari, kemi një kërkesë nga deputetët e Grupit Parlamentar të Partisë Socialiste për mbledhjen. Sot në rendin e ditës kemi 3 pika: miratimi i procesverbalit të mbledhjes së datës 9 dhjetor 2025; shqyrtimi dhe miratimi i projektligjit “Për krijimin e Agjencisë Kombëtare të Shërbimeve Arsimore” dhe çështje të tjera.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg5">Përsëri, në zbatim të nenit 32, pika 2, të Rregullores së Kuvendit, sot na ka ardhur një kërkesë nga deputetët e Grupit Parlamentar të Partisë Demokratike për një mbledhje me dy pika në rendin e ditës.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg6">Së pari, vazhdimi i seancës dëgjimore me ministren e Arsimit, zonjën Mirela Kumbaro dhe, së dyti, seancë dëgjimore me grupet e interesit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg7">Në mbledhjen e djeshme është zhvilluar prezantimi i projektligjit, relatorët bënë prezantimin e tyre, gjithashtu, u bënë edhe pyetjet nga ana e deputetëve.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg8">Të nderuar kolegë, duhet të hedhim në votim të dyja kërkesat që na kanë ardhur nga grupet! Një variant, mund të ishte që ne t’i pranojmë të dyja kërkesat, pra, të fillojmë me seancën dëgjimore nëse ka ende pyetje për ministren, më pas me grupet e interesit, pastaj të kalojmë në shqyrtimin dhe miratimin përfundimtar të projektligjit në komision.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg9">Hedhim në votimin kërkesat.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg10">Së pari, hedhim në votim kërkesën e Grupit të Partisë Demokratike, pastaj kërkesën e grupit të Partisë Socialiste.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg11">A jemi dakord? Dakord.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg12">Atëherë, le të hyjnë brenda grupet e interesit që janë paraqitur.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg13">Të pranishëm në mbledhje kemi zonjën Mirela Kumbaro, ministre e Arsimit; zonjën Orjana Osmani, zëvendësministre dhe zotin Erzen Tola, sekretar i Përgjithshëm.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg14">Nuk kemi filluar zoti kryetar.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg15">Të dyja kërkesat i kemi miratuar.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-21-3.u2" ana="#guest" who="#AL_PERS_OltaManjani">
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg10">Faleminderit!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg11">I nderuar kryetar,</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg12">Të nderuar deputetë, Projektligji “Për lirinë e vendosjes dhe ofrimit të shërbimeve në Republikën e Shqipërisë” përbën një hap kyç në procesin e përafrimit të legjislacionit shqiptar me legjislacionin e Bashkimit Evropian, në kuadër të negociatave për kapitullin 3, për të cilat jam edhe negociatore. Ai është hartuar në përputhje me direktivën 123 të vitit 2006 të Komisionit Evropian “Për shërbimet në tregun e brendshëm” dhe synon të krijojë një kuadër ligjor modern, transparent dhe konkurrues në sektorin e shërbimeve, që është një nga shtyllat kryesore të ekonomisë shqiptare dhe përbën rreth 50% në termat e kontributit që jep në prodhimin e brendshëm bruto. Është i rëndësishëm si ligj, pasi prek një ndër katër liritë themelore, pra shtyllat kryesore, mbi të cilat është ngritur vetë koncepti i Bashkimit Evropian, që është liria e lëvizjes së mallrave, të shërbimeve, kapitalit dhe punëtorëve. Pra, është një ndër shtyllat kryesore.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg13">Pse është i nevojshëm ky ligj i ri?! Përvoja e zbatimit të ligjit ekzistues ka evidentuar disa boshllëqe, që lidhen me mungesën e mbulimit të plotë të shërbimeve ndërkufitare, procedura administrative, që shpeshherë mund të jenë të fragmentuara apo edhe të paqarta; me mungesën e bazës së plotë ligjore për bashkëpunim administrativ me Bashkimin Evropian, konkretisht nëpërmjet sistemit IMI, dhe kërkesat për licencim nuk kanë pasur një test të qartë proporcionaliteti.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg14">Projektligji që propozohet i adreson të gjitha këto sfida dhe vendos standarde të krahasueshme me vendet anëtare të Bashkimit Evropian.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg15">Risitë kryesore që sjell ky projektligj, lidhen me lirinë e vendosjes si rregull dhe autorizimin si përjashtim. Pra, ligji vendos një ndryshim themelor në filozofinë rregullatore të tij; aktivitetet e shërbimeve nuk do t’i nënshtrohen autorizimit, përveç rasteve, të cilat specifikohen qartësisht edhe në ligj, kur ato janë jodiskriminuese, kur janë të justifikuara nga interesi publik dhe kur janë proporcionale. Pra, kjo hap rrugën për një derregullim real dhe eliminimin e lejeve të panevojshme. Shërbimet ndërkufitare janë një tjetër aspekt shumë i rëndësishëm i këtij ligji dhe është një tjetër hap drejt rrugëtimit në BE. Për herë të parë lejohet ofrimi i përkohshëm i shërbimeve nga operatorë të Bashkimit Evropian, pa detyrimin për regjistrim në Shqipëri dhe anasjelltas. Në momentin që Shqipëria anëtarësohet në Bashkimin Evropian, bizneset shqiptare do të mund të ofrojnë shërbime, pa asnjë lloj kufizimi në të gjitha vendet e Bashkimit Evropian.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg16">Vendoset edhe parimi i reciprocitetit për operatorët shqiptarë në Bashkimin Evropian pas anëtarësimit. Ky përbën një hap konkret drejt integrimit në tregun e brendshëm evropian.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg17">Një tjetër element shumë i rëndësishëm, që lidhet me zbatimin e ligjit, është edhe heqja e barrierave diskriminuese. Pra, projektligji ndalon qartësisht praktika, si: kërkesa për shtetësi shqiptare; kërkesa për vendbanim në Shqipëri; kufizime për operim në më shumë se një vend apo edhe teste ekonomike të pajustifikuara, duke garantuar kështu një trajtim të barabartë dhe konkurrencë të ndershme; ofron thjeshtim dhe digjitalizim përmes pike të vetme të kontaktit. Këtu forcohet roli i pikës së vetme të kontaktit, që do të jetë “e-Albania”, si host i kësaj platforme të ndërveprimit, dhe do të shërbejë si një regjistër i të gjithë ofruesve të shërbimeve në Bashkimin Evropian dhe në vendet e BE-së. Të gjitha procedurat administrative janë të lidhura me një platformë të vetme, ku aplikimet dhe shërbimet do të ofrohen online, e cila sjell edhe lehtësira në terma të reduktimit të kontaktit fizik apo reduktimit të dokumentacionit që do të duhet të përcillet, duke reduktuar në këtë mënyrë ndjeshëm barrën administrative, duke rritur transparencën në ofrimin e shërbimeve. Gjithashtu, ky ligj mundëson edhe siguri juridike më të madhe dhe transparencë më të madhe. Autoritetet detyrohen të ofrojnë informacion të qartë, të përditësuar, në format elektronik, të aksesueshëm në shqip dhe në anglisht, duke rritur besimin e investitorëve dhe parashikueshmërinë e tregut. Këto janë elemente shumë të rëndësishme jo thjesht në vetvete, por që do t’i ndihmojnë edhe bizneset të jenë më konkurruese në tregun evropian.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg18">Për mbrojtje më të fortë për përfituesit e shërbimeve ligji garanton ndalim të diskriminimit sipas shtetësisë apo vendbanimit, siç e thashë, tarifa të barabarta, me përjashtim kur justifikohen në mënyrë objektive, detyrime të qarta informimi për ofruesit, që është e qartë që rrit cilësinë dhe besueshmërinë e shërbimeve që do të ofrohen.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg19">Ndërkohë, edhe bashkëpunimi administrativ me BE-në është një element tjetër, një risi që sjell harmonizimi i këtij ligji me atë të Bashkimit Evropian, pasi ofron bazë të plotë ligjore për shkëmbimin e informacionit me të gjitha vendet e BE-së për monitorimin e operatorëve, transparencë mbi shkeljet dhe standardet profesionale, duke forcuar dhe duke konsoliduar integritetin e tregut dhe, njëkohësisht, që është më e rëndësishmja, mbrojtjen e konsumatorit.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg20">Ndër të tjera, çfarë nuk është ky ligj apo çfarë nuk mbulon: nuk privatizon shërbimet publike; nuk prek sektorët e përjashtuar nga direktiva, dhe këtu janë disa: financa, shëndetësia, transporti e të tjera dhe nuk zëvendëson ligjet sektoriale, por i harmonizon ato. Pra, të gjitha përjashtimet sektoriale janë sektorë, të cilët operojnë me ligje të tjera të posaçme. Pra, në thelb ky projektligj nuk është thjesht një përafrim formal me legjislacionin, por në terma të përfitimeve, që do të ofrojë për bizneset, ul barrierat administrative, rrit konkurrencën dhe cilësinë, modernizon administratën dhe në terma më makro dhe të përgjithshme e përgatit ekonominë shqiptare për tregun e brendshëm të Bashkimit Evropian. Pra, suksesi i kësaj reforme do të matet në praktikë, që do të thotë më pak burokraci, procedura më të shpejta dhe një klimë më e mirë biznesi.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg21">Ky është një ligj që nuk synon vetëm harmonizim ligjor, por transformimin real të mënyrës se si funksionon tregu i shërbimeve në Shqipëri, në funksion të Bashkimit Evropian dhe zhvillimit ekonomik të vendit.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg22">Faleminderit!</seg>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u2" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg16">Kemi dy kërkesa të ardhura nga dy grupe deputetësh: njëra kërkesë është për ta kaluar projektligjin nen për nen dhe kërkesa tjetër është për të vazhduar dëgjesën me ministren e Arsimit dhe grupet e interesit.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg17">Vazhdojmë dëgjesën me ministren e Arsimit.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg18">Nuk kemi përfunduar me ministren.</seg>
+          <vocal type="interruption">
+            <desc>Diskutime pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg19">Kam unë pyetje dhe kam shumë pyetje.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-21-3.u3" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg23">Faleminderit, kolege!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg24">I uroj mirëseardhjen koleges Denaj, e cila do të thotë komentet e saj për nismën dhe nëse është dakord për ta bashkuar me nismën e ardhur nga qeveria.</seg>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u3" ana="#regular" who="#AL_PERS_MirelaKumbaro">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg20">Zoti kryetar, për çështjet praktike dhe procedurale të organizimit të kohës, duke qenë se kisha parashikuar të isha në dispozicionin tuaj, sipas kërkesës suaj dhe të grupeve, por në orën 15:30 kam mbledhje me organizatorët e një programi tjetër të PNUD-it në Tiranë, të cilin e kam shtyrë për të qenë këtu, dhe do të më duhet të largohem të paktën në orën 15:20. Kështu që, kërkoj mirëkuptimin tuaj ta shfrytëzojmë këtë kohë që t’i përgjigjem sa më mirë interesit tuaj.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-21-3.u4" ana="#regular" who="#AL_PERS_AnilaDenaj">
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg25">Faleminderit, i nderuar kryetar!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg26">Të nderuar kolegë deputetë,</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg27">Po, kjo është një nismë e cila është ndërmarrë gjatë vitit të kaluar, më pas edhe Këshilli i Ministrave pati një proces të detajuar dhe të bashkërenduar me strukturat e Bashkimit Europian, duke sjellë edhe ndryshime, përmirësime, të nismës sime, të paktën në 3 nene. I bashkërendojmë të dyja nismat për të shkuar drejt një diskutimi dhe aprovimit të nismës që vjen nga Këshilli i Ministrave.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg28">Unë do të doja të thosha paraprakisht dy elemente shumë të rëndësishme pse diskutojmë sot dhe çfarë pritshmërie ka në shifra konkrete. Le të mos harrojmë se shërbimet janë një pjesë e rëndësishme e ekonomisë shqiptare, të cilat jo vetëm ndikojnë në mënyrë të drejtpërdrejtë në produktin e brendshëm bruto me gati gjysmë përqindje, ku 48% vjen nga shërbimet, por, mbi të gjitha, numri i të punësuarve në Shqipëri me shërbimet është më i rëndësishmi, me gati 500 000 të punësuar dhe një pjesë e mirë e profesioneve, të cilat prej vitesh, edhe falë punës teknike të Ministrisë së Ekonomisë dhe punës në rajon me grupet teknike, ka bërë të mundur që edhe lëvizja e lirë e njerëzve të profesioneve të lira të mundësojë njohjen e diplomave profesionale.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg29">Ky ligj vjen si një avantazh më i lartë dhe më i mirë për ofruesit e shërbimeve, jo vetëm ato që lidhen në rajon, por me të gjitha vendet e Bashkimit Evropian, pasi do të mundësojë që të gjithë profesionistët të lëvizin në mënyrë të lirë, por edhe të padiskriminuar, nëse mund ta themi këtë gjë, në raport me licencat, me nacionalitetin, me hapësirën gjeografike. Prandaj, është një lajm shumë i mirë për bizneset. Absolutisht, unë do t’u kërkoja mbështetje të gjithë kolegëve deputetë, mbi të gjitha, ministrisë, të promovojë sa më shumë ligje të tilla me bizneset, sepse jo gjithmonë bizneset i dinë këto procese dhe, sa më shumë të vihen në dijeni të ligjeve të tilla, që ne aprovojmë në ndihmë të uljes së burokracisë dhe njësimit të praktikave me vendet e Bashkimit Evropian, kjo e bën edhe më të lehtë marrjen dhe këmbimin e eksperiencave, sikurse edhe të detyrimeve. Pra, duhet të themi që jo gjithmonë këto ligje janë më pak detyruese, sidomos kur vjen puna për çështje që lidhen me kodin e etikës së profesionistëve, që tashmë është i njësuara me ato të Bashkimit Europian dhe si nga ana jonë, edhe nga ana e vendeve të tjera, profesionistë, të cilët e kanë ushtruar profesionin jo sipas rregullave të kodit të etikës, nuk do të lejohet të funksionojnë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg30">Edhe njëherë, ju falënderoj për mundësinë për ta prezantuar këtë nismë dhe konfirmoj bashkërendimin e kësaj nisme me atë të Këshillit të Ministrave.</seg>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u4" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg21">Zonja ministre, ju mirëkuptuam dje kur u larguat dhe ju pritëm, nuk ka rëndësi se sa kohë, por nuk u kthyet dhe...</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-21-3.u5" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg31">Faleminderit, kolege!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg32">Fjalën e ka relatorja, zonja Zaka.</seg>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u5" ana="#regular" who="#AL_PERS_MirelaKumbaro">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg22">Nëse më lejoni. Unë kërkova të kthehesha, por më thanë se ju e kishit mbyllur mbledhjen dhe ishit larguar.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-21-3.u6" ana="#regular" who="#AL_PERS_KiduinaZaka">
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg33">Faleminderit, kryetar!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg34">Projektligji “Për lirinë e vendosjes dhe ofrimit të shërbimeve në Republikën e Shqipërisë”, në zbatim të nenit 81, pika 1, të Kushtetutës, vjen si propozim i Këshillit të Ministrave, njëherazi në zbatim të pikës 1 të nenit 81 të Kushtetutës dhe pikës 1 të nenit 68 të Rregullores së Kuvendit, vjen edhe si propozim i deputetes, zonjës Anila Denaj.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg35">Komisioni për Bujqësinë, Ushqimin dhe Zhvillimin Rural e shqyrton në cilësinë për shërbimet në Republikën e Shqipërisë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg36">Ligji nr. 66/2016 “Për shërbimet në Republikën e Shqipërisë” pati rol të rëndësishëm në përafrimin fillestar me direktivën e shërbimeve, por nuk siguroi transpozim të plotë, për arsye se mungonin dispozita për lirinë e ofrimit të shërbimeve ndërkufitare, bashkëpunimin administrativ, përfshirjen në sistemet IMI dhe TRIS, si dhe rregullimin e garancive profesionale. Pikërisht ky projektligj vjen si nevojë e krijimit të një kuadri tërësisht të ri ligjor për ushtrimin e lirisë së vendosjes dhe të lirisë së ofrimit të shërbimeve ndërkufitare, në përputhje të plotë me direktivën 2006/123/KE të Parlamentit Evropian dhe të Këshillit “Për shërbimet në tregun e brendshëm”.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg37">Projektligji i propozuar krijon një kuadër të qëndrueshëm ligjor për të gjithë procesin e rishikimit të legjislacionit sektorial, me qëllim përafrimin e tij me acquis-në e BE-së për të drejtën e vendosjes dhe lëvizjen e lirë të shërbimeve. Ai ofron një rregullim horizontal që do të mundësojë harmonizimin e mëtejshëm të legjislacionit sektorial, me qëllim garantimin e ofrimit të shërbimeve cilësore, transparente dhe konkurruese, në interes të përfituesve të shërbimeve dhe në funksion të zhvillimit të tregut të brendshëm.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg38">Ndër objektivat kryesorë të projektligjit përmendim përqasjen e koncepteve të rëndësishme të direktivës dhe përfshirjen e tyre në projektligj në lidhje me të drejtën e vendosjes dhe mbrojtjen e përfituesve të shërbimeve; përfshirjen e koncepteve thelbësore të reja në mënyrën e ofrimit të shërbimeve, krijimin e premisave për ofrimin e shërbimeve ndërkufitare me shtetet e Bashkimit Evropian.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg39">Risitë e këtij projektligji do të prezantojnë dhe do të organizojnë kuadrin rregullator për ofrimin e shërbimeve ndërkufitare ndërmjet Shqipërisë dhe vendeve anëtare të BE-së. Me finalizimin e këtij objektivi do të mund të ndërmerren ndryshime të tjera të nevojshme në legjislacionin e posaçëm kuadër dhe atë sektorial. Kjo ndërhyrje në afatgjatë do të thjeshtësojë më tej dhe do të nxitë ofrimin e shërbimeve nga operatorët e BE-së në Shqipëri; përfshirjen e parashikimeve kuadër në lidhje me bashkëpunimin administrativ me vendet e BE-së, si dhe ndërveprimin me sistemin e informacionit të tregut të brendshëm. Kjo do të përmirësojë dhe do të rritë efikasitetin në shkëmbimin e informacionit ndërmjet autoriteteve rregullatore, me synim uljen e barrës burokratike, duke lehtësuar mbikëqyrjen dhe zbatimin më të mirë të shërbimeve ndërkufitare, si dhe duke siguruar përafrimin me praktikat administrative të BE-së; e fundit, krijimi i kushteve të përafrimit të legjislacionit sektorial dhe vendosjen e kërkesave të unifikuara në ofrimin e shërbimeve në kuadër të integrimit. Ndërhyrjet që do të pasojnë përafrimin e ligjit në legjislacionin e posaçëm dhe atë sektorial, do të jenë të unifikuara dhe të koordinuara sipas parimeve të vetë ligjit për shërbimet.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg40">Projektligji i propozuar përmban gjithsej 43 nene, përmbajtja e të cilave në mënyrë të përmbledhur është si më poshtë vijon: krerët 1 deri në 4 dhe nenet 1 deri në 16 të projektligjit përcaktojnë qëllimin e ligjit, i cili është garantimi i ushtrimit të lirë të veprimtarisë së shërbimeve në Republikën e Shqipërisë, në përputhje me parimet e tregut të brendshëm të BE-së, si dhe sigurimi i lirisë së vendosjes dhe lirisë së përkohshme të ofrimit të shërbimeve për operatorët ekonomikë vendas dhe ata të BE-së; fushën e zbatimit për të gjitha shërbimet ekonomike të ofruara kundrejt shpërblimit nga ofruesit e shërbimeve; marrëdhëniet me legjislacionin e posaçëm, përkufizimet e termave kryesorë të përdorur në ligj, duke siguruar qartësi dhe përputhje me terminologjinë e së drejtës së Bashkimit Evropian. Përcakton kushtet që duhet të plotësohen për vendosjen e një skeme autorizimi për ushtrimin e një veprimtarie shërbimi në territorin e Republikës së Shqipërisë; parashikon kriteret ndaluese që mund të pengojnë qasjen e një veprimtarie shërbimi apo ushtrimin e saj në terrorin e Republikës së Shqipërisë; përcakton llojet e kritereve që mund të kufizojnë qasjen ose ushtrimin e një veprimtarie dhe që duhet të vlerësohen për domosdoshmëri dhe proporcionalitet; përcakton parimet mbi të cilat bazohen skemat e autorizimit për ushtrimin e veprimtarive të shërbimit në territorin e vendit tonë; përcakton rregullat mbi kohëzgjatjen, vlefshmërinë dhe revokimin e skemës së autorizimit; vendos standardet e përgjithshme për procedurat e dhënies së skemave të autorizimit, si dhe përcakton procedurën që ndiqet kur numri i skemave të autorizimit është i kufizuar, për shkak të burimeve natyrore ose kapaciteteve teknike. Po kështu, parashikohet krijimi dhe funksionimi i pikës së vetme të kontaktit, si një portal elektronik përmes të cilit ofruesit e shërbimeve mund të përmbushin të gjitha procedurat dhe formalitetet për nisjen dhe ushtrimin e veprimtarisë së tyre. Kjo pikë është portali “e-Albania”, i cili synon të garantojë akses të unifikuar, ndërveprim institucional dhe lehtësim të shkëmbimit të informacionit ndërmjet autoriteteve kompetente.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg41">Nga neni 17 deri në nenin 33 rregullohet thjeshtimi i procedurave administrative, ofrimi elektronik i shërbimeve, të drejtat e përfituesve, cilësia e shërbimeve dhe bashkëpunimi administrativ ndërmjet institucioneve shtetërore, por jo vetëm. Nga neni 34 deri në nenin 43 të projektligjit parashikohen informacione për reputacionin e ofruesve, mënyrën e raportimit në Komisionin Europian, zbatimin dhe monitorimin e ligjit nga organet administrative shtetërore, koordinimin me Agjencinë Kombëtare të Shoqërisë së Informacionit, nxjerrjen e akteve nënligjore, hyrjen në fuqi me faza, si dhe shfuqizimin e kuadrit ligjor.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg42">Institucioni përgjegjës për ndjekjen dhe zbatimin e këtij ligji është Ministria e Ekonomisë dhe Inovacionit. Të përfshira në proces për zbatimin e ligjit janë edhe ministritë e linjës, institucionet e ndërvarura, si dhe institucione të qeverisjes vendore, sipas fushave dhe sektorëve të tyre të veprimit.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg43">Ky projektligj nuk ka efekte financiare të menjëhershme në buxhetin e shtetit. Aktet e parashikuara për ndryshim janë evidentuar në raportin screening dhe kostot buxhetore do të evidentohen me përcaktimin e programit të punës për shqyrtimin e tyre. Ndikimi buxhetor i vetë ligjit do të evidentohet me hyrjen në fuqi të dispozitave të tij pas anëtarësimit në Bashkimin Evropian.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg44">Faleminderit!</seg>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u6" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg23">Nuk ju lejova, nuk jua dhashë fjalën.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-21-3.u7" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg45">Faleminderit, kolege! Cili nga kolegët e do fjalën?</seg>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u7" ana="#regular" who="#AL_PERS_MirelaKumbaro">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg24">Në rregull!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-21-3.u8" ana="#regular" who="#AL_PERS_XhelalMziu">
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg46">Kur vijnë marrëveshje të tilla ose në koherencë me vendet e Bashkimit Evropian, është një gjë pozitive, por, kur sheh problematikat që mund të krijojë, kjo marrëveshje duket selektive, duket abuzive, tregon edhe njëherë një rrezik real në disa nga çështjet që ajo trajton.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg47">Së pari, për sa i përket arsyes madhore të interesit publik, hap një interpretim arbitrar të çështjes apo të kompetencës, pra nuk është e sanksionuar ose e ndarë në mënyrë të drejtpërdrejtë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg48">Së dyti, thuhet se do të bëhet miratimi në heshtje. Në fakt, ka procedura që kalojnë edhe në heshtje, por, kur i lihet aprovimit në heshtje, kjo mund të krijojë probleme, sepse institucioni që ka si detyrim ligjor për të kthyer përgjigje brenda afatit kohor ose për ta lënë në heshtje, kthehet në abuziv, sepse ky institucion nuk bën dot kontrollin për ta parë nëse është apo s’është dhe, për të dalë “i pafajshëm” në këtë çështje, thjesht e miraton në heshtje, pa bërë verifikimin e çështjes, që është një rrezik për sektorin dhe i ndjeshëm për interesin publik.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg49">Kemi disa mungesa në mekanizmat detyrues dhe sanksione, pra nuk është shprehur qartë se cilët janë mekanizmat dhe sanksionet që ndërmerren ndaj personave, të cilët nuk janë koherentë në zbatimin e kësaj marrëveshjeje.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg50">Në projektligj nuk kishim një analizë reale të kostove dhe të përfitimeve nga ky akt.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg51">Ndërkohë, nuk e dimë se sa do të jetë ndikimi i tij te biznesi i vogël apo biznesi i mesëm, që përbën edhe shumicën e ekonomisë në Shqipëri. Mund të krijojë një asimetri konkurruese me kompani të huaja dhe nuk e dimë nëse e keni marrë në konsideratë, a krijon realisht problematika në raport me kompanitë e huaja, sepse nuk e gjejmë një informacion për mbrojtjen jo pak herë të biznesit vendas, në raport me vendet e huaja.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg52">Normalisht, në këndvështrimin tim, duke qenë edhe një material shumë i gjerë, krijon problematika, të cilat shkojnë drejt korrupsionit ose drejt klientelizmit dhe nuk e di se cilat mund të jenë ato barriera që do t’i cungonin këto dy elemente shumë të rëndësishme, siç janë korrupsioni apo klientelizmi.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg53">Për sa i përket harmonizimit me legjislacionin shqiptar, është në total dhe bëhet i aksesueshëm, apo do të jetë, siç ndodh edhe me disa nga projektet që po i kalojnë me procedurë të përshpejtuar për efekt të Bashkimit Evropian, madje u hapim edhe fuqi prapavepruese ose që akoma nuk janë harmonizuar me akte nënligjore, të cilat do t’i bënin të frytshme. Këto ishin disa nga pikëpyetjet e mia dhe do të doja opinionin tuaj.</seg>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u8" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg25">Ju thatë qëndrimin tuaj.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg26">A më dëgjove deri në fund?!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg27">Unë nuk di kë keni lajmëruar, sepse unë nuk kam asnjë mesazh nga ana juaj. Lejen e kërkuat tek unë, në cilësinë e kryetarit të komisionit, dhe referencën për të ardhur duhet të ma kishit dhënë mua. Ne pritëm një orë e gjysmë, besoj se është e arsyeshme?! Ju thatë 20 minuta, por 20 minuta me 1 orë e gjysmë është goxha diferencë. Kështu që, për faktin që ne jemi larguar dhe pastaj ju paskeni ardhur, këtë nuk na e vërtetoni dot dhe këtij përcaktimi i mungon sinqeriteti.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg28">Në lidhje me seancën dhe detyrimin për të vazhduar seancën dëgjimore, ju e keni të plotë dhe kjo seancë duhet të ishte përmbyllur ditën e djeshme. Ju, mund të veproni si të doni, unë nuk ju jap më leje, sepse nuk kam të drejtë të jap leje; nuk ju mirëkuptoj dot, sepse askush nuk më ka mirëkuptuar mua, përfshirë edhe ju. Edhe unë sot që pata një vonesë, e kisha se kam angazhime, sikurse keni edhe ju, por kur nuk të kuptojnë, prandaj edhe ti fillon të mos kuptosh të tjerët.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg29">Detyrimi juaj primar është që t’i përgjigjeni Parlamentit, ai prevalon mbi të gjitha detyrimet, sipas të gjitha rregulloreve. Zgjedhja është e juaja, unë kam për detyrë të realizoj rolin tim dhe funksionin tim si drejtues i këtij komisioni.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg30">Për dijeninë tuaj, sepse ndoshta nuk jeni në dijeni, unë kam pasur komunikim në grupin e WhatsApp-it dhe heshtja është pranim. Në mesazhin e fundit që kam dërguar, kam kërkuar që kjo mbledhje të mos zhvillohej sot dhe mendova se kjo mbledhje nuk do të zhvillohej, sepse nuk mora përgjigje as kundërshtuese dhe as pohuese.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-21-3.u9" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg54">Fjala për zëvendësministren ose për zonjën Denaj.</seg>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u9" ana="#regular" who="#AL_PERS_EvisKushi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg31">Zoti kryetar, vetëm këtë mos e thoni. Grupi ynë ka shkruar 20 herë...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg32">Ju lutem, mos u referoni gabim!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-21-3.u10" ana="#regular" who="#AL_PERS_AnilaDenaj">
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg55">Faleminderit, kryetar!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg56">Kolegë deputetë,</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg57">Në fakt, po e nis nga kjo e fundit në raport me afatet dhe harmonizimin. Nisma ime, unë e thashë pak më parë fjalën time, ka regjistrim në fund të vitit të kaluar, që vetë afati është i qartë, nuk është aspak i përshpejtuar, por edhe nisma e Këshillit të Ministrave është në fillim të muajit mars dhe të gjitha afatet tregojnë qartë që s'ka asnjë përshpejtim. Ky është një ligj që i ndihmon bizneset, të vogla, të mesme, të huaja dhe vendase, kështu që sa më shpejt të vihet në zbatim, të dalin edhe aktet nënligjore, aq më mirë do të ishte për bizneset.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg58">Unë dua të qartësoj vetëm diçka, ndoshta për faktin që erdha pak më vonesë, nuk e di nëse e qartësoi zëvendësministrja. Duhet të kuptojmë që ne e bashkërendojmë informacionin në mënyrë të plotë me një sistem, që është IMI (sistem i informacionit mbi tregun e brendshëm të Bashkimit Evropian); këmbejmë informacione në kohë reale me 27 vendet, për të cilat për çdo rast, po marrim një shembull, të një profesionisti, i cili ushtron veprimtarinë si anëtar bordi, si teknik, si drejtues, si specialist në një kompani të madhe, të vogël apo të mesme, në kompani me aksioner shqiptar apo të huaj, dhe ka dënime në vende të tjera apo ka çështje të sjelljes etike, që janë të raportuara në këtë sistem, e bëjnë të pamundur për të ardhur dhe për ta dhënë këtë kontribut si profesionist në Shqipëri apo të ofrojë shërbimin e tij në Shqipëri. E njëjta gjë vlen edhe për një profesionist në Shqipëri, i cili e ka të pamundur të ofrojë këtë shërbim në një vend, ku ne këmbejmë informacion, pra në vendet e Bashkimit Europian. Pra, sistemi është i tillë, është elektronik, është në kohë reale, këtu s'ka as qasje të trajtimit të njëanshëm për një biznes, por ka një unifikim të plotë të rregullave të lojës, që shërbimet të ofrohen sipas të gjitha rregullave kudo. Besoj se kjo i përmbledh të gjitha pyetjet tuaja. Megjithatë, në qoftë se do të doni më shumë specifika, zëvendësministrja mund të shtojë, por besoj se është e qartë për të dyja çështjet.</seg>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u10" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg33">Së pari, ruani etikën!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg34">Edhe referencën gabim, mund ta thuash vetëm kur të kesh mikrofonin.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg35">Mua mos më ndërhy në asnjë çast dhe në asnjë moment!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg36">Unë nuk ndërhyj pa mikrofon.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg37">Boll, mos më ndërhyni!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg38">Në qoftë se krijohet ilaritet, 15 minuta pushim.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg39">Në qoftë se këtu do të bëni ilaritet,...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg40">Nuk e mbyll unë, se nuk më urdhëron ti!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg41">Çfarë je ti?!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg42">A doni ta mbyllim mbledhjen?!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg43">Mbledhja mbyllet 15 minuta.</seg>
+          <vocal type="interruption">
+            <desc>Diskutime pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg44">Mbylle, Marjeta!</seg>
+          <vocal type="interruption">
+            <desc>Diskutime pa mikrofon.</desc>
+          </vocal>
+          <note type="comment">Rifillon mbledhja.</note>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-21-3.u11" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg59">Faleminderit, kolege!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg60">Meqenëse s'ka më komente nga kolegët, unë kam disa komente që janë më shumë pjesë e teknikës legjislative.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg61">Qartazi, ky projektligj është një nga ato projektligje që vjen në kuadër të paketës së integrimit në Bashkimin Evropian dhe i dakordësuar me administratën e Brukselit. Kështu që, ne e kuptojmë edhe nevojën që të kalojë sa më shpejt, por, natyrisht, edhe dakordësinë që është arritur me partnerët tanë evropianë. Disa çështje, që kanë të bëjnë me teknikën e legjislacionit, ne si komision për dhënie mendimi do t’i bëjmë me dije, por më pas do të jetë komisioni përgjegjës, i cili do të marrë vendimin për ato komente.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg62">Pra, në parim do të duhej që të kishim një ligj pak më të kuptueshëm nga këndvështrimi i teknikës legjislative dhe, pa dyshim, ka disa nene, të cilat kërkojnë një dakordësi, si nenet 23, 24, 25 të projektligjit, ku haset e njëjta strukturë, duke shkaktuar mbivendosje dhe përsëritje. Pra, kërkesa që vjen nga stafi i komisionit, është draftimi i një neni të vetëm horizontal për të tria këto projektnene, pasi struktura se si janë ndërtuar e vështirëson atë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg63">Një tjetër problem, edhe në këndvështrim të teknikës legjislative, është përdorimi i referencave të shumta dhe delegimi i një game të gjerë të çështjeve për t’u rregulluar me akte nënligjore, vendime të Këshillit të Ministrave. Natyrisht, ligji mund t’i krijojë këto hapësira, por do të duhet të ketë një punë më të detajuar, mbase që në aktin e hartimit të këtij projektvendimi, që t’i kemi më të qarta këto proceset e delegimit, pasi është vërtetuar tashmë edhe nga vetë funksionimi i ligjeve të tjera që varësia nëpërmjet ligjit dhe akteve nënligjore çon në delegim të madh të kompetencave ose në mungesë të sigurisë juridike.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg64">Po ashtu, për sa i përket aspektit stilistik, do të duhet që të kemi një analizë për sa u përket disa neneve, për shembull neni 23 “Respektimi i rregullave të legjislacionit” që mund të ndahet në disa nene më të shkurtra ose më të nënseleksionuara dhe më të qarta.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg65">Ka disa komente të tjera, të cilat janë më minore, por ajo që doja të thosha në parim, është që të kishim mundësi që t’ia përcjellim komisionit për dhënie mendimi dhe ju, kur të jeni në komisionet përkatëse, sidomos në Komisionin e Ekonomisë, që është komisioni bazë i këtij projektakti, t’i merrni parasysh.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg66">Kalojmë në votimin e projektvendimit. Kush është dakord në parim me projektvendimin?</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg67">Kundër? Nuk ka. Abstenim? Nuk ka.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg68">Miratohet.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg69">Kalojmë në votimin nen për nen.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg70">Nen 1. Pro? Kundër? Nuk ka. Abstenim? Nuk ka.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg71">Miratohet.</seg>
-          <note type="comment">Nga neni 2 deri te neni 42 miratohen me të njëjtën procedurë votimi.</note>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg72">Kalojmë në votimin në tërësi të këtij projektligji. Pro? 7 vota pro. Kundër? Nuk ka.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg73">Abstenim? Nuk ka.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg74">Miratohet.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg75">Falënderojmë përfaqësuesit e institucionit dhe kolegen Denaj për paraqitjen e këtij projektakti!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg76">Faleminderit, të nderuar kolegë deputetë!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg77">Faleminderit, kolege Zaka, për relacionin e përgatitur!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg78">Këtu e mbyllim mbledhjen.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg79">Takohemi në mbledhjen e radhës.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg80">Faleminderit!</seg>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u11" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg45">Rifillojmë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg46">Të pranishëm kemi zotin Albert Doja, akademik. Faleminderit, zoti Doja!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg47">Gjithashtu, kemi përfaqësuesit e sindikatave, të cilët i shikoj.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg48">Zonja Alma Lama, nuk është.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg49">Agron Kasa, rektor i Universitetit të Sporteve.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg50">Dua të bëj një sqarim për grupet e interesit. Me kërkesën time janë të thirrur universitetet dhe përgjigjja e tyre ka qenë se nuk kanë asnjë njoftim për këtë ndryshim kaq të rëndësishëm, që afekton ligjin “Për arsimin e lartë”. Mendoj se, kjo është një mungesë e konsultimit publik të projektligjit në raport me faktorët që duhet të ishin në dijeni dhe duhet të kishin dhënë opinionet e tyre. Unë e shikoj si një mënyrë për ta fshehur kalimin e projektligjit, për ta mbajtur larg vëmendjes dhe sidomos larg vëmendjes së universiteteve. Gjykoj se grupet duhet të ishin pjesë e hartimit të projektligjit, por edhe pjesë e dëgjesës.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg51">Vazhdojmë dëgjesën me ministren e Arsimit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg52">Në mbledhjen e djeshme nga zoti Baçi pati një pyetje konkrete, ku kërkonte nga ju, zonja ministre, që të përcaktoni nëse partneri juaj kryesor në këtë projektligj, AADF-ja, që është në konflikt interesi të plotë, edhe ju dhe ai, a ishte ent privat, apo ishte qeveritar, sepse nga ju u transmetua që AADF-ja është krijuar nga qeveria amerikane, gjë që dihet dhe nuk ishte nevoja të bëhej histori, por që ka një status tjetër, tani thatë se është OJF? Për ta sqaruar publikun, i cili e ndan më mirë privatin nga qeveritari, doja të dija nga ju: a është ent qeveritar, i cili ka mbulim nga Departamenti i Shtetit, apo është tërësisht privat, domethënë, hyn në komunikim me ju, merret me ekspertizën arsimore, është marrë nga ju si konsulent, si ekspertizë, dhe kanë arritur në konkluzionin se duhet të jenë ata që e menaxhojmë Agjencinë Kombëtare të Shërbimeve Arsimore, pasi, sipas projektligjit tuaj, janë ata që kanë dy anëtarë në bord? Ju lutem, një përgjigje shumë shkurt: a është privat, apo është qeveritar?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u12" ana="#regular" who="#AL_PERS_MirelaKumbaro">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg53">Fondacioni Shqiptar-Amerikan për Zhvillim, nuk është fondacion i qeverisë shqiptare, por është partner në disa nga projektet që qeveria shqiptare, kjo qeveri, dhe qeveritë e mëparshme kanë pasur me projekte të ndryshme. Fondi Amerikan-Shqiptar për Zhvillim, i krijuar nga qeveria amerikane dhe nga vetë fondacioni, që është krijuar në vijim të fondit, daton, në mos gaboj, por ju mund të ma konfirmoni më mirë datën, në vitin 2010, në kohën kur në qeverisje ka qenë forca juaj politike dhe, po me atë qeverisje, janë përcaktuar edhe fushat e zhvillimit dhe fushat e bashkëpunimit me qeverinë shqiptare, cilado qeveri qoftë ajo, që janë: trashëgimia kulturore, fusha e edukimit dhe arsimit, teknologjia e informacionit dhe mbështetje për administratën. Ndërkohë, në vitin 2013 qeveria shqiptare, në të cilën u bëra pjesë, ruajti të njëjtin bashkëpunim me fondacionin e krijuar në vitin 2010 nga Fondi Amerikano-Shqiptaro për Zhvillim, me të cilin edhe qeveria e përpara vitit 2013 ka pasur të gjitha bashkëpunimet, si në fushën e investimeve, ashtu edhe në fushën e bashkëpunimeve me Fondacionin, që është një fondacion i pavarur me statusin e një fondacioni, siç e përcakton ligji përkatës për organizatat joqeveritare. Kemi ruajtur të njëjtat fusha me interes të zhvillimit strategjik, një ndër të cilat është arsimi, të tjerat po i rimarr: trashëgimia kulturore, fusha e teknologjisë dhe projektet e përbashkëta, si përpara vitit 2013 me qeverinë që drejtohej nga forca juaj politike edhe sot, mbeten të njëjta, konkretisht, në fushën e arsimit, ku ka edhe projekte të tjera të bëra me këtë partner, siç ka edhe shumë projekte të tjera me të tjerë partnerë, në të cilat, kur financimet vijnë nga partnerë të huaj, qoftë kjo Delegacioni Europian, qoftë UNDP-ja, me të cilin unë kam pas pak takimin, qoftë Kooperacioni Gjerman, janë gjithmonë me të drejtë pjesë e bordeve drejtuese apo të komiteteve drejtuese të projekteve, në të cilat ata janë palë financuese.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg54">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u13" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg55">Po, atëherë, shumë qartë, është fondacion krejtësisht privat, i pavarur, jo nga qeveria amerikane, që të mos krijohen ato impresione edhe në publik, me të cilët ju keni bërë ekspertizën, madje janë pjesë e bordit dhe e vendimmarrjes.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg56">Përderisa listuat edhe organizata të tjera, pyetja ime është: pse zgjodhët këtë fondacion, AADF-në, që të bëjë edhe ekspertizën dhe pse zgjodhët njëherazi këtë fondacion që të jetë pjesë e bordit drejtues të Agjencisë Kombëtare të Shërbimeve Arsimore?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u14" ana="#regular" who="#AL_PERS_MirelaKumbaro">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg57">Siç e shpjegova, ky fondacion ka një histori bashkëpunimi shumë të gjatë me qeveritë shqiptare dhe fushat e përcaktuara në bashkëdakordësi me qeverinë shqiptare janë përcaktuar që në vitin 2010. Në këtë bashkëdakordësi, projektet kanë ndjekur njëri-tjetrin në fusha të ndryshme, përfshirë këtu edhe fushën e arsimit. Ekspertiza ofrohet nga Qendra për Vlerësim të Universitetit të Cambridge; partneri në rastin konkret, në rolin e donatorit, mbështet ose më saktë financon blerjen e ekspertizës, ashtu sikurse edhe gjithë investimi që do të bëhet në infrastrukturë, qoftë në infrastrukturën fizike, pra, të ndërtesës e me radhë, sidomos në infrastrukturën e teknologjisë digjitale, shoqëruar kjo dhe me të gjithë paketën e trajnimeve të stafit që do të zgjasë disa vjet. Kështu që, nuk është as i pari projekt, uroj të mos jetë as i fundit projekt me këtë partner, me të cilin e kemi udhëtimin shumëvjeçar, konkretisht nga 2010-ta, i bie 16 vjet, që është i njëjti partner me të cilin edhe ju keni bërë dikur projektin e pasaportave, investimet në aeroportin e Tiranës, por që me siguri ka edhe të tjera projekte, të cilat kanë rezultuar po aq të suksesshme si në kohën tuaj. Edhe projektet, si ato të trashëgimisë kulturore, që nga Pazari i Korçës, i Gjirokastrës, i Tiranës e të tjera me radhë, vijojnë të jenë projekte të suksesshme, ashtu sikurse janë të suksesshme edhe shumë projekte të tjera të bashkëfinancuara nga qeveria shqiptare, nga Banka Botërore e me radhë. Në të gjithë këto projekte, gjithmonë donatorët apo kreditorët, madje edhe kur janë kredi, mund t’jua konfirmoj, janë pjesë e menaxhimit të parasë që ata vënë. Kështu që, për sa i përket rastit në fjalë, bëhet fjalë për një marrëveshje të nënshkruar nga qeveria shqiptare, me përfaqësinë e Ministrisë së Arsimit dhe Fondacionin Shqiptaro-Amerikano për Zhvillim, dy vjet më parë, ku është përcaktuar bashkëpunimi për këtë projekt, për të marrë ekspertizën më të mirë, në rastin konkret ekspertiza e Universitetit të Cambridge, i cili është vullnet i Ministrisë së Arsimit, sepse është detyrë e Ministrisë së Arsimit dhe e kësaj qeverie, e mandatuar nga populli shqiptar, për të marrë vendime në interes të programit politik dhe të zbatimit të ligjit, për të ndërtuar shërbime arsimore më cilësore si nga pikëpamja e infrastrukturës, ashtu edhe nga pikëpamja e kapaciteteve dhe burimeve njerëzore.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u15" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg58">Atëherë, përgjatë fjalës suaj përcaktuat qartazi që investimet, edhe në infrastrukturë, edhe në logjistikë, edhe në elemente të tjera, do të bëhen nga fondacioni AADF, ndërkohë, sekretari juaj i Përgjithshëm, kësaj pyetje ditën e djeshme, me insistimin dhe kërkesën time, iu përgjigj krejt ndryshe, ai tha që investimi do të jetë nga buxheti i ministrisë, madje unë kërkova edhe sasinë e buxhetit të alokuar. Tani, ose qënjeni ju, ose qënjen sekretari i Përgjithshëm. Të paktën na e ndani, që edhe ne të jemi të qartë në këtë pikë, sepse është shumë e rëndësishme.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u16" ana="#regular" who="#AL_PERS_MirelaKumbaro">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg59">Atëherë, që të kuptohemi, buxheti për funksionimin e një institucioni nuk është vetëm buxheti fillestar për të ndërtuar mjediset ku punohet, për ta pajisur me të gjithë teknologjinë e nevojshme apo çfarëdolloj pajisje tjetër të nevojshme për realizimin, por ka një buxhet që është ai buxheti i qëndrueshmërisë. Kur bëhet fjalë për ligj dhe për buxhetimin, i cili duhet të parashikohet dhe duhet të jetë në përputhje me jetëgjatësinë e institucionit, me PBA-në, planifikimi i buxhetit afatmesëm, me pagat e të tjerë, të gjitha këto janë pa diskutim pjesë e buxhetit të shtetit, i cili do të marrë përsipër funksionimin dhe, nëpërmjet këtij ligji dhe formës ligjore të një agjencie autonome, i jep mundësinë kësaj agjencie që jo vetëm të mbështetet nga buxheti i shtetit, por edhe të gjenerojë të ardhura dytësore.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg60">Ndërsa, donacioni, dhurata, për të cilën fola, nga ky partner, bëhet fjalë për blerjen e ekspertizës fillestare dhe të kushteve fizike për të hapur agjencinë. Sot, agjencia funksionon në disa mjedise publike, të cilat janë fizikisht të pamjaftueshme si hapësira për volumin shumë të madh të shërbimeve që ofron, për rreth 152 000 shërbime në vit, dhe për numrin shumë të madh të përdoruesve, me dhjetëra mijëra, të cilët përdorin këto shërbime. Ndërkohë që ne gjejmë mundësinë që, përveç fondeve publike të detyruara dhe të angazhuara për funksionimin jetëgjatë të këtij institucioni, si dhe të institucioneve të tjera arsimore, është e ligjshme dhe do të thosha pa hezitim, është krenari që ne të gjejmë edhe burime të tjera financiare, të cilat ia kursejnë buxhetit të shtetit për t’i vënë në shërbim të një projekti publik, të një interesi publik, për të rritur cilësinë, besueshmërinë dhe aksesin. Kjo do të thotë që edhe sekretari i Përgjithshëm, edhe unë po themi një gjë të vërtetë dhe është kjo që sapo ju konfirmova. Në ligj është parashikuar dhe ka kaluar në të gjithë analizën financiare të Ministrisë së Financave që të përballohet nga buxheti i shtetit jetëgjatësia e tij, shërbimet operacionale, që do të ketë më vonë dhe kosto të tjera, ndërkohë që për të gjithë investimin fillestar kemi gjetur grant, para, të cilat hyjnë pa asnjë borxh në buxhetin e shtetit, sepse hyjnë në formë kapitale.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg61">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u17" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg62">Për një të vërtetë absolute nuk ka dy të vërteta, nuk ka vend për dy të vërteta, njëra është një, ndërsa për të vërteta relative ka edhe dhjetë të vërteta, sepse është relative. Ndërkohë, përgjigja ishte shumë e gjatë, pa përgjigje brenda.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg63">Pyeta shumë saktë dje sekretarin e Përgjithshëm edhe për godinën, edhe për gjërat e tjera fillestare dhe deklaroi se këto para do të investohen nga buxheti i shtetit. Madje, më thanë ky buxhet ishte planifikuar në debatin që kemi bërë në komision, të cilin unë nuk e gjej, por e mora të mirëqenë. Ata thanë që AADF-ja nuk do të ndërhyjë që në fillim, por në momentin që do të fillojë të vjelë paratë vetë agjencia nga këto burimet “e paditura”, sepse janë tarifa për licenca, provime, njohje diplomash, pra, janë para që vijnë nga publiku dhe normal që paguhen dyfish, trefish, nuk e di sa më shumë do të paguhen. Këto janë vendimet e bordeve sipas ligjit që marrin, por sigurisht ka edhe donacione të tjera krahas kësaj. Pra, nuk mora një përgjigje, por, gjithsesi ju e dini vetë, sepse njëri thotë që do i bëjë AADF-ja, një tjetër thotë që do i bëjë...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg64">E ezauruam këtë pyetje.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg65">Dalim te një pyetje tjetër që dua të bëj në raport me modelin. Dje patëm një parashtrim tuajin shumë të gjatë për kapitullin 26 të pranimit të Shqipërisë në BE dhe është logjike që çdo ndryshim ligjor të jetë i përputhshëm me standardet e BE-së. Unë vetë në parashtrimin tim fillestar ju listova 6 problematika të konfliktit që ligji ka me standardet e BE-së, duke nisur nga transparenca dhe duke vazhduar me konfliktin e interesit institucional që keni ju si Ministri e Arsimit me AADF-në, sepse ju vetë e thatë që keni bashkëpunuar ndër vite me ta, ata kanë bërë ekspertizën dhe ju nuk keni zgjedhur njeri tjetër si përfaqësues të bordit, por keni zgjedhur pikërisht këta. Këtu është konflikt i hapur interesi, pasi nuk duhet të ishin ata, mund të kishit bërë ekspertizë me dikë tjetër dhe këta mund të ishin pjesë e bordit, sepse nuk lejohet, është konflikt interesi, e ka ligji shqiptar, nuk është krijim imi personal. Ndërkohë, për të realizuar një përafrim me BE-në, gjëja më e thjeshtë që na vjen në mendje neve, si deputetë, apo çdo qytetari, është krahasimi me vendet e BE-së. Më thoni, cili nga shtetet europiane ku aspirojmë të shkojmë ne, ka këtë model të një agjencie, megaagjencie, që përfshin edhe njohjen e diplomave, që e kanë veç, edhe licencimet, që i kanë veç, edhe provimet e tjera, që i kanë veç, dhe që ruajnë autonominë dhe pavarësinë? Një nga standardet kryesore që është shkelur, është autonomia dhe pavarësia. Kur nuk keni partnerin, ju vendosni për gjithçka, për bordin, për emërimet, pastaj kur keni partnerin, i juaj është partneri, prandaj s’duhet të ketë konflikt interesi. Të mos kishte konflikt interesi do të kuptohej që ka një lloj pavarësie, por në këtë aspekt nuk fare ka autonomi. Një model dua unë, cili shtet e ka në këtë lloj forme?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u18" ana="#regular" who="#AL_PERS_MirelaKumbaro">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg66">Atëherë, në kriteret me të cilat matemi është çështja standardeve të shërbimeve që ne ofrojmë, dhe shërbimet që ofrohen janë qoftë për sa u përket sistemeve të regjistrimit, qoftë për sa u përket sistemeve të testimit, qoftë për sa u përket sistemeve të njësimit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg67">Së pari, kjo nuk është një megagjenci, por është një agjenci autonome, dhe madje sot është në përmasa burimesh njerëzore shumë më e vogël nga çfarë përballon si volum shërbimesh. Shërbimet janë të gjitha në përputhje me ligjet për arsimin. Madje, më lejoni të theksoj që dy nga shërbimet që kanë të bëjnë me licencën, me provimet e shtetit të profesioneve të rregulluara, ku futet edhe profesioni i mësuesit, janë në përputhje me dy ligje të bëra në kohën kur në qeverisje ka qenë forca juaj politike: ligji për profesionet e rregulluara të 2009-ës, i cili ka hyrë në fuqi në 2011, dhe ligji për arsimin parauniversitar, i vitit 2012, të cilat përcaktojnë shumë qartë detyrimin për këto provime, si dhe provimet e tjera të shtetit të cilat kryhen nga kjo agjenci.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg68">Së dyti, nëse në shtete të mëdha për sektorë të ndryshëm mund të ketë, institucione, agjenci, apo pavarësisht formës juridike që i jep ai shtet, këtu është në një qendër të shërbimeve arsimore, dikur ka qenë një pjesë në ministri, një pjesë në një tjetër institucion, siç është sot brenda ministrisë. Format janë çështje zgjedhjeje për të performuar më mirë dhe me efikasitet, por të gjitha këto forma, nga një shtet në tjetrin, janë thjesht çështje zgjedhjeje, ose në përmasa, ose në mënyrën e organizimit, varen të gjitha...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg69">Ju lutem, mos më ndërprisni!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg70">Shumë faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg71">Ndërkohë, unë konfirmova edhe dje dhe do të përsëris edhe një gjë: të gjitha aktet ligjore dhe nënligjore që ne kalojmë sot, qoftë edhe akte nënligjore, vendime të Këshillit të Ministrave, të cilat kanë lidhje qoftë me një kapitull, qoftë me kapitullin tjetër, nuk marrin miratimin nga qeveria, sepse ne kemi detyrim që t’i çojmë më përpara në Komisionin Europian për miratim. Për ligjin në fjalë, ne kemi marrë gjithashtu nga Komisioni Europian përgjigjen, të cilën po e përkthej drejtpërdrejt, literalisht në shqip: “Lidhur me projektligjin për krijimin e Agjencisë Kombëtare të Shërbimeve Arsimore, nuk kemi asnjë pyetje lidhur me këtë draftligj, pasi i kemi shkëmbyer të gjitha komentet e nevojshme.” Madje, ka një filtër, ku Kryenegociatorja, ministrja e shtetit e qeverisë, është “trau”, tek i cili ne përgjigjemi dhe nuk lejon që të kalojë në qeveri, aq më pak të vijë në Kuvend, në qoftë se nuk kemi marrë dakordësinë nga Komisioni Europian. Ky projektligj e ka kaluar të njëjtin filtër, madje kishim detyrimin që ta kalonim sa më parë dhe ne jemi brenda të gjitha rregullave, për të cilat kemi diskutuar me ta. Ata, gjithashtu, na kanë thënë se do të vazhdojnë ta shoqërojnë zbatimin e këtij ligji më tej bashkë me ne.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg72">“No question regarding the draft law on the establishment of the National Agency for Educational Services”.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u19" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg73">Unë shpresoj të mos e marrin edhe vendet e tjera të Europës si model, sepse ne jemi avangardë e këtyre inovacioneve, shpikjeve.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg74">Pyetja ime ishte shumë e thjeshtë, zonja ministre: a ka një model në shtetet europiane?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg75">E kuptova që janë modele të ndryshme, por një model të ngjashëm a ka, sepse të ndryshmet respektojnë autonominë, pavarësinë, menaxhimin dhe konfliktin e interesit? A e ka një model të tillë Franca, Gjermania, apo Italia? Ndoshta këto janë vende të mëdha, po ndonjë vend i vogël kush e ka?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u20" ana="#regular" who="#AL_PERS_MirelaKumbaro">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg76">Zoti kryetar, ajo që është e ngjashme me vendet e tjera janë standardet dhe kriteret e shërbimit. Shteti, ministria, ka për detyrë të ofrojnë shërbimet, format e organizimit ndryshojnë nga një shtet në tjetrin dhe është diskrecion, detyrë dhe kompetencë e çdo shteti që, në funksion të formave të veta juridike dhe të ligjeve që ka, të zgjedhë formën juridike në përputhje me ligjet e veta. Janë identikisht të njëjtat shërbime për sa u përket provimeve të shtetit, për sa i përket njësimit të diplomave, sepse janë rregulla ndërkombëtare, të cilat ne, edhe po të duam, nuk i krijojmë dot ndryshe. Nëse këto i kemi në formën e një departamenti brenda ministrisë, siç ka qenë, në formën e një agjencie, siç ka qenë që në vitin 2006, në formën e një agjencie e Qendrës së Shërbimeve Arsimore, siç e përcakton ligji për arsimin e lartë, kjo është formë juridike, që është në përputhje me legjislacionin shqiptar, me Kushtetutën shqiptare dhe që merr të gjithë dakordësinë e Komisionit Europian, i cili na mbikëqyr në çdo hap, qoftë për rregullat, qoftë për zbatimin e rregullave.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u21" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg77">Shumë qartë që nuk ka asnjë model europian, është sui generis shqiptar.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u22" ana="#regular" who="#AL_PERS_MirelaKumbaro">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg78">Nuk është sui generis, janë modelet identike europiane, përndryshe, kjo nuk do ta kalonte provimin, testin, me Komisionin Europian.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u23" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg79">Identike do të thotë identike, që ta përkthejmë pak meqenëse jeni në fushën e përkthimit, po të përputhshëm me cilin shtet e kemi?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u24" ana="#regular" who="#AL_PERS_MirelaKumbaro">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg80">Kjo agjenci, zoti kryetar, funksionon prej vitesh dhe këto shërbime, shteti shqiptar dhe Ministria e Arsimit i ofron më shumë, sepse shërbimet shtohen, prej dekadash. Kjo agjenci është gjatë gjithë kohës në komunikim edhe me simotrat e saj për shërbime të ndryshme në vende të ndryshme të Europës, madje jo vetëm të Europës, sepse i gjithë procesi i njësimit të diplomave, i komunikimit për sa i përket provimeve të shtetit ndodh me të gjitha vendet partnere, të cilat kanë të njëjtat modele. Aq më tepër, kur flasim për diplomat, për shembull për sistemin e Bolonjës, bëjmë të gjithë rakordimin në kredite, në sisteme dhe është një komunikim permanent. Forma e organizimit, siç e thashë, në vitin 2006 ka qenë agjenci, më vonë u kthye në një shërbim brenda ministrisë, pastaj u krijua qendra, sot propozojmë agjenci autonome. Së pari, këto janë forma të ligjshme administrimi; e dyta, të gjitha brenda kompetencës dhe detyrës që ligji për arsimin e lartë, ligji për arsimin parauniversitar, ligji i profesioneve të rregulluara ia jep detyrë Ministrisë së Arsimit që t’i kryejë. Ne kryejmë shërbimet, u përgjigjemi përdoruesve të këtyre shërbimeve dhe forma e organizimit është detyrë e ministrisë të jetë në përputhje me Kushtetutën, me ligjin e administratës shtetërore e kështu me radhë. Prandaj, nuk ka asnjë gjë të çuditshme, forma të tilla organizimi, formën e një agjencie autonome, e kemi dhe me institucione të tjera, nuk e shpikëm, nuk është sui generis, është formë juridike e parashikuar nga legjislacioni shqiptar.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u25" ana="#regular" who="#AL_PERS_LucianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg81">Po, më fal, harrova të them: sui generis juridike.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg82">Dua të bëj një sqarim. Nuk e kam pyetjen për sasinë, numrin, apo shërbimet që ofrohen, sepse, normalisht, shërbimet janë të ngjashme, unë në këtë rast po atakoj metodologjinë që ju përdorni për të kryer setin e shërbimeve. Pyetja ime ishte për ngjashmërinë dhe format e tjera, sepse ju përmendët që ka ekzistuar në formë tjetër, që ishte e këshilluar edhe në përputhje me ligjin e arsimit të lartë, sepse ligji i arsimit të lartë ishte ai që orientoi edhe krijimin e QSHA-së, dhe në përputhje me ligjin e arsimit parauniversitar.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg83">Në debatet e djeshme këtu u ngrit si hipotezë, që në fakt s’përputhet me të vërtetën, që anëtarët tanë kishin sulmuar Qendrën e Shërbimeve Arsimore. Nuk kishte ndodhur, por, gjithsesi, ashtu ishte ndërtuar ligjërimi, dhe aty u tha që Qendra e Shërbimeve Arsimore kishte korrur suksese jashtëzakonshme në mënyrën si kishte funksionuar, por si ka mundësi, kur kemi një ent të tillë që ka arritje kaq të mëdha, ne të vendosemi para një pikëpyetje të re që si do funksionojë, aq më tepër që humbet autonominë, bëhet mega, bëhet me një fondacion, me konflikt interesi? Ju thoni që QSHA-ja ka qenë shumë e suksesshme, ka menaxhuar në mënyrë të jashtëzakonshme dhe logjika është që ne ndërhyjmë kur kemi diçka që nuk shkon, por a ka dështuar QSHA-ja që që ju morët këtë iniciativë, apo ishte thjesht: “Hajde të bëjmë diçka se do AADF-ja”?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u26" ana="#regular" who="#AL_PERS_MirelaKumbaro">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg84">Qendra e Shërbimeve Arsimore, në harkun e disa viteve, sidomos në 5-6 vjetët e fundit, ka shtuar ndjeshëm, ka disafishuar portofolin e shërbimeve që ofron. Që në krye të herës kur Qendra e Shërbimeve Arsimore mori formë, duke bashkuar disa shërbime që kryheshin të ndara nga njëra-tjetra, në forma të ndryshme juridike, po aq legjitime, shtoi portofolin e shërbimeve dhe u rrit kërkesa e përdoruesve për këto shërbime. Në këtë kontekst, kur kërkesa u rrit, u rrit numri i shërbimeve, u rrit numri i personave, të cilët trajtohen, unë e përmenda dje, por me shumë kënaqësi mund të rikujtoj, sepse mbase ia vlen të përmenden, janë shumë shifra, janë 52 000 që ofron sot, duke trajtuar rreth 152 000 njerëz që hyjnë e dalin në sistem, qoftë në formën e shërbimeve të provimit të shtetit, qoftë kur bëhet fjalë për olimpiadat, qoftë kur bëhet fjalë për provimet e sistemit arsimor parauniversitar, qoftë kur bëhet fjalë për profilet e ndryshme, nga mjekësia te inxhinieria, nga psikologët tek teknika mjekësore e kështu me radhë, të gjitha këto janë përballuar nga stafi ekzistues. Patjetër, Qendra e Shërbimeve Arsimore ka përballuar me shumë sukses një volum në rritje të punës, në kushtet e kufizimit të hapësirave, në kushtet e kufizimit të softuerëve, të cilët ecin me shumë më tepër shpejtësi. Në këtë kontekst del nevoja për t’iu përgjigjur një interesi në rritje për këto shërbime. Është detyrë e kësaj qeverie, se prandaj jemi mandatuar, prandaj jemi votuar, që të përballojmë edhe kërkesat në rritje për një shërbim publik, pse jo, nesër një shërbim që mund t’u ofrohet edhe entiteteve ose enteve të tjera të cilët kanë nevojë për këtë lloj shërbimi, për kredibilitet dhe transparencë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg85">Kjo kërkon investime të reja, kjo kërkon burime të reja njerëzore, kjo kërkon përforcim të stafit, kjo kërkon trajnime, kjo kërkon edhe hapësira të reja. E gjitha kjo është logjika normale, e kundërta do të ishte problem. Pra, nuk thashë në asnjë moment se ka dështuar, përkundrazi, ka përballuar me sukses, por me vështirësi, nevojat në rritje, të cilave u përgjigjen mirë edhe investimet e reja dhe me një formë të re.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg86">Për sa i përket humbjes së autonomisë, nuk e pranoj, nuk e kam thënë, nuk është e saktë, më lejoni ta them, sepse Agjencia është në varësi edhe në përputhje me ligjin, është në varësi të Ministrisë së Arsimit, i takon të jetë në varësi të Ministrisë së Arsimit, ka qenë gjithmonë me pak apo shumë shërbime, në varësi të Ministrisë së Arsimit, cilado qoftë ajo dhe, patjetër, do të vazhdojë të jetë me një formë të re juridike që i lejon mundësinë që nga të ardhurat dytësore...</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg87">Edhe sot Qendra nxjerr të ardhura dytësore nga tarifat e paracaktuara, me vendim të Këshillit të Ministrave, në përputhje me ligjin. Do të jetë po kështu, do të jenë po në përputhje me ligjin, po me vendim të Këshillit të Ministrave.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg88">Vetë agjencia dhe Këshilli Drejtues ka vetëm të drejtën të bëjë analizat financiare dhe propozimet, por jo t’i vendosë. Ato vendosen me vendim të Këshillit të Ministrave dhe karakteri autonom i agjencisë, në përputhje me ligjin, që tregon se çfarë është një agjenci autonome, do të mundësojë që të ardhurat t’i riinvestojë dhe të shtojë gamën e shërbimeve.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg89">Jemi në një logjikë krejt normale të përmirësimit të cilësisë së shërbimit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg90">Vendimmarrja për elementet më të rëndësishme që kanë të bëjnë me buxhetin, me nivelin e pagave dhe me tarifat, i takon Këshillit të Ministrave për t’i marrë, siç është sot...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u27" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg91">Jo për të gjitha tarifat, vetëm për ato unike.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u28" ana="#regular" who="#AL_PERS_MirelaKumbaro">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg92">Edhe për tarifat në shërbimet pu-bli-ke!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u29" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg93">Që janë unike.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u30" ana="#regular" who="#AL_PERS_MirelaKumbaro">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg94">Në shërbimet publike. Përveç kësaj, madje, reforma e ndërtimit të Këshillit dhe...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u31" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg95">A ka mundësi, zonja Ministre, për ekonomi kohe...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u32" ana="#regular" who="#AL_PERS_MirelaKumbaro">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg96">...kriteret përcaktohen me vendim të Këshillit të Ministrave.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u33" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg97">...të mos kalojmë në zgjerime, sepse zhvendoset edhe vëmendja e publikut?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u34" ana="#regular" who="#AL_PERS_MirelaKumbaro">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg98">Patjetër. Mundem?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u35" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg99">Nuk ju pyeta fare për autonominë, ndaj jini më konçize, për ekonomi kohe dhe për ekonomi logjike...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u36" ana="#regular" who="#AL_PERS_MirelaKumbaro">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg100">Atëherë.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u37" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg101">...sepse me kapërcimet pindareske...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u38" ana="#regular" who="#AL_PERS_MirelaKumbaro">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg102">Ekonominë logjike e përcakton secili...</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg103">Ju lutem!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u39" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg104">Po.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u40" ana="#regular" who="#AL_PERS_MirelaKumbaro">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg105">Le të shmangim debatet mbi ekonominë logjike, sepse...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u41" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg106">Nuk po bëj debat.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u42" ana="#regular" who="#AL_PERS_MirelaKumbaro">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg107">...ekonominë timen logjike e kam unë, tuajën e keni ju.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg108">Por unë do t’ju kërkoja, për ekonominë e kohës, me të cilën bie...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u43" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg109">E di që është problem, e di se e keni ndryshe.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u44" ana="#regular" who="#AL_PERS_MirelaKumbaro">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg110">...dakord, që unë të largohem në këtë moment për shkak të agjendës, që e shtyva për të tretën herë? Po, patjetër, e quaj shumë të rëndësishme bisedën me ju, e quaj shumë të rëndësishme praninë time që nga ora 2 këtu, pa asnjë diskutim, por zëvendësministrja, sekretari i Përgjithshëm dhe drejtoresha e Përgjithshme, që janë pjesë e ekipit edhe përpara se të ulesha në detyrën që kam, do të jenë në dispozicionin tuaj për të gjithë kohën që ju dëshironi.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u45" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg111">Po, zonja Ministre, por...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u46" ana="#regular" who="#AL_PERS_MirelaKumbaro">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg112">Ju falënderoj shumë!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u47" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg113">...jo pa ju dhënë unë viston, nuk besoj, se pastaj quhet ikje jo adekuate, e papërputhshme me komisionin...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u48" ana="#regular" who="#AL_PERS_MirelaKumbaro">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg114">Jo, unë ju kërkova leje dhe është një gjë që e njoftova që në fillim, se e kam të pamundur.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u49" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg115">Po zbaton lejen tënde, se unë nuk kam mbaruar ende me lejen...</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg116">Se ka një gjë: unë vërtet mund të vazhdoj me përfaqësuesit tuaj, por unë ju kërkova ekonomi kohe pikërisht për këtë, që unë të ezauroja pyetjet e mia që i shkurtova, do të pyesja unë edhe për autonominë. Madje, ka një ndryshim shumë të madh midis përgjigjeve që jepni ju dhe atyre që jep stafi juaj. Unë ju solla një shembull: përgjigjet e stafit tuaj janë kundërshtuese në raport me përgjigjet tuaja.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u50" ana="#regular" who="#AL_PERS_MirelaKumbaro">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg117">Atëherë, keni të gjithë kohën me stafin për të vazhduar me krahasimin.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u51" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg118">Tani, prezantuesja e këtij projektligji kaq të rëndësishëm, që do të sjellë këtë transformim kaq të madh pas një suksesi të jashtëzakonshëm të Agjencisë...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u52" ana="#regular" who="#AL_PERS_MirelaKumbaro">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg119">Shumë faleminderit që ma konfirmoni suksesin e Agjencisë!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u53" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg120">E kisha në mënyrë ironike.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u54" ana="#regular" who="#AL_PERS_MirelaKumbaro">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg121">Jo, unë flas pa ironi këtu. Ironinë e lëmë për batuta, këtu flas...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u55" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg122">Ndërkohë, mua më pëlqen t’i përdor të gjithë regjistrat.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u56" ana="#regular" who="#AL_PERS_MirelaKumbaro">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg123">Kam shumë respekt për këtë komision.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u57" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg124">Edhe unë kam shumë respekt.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u58" ana="#regular" who="#AL_PERS_MirelaKumbaro">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg125">Unë jam për të përdorur vetëm regjistrin e standardit edhe të seriozitetit maksimal.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u59" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg126">Që ta dish, ironia është shkalla më e lartë e seriozitetit.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u60" ana="#regular" who="#AL_PERS_MirelaKumbaro">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg127">Ju lutem, se unë nuk kam nevojë të di asgjë, që të ma thoni ju...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u61" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg128">Jo, po deshe ta dish, po deshe të mos e dish!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u62" ana="#regular" who="#AL_PERS_MirelaKumbaro">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg129">Zoti Boçi, me gjithë respektin për ju personalisht, po edhe për të gjithë komisionin, unë nuk jam këtu për t’ju bindur ju, jam këtu për t’ju komunikuar. Nëse ato që unë them nuk ju bindin, ky nuk është problemi im, është problemi juaj.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u63" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg130">Ka një gjë: s’kam bërë vërejtje fare për përgjigjet tuaja, për t’ju bindur apo jo, kam bërë vetëm pyetje.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u64" ana="#regular" who="#AL_PERS_MirelaKumbaro">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg131">Jo, keni komentuar edhe përgjigjet e mia, por mund të vazhdoni t’i komentoni.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u65" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg132">Po vazhdoj pyetjet.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u66" ana="#regular" who="#AL_PERS_MirelaKumbaro">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg133">Me falënderimin më të thellë...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u67" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg134">Por një përgjegjësi para publikut e kemi.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u68" ana="#regular" who="#AL_PERS_MirelaKumbaro">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg135">Patjetër që e kam. Jam nga mëngjesi në darkë në prezencë të publikut.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u69" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg136">Sa për ligjërimin, s’e drejtoni ju komisionin.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u70" ana="#regular" who="#AL_PERS_MirelaKumbaro">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg137">Ju mund të vazhdoni ta drejtoni me shumë...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u71" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg138">Nuk dua të përdor elektronikën, sepse po ju respektoj.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u72" ana="#regular" who="#AL_PERS_MirelaKumbaro">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg139">S’ka problem, mund edhe të ma mbyllni mikrofonin.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u73" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg140">Jo, jo, s’ka gjë. Por ja, të komunikoj...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u74" ana="#regular" who="#AL_PERS_MirelaKumbaro">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg141">Me gjithë respektin, më duhet të largohem; ekipin e keni këtu.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u75" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg142">Jo, për atë respekt që gjoja ke, ma dëgjo deri në fund: për shkak të pozicionit që kam unë, si kryetar i komisionit, në çdo rast, në seancat dëgjimore e diskutime projektligjesh, unë detyrohem të flas në fund gjithmonë, kur koha juaj ezaurohet, sepse ju e vetë-ezauroni kohën, flisni pafundësisht kot, pa pyetje.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u76" ana="#regular" who="#AL_PERS_MirelaKumbaro">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg143">Fjalën “kot” tërhiqeni!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg144">Tërhiqeni tani fjalën “kot”! Ju lutem!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg145">Tërhiqeni si të doni!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u77" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg146">Nuk e tërheq, është gjykim imi.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u78" ana="#regular" who="#AL_PERS_MirelaKumbaro">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg147">Atëherë, shumë faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u79" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg148">Se, për mua, kot flet!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u80" ana="#regular" who="#AL_PERS_MirelaKumbaro">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg149">Në gjykimin tim, më duhet të çohem. Ju uroj vazhdim të mbarë në komision!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u81" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg150">Është braktisje e komisionit dhe po e bëni publikisht. Kjo është gjëja më e turpshme që po bëni...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg151">Sepse ju nuk ballafaqoheni, i shmangeni ballafaqimit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u82" ana="#regular" who="#AL_PERS_MirelaKumbaro">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg152">Jo, unë ballafaqohem, por publiku duhet ta dijë se nuk e pa, që jam këtu prej orës 2, ndërsa ju erdhët në orën 3 e 10.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u83" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg153">Ejani, ballafaqohuni!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg154">Po, po, publiku e di se u larguat, edhe dje e latë përgjysmë!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u84" ana="#regular" who="#AL_PERS_MirelaKumbaro">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg155">Stafi, zëvendësministrja janë këtu dhe mund të vazhdoni!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u85" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg156">Po qe për ballafaqim, unë, po të isha si ty, do të dëgjoja edhe grupet e interesit...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u86" ana="#regular" who="#AL_PERS_MirelaKumbaro">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg157">Do t’i lexoj me shumë interes.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg158">Ditë të mbarë!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u87" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg159">...ndërsa ju, për frikë ballafaqimi, braktisni komisionin.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg160">Po, merre edhe çantën, se ke ato vendimet e rëndësishme aty. Po na i humbe, kemi hall se na prishet shteti.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg161">E njëjta situatë: ministrja shmanget, ministrja largohet, se është stafi, janë këta shërbëtorët e devotshëm të administratës... Është pozitive.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg162">Shprehja “Të devotshëm të administratës” është pozitive, por ju nuk dëgjoni deri në fund!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg163">Më vjen keq tani: thashë “Të devotshëm të administratës”, nuk thashë të ministres!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg164">Dëgjoni, se ka një gjë: ju mos e pranoni, por mos krijoni ilaritet, s’ka pse. Unë e pata edhe pozitive.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg165">Pse, kështu? Është edhe pozitive. Unë e vlerësova punën e tyre në raport me punën e ministres, sepse detyrohen të vijnë këtu, të dëgjojnë, të na dëgjojnë edhe ne, pa pasur ndonjë detyrë specifike, sepse ky komision për detyrë specifike ka të dëgjojë përfaqësuesin e Këshillit të Ministrave, në radhë të parë, jo administratën dhe ju e dini shumë mirë, është e përcaktuar në Rregullore. Ndërkohë, vijnë gjithmonë me qasjen “topi u lihet këtyre”, por komisioni do ministrin.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg166">Ç’është kjo punë, domethënë?! E di unë, këta nuk janë njerëz politikë, këta janë administratë. Përse do të vijnë ata të na japin përgjigje, për të cilat konsultohet ministrja me punonjësit e vet dhe përgjigjen e jep ajo?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg167">Ju e dini, zonja Nikolla e di, zonja Kushi e di, ky është standardi. Se u fol për standardet këtu, por ku është standardi parlamentar? Vjen ministrja dhe thotë: po iki unë, mbarova punë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg168">Pse, ku je ti; në shtëpi?! Mbarova unë?!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg169">Po flas për të gjithë, po flas për publikun, jam me mikrofon; po bëj parashtrim politik.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg170">Po, pra. Do të ma përcaktosh ti se si t’i drejtohem publikut?!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg171">Ta mbaj kokën lart?! I kam përballë, nuk do ta mbaj kokën tek të ftuarit unë!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg172">Po pra, po!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg173">Mirë. Kjo është hera e fundit që toleroj një ndërhyrje...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg174">Sigurisht, sa herë të duash dhe, kur ta kesh lejen, po!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg175">Si të duash, kur ta kesh marrë mikrofonin, si të duash edhe kur të kesh pyetje. Ama, sipas rregullave që përcakton ky komision!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg176">Shumë qartazi, unë po përsëris atë që kam përsëritur gjithmonë, se këtu në komision vjen përfaqësuesi i Këshillit të Ministrave, nuk vjen administrata. Ne jemi njerëz politikë dhe njeriu politik, i përcaktuar në Rregulloren e Kuvendit, është ministri i linjës.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg177">Nuk mund të largohet ministri i linjës në mes të diskutimit të projektligjit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg178">Unë kam pyetje dhe, tek e fundit, jam deputet, si të gjithë të tjerët, dhe kam të drejtën time, sipas votëbesimit që kam marrë, që të sqarohem për të gjitha pyetjet. Ç’është kjo ikje në mënyrë absurde: po largohem unë, se kam punë?!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg179">Edhe unë kam punë, por i lashë të gjitha punët dhe kam ardhur këtu, për këtë arsye, arsyen e thjeshtë për të ndërtuar dialog dhe për t’u sqaruar mbi një iniciativë ligjore që impakton të gjithë shqiptarët, të gjithë prindërit, të gjithë nxënësit, të gjithë ata që kanë nevojë për një licencë, për një provim, për një njohje diplome. Dhe këto ikjet, kështu: s’kam kohë, kam kohë, gjejeni ditën dhe kohën!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg180">Pse i bëni gjërat ju me urgjencë, se doni t’i bëni patjetër, normale, nuk ka kohë!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg181">Se e doni me se s’bën, se na kanë detyruar ne politikisht. Gjejeni kohën!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg182">Dje thatë: ne jemi të gatshëm të rrimë nga mëngjesi deri në darkë. A ishte kështu? Ja, pra, meqenëse e keni gatishmërinë! Ku është gatishmëria e ministres, të largohet në këtë lloj forme?!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg183">S’ka pse të largohet!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg184">Pohuese është kjo, retorike. Unë po parashtroj atë që duhej të ndodhte, por nuk ndodhi.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg185">Do të vazhdojmë me përfaqësuesit e ministrisë, që s’kanë ngarkesë politike, ndërkohë që të gjitha pyetjet unë i kam politike?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg186">Si do të përgjigjet sekretari, kur, me status, nuk i lejohet as të japë përgjigje, as të mbajë qëndrim politik, apo të tjerët që janë prezentë këtu? Nuk u lejohet, ndërkohë që unë dua përgjigje politike. Si qenka kjo punë?!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg187">Jo, zëvendësministrja nuk është njeri politik!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg188">Zonja Nikolla, më vjen keq, se nuk dua të atakoj dhe të duket se unë po bëj sikur i di të gjitha. E dini shumë mirë që e keni në Rregulloren e Kuvendit dhe në nenin përkatës, se përfaqësuesi politik i Këshillit të Ministrave është vetëm ministri, por të mos i hyjmë këtij debati kot dhe kështu është. Nuk kam asgjë as me zëvendësministren, as me sekretarin e Përgjithshëm, e di shumë mirë pozitën e tyre, normalisht, edhe për t’i kursyer kohë atyre, se edhe ata punë kanë, nuk është se edhe ata s’kanë punë, nuk ka vetëm ministrja punë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg189">Nuk kam pse t’i vazhdoj pyetjet për t’i zhvlerësuar, se është zhvlerësim i punës së komisionit dhe i pyetjeve në formë demonstrative. Pra, ruajmë etiketën e fjalëve dhe aktet, që ne i kemi krejt ndryshe në rastin konkret. Kështu që, nuk kam asgjë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg190">Shumë faleminderit përfaqësuesve të ministrisë: në qoftë se do të qëndrojnë për diskutimin nen për nen, le të qëndrojnë; në qoftë se nuk do të qëndrojnë, ne do të vazhdojmë me dëgjesat, sepse jemi në fazën e dëgjesave me grupet e interesit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg191">Dakord?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg192">Do të qëndroni për diskutimin nen për nen? Dakord.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg193">A mund të zhvendoseni që të ulen ata që do të dëgjohen?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg194">Nuk lëvizni dot?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg195">Atëherë, zoti Kaptelli, fjala për ju.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg196">Lëre, s’ka gjë, s’na prish punë!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg197">Zoti Kaptelli, besoj se i keni marrë materialet, jeni konsultuar. Do të donim një gjykim tuajin, madje mendoj se ju duhet të ishit aktor kryesor në konsultë, në raport me këtë ndryshim të madh ligjor, që impakton një sërë veprimtarish brenda sistemit parauniversitar.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg198">Fjala për ju.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg199">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u88" ana="#regular" who="#AL_PERS_NevrusKaptelli">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg200">Faleminderit për ftesën, por, fatkeqësisht, ne të dy, unë dhe zoti Shpëtim Brahaj, që është kryetar i FSASH-it dhe jemi organizata partnere në Ministrinë e Arsimit, e kemi marrë njoftimin një orë përpara orës 2 dhe, më e keqja, për herë të parë na ndodh që edhe Ministria e Arsimit nuk e ka respektuar siç duhet ligjin ose më mirë, të themi, nuk i ka vlerësuar partnerët socialë si një detyrim ligjor që rrjedh nga kontrata kolektive për të diskutuar, ashtu siç ka bërë herë të tjera, me nxjerrjen e akteve të tjera nënligjore.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg201">Për rastin konkret, ky projektligj ka kaluar në Këshillin e Ministrave më 19 mars, fiks para një muaji, dhe diskutimet në Ministrinë e Arsimit janë bërë, me sa duket, nga fillimi i marsit. Na vjen keq që ndodh kjo me Ministrinë e Arsimit, sepse në praktikën tonë shumëvjeçare, pasi ne, dy sindikatat, jemi që nga viti ’91 partnere me Ministrinë e Arsimit dhe vazhdimisht nga të gjitha qeveritë ka ndodhur që, kur Ministria e Arsimit nuk ka respektuar partneritetin social dhe nuk ka marrë në konsideratë vërejtjet e bëra nga përfaqësuesit e mësuesve, për fat të keq, kanë dalë vendime, qoftë për rritjen e pagave, por edhe për urdhra, udhëzime dhe akte të tjera nënligjore, që vetë punëdhënësi, Ministria e Arsimit, është dashur t’i korrigjojë në të ardhmen. Do të dëshironim që kjo që është përgatitur për Agjencinë në fjalë të mos ndodhë, megjithëse, e thashë, ne e kemi lexuar në këmbë aty jashtë projektligjin.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg202">Me aq sa vumë re, unë flas për sindikatat që drejtojmë, ne nuk jemi dakord që kjo të kalojë në varësi të fondacionit në fjalë, sepse e konsiderojmë si një nga agjencitë ose, unë do të thosha, më e rëndësishmja edhe se të gjitha drejtoritë e tjera që ka Ministria e Arsimit. E them këtë për të vetmen arsye, pasi aty kanë një problem shumë të madh, për të cilin ne, dy sindikatat e arsimit, kemi qenë të angazhuara dhe kemi këmbëngulur vazhdimisht se nga kjo agjenci kombëtare licencohen mësuesit. Edhe pse ne nuk kemi qenë dakord në vitin 2012, kur profesioni i mësuesit ka kaluar në profesionet e rregulluara, e kemi pranuar atë nga këmbëngulja që ka qenë e të dyja forcave politike në atë kohë, vetëm se kundërshtuam Urdhrin e Mësuesit. Kemi pranuar edhe Provimin e Shtetit, sepse ishim dëshmitarë të asaj çfarë ndodhte në Shqipëri dhe, për fat të keq, ndodh ende, ku diplomoheshin mësues pa qenë asnjë ditë në shkollë, duke bërë pagesat nga Greqia në universitetet e Jugut, duke paguar provimet edhe në universitetet publike.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg203">Për fat të keq, jemi përballë një fakti, siç edhe para një jave u arrestua një mësues në Zall-Bastar, mos gaboj, që shiste diploma Mësuesie. Ndaj për ne është shumë i rëndësishëm ai Provimi i Licencimit, saqë në veprimtarinë tonë të ditëve të fundit lidhur me një grup mësuesish që kanë hyrë në sistem pa ua dhënë licencat, duket sikur ne jemi kundër mësuesve. Në fakt, nuk jemi kundër mësuesve, jemi pro asaj çka kemi nënshkruar me Ministrinë e Arsimit, të kontratës kolektive, ku ne jemi të angazhuar, përveç mbrojtjes së të drejtave të mësuesve, edhe në rritjen e cilësisë së arsimit. Ne mendojmë se nuk mund të rritet cilësia e arsimit pa shkuar në filtra të gjithë ata që kanë bërë një shkollë reale, sepse unë mendoj që ne kemi në sistem, dhe të gjithë e dinë, nga ata që kanë mbaruar në Gjakovë, kanë hyrë nga 5-6 herë dhe nuk e marrin dot provimin e shtetit. Si ka mundësi të mos e marrë Provimin e Shtetit njëri që pretendon se ka mbaruar të njëjtën shkollë me një mësues tjetër që ka mbaruar në Shkodër, në Elbasan, në Tiranë apo në Gjirokastër? Edhe në Sarandë apo në vende të tjera kemi nga ata që kanë hyrë nga 6 herë dhe nuk e kanë marrë dot licencën, na kërkojnë ndihmë: çfarë do të bëni ju? A do të na ndihmoni?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg204">Jo, ne nuk i ndihmojmë ata që i kanë blerë diplomat, ne nuk i ndihmojmë ata që e kanë paguar shkollën. Prandaj edhe kemi rënë dakord kur është miratuar ligji 69/2012, ku ne kemi dhënë një kontribut në ndryshimin e shumë neneve të atij ligji, që Provimi i Shtetit duhet të jetë sa më i fortë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg205">Prandaj në këtë kuadër që po diskutojmë, në emër të sindikatës sime, unë jam që kjo duhet të jetë si agjencia kryesore që duhet të varet direkt nga ministria përgjegjëse e arsimit dhe direkt nga ministri.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg206">Duke parë e lexuar projektligjin në fjalë, aty vura re edhe diçka tjetër, kriteret për pozicionin “drejtor” të kësaj agjencie kombëtare. Edhe në takimet e mëparshme që kemi bërë për diskutimet e akteve nënligjore e të tjera, të dyja sindikatat kemi qenë që pozicioni i drejtuesve të institucioneve arsimore të jetë një pozicion i vlerësuar, në kuptimin që institucionet arsimore duhet të drejtohen nga mësues që janë në nivelin mesatar e sipër.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg207">Ndaj unë do të desha që në projektligj të shtohet që drejtuesi i kësaj agjencie të ketë jo më pak se 20 vite përvojë pune. Sepse si mund të drejtosh një agjenci kaq të rëndësishme kombëtare, kur mund të jesh një mësues i sapodiplomuar, sipas atyre kritereve që janë përcaktuar në projektligj?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg208">Duhet të përmendim edhe diçka tjetër, sepse ne vijmë direkt nga mendimet që vijnë nga baza, nga mësuesit, por edhe nga opinioni, ashtu siç e dëgjoni edhe ju, nga opinioni që është krijuar për problemet që ka arsimi në ditët e sotme: ne mendojmë ose të paktën unë mendoj se ndër problemet kryesore që ka arsimi në ditët e sotme janë drejtuesit e institucioneve arsimore që janë nën nivelin mesatar, për mos folur për ata që janë edhe në nivel shumë të ulët. Parë në këtë prizëm, do të desha të gjendej mirëkuptimi, të paktën nga ju, deputetët e Komisionit Parlamentar të Edukimit, që drejtori i kësaj agjencie të jetë... A keni mundësi të vendosni një me titullin “Profesor/Doktor”? Të vihen kritere të forta, jo të dobëta, bie fjala, të ketë 20 vite përvojë në arsimin parauniversitar!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg209">E lëmë atë “Profesor/doktor”, por të ketë 20 vite përvojë pune dhe një mesatare të lartë të mbarimit të shkollës, sepse duhet ta dini që gjatë këtyre viteve që kanë kaluar, ka edhe nga ata që i kanë marrë të tria shkallët e kualifikimit, por nuk kanë marrë as provimin e licencës, kërkojnë edhe mbrojtje nga ne, por nuk do ta kenë për arsyet që ju thashë, kushdoqofshin ata.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg210">Ne këtë e bëjmë për të mirën e arsimit, që të mos bëhemi objekt i diskutimit nga prindërit dhe nga të gjithë të tjerët, se ku po shkon arsimi, prandaj ju them se ata nuk do ta kenë mbrojtjen tonë. Ne mendojmë se ka edhe nga ata që i kanë 20 vite punë, që i kanë marrë të tria shkallët e kualifikimit, që mund të mos e kenë mbaruar shkollën, por duke qenë militantë partie, të cilësdo partie qofshin, mund ta kapin postin e këtij drejtorit dhe agjencia në fjalë do të jetë një agjenci me rezultate të dështuara në të ardhmen. Prandaj ne kërkojmë që kriteret për këtë pozicion drejtori të jenë sa më të forta, që të zgjidhet më i miri. Le të vihet nga forca politike që e ka, por të vihet më i miri, mos të vihet një i dobët!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg211">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u89" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg212">Faleminderit, zoti Kaptelli!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg213">Ia kalojmë fjalën zotit Brahaj.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u90" ana="#regular" who="#AL_PERS_ShpëtimBrahaj">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg214">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg215">Nisur nga ajo që tha edhe kolegu im i sindikatës tjetër, faktikisht, unë e kam kërkuar që kur ka qenë edhe ministrja Kushi, që të gjitha projektligjet dhe draftet që përgatiten të kalojnë njëherë në filtrin e sindikatës, që të merren mendimet se si do të bëhet, sepse këto janë strategji dhe politika zhvillimore që ndikojnë jashtëzakonisht pastaj shoqërinë. Të them të drejtën, këtu çalon situata. Kështu që ne kërkojmë nga ju dhe nga përfaqësuesit e Ministrisë së Arsimit që të gjitha gjërat dhe të gjitha udhëzimet, ato që na përkasin direkt neve, mirë është, për shembull, të kalojnë te sindikatat dhe të marrin mendimin tonë, pavarësisht pastaj se si mund të shkojnë gjërat.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg216">Për sa i përket projektligjit për këtë qendrën autonome që do të krijohet, unë dua të di rreth tarifave, për shembull, përderisa është private, pra tarifat që paguhen për t’u licencuar dhe tarifat e tjera të shërbimeve që do të merren nga kjo agjenci.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg217">Duhet me patjetër të jenë transparente, por duhet të punohet edhe nga ju që të jenë një barrë financiare e përballueshme nga mësuesit. Kjo është kryesorja për të gjitha kualifikimet e duhura, të gjithë certifikatat e duhura deri te licencimi. Këtë ia kërkoj të gjithëve, si Ministrisë së Arsimit, ashtu edhe partnerëve të tjerë që merren me zgjidhjen e këtyre problemeve. Pra, kjo hallkë duhet patjetër që të zgjidhet, që mësuesi të mos të jetë i ndëshkuar nga ana financiare.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg218">Tjetër çështje: mendimi im dhe mendimi i federatës që përfaqësoj, është që burimet financiare që dalin nga kjo organizatë, e dëgjova me shumë vëmendje ministren, pra i hiqet barrë nga buxheti i shtetit, çka më duket pozitive. Të gjitha këto duhet të shkojnë me patjetër, besoj e ka menduar edhe stafi i Ministrisë së Arsimit, në investime të tjera në shkollat shqiptare, që arsimi të ketë një zhvillim në vazhdimësi, që të kemi një arsim sa më cilësor, por, kuptohet, edhe kushtet e punës së mësuesit të jenë sa më komode.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg219">Edhe njëherë, faleminderit dhe punë të mbarë!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u91" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg220">Po, zoti Kaptelli.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u92" ana="#regular" who="#AL_PERS_NevrusKaptelli">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg221">Për ndonjërin që nuk e di, do t’i thosha se ne, dy sindikatat, kemi hyrë prej vitesh në Evropë, jemi të dyja anëtare të EDUC-it, të sindikatave të arsimit të Evropës.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg222">Madje, në datën 21 organizohet një takim nga Sindikatat e Arsimit të Evropës, ku do ketë përfaqësues besoj edhe nga Parlamenti Evropian, nga Organizata Ndërkombëtare e Punës (ILO) e të tjera, për rritjen e buxhetit në arsimin publik në 30 shtete që do të marrin pjesë. Do t’ju kujtoja këtu se Komisioni Evropian dhe Bashkimi Evropian nuk merr asnjë vendim për arsimin pa u konsultuar me EDUC-in, me organizatën evropiane, ku ne bëjmë pjesë, dhe do të doja që kjo të mos ndodhë asnjëherë më. Kjo nuk është vlerësim për ne personalisht, kjo është vlerësim për mësuesit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg223">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u93" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg224">Faleminderit!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u94" ana="#regular" who="#AL_PERS_OrjanaOsmani">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg225">Zoti kryetar, a mund të bëj një ndërhyrje?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg226">A mund t’i përgjigjem?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u95" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg227">Po, nuk është pyetje, është dëgjesë.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg228">Zoti Kaptelli, a doni një sqarim nga përfaqësuesit e ministrisë për gjërat që parashtruat?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg229">Pse nuk u thirrët?!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u96" ana="#regular" who="#AL_PERS_OrjanaOsmani">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg230">Për sa i përket autonomisë së agjencisë, në nenin 6 “Statusi i agjencisë”, thuhet: “Agjencia është person juridik publik në formën e agjencisë autonome, në mbikëqyrjen e ministrit përgjegjës për arsimin”. Besoj se kjo shteron çdo keqkuptim apo çdo mëdyshje që mund të keni, nëse kjo agjenci do të jetë autonome apo jo, pra sipas kërkese që ju bëtë. A do të jetë kjo nën mbikëqyrjen e ministrit përgjegjës për Arsimin? Po, është e përcaktuar saktë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg231">Për sa i përket përzgjedhjes së drejtorit, aktualisht në krahun tim është drejtoresha e Qendrës së Shërbimeve Arsimore, e cila ka rreth 16 vjet në arsimin e lartë, është me titullin “Doktor shkencash”, që e ka marrë në Spanjë, dhe sigurisht që do të ndjekim të njëjtat standarde për emërimin e çdo drejtori që duhet të kryejë funksione të tilla. Në lidhje me pjesën tjetër, do t’ju sqarojë sekretari i Përgjithshëm.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u97" ana="#regular" who="#AL_PERS_ErzenTola">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg232">Faleminderit, zonja Osmani!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg233">Me keqardhje konstatoj që të dyja sindikatat janë thirrur në momentin e fundit dhe, me të drejtë nuk e kanë lexuar ligjin, nuk kanë arritur as të konstatojnë se për çfarë ligji bëhet fjalë dhe për cilin institucion. Mbi bazën edhe të kontratës kolektive, ky nuk është një nga aktet që përfshihet dhe që duhet ta konsultojmë me sindikatën. Patjetër, akti ka qenë i publikuar në portalin përkatës për konsultimin publik brenda afatit kohor të përcaktuar nga ligji, janë mbledhur komentet, sindikatat mund të kishin komentuar, pa diskutim, do të ishin shqyrtuar dhe do të ishin përfshirë në projektligj.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg234">Nga ana tjetër, dua të sqaroj se ky institucion nuk ka të bëjë vetëm me mësuesit, por ka të bëjë me të gjitha profesionet e rregulluara; ka të bëjë me arsimin e lartë, jo vetëm me arsimin parauniversitar. Pra, një pjesë e veprimtarisë është në arsim parauniveristar, një pjesë e veprimtarisë është në arsimin e lartë, por me mësuesit për të cilët sindikatat përfaqësojnë ka të bëjë shumë pak. Pra, ka të bëjë me dhënien e provimit të shtetit për licencim, para se ata të bëhen mësues të sistemit dhe pjesë e sindikatës.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg235">Në lidhje me tarifat, doja t’i qetësoja të dyja se tarifat do të miratohet përsëri me vendim të Këshillit të Ministrave dhe do të jenë të njëjtat tarifa që janë edhe sot.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u98" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg236">Këtë nuk e dimë, sepse e ka Këshilli i Ministrave, nuk mund...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u99" ana="#regular" who="#AL_PERS_ErzenTola">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg237">Patjetër, thashë me vendim të Këshillit të Ministrave.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u100" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg238">Që do të jenë të njëjtat...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg239">Po, nuk ka ardhur akoma propozimi.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u101" ana="#regular" who="#AL_PERS_ErzenTola">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg240">Zoti kryetar, do të kërkoja mirëkuptimin tuaj, që të sqaroja faktin e diskutimit dhe të dhënies së përgjigjes sime dje për çështjen e buxhetit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg241">Ju kam sqaruar me mikrofon...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u102" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg242">E kisha me ministren...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg243">Zoti Tola, nuk po i hyj atij debati, sepse do të kërkoja regjistrimin dhe insistova tri herë...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u103" ana="#regular" who="#AL_PERS_ErzenTola">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg244">Kam detyrim ta sqaroj.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u104" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg245">Nuk ta kërkova, sepse unë jam shumë i qartë për përgjigjen tënde dhe për përgjigjen që dha ministrja, pra jeni në kontradiktë të plotë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg246">Insistova dhe thashë: sa është buxheti?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg247">Madje të kërkova edhe shifër.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg248">Të jesh i qartë se është e regjistruar, plotësisht e regjistruar dhe qartazi ju thoni që ministria do...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg249">Pra, të kërkova sa fond është alokuar dhe sa është shifra? Nuk ma dhatë shifrën. Këtu jeni në të njëjtën linjë me ministrin, sepse nuk na dhatë asnjë shifër.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg250">Zoti Tola, nuk jemi në ballafaqim personal.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg251">Për gjërat që u parashtruan nga sindikata dhe nga ju si përfaqësues të ministrisë, thatë se nuk janë aktorë të rëndësishëm sindikatat për konsultimin publik për ndryshim ligjor.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u105" ana="#regular" who="#AL_PERS_ErzenTola">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg252">Jo, nuk e kemi thënë një gjë të tillë.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg253">Thashë: akti nuk futet në fushën e veprimtarisë së kontratës kolektive dhe pjesa e akteve për të cilat ne kemi detyrimin kontraktor për të konsultuar aktin me sindikatat.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u106" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg254">Unë e përktheva shqip. Thashë nuk është i domosdoshëm.</seg>
+          <vocal type="interruption">
+            <desc>Diskutime pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg255">Çfarë ndryshimi?!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u107" ana="#regular" who="#AL_PERS_ErzenTola">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg256">Në qoftë se më lejoni, mund t’jua detajoj. Ministria e Arsimit, sikurse keni dijeni, ka kontratë të nënshkruar kolektive me dy sindikata.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg257">Një nga nenet e kontratës ka të përcaktuar se cila është fusha e akteve, që kanë detyrim për konsultim me sindikatat. Ky akt nuk është në atë fushë.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u108" ana="#regular" who="#AL_PERS_NevrusKaptelli">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg258">Edhe një herë, në kontratë ka një nen, ku thuhet se punëdhënësi duhet t’i diskutojë të gjitha aktet nënligjore dhe ligjore me përfaqësuesit...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg259">Jo, që lidhen.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg260">Akte ligjore që nxjerrë ministria, që nuk lidhen me mësuesit.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg261">Për çfarë flisni ju?! Ju nuk flisni për mbrojtjen e Republikës, as për rendin...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg262">Po, edhe për kërkimin shkencor dhe për shkencën, nuk ka asgjë të keqe që të diskutohet me përfaqësuesit e sindikatave, sepse përfaqësuesit tanë të të dyja sindikatave janë edhe anëtarë të arsimit të lartë të...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg263">Ne thamë ashtu siç janë bërë edhe herët e tjera. Pra, do të ishte mirë, që ta kishit diskutuar.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u109" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg264">Zoti Kaptelli, nga konstatimi i dëgjesës ka mungesë konsultimi. Nuk po i referohem kontratës kolektive, por në çdo rast që ka një projektligj, ky është projektligj, nuk është ndërhyrje VKM-je, urdhër ministri apo riparim projektligji. Pra, është projektligj i ri dhe kur ka akte të reja, që prekin fushën e arsimit parauniversitar është logjike që duhen thirrur në konsultim, sepse prekin direkt licencën e mësuesit, apo jo, maturën shtetërore?! Nuk ka lidhje arsimi parauniversitar, zoti Tola?! Edhe një herë tjetër, kur doni të jeni rigorozë dhe të përjashtoni ju i referoheni neneve dhe në mënyrë strikte i përmbaheni atyre, ndërkohë që ka edhe hapësira të tjera të konsultimit publik.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg265">Fjala “konsultim publik” nga vetë natyra është paksa e gjerë, sepse i bie që ti, zotëri, mos jep mendim, sepse ti nuk parashikohesh. Unë jam qytetar, akademik...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg266">Edhe një herë, zoti Tola, mos e merr fjalën pa ta dhënë unë.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u110" ana="#regular" who="#AL_PERS_ErzenTola">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg267">Ndjesë!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u111" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg268">Në rastin konkret, unë gjykoj se edhe universitetet duhet të ishin thirrur në konsultë nga ana juaj, sepse nuk keni thirrur as universitetet. Po me universitetet, a ka një marrëveshje që ata nuk duhet të japin mendim për këto akte?! Nuk ka. Pra, është mënyrë, modë sjelljeje kjo. Unë e verifikoj me universitetet, sepse kemi qenë në komunikim dhe ata nuk dinin gjë për këtë projektligj, madje kërkuan që parashtrimet tuaja t’jua dërgonim...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg269">Unë jam sqaruar, sepse kam komunikuar me universitetet.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg270">Përderisa nuk kishin dijeni rektorët, tani të mos themi se kanë dijeni.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg271">Tani nuk dua të kërkoj as ndihmë, as të vë njerëz në pozitë, por komunikimi ka qenë i pandërprerë mbrëmë dhe kjo ka qenë përgjigja e tyre në raport me konsultimin publik.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg272">Zoti Tola, në raport me konsultimin publik, nuk keni asnjë shënim në faqen ueb. Nuk është shqetësuese në këtë rast, sepse unë gjykoj që kur nuk ka komunikim, do të thotë se ose do t’i lini më shumë hapësirë, patjetër duhet thirrur aktori që të japë një mendim, sepse është i domosdoshëm, na sqaron. Nuk po them se ju duhet të dëgjoni sindikatat kur të hartoni një ligj, se ju nuk na dëgjoni ne si deputetë, jo më të dëgjoni sindikatat apo dikë tjetër, por të paktën për procedurë, për modalitet, për t’u ndjerë të vlerësuara edhe sindikatat dhe për t’u llogaritur në komunikimet tuaja.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg273">Ju referuat për autonominë, se ajo po bëhet debat. Tani, mos ngatërroni varësinë me pavarësinë. Nuk po themi që të jetë e pavarur. Varësia, mund të krijojë me nenet autonomi, sepse në varësi të ministrisë do të jetë, është logjike, sepse e përmendi dhe ministrja. Kështu ka qenë dhe kështu do të jetë. Po, është shërbim publik dhe është në varësi të ministrisë, por agjenci autonome dhe rregullohet nëpërmjet përcaktimeve ligjore.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg274">Zonja zëvendësministre, më vjen keq ta them, por neni 6 është një përcaktim teorik i përgjithshëm që ne e krijojmë, quhet autonome, por neni në vazhdim ia heq autonominë. Si ia heq?! Sepse anëtarët e bordit emërohen nga ministrja në të gjitha nenet. Dy anëtarët e tjerë të bordit, që janë aktiv, emërohen nga fondacioni, anëtarët emërohen pa kritere specifike. Pse mos vendosen kritere specifike të larta të nivelit që u kërkuan nga sindikatat?! Të ketë përvojë 20-vjeçare...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg275">Jo, nuk janë në ligj.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg276">Ndërsa për dy anëtarët e tjerë të bordit nuk ka asnjë lloj kriteri, madje për ata nuk thuhet as që duhet të jenë me shkollë të lartë, ata mund të jenë njerëz që i sjellë bordi, nuk ka rëndësi fare, jemi të verbuar se i sjellë bordi. Pjesa tjetër e autonomisë, pra që të ketë autonomi duhet të ketë veprimtari, kontrollin e bën vetëm ministrja kur të dojë dhe si të dojë, të befasishëm, sepse e ka të përcaktuar në nene dhe nuk ka organ tjetër që e bën. Pra, e shkruajmë në nenin 6 dhe ia heqim autonominë në nenet e tjera. Ky është shqetësimi edhe i sindikatës. Nuk po themi se kjo të veprojë pavarësisht ministri, nuk mund të ketë pavarësi, është logjike, por të paktën t’i ruhet autonomia. Po, ka vetëm një autonomi, që ia keni dhënë ju, mund të rrisë tarifat bordi si të dojë për provimet unike, pastaj kjo është goditje që i jepet publikut. Kjo nuk është autonomi, ky është abuzim, sepse kështu është përcaktuar në nenet. Por, kur dalim te diskutimi nen për nen, mund të bëjmë edhe vërejtjet përkatëse.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg277">Zoti Kaptelli dhe zoti Brahaj, besoj se këtu e kemi mbyllur dëgjesën.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg278">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg279">Mirupafshim!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg280">Në qoftë se doni të qëndroni?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg281">Ftoj akademikun, zotin Albert Doja.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg282">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg283">Si e gjykoni paraqitjen e këtij ligji, synimin, qëllimin, mënyrën e organizimit, sepse mendimi juaj besoj se është shumë i pranueshëm?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u112" ana="#regular" who="#AL_PERS_AlbertDoja">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg284">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg285">Së pari, dua të sqaroj se nuk përfaqësoj asnjë grup interesi, përfaqësoj vetëm veten time.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg286">Unë u ngarkova me cilësinë e këshilltarit të Kryetarit të Kuvendit për të parë këtë ligj dhe përgatita një material, pak a shumë, të hollësishëm me sugjerimet që mendova se janë të nevojshme. Sipas drejtoreshës së kabinetit, me këtë material u njoh edhe ministrja, që nuk ma ka shfaqur mendimin, por dua të them vetëm dy fjalë për këtë ligj.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg287">Së pari, krijimi i kësaj agjencie autonome është një iniciativë që e përshëndes, sepse është një domosdoshmëri, që vjen nga nevojat e fushës së arsimit në përgjithësi, dhe e përshëndes për një sërë arsyesh.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg288">Këtu u thanë disa terma kualifikuese, është një agjenci që përfshin shumë gjëra, që ndoshta qendra e dikurshme nuk i përfshinte. Kjo më duket pozitive, dhe hynë trendin e duhur që...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg289">Mendoj se, kjo është një gjë shumë pozitive.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg290">Nuk jam shumë i zoti në fjalë lavdëruese, por gjatë leximit të ligjit kam vënë re disa kontradikta të vogla, të cilat doja t’i vija në dukje. Kontradikta, të cilat gjatë gjithë kësaj dëgjesë që pata fatin të jem i pranishëm, i vura re edhe këtu, pra kontradiktë me ato që thuhen, me ato që shkruhen dhe me ato që rithuhen. Kryesisht, kam dy çështje që më kanë shqetësuar në këtë ligj dhe që i kam sugjeruar në materialin tim.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg291">Së pari, është autonomia e agjencisë. Sipas relacionit që lexova me vëmendje, është bërë vërejtje nga grupet e interesit, që autonomia cenohet me atë që sapo thatë ju, në nenin 8 me zgjedhjen e... Në fakt, nuk është se ministrja emëron bordin, por ministria emëron anëtarë të bordit, drejtuesit e lartë të ministrisë, të paktën kështu thuhet në ligj.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg292">Ky është mendimi im.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg293">Kjo vërejtje është bërë gjatë konsultimit publik dhe ministria e ka refuzuar këtë gjë, duke iu referuar ligjit të autonomisë së agjencive, duke justifikuar këtë me faktin se agjencitë autonome mbikëqyren nga një ministri ose nga Kryeministri, si raste përjashtimore. Pra, justifikimi është i tillë që kjo është agjenci autonome, por mbikëqyret, dhe përderisa mbikëqyret, atëherë duhet që ministria të emërojë këto. Prandaj, kjo është refuzuar. Të them të drejtën, këtë nuk arrij dot ta kuptoj, sepse ligji “Për autonominë e agjencive”, ajo që është kryesorja është autonomia, ndërsa mbikëqyrja garantohet nga kreu 3 apo 4, nga nenet 14 apo 15, sepse nuk i mbaj mend.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg294">Ky kre i projektligjit e përcakton shumë qartë mbikëqyrjen. Pra, nuk e kuptoj si e justifikon autonominë emërimi, apo propozimi nga ana e ministrit? Përderisa kemi të bëjmë me mbikëqyrje, kjo mbikëqyrje përcaktohet shumë qartë në këto dy nenet, nuk e mbaj mend, cili është numri tamam, por është një kre më vete për mbikëqyrjen.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg295">Ky është thjesht një sugjerim, ju jeni ligjvënës, kështu që, ju e dini më mirë sesa unë se çfarë doni të bëni me këtë agjenci. Në qoftë se doni të bëni një agjenci autonome, kjo e cenon autonominë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg296">Nga ana tjetër, dëgjova ministren, e cila nuk e vuri fare në diskutim mbikëqyrjen, tha direkt se agjencia është në varësinë e ministrisë. Kjo është çështje e ligjvënësit. Për mendimin tim, në qoftë se krijohet një agjenci e tillë, duhet të jetë autonome. Në qoftë se nuk është autonome, mirë e kemi qendrën, e zmadhojmë qendrën dhe jemi në rregull.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg297">Së dyti, agjencia ka si detyrë që ia vë ligji, nuk më kujtohet neni, por është një nen për bashkëpunimin institucional. Bashkëpunimi institucional është gjithëpërfshirës dhe nuk ka nevojë për nenet e tjera që përcaktojnë bashkëpunimin institucional me partnerë të privilegjuar.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg298">Nuk e kuptoj pse duhet të futen partnerë të privilegjuar për të bërë këtë apo për të bërë atë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg299">Bashkëpunimi institucional është i hapur me të gjithë, unë kështu mendoj, por edhe këtë e dini ju.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg300">Gjithashtu, kam edhe një tjetër sugjerim, kolegët bashkëfolës, përfaqësues të sindikatave folën për të gjendjen e mjeruar të arsimit parauniversitar. Unë nuk e njoh mirë arsimin parauniversitar, sepse kam kohë që jam larguar nga Shqipëria dhe me arsimin parauniversitar nuk ia marr asnjëherë, por meqenëse e thanë ata, po i besoj.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg301">Unë po flas për atë.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg302">Jo, nuk dua ta komentoj, por dua t’i referohem se çfarë thanë ata, sepse unë do të them diçka tjetër. Nuk e kam me atë që thanë ata.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg303">Ashtu siç thanë ata për arsimin parauniversitar, mund të them aq, edhe më shumë për arsimin e lartë. Kjo ishte e gjitha, këtë doja të thosha dhe nuk kam asnjë lidhje me arsimin parauniversitar...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg304">Jo, ashtu siç e thanë ata...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg305">Ju referova, ashtu siç thanë ata për arsimin parauniversitar, mund të them të njëjtat gjëra, ndoshta edhe më shumë për arsimin e lartë.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg306">Në lidhje me arsimin e lartë, dëgjova këtu dhe aty, tek-tuk në projektligj thuhet se kjo është edhe për arsimin e lartë. Të them të drejtën, e vetmja gjë që kam parë për arsimin e lartë është në nenin e fundit, pra që të ndryshohet emri në ligjin e arsimit të lartë dhe asgjë tjetër.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg307">Nuk përmendet për asgjë arsimi i lartë, dhe për këtë më vjen shumë keq! Një qendër, një agjenci për shërbime arsimore, duhet të përfshijë edhe arsimin e lartë. Çfarë doja që të përfshihej, pra ku e shoh unë pikën nevralgjike të agjencisë së shërbimeve arsimore?! Po u referohem përsëri, por pa u ndalur, ashtu siç thanë ata, që agjencia e shërbimeve arsimore bën licencimin e mësuesve. Kjo ndoshta nuk ka vend që të bëjë licencimin e pedagogëve, apo të profesorëve. Nuk dua të them këtë. Dua të them një gjë tjetër, dhe tani po e them për të dyja fushat. Unë do të dëshiroja dhe do të sugjeroja që kjo agjenci të marrë përsipër vlerësimin periodik të performancës së personelit arsimor parauniversitar dhe të personelit arsimor universitar.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg308">Agjencia, që po...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg309">Nuk ka.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg310">Të paktën unë nuk njoh ndonjë institucion që merret me vlerësimin e performancës periodike. E mori licencën mësuesi, e mori titullin “Doktor”, pra u doktorua. Nga marrja e titullit “Doktor”, ai do të bëhet profesor i asociuar dhe një herë në 3 vjet do të kalojë ... Apo jo?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg311">Por unë nuk dua të bëhem profesor i asociuar, dua të rri doktor. Unë dua të futet te shërbimet që çdo 3 vjet të vlerësohem për performancën që kam bërë si i tillë.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg312">Unë po flas për agjencinë që po krijohet, për projektligjin.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg313">Nuk ka institucione të tjera, nuk e bën asnjë njeri, absolutisht.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg314">Bëhet dhënia e titujve. Nuk e kam fjalën për dhënien e titujve, por për titullin që kam marrë. Për shembull, unë kam titujt më të lartë që mund të ekzistojnë dhe tani mund të fle gjumë. Apo jo? Mund të fle gjumë, sepse kam titujt më të lartë dhe s’kam nevojë për asgjë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg315">S’është e vërtetë, sepse mua çdo vit dhe çdo 3-4 vjet më rikonfirmojnë titullin atje ku jam. Këtu nuk ndodh asgjë! U doktorova, u profesorova, mori fund kjo punë! Mendoj që kjo është detyra e agjencisë së shërbimeve arsimore parauniversitare dhe shërbimet arsimore universitare. Kjo do të ishte gjëja më e bukur që mund të bënte kjo agjenci dhe do t’ju sugjeroja, thjesht nga ana ime, personale, që ta keni parasysh këtë për ta shtuar (në nenin katër apo pesë) ku janë të gjitha ato të dhëna. Pra, të futet vlerësimi periodik i...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg316">Jo i titujve, por i personelit arsimor.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg317">Pse, unë çfarë jam? Një arsimtar jam! Po flasim sipas performancës dhe jo kur unë dua që të marr titullin. Sigurisht, është e njëjta gjë, por unë nuk duhet ta marr titullin, unë fle gjumë.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg318">Jam shumë dakord, por nuk mjafton kjo gjë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg319">Përderisa po bëjmë një agjenci kombëtare, ajo duhet të jetë... Mirëpo, për ta bërë këtë, sepse kam bërë edhe sugjerimin konkret, praktik, duhet një kolegj apo një bord me dy dhoma, sepse nuk mund të jetë bordi që të vendosë ...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg320">Në Francë. Unë jam anëtar i bordit.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg321">Po, i kryetarit...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg322">Jam shumë dakord. Meqë m’u dha rasti, po i them këto gjëra.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg323">Në Francë është Këshilli Drejtues i Arsimit të Lartë, që është i përbërë nga dy dhoma: njëra është për profesorët e asociuar, tjetra është për profesorët, ku bëj pjesë dhe unë, meqë jam profesor. Çfarë bëhet? Unë profesor jam, nuk kam çfarë bëj më tepër. Sigurisht, edhe profesori atje ka disa grada dhe kalon, por ky këshill vlerëson punën time ...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg324">Unë si këshilltar e kam për detyrë që ta bëj këtë punë ...</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg325">Ministria, në qoftë se e kupton...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg326">Nuk kam ndonjë gjë tjetër. Më e mira u bëftë!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u113" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg327">Profesor, ju falënderoj shumë për mendimet, sugjerimet dhe parashtrimet!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg328">Atëherë, do të diskutojmë për autonominë dhe për gjithçka që u tha këtu. Pavarësisht se si është përcaktuar neni 6, shqetësimi ynë konsiston te mënyra si janë renditur nenet e tjera.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg329">Përveç asaj që është përcaktuar se ministrja emëron anëtarët e bordit, as nuk i propozon, dy janë përfaqësues të donatorëve që lidhin marrëveshje të posaçme me Ministrinë e Arsimit, ndryshe nuk ke anëtarë bordi. Në momentin kur nuk ekzistojnë marrëveshjet e posaçme, edhe ata dy të tjerët i emëron ministrja. Pra, bordi kontrollohet...Prandaj ishte shqetësimi për autonominë, në të dyja rastet. Dakord.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg330">Kalojmë në shqyrtimin nen për nen. Fjala është për deputetët. Kush ka vërejtje, ndërhyrje, sugjerime për ndryshime, modifikime në nenet...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg331">Sipas neneve që keni shënuar dhe që mendoni që mund dhe duhet të ndryshojë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg332">Zoti Baçi, fjala për ju.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u114" ana="#regular" who="#AL_PERS_LuanBaçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg333">Faleminderit, zoti kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg334">Disa saktësime më shumë, sepse nuk e vë fare në dyshim që ju, siç e keni shkruar ose e keni sjellë me urgjencë në komision, do të bëni edhe kalimin me procedurë të përshpejtuar ditën e enjte në Parlament.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg335">Pra, normalisht ju e keni realizuar si ligj, e quani të mbaruar.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg336">Kur themi te bordi...</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg337">“Këshilli drejtues merr vendime me 4/5 e të gjithë anëtarëve të lidhur me këto kompetenca”. Kur themi “e të gjithë”, të 5 anëtarët e bordit apo 6? Bëra një pyetje, kështu që dua përgjigje!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u115" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg338">Duke qenë se zoti Tola është tepër korrekt mbi normalitetin, do lejen time.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg339">Zoti Tola, fjala për ju.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u116" ana="#regular" who="#AL_PERS_ErzenTola">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg340">Faleminderit, zoti kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg341">Në lidhje me votimin, është qartësisht e shkruar në ligj që një nga anëtarët është pa të drejtë vote. Pra, në asnjë rast nuk mund t’i jepet e drejta të votojë, ndërsa pesë anëtarët e tjerë janë anëtarë me të gjitha të drejtat, përfshirë edhe të drejtën e votës. Dhe 4/5 nënkuptohet qartësisht që duhet të votojnë së paku katër nga pesë anëtarët.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg342">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u117" ana="#regular" who="#AL_PERS_LuanBaçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg343">Për mendimin tim, kur thuhet “Këshilli drejtues merr vendime me 4/5 e të gjithë anëtarëve”, duhet të shkruhet “e të gjithë anëtarëve me të drejtë vote”. Se ti kur thua “e të gjithë”, e ke dorë pastaj se si e quan, të gjithë me të drejtë vote apo të gjithë duke përfshirë edhe atë që është pa të drejtë vote, se edhe atë e quani anëtar të bordit. Prandaj janë këto detajet e vogla për t’u parë dhe për t’u shkruar. Të thuhet: “e të gjithë anëtarëve me të drejtë vote”, se ke edhe një pa të drejtë vote. Në qoftë se nuk do ta kishe pa të drejtë vote, fjala “e të gjithë” shkonte, por kur e ke të dyzuar... Ju edhe nuk mund ta bëni si ndryshim, mund ta lini edhe kështu, por për mendimin tim lihet në mënyrë të qëllimshme, që atë të gjashtin ta përdorni sa herë të doni, për të marrë vendime me 4/5.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg344">Kam dhe një pyetje tjetër: Disa vendime merren me 4/5 e votave, ndërsa disa të tjera merren me 3/5 e votave. Mbi ç‘kritere është vendosur diçka e tillë?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u118" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg345">Zoti Tola, fjala për ju.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u119" ana="#regular" who="#AL_PERS_ErzenTola">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg346">Faleminderit, kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg347">Ndarja e vendimeve, një pjesë me 4/5 dhe pjesa tjetër me 3/5, është mbi bazën e rëndësisë së vendimmarrjes. Pra, të gjitha vendimet që kanë të bëjnë me buxhetin dhe vendimet e tjera të rëndësishme, me riorganizimin strukturor të institucionit e kështu me radhë, duhet të marrin shumicën e cilësuar të anëtarëve të bordit. Ndërsa vendimet e tjera votohen me shumicë të thjeshtë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg348">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u120" ana="#regular" who="#AL_PERS_LuanBaçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg349">Edhe një pyetje tjetër. Anëtarët e bordit do të jenë funksionarë dhe si do të funksionojnë? Do të jenë funksionarë me pagë apo do të merren nga institucione të tjera dhe do të paguhen me honorare?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u121" ana="#regular" who="#AL_PERS_ErzenTola">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg350">Atëherë, në pikën 13 të nenit 10 është e përcaktuar që me vendim të Këshillit të Ministrave do të përcaktohen të gjitha detajet dhe rregullat e hollësishme në lidhje me anëtarët dhe me këshillin drejtues. Kështu që, të gjitha këto çështje do të përcaktohen me vendim të qeverisë.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u122" ana="#regular" who="#AL_PERS_LuanBaçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg351">Të përfitojmë nga rasti dhe ta vazhdojmë dialogun edhe për disa sqarime më tepër.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg352">Thuhet: “Selia e agjencisë ndodhet në Tiranë, por mund të krijojë edhe degë territoriale me vendim të organeve të saj drejtuese”. Domethënë, është në dëshirën e tyre që të krijojnë agjenci territoriale ku të duan, apo jo?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg353">Unë e kuptoj atë më mirë nga juve, zonjë, por pyetjen ia drejtoj përfaqësuesit të ministrisë dhe pikërisht folja modale “mund” është problemi. Domethënë, mbi cilat kritere dhe mbi çfarë baze ligjore do të mbështetet, që në një qark apo në një bashki të ngrihet një degë, dhe në një tjetër jo? Ka kuptim kjo? Pse mos të jetë e përcaktuar në ligj që do të ngrihen në bazë qarku ose siç funksionojnë QSHA-të sot, Qendra e Shërbimit Arsimor? Pra, si do të jenë nesër këto zyra arsimore, në rang qarku, në rang bashkie, apo në rang rajoni? Agjencia do të krijojë degë kudo ku ka sot zyra arsimore, sepse sa di unë, sot janë në rang bashkie? Është në kompetencën e kësaj agjencie që të ngrejë degë ku të dojë?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u123" ana="#regular" who="#AL_PERS_ErzenTola">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg354">Atëherë, duke iu referuar ligjit nr. 90 të vitit 2012, i cili është respektuar pikë për pikë dhe ku është mbështetur kryesisht ky projektligj, për të ngritur një agjenci autonome, në atë ligj është përcaktuar edhe ngritja e degëve territoriale, në cilat raste ngrihen ato. Rasti më i zakonshëm është kur është një shërbim i përhershëm i krijuar që duhet ta ofrojë agjencia dhe në një sasi të konsiderueshme, të cilën agjencia nuk mund të ofrojë që nga qendra.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg355">Pra, në qoftë se do jetë në qytetin e Fierit një shërbim licencimi i përhershëm dhe për një sasi të konsiderueshme përfituesish, agjencia do të jetë e detyruar që të ngrejë një degë territoriale në Fier që të ofrojë shërbime atje. Por këto rregulla dhe këto kritere janë të përcaktuara në ligjin nr. 90/2012 për administratën shtetërore, ku ka marrë edhe zanafillën ky projektligj, sepse ai ligj parashikon agjencitë autonome në mënyrë eksplicite.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg356">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u124" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg357">Zoti Baçi, nuk besoj se keni gjëra të tjera Atëherë, para se të vazhdojmë me shqyrtimet nen për nen, (se na ka tejkaluar ky moment i votimit), kalojmë në procesin e votimit të projektligjit, por edhe të procesverbalit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg358">Në radhë të parë, miratimi i procesverbalit të mbledhjes së datës 9 dhjetor 2025.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg359">Kush është pro? Kundër? Nuk ka. Abstenim? Nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg360">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg361">Kalojmë në miratimin në parim të projektligjit “Për krijimin e Agjencisë Kombëtare të Shërbimeve Arsimore”. Kush është pro? Kundër? 4 vota kundër. Abstenim? Nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg362">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg363">Kalojmë në shqyrtimin nen për nen.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg364">Duke qenë se Partia Demokratike është kundër edhe në parim, falënderojmë zotin Baçi, që rekomandon rregullime, por është një derë që nuk dëgjon, zoti Baçi. Në një vend ku nuk të dëgjojnë, besoj se nuk është vend për të qëndruar.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u125" ana="#regular" who="#AL_PERS_ErzenTola">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg365">Në qoftë se më lejoni, zoti kryetar, duke qenë se është shqyrtimi nen për nen...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u126" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg366">Zoti Tola, e prishe korrektësinë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg367">Ju e merrni fjalën vetëm kur jua jap unë. Të lutem, mos të të kapin emocionet!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg368">E kam për të mirën tënde. Në fund fare do të më falënderoni të gjithë. Buzëqeshjet kanë filluar që tani.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg369">Pra, ne jemi shumë kundër për nga procedura, nga shpejtësia dhe rrëmbimi juaj për ta aprovuar dhe për ta sjellë, në datë 23, në seancë, këtë projektligj. Pra, me kaq shpejtësi!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg370">Dëgjova një batutë “me kaq axhele”, apo jo, zonja Kushi? Është e habitshme, sepse është një projektligj shumë i rëndësishëm, i cili duhet të kishte debat shumë të gjerë me grupet e interesit dhe me faktorë të tjerë, por duhej bërë edhe një debat mediatik. Pra, ky projektligj duhet të ishte pjesë e debateve, e parashtrimeve dhe marrjes së mendimeve.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg371">Me shumë dëshirë po ia lë vendin zonjës Kushi, duke ju kërkuar ndjesë që nuk do të dëgjoj shumë gjëra të bukura në korrigjimet nen për nen që ju mund të na ofroni.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg372">Shumë faleminderit!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <note type="comment">Drejtimin e mbledhjes së komisionit e merr zëvendëskryetarja e komisionit, zonja Evis Kushi.</note>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u127" ana="#regular" who="#AL_PERS_EvisKushi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg373">Atëherë, vazhdojmë me miratimin e projektligjit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg374">Sapo e kemi miratuar projektligjin në parim.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg375">Kalojmë në votimin nen për nen.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg376">Neni 1. Pro? Kundër? Abstenim?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg377">Miratohet.</seg>
+          <note type="comment">Nga neni 2 deri te neni 15 miratohen me të njëjtën procedurë votimi.</note>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg378">Zoti Tola, keni diçka për të shtuar te neni 16?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u128" ana="#regular" who="#AL_PERS_ErzenTola">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg379">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg380">Mendojmë se duhet bërë një saktësim në pikën 1, të nenit 16, ku pika 3, e cila referohet në nenin 10, duhet të zëvendësohet me pikën 13, duke hequr togfjalëshin “shkronja “d””, sepse shkronja “d” e pikës 3 nuk ka parashikim për miratimin e një vendimi të Këshillit të Ministrave, por është pika 13 e nenit 10 që ka parashikim për miratim të një vendimi të Këshillit të Ministrave.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg381">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-3.u129" ana="#regular" who="#AL_PERS_EvisKushi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg382">Kush është dakord me nenin 16, sipas ndryshimeve të propozuara nga ministria përgjegjëse? Kundër? Abstenim?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg383">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg384">Neni 17. Pro? Kundër? Abstenim?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg385">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg386">Neni 18. Pro? Kundër? Abstenim?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg387">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg388">Kalojmë në votimin në tërësi. Kush është pro? Kundër? Abstenim?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg389">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg390">Shumë faleminderit të nderuar kolegë!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-3.seg391">Mbledhjen e deklaroj të mbyllur!</seg>
           <note type="comment">MBYLLET MBLEDHJA</note>
         </u>
       </div>

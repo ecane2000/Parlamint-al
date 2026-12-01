@@ -1,0 +1,602 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-11-26-3" xml:lang="sq" ana="#parla.sitting #reference">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2025-11-26</title>
+        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2025-11-26</title>
+        <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
+        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <respStmt>
+          <resp xml:lang="sq">Përgatitur nga</resp>
+          <resp xml:lang="en">Prepared by</resp>
+          <name>ParlaMint-AL</name>
+        </respStmt>
+        <funder>
+          <orgName xml:lang="sq">CLARIN ERIC</orgName>
+          <orgName xml:lang="en">CLARIN ERIC</orgName>
+        </funder>
+      </titleStmt>
+      <editionStmt>
+        <edition>5.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="32" xml:lang="sq">32 fjalime</measure>
+        <measure unit="speeches" quantity="32" xml:lang="en">32 speeches</measure>
+        <measure unit="words" quantity="8531" xml:lang="sq">8531 fjalë</measure>
+        <measure unit="words" quantity="8531" xml:lang="en">8531 words</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>Kuvendi i Shqipërisë; CLARIN ERIC</publisher>
+        <idno type="URI" subtype="handle">http://hdl.handle.net/11356/2004</idno>
+        <availability status="free">
+          <licence>https://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="sq">Ky punim publikohet nën licencën Creative Commons Attribution 4.0 International License (CC BY 4.0).</p>
+          <p xml:lang="en">This work is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).</p>
+        </availability>
+        <date when="2026-08-28">2026-08-28</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title type="main" xml:lang="sq">Procesverbal i Kuvendit të Shqipërisë</title>
+          <idno type="URI">https://kuvendiwebfiles.blob.core.windows.net/webfiles/202606121026596369Komisioni i Edukimit 26.11.2025.pdf</idno>
+          <date when="2025-11-26">2025-11-26</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="sq">ParlaMint-AL: korpus i krahasueshëm i seancave parlamentare, i përputhshëm me ParlaMint v5.</p>
+        <p xml:lang="en">ParlaMint-AL: comparable parliamentary corpus of Albania, conforming to ParlaMint v5.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="text" occurs="1" />
+          <tagUsage gi="body" occurs="1" />
+          <tagUsage gi="div" occurs="1" />
+          <tagUsage gi="note" occurs="1" />
+          <tagUsage gi="u" occurs="32" />
+          <tagUsage gi="seg" occurs="215" />
+          <tagUsage gi="vocal" occurs="78" />
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="address">Kuvendi i Shqipërisë</name>
+          <name type="city">Tiranë</name>
+          <name type="country" key="AL">Albania</name>
+          <date when="2025-11-26">2025-11-26</date>
+        </setting>
+      </settingDesc>
+      <langUsage>
+        <language ident="sq" xml:lang="sq">shqip</language>
+        <language ident="en" xml:lang="en">English</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-08-28">: Initial conversion to ParlaMint 5.0 TEI XML.<name>ParlaMint-AL</name></change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#reference">
+    <body>
+      <div type="debateSection">
+        <u xml:id="ParlaMint-AL_2025-11-26-3.u1" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg1">Ju përshëndes!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg2">Hapim mbledhjen e sotme, e mërkurë, 26 nëntor, me dy çështje në rendin e ditës: miratimi i procesverbalit të mbledhjes së komisionit të datës 3 nëntor 2025, si dhe diskutimi dhe votimi nen për nen dhe në tërësi i projektligjit “Për buxhetin e vitit 2026”.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg3">Nga Ministria e Arsimit kemi të pranishëm zotin Erzen Tola, sekretar i Përgjithshëm, dhe zonjën Mirela Bimo, drejtore e Drejtorisë së Buxhetit dhe Menaxhimit Financiar.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg4">Nga Ministria e Financave kemi të ftuar zotin Gentian Opre, drejtor i Analizës dhe Programimit Buxhetor.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg5">Meqenëse jemi në momentin e votimit përfundimtar nen për nen, para se të shtroj një çështje, kam 2-3 pyetje për përfaqësuesit e Ministrisë së Arsimit dhe të Ministrisë së Financave, por, së pari, duhet të ndaj me ju një shqetësim të pasqyruar dje në media, në fakt, lidhur me një ngjarje të ndodhur në shkollën “Lidhja e Prizrenit”, në raport me efektet që do të ketë ligji i miratuar në Kuvend “Për barazinë gjinore”. Në fakt, përputhet me të gjitha shqetësime që unë ia parashtrova dhe ia paraqita ministres së Arsimit, nga e cila mora vetëm menefregizëm dhe asnjë lloj përgjigjeje. Shqetësimi im, në fakt yni si opozitë, po edhe shqetësimi i qytetarëve është se ky ligj përmbys strukturën edukuese në Shqipëri, ndikon në programe, në kurrikula, dhe më pas efektet do t’i japë edhe në tekste.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg6">Ngjarja e parë ka ndodhur: është shpërndarë një broshurë në këtë shkollë, ku relativizohet koncepti binar i gjinisë dhe ka pasur një reagim shumë të fortë të prindërve ndaj kësaj broshure, e cila është justifikuar nga psikologia si, të themi, hedhje e një informacioni promovues. Për çfarë, nuk dihet. Dua të citoj vetëm njërin nga prindërit, sepse, normale, është shqetësim i një prindi që përfaqëson të gjithë prindërit e tjerë në raport me ngjarjen dhe si reagojnë ata, që të jeni të bindur edhe ju se cila është përmbajtja dhe thelbi i atij ligji dhe si e ka pritur sot shoqëria shqiptare, sidomos prindërit: “Po fillojnë t’u mësojnë fëmijëve se femrat mund të duken si burra dhe burrat si femra. Nëse ne e lëvizim diskutimin e gjinisë nga biologjia, pra po hoqëm këtë që është bazë shkencore, konteksti social pas 50 vjetësh mund të jetë krejt ndryshe nga i sotmi.” Prindërit nuk e pranojnë një gjë të tillë, kanë reaguar, ka pasur një lloj tërheqjeje, por rreziku është te porta. Nuk mjafton që kjo ngjarje të përcillet me lehtësi, sikur ligji nuk flet për shumë gjini. Po, flet dhe e relativizon, vendos konceptin ose shtratin social të konceptit të gjinisë, heq konceptin binar të mbështetur mbi seksin apo mbi biologjinë dhe krijon çorientim total në edukimin e fëmijëve. Nuk do të jetë reagimi i parë, do të ketë edhe reagime të tjera në qoftë se ky ligj do të fillojë të aplikohet.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg7">Aq më tepër, kur veprimi ka qenë i tillë pasi ligji ende nuk është dekretuar. Jemi përballë një veprimi, të themi, agresiv për efektet që ka ky ligj përderisa shpërndahen broshura të tilla në ambientet e shkollave tona, që çorientojnë nxënësit, fëmijët, të cilët sot pikëpyetjen më të madhe e kanë: kush janë ata me veten e tyre...? Është tronditëse, fëmijët tanë shkojnë në shkollë dhe çdo ditë kanë një pikëpyetje me vete (krahas librave, se librat tani ndoshta nuk kanë vlerën e duhur): kush jam unë? Sepse e tillë është atmosfera e ndërtuar nëpërmjet këtij ligji dhe nuk është raporti me dijen: çfarë do të bëhem unë; do të bëhem burrë i ditur, grua e ditur, me karrierë, me njohuri apo do të jem gjithmonë në dilemën se kë përfaqësoj dhe kush jam?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg8">Kjo është krejt e papranueshme. Gjithsesi, ky është rasti i parë, por unë parashikoj se do të ketë raste të tjera, nëse ne nuk marrim një qëndrim shumë të qartë dhe të saktë, aq më tepër kur ne na takon, sepse jemi Komisioni për Edukimin. Ndaj vijimësisht, për të pasur dijeni edhe ne, edhe publiku, në raport me efektet që ky ligj do të ketë, ju propozoj të thërrasim në seancë dëgjimore ministren e Arsimit. Kemi lënë të parealizuar një seancë dëgjimore, të thirrur edhe nga komisioni, edhe nga opozita, sipas nenit 32, me firmën e një të katërtës së deputetëve, por, për shkak të ngjarjes së rëndë që ka ndodhur, unë kërkoj edhe konsensusin tuaj, pra që ju të jeni dakord. Nuk është një shqetësim politik, është më se njerëzor, është me shtrat të gjerë social dhe afekton drejtpërdrejt çdo gjë që lidhet me arsimin dhe edukimin. Këtu nuk kemi pse të fusim kokën në rërë. Kemi interes të gjithë. Ta dëgjojmë si janë efektet... Unë, në fakt, ia kërkova në aspektin buxhetor, por qëllimi im ishte të zbuloja efektin që do të ketë në të gjithë zinxhirin që lidhet me funksionimin e arsimit në të gjitha nivelet e tij dhe çfarë do të ndodhë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg9">Marr shkas nga kjo ngjarje, për të folur edhe për situatën në arsimin parauniversitar dhe, po deshët, i bashkojmë të dyja, pra edhe arsimin e lartë, sepse kemi kërkuar edhe një dëgjesë të tillë; vendosim me konsensus një datë, dhe ministrja, duke bashkëpunuar për kohën që ajo mund të ketë në dispozicion, të paraqitet dhe të japë shpjegime. Shpjegime nga drejtoresha, nga psikologjia nuk mund të marrë asnjë prind dhe as opinioni publik. Është shumë e rëndësishme që këtë gjë ta bëjë të qartë vetë ministrja e Arsimit. Ky është propozimi im.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg10">Po, Evis.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-26-3.u2" ana="#regular" who="#AL_PERS_EvisKushi">
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg11">Faleminderit, kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg12">Edhe ne e kemi ndjekur me shumë interes dhe shqetësim lajmin, që është transmetuar ditën e djeshme, por ende është i paqartë si lajm në lidhje me: kush e ka përgatitur broshurën, në çfarë procedure është shpërndarë, sepse, sipas prononcimit të psikologes, thuhet se materiali ka qenë pjesë e programit të mëparshëm dhe nuk ka asnjë lidhje me ligjin e miratuar “Për barazinë gjinore”.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg13">Megjithatë, ne propozojmë që fillimisht të marrim një informacion urgjent me shkrim nga ministria, pra t’i kërkojmë brenda ditës së sotme ministrisë një informacion, në mënyrë që të kemi më shumë detaje në lidhje me ngjarjen. Më pas, nëse do të jetë e nevojshme, patjetër, mund të zhvillojmë edhe një seancë dëgjimore, por mendojmë të reagojmë sa më shpejt me një shkresë zyrtare mbi ngjarjen. Pra, të marrim më shumë informacion, se unë, edhe pse e ndoqa lajmin, madje e ndoqa dy herë, nuk jam e qartë si është përgatitur, si është shpërndarë, nëse ka ose jo lidhje me ligjin, sepse aty thuhej: nuk ka lidhje, por ka qenë pjesë e programit mësimor që më parë...</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg14">Besoj se edhe kolegët mendojnë... Nuk kemi pasur as kohë. Lajmi është transmetuar mbrëmë dhe nuk kemi pasur kohë ta diskutojmë.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg15">Kështu, t’i nisim një shkresë dhe pastaj, nëse do të jetë e nevojshme, patjetër, mund të zhvillojmë edhe seancën.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-26-3.u3" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg16">Seancë dëgjimore.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg17">Atëherë, unë qëllimisht nuk u futa fare në detaje të deklaratave, sepse e lexova lajmin dhe u shqetësova për këtë. Nuk futem në argumente, por nuk mund të pranoj që për një broshurë që ka qenë pjesë e programit të kaluar nuk paska dijeni prindi për këtë program, sepse pretendohet se materiali është shpërndarë në WhatsApp dhe është fshirë. Pastaj, përderisa nga ai material ne kemi këtë reagim, do të thotë se përmbajtja e tij nuk lidhet me zbatimin e një programi të caktuar.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg18">Gjithsesi...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg19">Nuk ka nevojë, se nuk po them që do të thërrasim drejtoreshën.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg20">Po, dakord për një kërkesë me shkrim për informim, për reagimin dhe çfarë përgjigjeje na jep ministria, por kjo nuk përjashton asgjë nga propozimi im, pra që ne kërkojmë së bashku të realizojmë një seancë dëgjimore me ministren e Arsimit. Duhet të parapërgatitemi, sepse për mua nuk është ngjarje e rastësishme, nuk është kot. Drejtoresha e shkollës nuk ka dhënë këto përgjigje që ka dhënë psikologia, ajo e njeh ndoshta më mirë realitetin e trajtimit psikosocial të fëmijëve, por ne jemi të detyruar në këtë rast që të thërrasim ministren e Arsimit, të bisedojmë edhe për të gjëra të tjera...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-26-3.u4" ana="#regular" who="#AL_PERS_EvisKushi">
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg21">Pra, ta saktësoj edhe një herë qëndrimin tonë: ne mendojmë që në mënyrë urgjente t’i dërgojmë një shkresë ministrisë, se mundet që informacioni i marrë me shkrim të jetë më se i mjaftueshëm dhe e sqaron të gjithë situatën. Nëse do të jemi në të tilla kushte, besoj se nuk do të jetë e nevojshme të thirret ministria. Nëse përgjigjja e ministrisë pastaj do të ketë shqetësime, problematika, për të cilat ne jemi të shqetësuar, sigurisht që mund të marrim vendim edhe për të thirrur ministren. Por vendimmarrja të jetë fillimisht dërgimi i një shkrese brenda ditës së sotme për të marrë informacion të zgjeruar, pastaj mbi atë informacion ne të kemi një vendimmarrje tjetër për të zhvilluar ose jo një seancë dëgjimore.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg22">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-26-3.u5" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg23">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg24">Qëllimisht e parashtrova arsyen e thirrjes së ministres në një bazë më të gjerë, duke iu referuar edhe asaj çfarë ka ndodhur në komision, ku ne kemi kërkuar paraqitjen e ministres, madje e kemi kërkuar edhe me një të katërtën e numrit të deputetëve, që është detyrim ligjor edhe nga Rregullorja, edhe nga Kushtetuta. Nuk e përmbush ardhja e saj, në rastin e diskutimit për buxhetin, sepse në momentet kur ne kalonim pyetje për situatën në arsimin parauniversitar apo në arsimin e lartë, përgjigjja e marrë ka qenë se kjo pyetje nuk kishte të bënte me buxhetin. Shumë mirë. Nuk ka të bëjë me buxhetin, ne duam seancën dëgjimore.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg25">Meqenëse ka ndodhur edhe kjo ngjarje, pra nuk është kjo arsyeja pse për çdo ngjarje që ndodh ne mund të thërrasim me patjetër ministren, normale do të ishte të vinte në komision, sepse nuk është se vjen për ne, vjen për publikun, por koha, ngarkesa... dakord, e kuptojmë. Në rastin tonë konkret, krahas kësaj ngjarjeje që është e pararendur, sepse mund të ketë ngjarje të tjera në atë parashikimin e efekteve që do të ketë ai ligj, ne jemi të detyruar ta thërrasim për atë që ka ndodhur, për atë që është duke ndodhur dhe për atë që mund të ndodhë. Shumë mirë, ministrja të përcaktojë kohën në dhjetor, i ka ditët në dispozicion dhe të vendosë një ditë të përshtatshme për të, që ne të realizojmë seancën dëgjimore.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg26">A jeni dakord për këtë?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-26-3.u6" ana="#regular" who="#AL_PERS_EvisKushi">
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg27">Pra, edhe një herë, qëndrimi ynë, se pastaj do të duhet ta kalojmë edhe në votim...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg28">Ministren e patëm javën e kaluar këtu, madje ishte një seancë mbi 5 orë, ku u diskutuan edhe çështje që lidhen me implikimet që ka ligji për barazinë gjinore në sistemin e edukimit dhe ministrja dha një përgjigje të qartë dhe shteruese edhe për këtë çështje.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg29">Kështu, ne mendojmë që, për momentin, ta ezaurojmë këtë çështje me një shkresë brenda ditës së sotme për të marrë informacion në mënyrë urgjente dhe, mundësisht, përgjigjja për këtë ngjarje të na kthehet nesër. Pastaj, mbi informacionin që do të marrim, të kemi një vendimmarrje të re, nëse do ta zhvillojmë ose jo një seancë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg30">Pra, nuk kemi asgjë kundër ne. Ministrja e ka shprehur gatishmërinë për të ardhur sa herë ju keni nevojë, por në këtë moment ne mendojmë që me një shkresë zyrtare mund të marrim përgjigjen që duam. Nëse përgjigjja nuk do të na mjaftojë, atëherë e zhvillojmë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg31">Ky është qëndrimi ynë.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-26-3.u7" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg32">Për atë që ju transmetuat, se ministrja ishte ezauruese në përgjigjen e saj, unë jam ai që bëra pyetjet dhe mora përgjigjet. Dhe duhet ta saktësojmë: nuk dha asnjë përgjigje, e thashë, e shmangu totalisht, sepse pyetjet kishin të bënin vetëm me efektin financiar të aplikimit të këtij ligji... Normalisht, çdo ligj që miratohet, ka një efekt financiar në ministritë ku ai ka fushën e zbatimit. Dhe nuk kishte as njohuri, as ishte ndihmuar, madje nuk morëm asnjë lloj përgjigjeje.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg33">Është krejt e pamundur të mos ketë efekt financiar, se çdo ligj e ka një efekt të tillë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg34">E lëmë këtë gjë. Pra, nuk dha asnjë përgjigje. Unë kisha gati nja 10 pyetje për atë çështje.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg35">Bashkë bëmë shumë debat, por ministrja nuk u përfshi fare. Ndaj gjykoj se është krejt e domosdoshme, aq më tepër, të them edhe një gjë tjetër, ne u dakordësuam me ministren këtu, pasi unë kisha një sërë pyetjesh, por seanca dëgjimore zgjati mbi 4 orë, jo 5, të jemi të saktë, pra u dakordësuam me ministren që, kur ajo të vijë në dëgjesë para komisionit për situatën në arsimin parauniversitar, unë të vazhdoja me setin e pyetjeve, se pyetjet lidhen edhe me buxhetimin e arsimit, sidomos me situatën ku gjendet sot arsimi shqiptar.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg36">Ju keni të drejtën tuaj.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg37">Unë ia kaloj fjalën zotit Baçi, për të vijuar ndoshta edhe me hedhjen në votë të propozimit.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-26-3.u8" ana="#regular" who="#AL_PERS_LuanBaçi">
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg38">Faleminderit, zoti kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg39">Së pari, më vjen mirë që edhe ju, kolegët e mazhorancës, e shikoni si shqetësim një lajm të tillë, që duhet diskutuar.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg40">Jam plotësisht dakord me propozimin tuaj për një kërkesë me urgjencë, drejtuar Ministrisë së Arsimit, për të na sjellë material të plotë shtesë për këtë lajm, por, me sinqeritet, ju them se nuk e kuptoj arsyen e këmbënguljes suaj, që të vijë njëherë materiali, pastaj të gjykojmë nëse do të vijë ose ministrja.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg41">Mos më ndërprisni, ju lutem, se nuk ju ndërpreva fare!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg42">E ka kohën ministrja për t’u përgatitur. Besoj se ju e dini më mirë se kushdo tjetër këtë gjë, se keni qenë vetë ministre (këtu kemi të paktën tri ish-ministre të Arsimit) dhe ju e dini mirë si funksionon aty, ndaj nuk e di pse duhet t’ia qani hallin kaq shumë ministres se duhet t’i japim kohë për t’u përgatitur. E ka kohën për t’u përgatitur, e para.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg43">E dyta, duke qenë se arsimi ka shumë problematika dhe kryetari, zoti Boçi, e tha se problemi nuk është thjesht për këtë lajm, se edhe unë nuk do të isha dakord që për një lajm, për një problem që del në media, të thërrasim menjëherë ministren në Komisionin e Arsimit, por duke pasur shumë problematika, duke pasur shumë çështje për të diskutuar, ku ndër to është edhe kjo çështje, që është shumë e rëndësishme, sidomos për qytetarët, për prindërit, nuk besoj se është e tepërt që ne të vendosim për ta thirrur ministren.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg44">Nuk më vjen mirë, sinqerisht, zonja Kushi, kur menjëherë pas disa debateve që bëtë, diskutimit me kryetarin...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg45">...thatë që ta hedhim në votë. Pra, vajtët menjëherë tek arroganca e votës: ta hedhim në votë, për arsye...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg46">Më vjen keq. Vota është demokraci, por jo në rastin konkret, ku është e përcaktuar shumica dhe pakica. Dhe dihet përfundimi i votimit, dihet...</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg47">Shiko: vetëm nga ju nuk mund të kemi raste të tilla që votojnë kundër. Këtej nga ne edhe mund të gjesh ndonjëherë njerëz që të dalin nga rreshti, ndërsa nga ju nuk dalin. Dhe ne nuk shkojmë me atë “mund”. Dhe tjetra, ne mund të vëmë në zbatim pjesën tjetër të Rregullores, një të katërtën, përmes së cilës kemi të drejtën ta thërrasim.. Pra, do të doja t’i shmangnim këto artifica ligjore për të dalë nga situata. Nuk më pëlqeu ajo që ta hedhim në votë menjëherë, që ta shmangim.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg48">Nuk ke fare nevojë ta hedhësh në votë, duke qenë se ju jeni kundër. Ne e dimë se do të votoni kundër dhe nuk bëhet me votim. Pra, ose bëhet me konsensus, ose nuk bëhet fare dhe u themi qytetarëve që ne nuk jemi në gjendje, duke qenë në një komision ku mazhoranca nuk do që ta thërrasë ministren këtu, por do të marrë njëherë një material, një informacion... Madje edhe informacioni që do të vijë, jua them unë, nuk është ndonjë informacion kushedi se çfarë, se ai që ka dalë në media është, nuk ka informacion shtesë nga Ministria e Arsimit, se këta nuk kanë sektorë të veçantë të hetimit, nga të marrin të gjithë informacionin e duhur, të hetojnë dhe çfarë do të sjellin shtesë. Pra, ato që janë dhënë, ato janë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg49">Madje, mos u nxitoni (prapë kjo një këshillë miqësore), se ndoshta ministrja thotë vetë: jo, unë do të vij në komision. Ta bëjmë njëherë kërkesën, pastaj ministrja e ka vetë në dorë...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg50">E di, pra. Por të mblidhemi prapë? Përse? Për të marrë një vendim tjetër, nëse do ta thërrasim ose jo ministren?!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg51">Jo, nuk e kisha në kuptimin se lodhemi, por në kuptimin tjetër, se janë punë kot ato që bëjmë... Ne sot duhet të vendosim të thërrasim edhe ministren, se nuk ka asgjë të keqe. Se kur do të vijë, nuk ka ndonjë urgjencë të madhe, besoj do ta gjejë kohën të vijë. Diskutojmë edhe problematikat e tjera, edhe për arsimin parauniversitar apo edhe për arsimin e lartë... Pra, të vijë njëherë dhe i diskutojmë të gjitha çështjet në një dëgjesë. Pra, këtu nuk ka ndonjë problem, mendoj unë, që duhet të bëjmë përsëri debat për çdo gjë për të marrë një vendim. Gjithsesi, vendimmarrja është përsëri juaja.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg52">Faleminderit!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-26-3.u9" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg53">Po, zonja Manastirliu.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-26-3.u10" ana="#regular" who="#AL_PERS_OgertaManastirliu">
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg54">Jam më se e bindur se ministrja Kumbaro mund të vijë në çdo moment e thirrur nga ky komision, por ne themi që të vërtetojmë pikërisht çfarë ka qarkulluar në media apo në medien sociale për këtë rast, ta kemi një dokument zyrtar të ministrisë dhe, pastaj, mbi atë dokument zyrtar, që do të jetë një fakt shpjegues, të gjykojmë nëse është ose jo e nevojshme ta thërrasim ministren e Arsimit. Ne nuk shohim asnjë arsye procedurale, ligjore apo institucionale për ta thirrur ministren në një dëgjesë për këtë çështje përpara se të marrim një informacion të saktë. Ky komision nuk mund të jetë një tryezë thjesht për të bërë një show politik. Nëse ne duam një përgjigje dhe jemi të shqetësuar për ta pasur një përgjigje, le ta presim këtë përgjigje nga ministria, sepse, në informacionin tonë, me çfarë na ka thënë edhe ministrja, por edhe në të gjithë arsyetimin logjik që ne bëjmë, edhe në raport me ligjet e reja që janë miratuar nga Kuvendi, edhe aspektet procedurale për zbatimin e ligjeve të reja, që ju e dini shumë mirë që nuk kanë ndodhur, ne sot nuk jemi në dijeni nëse kanë ndodhur ndryshime të dokumenteve zyrtare, ndryshime të kurrikulave apo ndryshime të tjera që sjellin më pas këto efekte. Gjëra që nuk kanë ndodhur, ne nuk mund t’i vëmë dot në tryezë sikur kanë ndodhur...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg55">Madje, nuk mund të bëhemi tani pjesë e fake news-it apo e informacioneve të pasakta, apo e sajesave, apo edhe të informacioneve gjysmë të vërteta. Tani, ne duam të dimë të vërtetën mbi ngjarjen dhe unë besoj se ky komision në këto shina duhet të ecë. Ne jemi Komisioni për Edukimin, ne jemi një komision që bazohemi mbi çfarë është e vërtetë, çfarë është e provuar dhe çfarë na çon në rrjedhojën logjike pse duhet ta kemi këtu ministren. Në qoftë se ministrja duhet të jetë që të japë një sqarim, sepse është ndryshuar një tekst, sepse është ndryshuar një protokoll, sepse është ndryshuar një udhëzues apo po bëjnë një program të caktuar, hajde ta thërrasim, dhe jam e bindur që do të vijë, por ta kemi njëherë informacionin. Pra, nuk jemi kundër thirrjes së ministres, absolutisht, ministrja të vijë sa herë të jetë e nevojshme, por, për sa kohë nuk ka një arsye procedurale... Më thoni ju: cila është arsyeja procedurale, cila është arsyeja ligjore, apo fakti për ta pasur ministren këtu? Pra, ka një informacion që ka një përgjigje nga psikologu i shkollës dhe duhet të marrim një informacion të saktë. Për sa kohë që nuk kemi një informacion të saktë, e tha edhe zonja Kushi me shumë të drejtë të marrim një informacion zyrtar nga Ministria e Arsimit që të na binde ne si komision. që na dha të gjithë informacionin...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg56">Ministria e Arsimit është institucion publik dhe sigurisht që, kur vjen një...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg57">Jo, nuk e thashë këtë! Më vjen keq! Unë thashë që të presim përgjigjen e Ministrisë së Arsimit, pra ta çojmë që sot, sikurse e lamë, dhe, nëse përgjigjja na bind, patjetër që s'kemi nevojë ta thërrasim ministren, por, në qoftë se kjo përgjigje lë vend për një kërkesë më shumë me ministren, jam e bindur që ministrja nuk do, por ne nuk mundemi që për çdo informacion që qarkullon, kur nuk kemi një informacion zyrtar, të thërrasim ministren.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-26-3.u11" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg58">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg59">Së pari, ne nuk jemi AMA që të merremi me relativizimin e lajmit, por ne merremi me ngjarjen, e cila është shumë e rëndë, sepse janë reagimet e prindërve aty. Kjo është shumë e rëndësishme. Pra, ne merremi me ngjarjen dhe, për mua, ngjarja është po aq e rëndë sa një plagosje dhe një vrasje në shkollë. Është vrasje dhe plagosje e edukimit, kështu që është në detyrën tonë si komision që të jemi të shqetësuar dhe të thërrasim këtu institucionin përgjegjës, që ka lidhje me ngjarjen që ka ndodhur.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg60">Duam ministren, sepse jemi deputetë dhe e parashikon ligji. Në rastin konkret, thirrja është e domosdoshme, nuk është show politik, më vjen keq që përdorni të tilla fraza. Për problemet që ka edukimi, arsimi, që kanë fëmijët, prindërit, asnjëherë ne si deputetë, por edhe si përfaqësues të një partie politike, nuk kemi bërë dhe nuk bëjmë show politik. Unë po bëj show politik, sepse po kërkoj të pasqyrohet këtu një shqetësim prindëror dhe edukues?! Çfarë lidhjeje ka kjo?! Në parashtrimin tim nuk përmenda as PD-në, as konceptet e djathta apo konceptet konservatore! Kjo është një ngjarje e rëndë! Rashë dakord që të vijë dhe të kërkojmë informacion, por të dalim te serioziteti i institucionit. Pse deri tani nuk ka reagim nga institucioni përkatës? Pse pret Ministrja e Arsimit të kujtohemi ne? Po të mos e kishim këtë mbledhje sot për të diskutuar në parim buxhetin, si do të ndodhte, do të anashkalohej? Ajo që në mëngjes duhej të kishte dalë, të kishte dhënë një deklaratë dhe të mos priste që ne të kërkojmë informacion, por të sqaronte broshurën, komportimin e mësuesve, të drejtoreshës, të institucionit dhe institucioneve të tjera, sepse mund të ndodhë edhe sot në institucione të tjera, ose ka ndodhur, por nuk ka pasur ende një reagim të tillë. Ne nuk i dimë këto gjëra, por unë AMA. Unë jam shumë i shqetësuar.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg61">Për arsyen procedurale të thirrjes së ministres, ne jemi më se saktë. Unë e parashtrova që nuk është vetëm kjo arsyeja, pasi si procedurë ne e kemi kërkuar. Ti ke bindjen që ministrja do të vijë, kurse unë kam bindje të kundërt, sepse e kam provuar me fakte. Pra, ne bindje mund të kemi, por duhet t'i ballafaqojmë me faktet. Faktet janë që ne e kemi thirrur me 1/4-ën dhe s'ka ardhur; ne kemi rënë dakord që ajo të vijë dhe ajo s'ka ardhur. Çfarë bindje, si mund ta krijoj unë bindjen në eter, në hava?! Jo, s'mund ta krijoj.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg62">Nga ana procedurale unë isha shumë i saktë, nga ana ligjore jam akoma më i saktë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg63">Përfaqësuesit e Këshillit të Ministrave e kanë për detyrë të vijnë përpara komisionit kur, sipas nenit 32 të Rregullores dhe 80 të Kushtetutës, kërkohet nga 1/4 e deputetëve të atij komisioni dhe kur vetë deputetët vendosin me konsensus që të vijë në seancë dëgjimore. Po tregohemi më se bashkëpunues, kështu që të përcaktojë një ditë që të vijë dhe të përgjigjet. Ngjarja është e tillë që donte reagim, por deri tani s'ka reagim. Shumë keq! Reagimi mund të vijë pas qëndrimit tonë dhe shumë mirë që ky komision shërben që përfaqësuesit e qeverisë të reflektojnë. E di që do të ketë një reagim dhe më shumë për arsye politike, sepse, po të ishte për arsye edukuese, duhej të kishte ndodhur reagimi, nuk mund të lihej kaq gjatë. Gjithsesi, ne do të bëjmë detyrën tonë si komision.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg64">Ne si deputetë jemi shumë të shqetësuar, kemi rolin tonë parlamentar dhe duhet ta ushtrojmë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg65">Rruga jonë kalon nëpërmjet ministrisë, të vijë ministrja, se nuk ka asgjë të keqe në këtë rast.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg66">Shumë mirë, le të dalë e të thotë që ai është program, nuk është broshurë, s'do të ndodhë që fëmijët do të mbështesin konceptin binar. Ne duam vetëm të sqarohet opinioni publik, sepse është i turbulluar sot me ngjarjen që ka ndodhur. Këtë nuk e kemi dëgjuar vetëm ne, e ka dëgjuar e gjithë Shqipëria. E gjithë Shqipëria i ka fëmijët në shkollë dhe e gjithë Shqipëria është me sytë nga komisioni dhe nga ministria. Nga ministria nuk ka përgjigje, ndërsa nga komisioni ka qëndrim, dhe ky komision kërkon që të vijë ministrja. Këtu s'ka asgjë të keqe as nga ana ligjore, as nga ana procedurale e bazës së kërkesës.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg67">Unë nuk po them që ministrja të vijë vetëm për këtë ngjarje, por të zhvillojmë një seancë dëgjimore që nuk e kemi realizuar. T’i bashkojmë ngjarjet dhe ministrja të vijë, sepse ne do ta thërrasim brenda këtij viti, unë nuk e lë atë që kemi nisur. Mos mendoni që unë do ta anashkaloj vendimin...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg68">Edhe një herë: ajo që vendos unë, është ajo që kam unë në kompetencë, unë nuk vendos mbi kompetencën time. Ajo që kemi ne në kompetencë për ta thirrur me firmat tona, e thërrasim.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg69">Nëse ju nuk doni apo e hidhni në votim, shumë mirë, lajmi është që deputetët e PS-së...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg70">Unë do ta hedh në votim. Po të doni, dakord, po nuk doni...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg71">Unë do ta hedh në votim, ju votoni si të doni.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg72">E kërkoi edhe nënkryetarja...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg73">Dakord!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg74">Atëherë, në bazë të funksionit që kam, propozimet e mia i hedh në votim. Propozimin e çdo deputeti e ka Rregullorja, nuk e kam unë. Prandaj, unë po e hedh në votim propozimin tonë.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg75">Patjetër!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-26-3.u12" ana="#regular" who="#AL_PERS_LinditaNikolla">
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg76">Faleminderit, kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg77">E kuptoj edhe shqetësimin tuaj dhe shqetësimin e të gjithëve ne. Patjetër, ne jemi në anën e nxënësve dhe të prindërve, por të mos harrojmë që jemi duke diskutuar për një ligj që ende s'ka hyrë në fuqi...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg78">Jo, nuk do ta anulojmë, por nuk mund të ketë veprim të Ministrisë së Arsimit, të shkollës dhe të askujt, pa pritur afatet kohore, kur ligji botohet në Fletore Zyrtare dhe hyn në fuqi. Pastaj fillon i gjithë procesi me aktet nënligjore dhe me veprimtarinë tjetër. Pra, ne po kërkojmë diçka, që është komplet jashtë procedure. Kështu që, edhe unë bashkohem me mendimin e kolegëve që për këtë realitet, që ka ndodhur në shkollë, për këtë shqetësim, të kërkojmë një përgjigje zyrtare nga Ministria e Arsimit dhe të gjykojmë më pas se si do të operojmë. Patjetër që ministrja është e gatshme dhe është treguar e gatshme të vijë në Komision; nuk ka asnjë lloj dileme në këtë histori, por mënyra më e mirë që ne t’i bëjmë gjërat me radhë dhe pa asnjë lloj nxitimi të pajustifikuar është ndjekja e kësaj rruge: të marrim informacion zyrtar, jo thjesht dhe vetëm çfarë është paraqitur në media nga psikologia, pastaj të ngremë versionin tonë. E përsëris edhe një herë: po flasim për implikimet e një ligji që akoma s’ka hyrë në fuqi.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg79">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-26-3.u13" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg80">Pikërisht skandaliteti i ngjarjes ka të bëjë me këtë që përcaktuat ju: kemi një ligj që s’ka hyrë në fuqi, sepse, po të kishte hyrë ligji, dilte drejtoresha dhe na e përplaste në surrat ne dhe të gjithë opinionit publik: "Kështu e ka ligji, zotëri, dhe unë zbatoj ligjin".</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg81">Skandaliteti ka të bëjë me këtë gjë dhe reagimi i prindërve... Unë nuk nisem fare nga ajo se ku është ligji, si është ligji e të tjera, sepse, po të ishte ligji, do të kishim marrë përgjigje që është brenda ligjit, por nuk ka ligj! Unë dua ta dëgjoj ministren për këtë gjë, por jo në mënyrë ekskluzive vetëm për këtë. Është parashikuar një seancë dëgjimore, që është lënë pezull në këtë komision, është lënë pending (përdorim ndonjëherë edhe fjalë që s’duhen përdorur), por ne po presim dhe po i bashkojmë ngjarjet, sepse edhe për këtë mund ta thërrisnim dhe nuk ka asgjë të keqe në këtë rast.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg82">Ky nuk është shqetësim vetëm yni, por i opinionit publik, i shoqërisë, i prindërve, i fëmijëve dhe do të rritet shumë. Nëse ai ligj (do Zoti nuk dekretohet, do Zoti ktheni mendje ju) do të miratohet, atëherë situata do të jetë më katastrofike edhe në shkolla, edhe në edukim; sistemi edukues përmbyset, kthehen me kokë poshtë edhe kurrikulat, edhe tekstet, edhe puna e psikologes, e sociologes, pra të gjitha. Ne duam një përgjigje për këtë, për klasat kolektive, për klasat e mbingarkuara, për rënien e numrit të nxënësve, për mosfinancimin e duhur të arsimit dhe për pasojat që ka sjellë, për analfabetët funksionalë, që janë 60% sot. Pra, për të gjitha këto ne duam përgjigje. Kjo është situata.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg83">Nga të dhënat i kemi nxjerrë këto, nuk bëjmë kërkime hetimore. Pra, këto i kemi nga të dhënat që vijnë nga institucionet e pavarura, që duhen trajtuar.... E di që nuk i merrni në konsideratë, ju quani të dhënë çdo fjali propagande që del nga institucionet tuaja, por me ato ne dhe publiku jemi deri në fyt. Na lejoni që, nëpërmjet pyetjeve që do të parashtrojmë, të zbulojmë se ku qëndron e vërteta, sepse edhe ju jeni të interesuar, edhe publiku është i interesuar. Insistenca juaj për të penguar thirrjen e ministres së Arsimit në seancë dëgjimore, mua më duket e papërputhshme me logjikën. Unë, po të isha në krah të përfaqësuesit tim të qeverisë, jo që nuk do t’i pyesja të tjerët, por do t’i thosha: "Hajde, vëllai i dashur, motër e dashur, hajde jep ti përgjigje, sepse unë s’jam koraca jote për gjërat që ke atje". Unë, politikisht, në radhë të parë përfaqësoj interesat e njerëzve dhe të publikut që më ka votuar, pastaj kam edhe interesat e mënyrës se si menaxhohet ekzekutivi në raport me kërkesat që ka publiku. Të bësh mbrojtje të tillë se duhet politikisht, apo se s’duhet politikisht... Show-n politik ju po e bëni, s’po e bëjmë ne. Ky është show politik: të mbrosh ministren në një padrejtësikaq të madhe! Unë nuk e kuptoj këtë, sepse ne as do ta pushkatojmë ministren, as do ta vëmë në pozitën që ajo të mos flasë, pasi ajo ka të drejtën e fjalës (si ju që na e hiqni të drejtën e fjalës në seancë), por do ta dëgjojmë me shumë durim dhe do të dalim në konkluzionet tona.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg84">Edhe një herë: ky është propozimi im, të nderuar kolegë deputetë. E hedhim në votim.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg85">Kush është dakord për thirrjen e ministres në seancë dëgjimore? Kush është kundër?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg86">Si abstenoni?! Interpretimi ligjor: kur katër janë pro, abstenimet, kuorumi është dhe thirret...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg87">Jo, s’ka kundër, është e regjistruar. Unë jam serioz në këtë...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg88">Në qoftë se doni të bëni gallatë diversantësh dhe të bëheni qesharakë përpara opinionit, bëjeni, dakord! E keni në dorë ju të bëheni qesharakë. E keni në dorë ju!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg89">E kemi të regjistruar.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg90">Abstenojnë, the ti. Është e regjistruar; është kot ky muhabet. Është e regjistruar, si të doni ju.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg91">Pas abstenimit është kundër?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg92">Të dal unë në pozicion politik?! Unë dua që kështu të dilni përpara opinionit.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg93">Që është show politik. A doje show politik?! Po, bëj show politik tani. Nuk mund të dalësh të ndryshosh...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg94">Të lutem, se po flas unë! A ta mbaroj unë, se je pa mikrofon?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg95">Kështu i ka rregullat Komisioni, unë jam brenda rregullave dhe nuk po i thyej rregullat.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg96">Një minutë, se e hodha në votim. Nuk ka votë kundër, se e kishit abstenim.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg97">S’ka sqarim, u bë procesi i votimit. Nuk do të sqarojmë gjërat që ju i ndërroni për sekondë.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg98">Mos bëni lojëra fjalësh, sepse nuk ju ka hije fare. Në mënyrë shumë të qartë...</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg99">Zonja Manastirliu, se po ju tërheq vëmendjen për të disatën herë. Si e bën zoti Peleshi, sepse s’dua të dal si ai, sepse s’më shkojnë ca gjëra, dreqi ta hajë?! Unë jam njeri që ia jap të drejtën e fjalës çdonjërit. Ka edhe vendime si: përjashtimi nga komisioni, por unë s’e imagjinoj dot që mund të përjashtoj një anëtar të komisionit, por është në Rregullore. Mos mendoni që do ta bëj si kolegu juaj.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg100">Jo, thashë: gallatë diversantësh. Thelbi i shprehjes figurative është te gallata, ka edhe kontrast, edhe metaforë, i ka të gjitha. Gallatë është të thuash: abstenojmë, jo prit se e kemi kundër.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg101">Në mbledhje është e regjistruar gjithçka.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg102">Të nderuar deputetë të mazhorancës, me tolerancën e madhe që ka opozita, ne po e konsiderojmë ndërrimin e mendjes brenda sekondës nga ana juaj.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg103">Ne jemi shumë të qartë, sepse në një moment edhe mund ta thërrisnit për ato arsye që unë i parashtrova, jo vetëm për një arsye. Unë këtë po kërkoj: logjikën mbi qëndrimin rigid politik, që e kemi thirrur, e kemi kërkuar. Po flas shumë seriozisht.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg104">Ti thua ta ndërpres unë fjalën, se do të flasësh ti, por unë nuk mund ta ndërpres argumentin tim.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-26-3.u14" ana="#regular" who="#AL_PERS_EvisKushi">
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg105">Kryetar, procedura e votimit është: pro, kundër, abstenim. Ju nuk e ndoqët këtë procedurë. A ishte kështu apo jo, se jemi të gjithë dëshmitarë? Këshilltarë, a ishte kështu: pro, kundër, abstenim? A u ndoq kjo procedurë?! Jo, nuk u ndoq.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg106">Në çdo moment ka procedurë këtu në komision?!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg107">Unë kam dëshirë që të na ndjekin live dhe ta dinë se si jepet fjala për procedurë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg108">Mund ta marrësh fjalën.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-26-3.u15" ana="#regular" who="#AL_PERS_OgertaManastirliu">
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg109">Shumë faleminderit, kryetar!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg110">Jo, faleminderit për dhënien e fjalës. Për procedurë, në fakt, fjala jepet gjithmonë kur është strikt për procedurë, jo kur është për një diskurs politik.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg111">Për procedurë: ju hodhët në votim një kërkesë, për të cilën ne...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg112">Po, propozim.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg113">Ju hodhët një propozim, ku edhe nënkryetarja e komisionit, edhe zonja Nikolla, edhe unë, por besoj edhe të gjithë anëtarët e tjerë të komisionit nuk thamë që nuk e duam ministren në dëgjesë, por thamë që ministrja do të vijë në dëgjesë, pasi ne të kemi një përgjigje zyrtare të Ministrisë së Arsimit mbi këtë fakt. Nëse ju e doni ministren në dëgjesë edhe për çështje të tjera, t'i diskutojmë çështjet e tjera, të kërkojmë me shkrim, siç e kërkojmë, sipas praktikës së komisionit, informacionin nga Ministria e Arsimit dhe vendosim që ministrja të vijë në dëgjesë, ose nuk vendosim, sepse jemi të informuar nga shkresa. Këtë kemi thënë ne. Ju vendosët për ta përdorur edhe këtë kërkesë tuajën procedurale, që, në fakt, procedurale është të thërrasim ministren, por arsyeja dhe brendia pse po e thërret ministren ju, kryetar, e keni të paqartë. Për çfarë po e thërrisni ministren? A ka një arsye procedurale dhe ligjore, apo thjesht sepse doni të vijë ministrja? Ne po ju themi që le të presim përgjigjen dhe në mbledhjen e ardhshme të komisionit e diskutojmë dhe e hedhim në votim. Ju vendosët ta hidhni direkt në votim dhe vendimmarrja juaj për hedhje në votim është e njëanshme, nuk ishte në konsensusin e komisionit. Çdo vendimmarrje për hedhje në votim është e përbashkët. Pra, ne nuk e mbaruam diskutimin, por ju thatë: "Unë do ta hedh në votim" dhe ju përdorni pozicionin tuaj si kryetar i komisionit për ta hedhur çështjen në votim. Edhe hedhja në votim, si kryetar i komisionit, bëhet në konsensus, por ju thatë: "Unë do ta hedh në votim".</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg114">Në konsensus, pra. A i mbaruam diskutimet? Kjo është procedurale.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-26-3.u16" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg115">E kuptova. Ti thua ta hedhim në votim propozimin për votim. Hajde mendje, hajde!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-26-3.u17" ana="#regular" who="#AL_PERS_OgertaManastirliu">
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg116">Pse: hajde mendje, unë po flas për procedurë këtu.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-26-3.u18" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg117">Hajde, hajde ku ka arritur Parlamenti!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-26-3.u19" ana="#regular" who="#AL_PERS_OgertaManastirliu">
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg118">Së pari, nuk ju lejoj që të flisni në këtë gjuhë, sepse...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-26-3.u20" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg119">Gjuha ime, pse, si është gjuha ime?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg120">Po, si ato grimasat që paraqite pak më parë. Unë s'jam arush fotograf që të të fotografoj ty.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg121">Vazhdojmë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg122">Nuk ke mikrofon, është kot, domethënë!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg123">E mbarove fjalën për procedurë dhe je jashtë procedurës.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg124">Në rastin konkret, në qoftë se ju nuk dëgjoni argumentet...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg125">Po, propozoni dënim te Byroja e Hetimit e Parlamentit, se kështu e keni shndërruar. Më përjashtoni ca ditë, se, kush nuk ju pëlqen, e përjashtoni.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg126">Do të vij me sjelljen e keqe që kam, po sillem shumë keq.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg127">Nga ana procedurale ne e kemi për detyrë të thërrasim ministren. Këtë e ka të përcaktuar Rregullorja, komunikimi parlamentar: vjen anëtari i Këshillit të Ministrave për të paraqitur shqetësimet që kërkojnë deputetët të bëhen publike. Një gjë të tillë e kemi kërkuar tashmë. Nga ana ligjore, ne kemi bërë një kërkesë me 1/4-ën e firmave të komisionit...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg128">Ke munguar, se ke qenë në fushatë, s'ke faj. Këtë nuk po ta them me ironi, sepse s'ke faj, nuk ke dijeni për këtë ngjarje. Kemi kohë që e kemi bërë, por nuk na është përgjigjur; kemi caktuar edhe datën. Është bojkotuar ky komision. Është lajmëruar, por është bojkotuar nga këta anëtarë, që sot nuk dinin të votonin. Po them që ne duhet ta realizojmë dhe arsyetimi im ishte që kemi edhe këtë ngjarje. Madje, në parashtrimin tim thashë që nuk jam dakord që për çdo ngjarje të vijë ministri.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg129">Po, pra, ja e shikon që, kur dëgjon, logjika shtrihet...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg130">Po, sepse e kam përsëritur disa herë dhe nuk dua që të kalojmë në përsëritje. Pra, e kemi kërkuar dhe e bashkëngjisim si çështje, sepse ka shqetësime.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg131">Sot, po të kishte bërë deklaratë Ministria e Arsimit, ne nuk do të kishim një kërkesë të tillë, sepse ishte bërë.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg132">Tani pas kërkesës sonë...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg133">Duke ndërfutur këtë arsye, por që ajo duhet të vijë këtu, duhet të vijë me një këmbë! E kemi kërkuar ne, e kërkon Kushtetuta dhe Rregullorja, pastaj se çfarë pyetjesh i bëjmë ne, e dimë ne. Në qoftë se ju jeni dakord, jeni dakord; në qoftë se nuk jeni dakord, nuk jeni dakord! Këtu ndahet dhe nuk ka pse të bëni debat.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg134">Në qoftë se ju e keni mendimin ndryshe dhe nuk doni të dilni keq përpara partisë, atëherë e hedh unë edhe një herë tjetër në votim, ngrini duart! Nuk kemi as fotografin t’ju bëjë foto që ta çoni live.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg135">Atëherë, propozimi im është që të thërrasim ministren e Arsimit në komision për situatën në arsimin parauniversitar dhe në arsimin universitar, por edhe për ngjarjen e fundit që ka ndodhur.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg136">Ky është propozimi im.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg137">Kush është pro? Kundër? Abstenim? Erzeni është abstenim...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg138">Vazhdojmë me rendin e ditës.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg139">U mbyll situata.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg140">E deklarova atë, por do të bëjmë shkresën.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg141">Edhe një herë tjetër: kërkesa u quajt e arsyeshme dhe thashë: po, jam dakord me kërkesën dhe përmbi kërkesën ne kërkojmë ardhjen në seancë dëgjimore.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-26-3.u21" ana="#regular" who="#AL_PERS_EvisKushi">
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg142">Domethënë, jemi dakord të gjithë, sepse ishim ne të dy dakord, por mbase duhet dakordësia e të gjithëve.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-26-3.u22" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg143">Në Rregullore përcaktohet që marrëdhëniet me institucionet i ka për detyrë t’i ndërtojë kryetari i komisionit. Përderisa unë thashë dakord, shkresa do të bëhet në emrin tim.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg144">Unë jam ai që përfaqësoj komisionin dhe thashë: po, kjo shkresë do të bëhet. Nuk ka nevojë për një shkresë që të hidhet në votim tani. A jemi në Parlament, apo ku jemi?!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg145">Ju thatë të hedhim në votim nëse duhet të votojmë, sepse ju, ngaqë keni shumicën e votave, rrezik edhe gjërat që nuk duhet t’i them këtu, i hidhni në votim.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg146">Nuk ka gjë, Evis, u mbyll.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-26-3.u23" ana="#regular" who="#AL_PERS_EvisKushi">
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg147">Po i keqinterpretoni propozimet...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-26-3.u24" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg148">Jo, nuk po i keqinterpretoj, sepse u zgjatëm kot në një çështje. Kalojmë te pika e dytë e rendit të ditës, sepse kemi edhe të ftuarit. Ndërkohë, gjatë diskutimeve në parim ne kemi bërë parashtrimet tona, vërejtjet tona, kemi transmetuar edhe kërkesat e grupeve të interesit dhe si komision duhet të mbajmë një qëndrim të përbashkët, në raport edhe me kërkesat që universitetet, sindikatat, akademia i ka referuar i kanë drejtuar komisionit, të cilat i kemi shënuar të tilla edhe në raportin përfundimtar që ia dorëzojmë ministrisë përgjegjëse për buxhetin që t’i reflektojë të gjitha këto ndryshime dhe këto kërkesa.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg149">Para se të kaloj në bashkëbisedimin me të ftuarit, kërkoj nga ju dakordësinë që, në raport me kërkesat e parashtruara nga institucionet që kanë ardhur në seancë dëgjimore, a jepni dakordësinë që këto kërkesa janë legjitime, janë të mbështetura nga komisioni ynë në unison, apo keni vërejtje për t’i hequr? Kërkesat vijnë nga universitetet për grantin e mësimdhënies; vijnë nga Shkodra për çështjen e godinave, por edhe për grantin; vijnë nga universiteti i Elbasanit, nga universiteti i Durrësit. Kërkesa ka nga sindikatat për pagën e 13-të, për kontratën kolektive dhe për elemente të tjera të mënyrës së trajtimit të mësuesve. Vijnë nga sindikata e pavarur e universiteteve që vërtet kishte kërkesa shumë bazike, shumë të logjikshme dhe të arsyeshme.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg150">Pra, para se t’ua jap fjalën ose t’i bëjmë pyetje në qoftë se kemi ndaj të ftuarve, a jeni dakord me këtë set kërkesash të paraqitura nga institucionet për t’ua paraqitur seancës dhe Komisionit të Ekonomisë? A jeni dakord?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg151">Po.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-26-3.u25" ana="#regular" who="#AL_PERS_EvisKushi">
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg152">Faleminderit, zoti kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg153">Ne kemi qenë bashkërisht kur i kemi diskutuar që të gjitha kërkesat dhe jemi plotësisht dakord që këto kërkesa t’ia përcjellim Komisionit të Ekonomisë dhe Financave. Më pas Komisioni i Ekonomisë, i cili i mbledh kërkesat edhe nga komisionet e tjera, gjykon për mundësinë për t’i përmbushur, për t’i realizuar ato apo jo. Pra, kërkesat i kalojnë një herë komisionit, jo seancës plenare.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-26-3.u26" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg154">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg155">Atëherë, kalojmë te komunikimi me të ftuarit, meqenëse bëmë parashtrimin e kërkesave që kemi nga institucionet e tjera, nga universitetet, akademia apo sindikatat.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg156">Ju a keni një listë të këtyre kërkesave të marra në seancë dëgjimore nga ministria dhe të relatuara sot? Çfarë mund të zgjidhni dhe çfarë nuk mund të zgjidhni që edhe ne të jemi në dijeni, pra të dimë çfarë të kërkojmë në seancë, sepse mazhoranca nuk mund t’i kërkojë, ia kërkon vetëm Komisionit të Ekonomisë, ndërsa ne do ta vazhdojmë kërkesën tonë edhe në seancë? Ndoshta, kjo do të na ndihmojë që të bëjmë amendime apo propozime, por duhet edhe një qëndrim i ministrisë për listimin e kërkesave, sepse janë një sërë kërkesash dhe, duke i kontrolluar me radhë, sepse për këtë informacion jeni këtu ju, Ministria e Financave, përfaqësuesi i ka pasur edhe në seancë dëgjimore.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg157">Po.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-26-3.u27" ana="#regular" who="#AL_PERS_ErzenTola">
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg158">Përshëndetje të gjithëve!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg159">Faleminderit që na keni ftuar në këtë seancë!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg160">Në lidhje me listën e kërkesave që sapo na kërkuat, ne kemi mbajtur shënime nga seanca që ka qenë ministrja në komision për çështjen e buxhetit, por jo një listë kërkesash konkrete nga institucionet me vlera të argumentuara.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg161">Sigurisht, kjo listë, në qoftë se na vihet në dispozicion nga komisioni juaj, ne do të shikojmë gjithçka që mund të akomodojmë në vijim, por parimisht ne i mbetemi projektligjit, të cilin e kemi propozuar për pjesën tonë, për pjesën e arsimit parauniversitar dhe arsimit të lartë, ashtu siç është votuar në qeveri dhe siç është paraqitur për miratim.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-26-3.u28" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg162">Tani shoqërimi i kërkesave nga institucionet apo grupet e tjera, siç janë sindikatat, nuk besoj se patjetër duhet të vijnë me një pasqyrë financiare të detajuar, sepse ata nuk bëjnë analizën financiare të drejtpërdrejtë të buxhetit dhe duan një përgjigje për buxhetin total që ka në dispozicion Ministria e Arsimit për t’i zgjidhur ato kërkesa që kanë. Pra, ata drejtojnë kërkesën, ju përcaktoni koston financiare dhe mundësinë e realizimit dhe mosrealizimit, sepse midis tyre mund të ketë kërkesa që nuk mund t’i përballojë buxheti i Ministrisë së Arsimit dhe këtë e gjykoni ju, nuk e gjykojnë ata. Në qoftë se flitet për këtë, atëherë unë po të bëj sfidë ty, shumë thjesht, që ndër kërkesat, është kërkesa e universiteteve, e Konferencës së Rektorëve se ishin të gjithë rektorët këtu që e transmetuan, që duan mbështetje në shumën 2 milionë euro për t’i përmbyllur të gjitha pagesat e pedagogëve për 12 muajt e vitit. Pra, çfarë pasqyre financiare?! Ka përcaktuar shumën dhe kërkon një përgjigje reale, ndërkohë që paga e 13-të është paga e 13-të, e ka kontekstin financiar brenda. Çfarë tabele do të më sjellë mua sindikata në këtë rast?! Kërkesat që kanë universitetet për godinat, për kthimin në pronë të tyre, nuk kanë nevojë për tabelë financiare. Restaurimet, rregullimet dhe rikonstruksionet e tyre kanë nevojë laboratorët. Ju e dini sa kushton një laborator modern, sa është kërkesa, sipërfaqja që do të mbulojë, numrit të studentëve që do t’i përgjigjet. Kështu që mos thoni: nuk më keni sjellë këtë gjë dhe për shkak se nuk më keni sjellë këtë gjë, ju nuk keni përgjigje nga unë. Ky është absurditet!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg163">Sfida tjetër, po dakord, megjithëse nuk kanë sjellë tabela financiare, më listoni të gjitha kërkesat, që kanë paraqitur institucionet, sepse ato dorëzojnë një kopje elektronike këtu në komision dhe në momentin që ministria, largohet merr të gjitha kërkesat si procedurë pranë komisionit, sepse nuk janë gjëra për t’i thënë dhe për t’i lënë harresë, për t’i hedhur në debat dhe u krye. Pra, janë informacione që i kërkoni ju, i merrni, i reflektoni dhe sot na sillni një përgjigje.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg164">Për kërkesat e tyre, ku do të marrin një përgjigje ato, apo erdhën, e bënë dëgjesën dhe ikin?!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg165">Jo, në rastin konkret...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg166">Evis, ju lutem, mos ndërhyni për të gjitha gjërat që mendon se duhet bërë patjetër një ndërhyrje. Nuk kam asgjë politike në këtë rast, po them edhe një gjë: po, dua të jem unë i qartë dhe i ndershëm me ata që dëgjova, që nesër, kur dikush të më thotë: zoti drejtues i komisionit çfarë u bë me kërkesën tonë, unë të kem një përgjigje zyrtare, jo dëshirën time, apo t’i përgjigjem që nuk na kthyen një përgjigje dhe ata dalin në konkluzionin: po kush e pyet komisionin parlamentar.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg167">Unë po kërkoj një përgjigje konkrete nga sekretari i Përgjithshëm, sepse është figura numër dy e ministrisë dhe normal që ai duhej ta kishte bërë një gjë të tillë dhe sot të kishte ardhur i përgatitur për të dhënë përgjigje të tilla.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-26-3.u29" ana="#regular" who="#AL_PERS_EvisKushi">
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg168">Kryetar, faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg169">Mendoj se tani jemi në një fazë që vendimmarrja është e Kuvendit të Shqipërisë, nuk është më vendimmarrja e ministrisë. Ministria e ka sjellë propozimin, qeveria e ka sjellë propozimin, tani vendimmarrja është jona. Ne ramë dakord që të gjitha kërkesat, që na kanë ardhur, t’i miratojmë këtu në komision dhe t’ia përcjellim Komisionit të Ekonomisë, më pas ministria dhe qeveria do të jenë të detyruara që t’i reflektojnë ndryshimet që do të sjellë Kuvendi. Pra, në këtë rast besoj se ata janë në pritje se çfarë do të vendosim ne.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-26-3.u30" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg170">Po, në qoftë se ministria nuk i reflekton këto si kërkesa...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg171">Jo, t’i reflektojë, të japë një përgjigje për Konferencën e Rektorëve, të japë një përgjigje për sindikatat dhe për universitetet, sepse kjo është e domosdoshme, sepse, po u vendos dhe u mbyll...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg172">Kur bie gongu atje, nuk ka më zgjidhje. Por unë desha nga ju, pa hyrë te ky debati...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg173">Prisni se do t’jua jap, sepse nuk jemi në mbledhje ministrie.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg174">Pra, na i listoni këto kërkesa, na i listoni dhe i kemi marrë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg175">Kërkesat janë këto, sepse e dini çfarë dua unë?! Po të vëmë në pozitë të vështirë, por po e bëj me ndërgjegje të plotë. I konsideroni, apo nuk i konsideroni kërkesat? Këtu e kam, sepse ju merrni buxhetin, u tha u bë; këto dëgjesat tona marrin karakter thjesht formal, aq sa, po ta shikoni edhe ato shoqatat një ditë, nuk do të vijnë më në komision, madje nuk do të vijnë as universitetet.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg176">Po t’i vësh re, disa prej universiteteve dërguan punonjës të nivelit të dytë apo të tretë, nuk erdhën as vetë, sepse kaq vjet këtu: vijnë e bëjnë kërkesa, por kanë që nga viti 2013 që nuk marrin asgjë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg177">E kupton çfarë loje e shpifur është bërë kjo?! Prandaj dua t’i jap fund kësaj loje të shpifur! Ku është përgjegjësia juaj?! Pastaj në terma financiarë se si ecën si vazhdon është përgjegjësi tjetër, por le t’ia lëmë seancës, t’ia lëmë Kuvendit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg178">Ju si i keni reflektuar?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg179">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-26-3.u31" ana="#regular" who="#AL_PERS_ErzenTola">
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg180">Faleminderit, zoti kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg181">Unë iu përgjigja literalisht pyetjes që më drejtuat për listën, të cilën ju thashë që nuk e disponojmë, sepse lista vjen me procedurë në Ministrinë e Arsimit, pasi kalon nga ky komision i nderuar, na paraqitet neve. Sikurse ju thashë, ne merremi dhe argumentojmë ose i akomodojmë ato kërkesa, të cilat do të na vijnë nga ana juaj të përmbledhura dhe do të vendoset. Këtë jua sqarova.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg182">Ndërsa në lidhje me buxhetin, patjetër që i gjithë buxheti, kur është hartuar, sikurse kemi paraqitur edhe në relacion, në lidhje edhe me investimet, me arsimin e lartë dhe me arsimin parauniversitar, patjetër që është konsultuar dhe është përgatitur, sikurse është paraqitur.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg183">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-26-3.u32" ana="#chair" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg184">Zoti sekretar, do të ishte udhës që ju t’i kishit bërë konsultimet dhe t’i kishit kërkesat e grupeve të interesit atje në ministri! Ju këtë nuk e keni bërë, sepse i kemi pyetur universitetet dhe sindikatat as nuk i keni konsideruar, nuk i keni marrë fare parasysh. Tani ata i sjellin kërkesat këtu te ne, nuk jua dërgojnë ju. Ju i merrni nga ne. Edhe ne nuk jua sjellim juve, sepse prandaj bëhet seanca dëgjimore, që ju të njiheni me kërkesat dhe pastaj t’i merrni pavarësisht kohës, nëse është bërë para thirrjes, se ka edhe dëgjesa që bëhen pas ardhjes. Ju bëni detyrën tuaj, kurse ministrja tërheqë të gjitha kërkesat në rrugë ligjore nga komisioni përkatës. Nuk do t’i tërheqë, nuk do t’i përfillë, ky është standardi i sjelljes së ministrisë! Ju doni tabela financiare, por mos doni ndonjë lekë nga ato institucionet që të zgjidhin hallet e tyre, sepse këtu ka ngelur: sillni edhe ndonjë lekë ju nga fondet tuaja se do t’jua zgjidhim të gjitha problemet! Kërkesën e doni gati, tabelën financiare e dashkeni gati, edhe ca paketa lekësh dhe u krye! Po, çfarë janë këto përgjigje?!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg185">Në qoftë se nuk jeni të përgatitur për këtë gjë, thoni që nuk keni ardhur të përgatitur dhe ne vazhdojmë procedurën për votimin nen për nen dhe në tërësi, sepse ka një gjë, thirrja jonë këtu konsiston. Unë dua përgjigje edhe nga financat me arsyetim financiar, se prandaj është përfaqësuesi i Ministrisë së Financave, edhe nga ju si sekretar i Përgjithshëm. Në qoftë se nuk doni, shumë mirë, nuk doni, nuk e konsideroni, vazhdoni punën tuaj se bukur do t’ju dalë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg186">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg187">Atëherë, vijojmë.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg188">Unë jam shumë i qartë në raport me pyetjet që bëra. Pyetjet i bëra unë, kërkesat i parashtrova dhe nuk do të vazhdoj më me dialogun.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg189">Po vazhdoj me procedurën, sepse jam shumë i qartë.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg190">Po duhej t’i kishit bërë pyetjet, tani u bënë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg191">Kalojmë në votimin nen për nen.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg192">Vazhdojmë me pikën tjetër.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg193">Mbaroi situata, nuk i keni marrë, bravo ju qoftë, nuk i konsideroni.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg194">Vijon pika e dytë e rendit të ditës Vazhdojmë me votimin nen për nen të projektligjit “Për buxhetin e vitit 2026”.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg195">Hapim votimin nen për nen.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg196">Jo, unë zbatoj Rregulloren, jo si dua. Më vjen keq!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg197">Po të vazhdojmë me fjalë, nuk mbarojmë asnjëherë. Domethënë, ky është realiteti, u transmetua tashmë, nuk kemi pse i vendosim gjëra të tepërta.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg198">Vazhdojmë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg199">Neni 1. Pro?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg200">Hapim votimin nen për nen.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg201">Votojmë nenin 1, sepse ka këtu që nuk të lënë, janë shumë korrektë me procedurën dhe kam hall se marr penalitete të forta.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg202">Neni 1. Pro? Kundër? Abstenim?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg203">Miratohet.</seg>
+          <note type="comment">Nga neni 2 deri te neni 21 miratohen me të njëjtën procedurë votimi.</note>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg204">Kalojmë në votimin në tërësi të projektligjit “Për buxhetin e vitit 2026”.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg205">Sikurse është përdorur gjithmonë propagandë në buxhetet e të tjera, edhe ky del që është një buxhet shumë i madh, por nuk ka shumë lekë për arsimin dhe edukimin. Ndoshta i ka të gjitha 93% për shpenzimet operative apo edhe për gjëra të tjera.</seg>
+          <vocal type="interruption">
+            <desc>Diskutime pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg206">Atëherë, kalojmë në votimin në tërësi të projektbuxhetit. Pro? Kundër? Abstenim?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg207">Miratohet.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg208">Gjithashtu, kërkova edhe miratimin e procesverbalit të datës 3 nëntor. A e keni parë? Po, e keni parë procesverbalin?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg209">A keni vërejtje për procesverbalin? Nuk keni vërejtje. Domethënë, i keni lexuar të gjithë, jeni në rregull.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg210">Atëherë, kush është pro?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg211">Jemi pro procesverbalit!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg212">Ja këtu po, është ndërhyrje për procedurë. Kjo është e saktë.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg213">Faleminderit dhe takohemi në mbledhjen e radhës me Ministrinë e Arsimit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg214">Mbledhja mbyllet.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-26-3.seg215">MBYLLLET MBLEDHJA</seg>
+        </u>
+      </div>
+    </body>
+  </text>
+</TEI>

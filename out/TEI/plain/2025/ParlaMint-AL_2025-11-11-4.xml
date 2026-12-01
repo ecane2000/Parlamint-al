@@ -1,0 +1,513 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-11-11-4" xml:lang="sq" ana="#parla.sitting #reference">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2025-11-11</title>
+        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2025-11-11</title>
+        <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
+        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <respStmt>
+          <resp xml:lang="sq">Përgatitur nga</resp>
+          <resp xml:lang="en">Prepared by</resp>
+          <name>ParlaMint-AL</name>
+        </respStmt>
+        <funder>
+          <orgName xml:lang="sq">CLARIN ERIC</orgName>
+          <orgName xml:lang="en">CLARIN ERIC</orgName>
+        </funder>
+      </titleStmt>
+      <editionStmt>
+        <edition>5.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="49" xml:lang="sq">49 fjalime</measure>
+        <measure unit="speeches" quantity="49" xml:lang="en">49 speeches</measure>
+        <measure unit="words" quantity="10338" xml:lang="sq">10338 fjalë</measure>
+        <measure unit="words" quantity="10338" xml:lang="en">10338 words</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>Kuvendi i Shqipërisë; CLARIN ERIC</publisher>
+        <idno type="URI" subtype="handle">http://hdl.handle.net/11356/2004</idno>
+        <availability status="free">
+          <licence>https://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="sq">Ky punim publikohet nën licencën Creative Commons Attribution 4.0 International License (CC BY 4.0).</p>
+          <p xml:lang="en">This work is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).</p>
+        </availability>
+        <date when="2026-08-28">2026-08-28</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title type="main" xml:lang="sq">Procesverbal i Kuvendit të Shqipërisë</title>
+          <idno type="URI">https://www.kuvendi.gov.al/</idno>
+          <date when="2025-11-11">2025-11-11</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="sq">ParlaMint-AL: korpus i krahasueshëm i seancave parlamentare, i përputhshëm me ParlaMint v5.</p>
+        <p xml:lang="en">ParlaMint-AL: comparable parliamentary corpus of Albania, conforming to ParlaMint v5.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="text" occurs="1" />
+          <tagUsage gi="body" occurs="1" />
+          <tagUsage gi="div" occurs="1" />
+          <tagUsage gi="note" occurs="1" />
+          <tagUsage gi="u" occurs="49" />
+          <tagUsage gi="seg" occurs="269" />
+          <tagUsage gi="vocal" occurs="19" />
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="address">Kuvendi i Shqipërisë</name>
+          <name type="city">Tiranë</name>
+          <name type="country" key="AL">Albania</name>
+          <date when="2025-11-11">2025-11-11</date>
+        </setting>
+      </settingDesc>
+      <langUsage>
+        <language ident="sq" xml:lang="sq">shqip</language>
+        <language ident="en" xml:lang="en">English</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-08-28">: Initial conversion to ParlaMint 5.0 TEI XML.<name>ParlaMint-AL</name></change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#reference">
+    <body>
+      <div type="debateSection">
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u1" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg1">Përshëndetje!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg2">Fillojmë mbledhjen e komisionit. Sipas ligjit, e kemi kuorumin e nevojshëm. E deklaroj të hapur mbledhjen me këtë rend dite:</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg3">Miratimi i programit të punimeve të komisionit për periudhën 10 deri 28 nëntor 2025.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg4">Miratimi i kalendarit të komisionit për shqyrtimin e projektbuxhetit “Për buxhetin e vitit 2026”. Fillimisht do të bëjmë prezantimin e projektligjit nga Ministria e Financave, pastaj diskutimin në parim “Për buxhetin e vitit 2026”.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg5">Kanë konfirmuar pjesëmarrjen nga Ministria e Financave: zëvendësministri, zoti Endrit Yzeiraj; zoti Gentian Opre, drejtor i Analizës dhe Programit Buxhetor, dhe zoti Fran Brahimi, drejtor i Financave Vendore. Mirë se erdhët Nga Ministria e Brendshme, që do të hyjnë menjëherë pasi të prezantojë zëvendësministri i Financave projektbuxhetin shkurtimisht, kanë konfirmuar pjesëmarrjen: ministrja, Albana Koçiu; zëvendësministri, Julian Hodaj; sekretarja e Përgjithshme, Kledia Ngjela; drejtori i Buxhetit, Viktor Hysaj, drejtori i Përgjithshëm për Politikat e Rendit dhe Sigurisë Publike, Alban Laska, dhe drejtoresha e Kabinetit, Eni Dici.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg6">Fillojmë me pikën e parë:</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg7">Miratimi i programit të punimeve të komisionit për periudhën 10 deri 28 nëntor 2025. Kush është dakord? Kundër? S’ka. Abstenim? S’ka.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg8">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg9">Miratimi i kalendarit të komisionit për shqyrtimin e projektligjit “Për buxhetin e vitit 2026”, pra datat që kemi caktuar për të gjitha dëgjesat.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg10">E hedhim në votim. Kush është dakord? Kundër? S’ka. Abstenim? S’ka.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg11">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg12">Atëherë, fillojmë me shqyrtimin e pikës së tretë: prezantimin e projektligjit nga Ministria e Financave.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg13">Ia japim fjalën për prezantim zëvendësministrit, Endrit Yzeiraj.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg14">Ju lutem, shkurtimisht, në përgjithësi për të gjitha pikat që prek projektbuxheti, sidomos në lidhje me institucionet që mbulon ky komision.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg15">Fjala për ju, zoti Yzeiraj.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg16">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u2" ana="#regular" who="#AL_PERS_EndritYzeiraj">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg17">I nderuar kryetar,</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg18">Të nderuar anëtarë,</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg19">Faleminderit për mundësinë për ta prezantuar projektbuxhetin!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg20">Duke qenë se është hera e parë që jam në këtë komision gjatë këtij mandati, dua t'u uroj të gjithë anëtarëve të komisionit një mandat të suksesshëm në nivel politik, në nivel personal dhe në përmbushje të të gjitha objektivave tuaj.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg21">Projektbuxheti i vitit 2026 është një projektbuxhet i bazuar në 4 shtylla dhe 4 objektiva kryesorë, të cilët janë edhe objektivat e fushatës me të cilën Partia Socialiste garoi gjatë zgjedhjeve të 11 majit:</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg22">Objektivi i parë, i shpallur tashmë edhe botërisht, është rritja e nivelit të mirëqenies dhe mbrojtjes sociale për qytetarët, kryesisht për shtresat në nevojë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg23">Objektivi i dytë është rritja, ose garantimi i një rritjeje ekonomike të qëndrueshme.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg24">Objektivi i tretë është përshpejtimi i procesit të integrimit europian falë investimeve në çështje, që tashmë janë vënë në pah edhe nga Komisioni Europian, si çështje që kanë nevojë të mbështeten me investime.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg25">Objektivi i katërt, që është gjithmonë i rëndësishëm për Ministrinë e Financave, është që të gjitha këto të ndodhin në kuadër të një konsolidimi fiskal të vazhdueshëm.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg26">Projektbuxheti i vitit 2026 parashikon një nivel total shpenzimesh prej 886 miliardë lekësh, pra gati 9 miliardë euro. Kjo patjetër që në nivel nominal është vlera më e lartë që është siguruar ndonjëherë, por ajo më e rëndësishmja, është që në nivel të prodhimit të brendshëm bruto është një nivel shpenzimesh me mbi 31% të PBB-së, duke qenë një rekord.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg27">Siç e thashë edhe më parë, ky projektbuxhet ka pasur në synim dhe kryefjalë të tij reformën e pensioneve, mbështetjen e pensionistëve, sidomos të atyre që kanë pensione minimale. Të gjitha kategoritë e pensionistëve do të përfitojnë një bonus të përmuajshëm, tashmë të shpallur që në fillim, pra nuk është më një bonus ad-hoc. Ky bonus ka vlerën totale prej 100 milionë eurosh në këtë vit dhe do të arrijë vlerën e përvitshme prej 500 milionë eurosh deri në fund të mandatit, duke qenë në vlerë kumulative një investim prej 1,7 miliardë eurosh. Të gjitha këto fonde dalin nga buxheti i shtetit, nuk janë nga skemat tradicionale të pensioneve, pra janë fonde shtesë që do t'u vihen në dispozicion pensionistëve, sidomos atyre me pensione minimale. Të gjitha këto synojnë që deri në vitin 2030 pensionet të rriten dhe të sigurojnë nivele dinjitoze për pensionistët.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg28">Gjithashtu, do të ketë edhe një reformë në pagën minimale, qoftë në sektorin publik, qoftë në sektorin privat, e cila do të shkojë, duke filluar që nga 1 janari 2026, në 50 000 lekë të rinj, duke përfaqësuar kështu një rritje prej 25%, në raport me nivelin aktual. Deri në fund të mandatit kjo pagë minimale synon të shkojë në 70 000 lekë. I gjithë ky për këtë vit është një investim prej 100 milionë eurosh shtesë nga buxheti i shtetit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg29">Janë parashikuar rritje të diferencuara pagash edhe për një masë të lartë punonjësish në sektorët mbështetës dhe në sektorët ku ka punë të vështira edhe për sa i përket ngarkesës fizike.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg30">Arsyeja pse ky buxhet gjykojmë se është i suksesshëm lidhet, mbi të gjitha, me performancën ekonomisë shqiptare, e cila gjatë viteve të fundit ka siguruar jo vetëm një qëndrueshmëri, por edhe performancë të lartë. Rritja ekonomike, me pothuajse 4%, është tashmë e siguruar dhe parashikohet të vazhdojë në këto ritme edhe në vitet në vijim. Ajo që është shumë e rëndësishme, është që shkalla e papunësisë ka rënë në nivelin më të ulët historik prej 8,5%, ndërkohë që inflacioni, që ka qenë një nga shqetësimet kryesore jo vetëm në rajon, por në kontinent e më gjerë, në vitin 2024 ka qenë 2,2%, duke na lejuar edhe një lloj hapësire për të stimuluar në mënyrë të vazhdueshme edhe kërkesën.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg31">Investimet e huaja direkte kanë qenë dhe mbeten tepër të rëndësishme, duke u rritur me 7% vetëm vitin e shkuar.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg32">Mbi të gjitha, dhe më e rëndësishmja, sërish nga pikëpamja e Ministrisë së Financave, është se ky sukses është arritur duke siguruar një rënie të borxhit publik, i cili është në nivelin 54% për vitin 2024, që është niveli më i ulët që nga viti 2008. Pra, megjithëse kemi pasur një zhvillim ekonomik dhe investime të mëtejshme qoftë në mbështetje të shtresave sociale, qoftë në projekte të rëndësishme, që synojnë zhvillimin e ekonomisë, borxhi publik është ulur në mënyrë drastike në vitet në vijim. Kjo është shoqëruar me një përmirësim të vlerësimit të borxhit publik nga agjencitë kryesore të rejtingut, si Standard and Poor's dhe Moody's dhe ne synojmë që, me gjithë rritjen e investimeve gjatë viteve në vijim, niveli të shkojë nën 50% deri në 2030-ën dhe deri në 2035-ën të shkojë nën 45%, që është edhe objektivi që e kemi në ligjin organik të buxhetit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg33">Këto shpenzime, investime do të sigurohen falë të ardhurave që ne i gjykojmë në rritje edhe për vitin që vjen, por më duhet të theksoj, zoti kryetar, që nuk kemi për të pasur as rritje taksash, as taksa të reja në vitin në vijim dhe do të kemi sërish një sërë masash lehtësuese për sektorin e bujqësisë apo për formalizimin e mëtejshëm të sektorit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg34">Në raport me shpenzimet publike, dua të ndalem pak edhe në sektorin e mbrojtjes, që mbulohet nga ky komision, ky sektor do të jetë një nga sektorët që do të ketë një mbështetje të dedikuar në këtë buxhet, kjo edhe për shkak të angazhimit tashmë të shpallur për rritjen e shpenzimeve publike, në mbrojtje të angazhimeve që burojnë nga anëtarësimi ynë në NATO.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg35">Në vitin 2026 shpenzimet për mbrojtjen do t’i kalojnë 2,12% të PBB-së, duke arritur kështu zotimin e mëparshëm dhe do të pësojnë një rritje graduale në raport me përqindjen e GDP-së, duke kapur 3,5% të PBB-së deri në fund të vitit 2035. Ky është edhe angazhimi tashmë i të gjitha vendeve të NATO-s. Pjesa tjetër e angazhimit, që është 1,5%, sigurohet falë investimeve të rëndësishme që ne do të kemi në infrastrukturën publike, të cilat konsiderohen si investime mbështetëse që kanë edhe përdorim të dyfishtë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg36">Gjithashtu, në këtë buxhet kanë zënë një zë të rëndësishëm investimet në mjekësi dhe në arsim, të dyja me thuajse 3% të PBB-së, pra, duke arritur edhe një nivel jo thjesht nominal, por edhe në raport me PBB-në, nga më të lartët e arritur ndonjëherë në historinë e buxheteve të Shqipërisë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg37">Ngelen me prioritet të rëndësishëm edhe projektet infrastrukturore, jo vetëm rrugët, por edhe hekurudhat dhe investimet në rrjetin ujor, të cilat janë mjaft të rëndësishme edhe për sa i përket procesit të integrimit europian.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg38">Faleminderit për vëmendjen dhe mbetemi të hapur për pyetje!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u3" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg39">Faleminderit për prezantimin e përmbledhur të projektbuxhetit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg40">Ne si komision përgjegjës thërrasim këtu dhe diskutojmë parimisht me të gjithë titullarët e institucioneve, të cilat ne mbulojmë si komision. Kështu që, pa humbur kohë, ne do të fillojmë, duke ju uruar punë të mbarë! Mund të lini vetëm një përfaqësues këtu, nëse ka gjëra teknike që duhen diskutuar dhe menjëherë thërrasim ministren e brendshme, sepse sot kemi diskutimin e projektbuxhetit të vitit 2026 me Ministrinë e Brendshme.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg41">REPUBLIKA E SHQIPËRISË</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg42">KUVENDI</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg43">Komisioni për Çështjet e Brendshme dhe të Mbrojtjes</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg44">PROCESVERBAL</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg45">Tiranë, më 11.11.2025, ora 12:30</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg46">Drejton mbledhjen:</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u4" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg47">kryetar i Komisionit</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg48">Rendi i ditës:</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg49">Diskutimi në parim i projektligjit “Për buxhetin e vitit 2026” me Ministrinë e Brendshme.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg50">Marrin pjesë:</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg51">Bledar Çuçi, Olta Xhaçka, Klevis Balliu, Ilirian Pendavinji, Hysen Buzali, Aurora Mara, Isuf Çelaj, Agron Malaj, Erald Kapri, Flamur Noka, Besnik Brahimi, Kastriot Piroli, Ardit Bido, Romina Kuko.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg52">Mungojnë:</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg53">Fatmir Mediu dhe Bujar Rexha.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg54">Të ftuar:</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u5" ana="#guest" who="#AL_PERS_AlbanaKoçiu">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg55">ministre e Punëve të Brendshme</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u6" ana="#regular" who="#AL_PERS_JulianHodaj">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg56">zëvendësministër i Punëve të Brendshme</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u7" ana="#regular" who="#AL_PERS_KlediaNgjela">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg57">sekretare e Përgjithshme e Ministrisë së Brendshme</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u8" ana="#regular" who="#AL_PERS_ViktorHysaj">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg58">drejtor i Buxhetit në Ministrinë e Brendshme</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u9" ana="#regular" who="#AL_PERS_AlbanLaska">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg59">drejtor i Përgjithshëm për Politikat e Rendit dhe Siguresë Publike në Ministrinë e Brendshme</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u10" ana="#regular" who="#AL_PERS_EniDici">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg60">drejtoreshë e Kabinetit në Ministrinë e Brendshme</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u11" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg61">Atëherë, vazhdojmë mbledhjen.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg62">Kemi prezantimin nga zonja Albana Koçiu të projektbuxhetit të vitit 2026 për Ministrinë e Brendshme.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg63">Fjala është për ju, zonja Ministre.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u12" ana="#guest" who="#AL_PERS_AlbanaKoçiu">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg64">Faleminderit, i nderuar kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg65">Të nderuar deputetë të Komisionit të Sigurisë, Për vitin 2026 është fakt që Shqipëria do të ketë një buxhet shteti rekord, rreth 9 miliardë euro. Shumë pak vende në botë ia kanë dalë që të kenë një buxhet trefish më të lartë në një dekadë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg66">Kjo arritje e jashtëzakonshme është pa dyshim fryt i shumë arsyeve, siç është rritja ekonomike, turizmi, investimet e huaja apo avancimi i perspektivës europiane. Asnjë nga këta faktorë nuk do të kishte qenë i mundur pa sigurinë, që qëndron në bazë të gjithçkaje. Sot Shqipëria është një vend i sigurt, në fakt, një ndër më të sigurtët në Europë. Buxheti i vitit 2026 do të vijojë të rritë edhe më shumë standardet tona të sigurisë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg67">Më lejoni të them që në krye të herës se ky buxhet që prezantojmë për vitin 2026, është më i larti për Ministrinë e Punëve të Brendshme, 50 milionë euro më i lartë se buxheti aktual. Në dy vjet buxheti i Ministrisë së Punëve të Brendshme është rritur me 100 milionë euro. Kjo vlerë e buxhetit ka shumë lajme të mira brenda për t’u zbërthyer si për qytetarin, ashtu edhe për të gjithë efektivët dhe punonjësit në varësi të Ministrisë së Punëve të Brendshme. Për qytetarin ky buxhet e vendos atë në qendër të të gjitha përpjekjeve për të rritur më tej sigurinë e përgjithshme në vend, patrullimin në komunitet, numrin e shërbimeve të ofruara 24/7, veçanërisht nivelin e sigurisë në qarkullimin rrugor. Ndërsa për 12 432 punonjës të Policisë së Shtetit, për 1 491 punonjës të Gardës së Republikës, për 1 389 punonjës të shërbimit zjarrfikës, për 181 punonjës të vetë Ministrisë së Punëve të Brendshme, si dhe të gjitha ato institucione të tjera të varësisë së Ministrisë së Punëve të Brendshme lajmi i mirë është rritja e re e pagave që hyn në fuqi nga janari 2026. Ashtu si të gjithë punonjësit e administratës publike dhe ata janë pjesë e rritjes, që do të vijë si rrjedhojë e njësimit të normës së inflacionit me 2,5%, si dhe nga rritja e mëtejshme e pagës minimale në shkallë vendi në nivelin 500 euro. Ndërsa për rreth 11 500 efektivë të policisë me grada rritja është e trefishtë. Përpos njësimit të inflacionit, përfitojnë, gjithashtu, nga ndryshimi i formulës së vjetërsisë dhe nga përfshirja në lekë, si pjesë e pagës së tyre bonusin ushqimor, që deri më sot është dhënë si kartë ushqimore. Si rezultat, një inspektor i thjeshtë (mjafton të përmend disa shifra) nga një pagë 80 500 lekë që paguhet sot, me të gjitha shtesat, paga do të shkojë 100 000 lekë, ose 20% më shumë, flas këtu me lekë të reja; për një nënkomisar paga nga 95 500 lekë do të shkojë në 116 000 lekë; për një komisar, me të gjitha shtesat, paga nga 105 000 lekë shkon në 125 600 lekë dhe për një kryekomisar nga 115 500 në 136 000 lekë. Gjithashtu, rritje do të ketë edhe për drejtuesit, pra për gradën “Drejtues” dhe gradën “Drejtues i parë”. Në 12 vjet pagat, sipas kategorive, në Policinë e Shtetit janë rritur deri në 150%, por përpos kapaciteteve njerëzore, si dhe përpos mirënjohjes, statusi dhe dinjiteti që kjo rritje page sjell për të gjithë trupën e veshur me uniformë, buxheti do të mbështesë direkt edhe kapacitetet teknike të Policisë së Shtetit. Duke e thënë ndryshe, buxheti 2026 do të jetë një buxhet përmes të cilit do të bëjmë një tjetër kapërcim cilësor për sa u përket kapaciteteve tona teknologjike, inovacionit si dhe përdorimit të pajisjeve të zgjeruara apo inteligjencës artificiale për rritjen e sigurisë në vend.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg68">Midis projekteve kyçe, që do të mbështeten nga ky buxhet, është edhe ai i rinovimit dhe zgjerimit të sistemit të kamerave në përdorim nga ana e Policisë së Shtetit, si dhe avancimi i mëtejshëm i projektit të qyteteve inteligjente, që është i pari projekt kombëtar që automatizon dhe monitoron 24/7 sigurinë në akset kryesore kombëtare si dhe të rrugëve, shkollave apo hapësirave publike të qyteteve, të 20 qyteteve më të mëdha të vendit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg69">E treta, mbështesim investimet kapitale. Ky buxhet, me të gjithë listën e detajuar të projekteve që financon, do t’i përmirësojë më tej kushtet e punës së Policisë së Shtetit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg70">E katërta, buxheti do të mbështesë pa kushte avancimin e shpejtë të negociatave për anëtarësim, sidomos sa u përket kapitujve kyçë që Ministria e Punëve të Brendshme drejton, kapitujt 23 dhe 24.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg71">Pa u ndalur në të gjitha investimet e parashikuara një nga një, objektivat specifikë që ky buxhet do të realizojë, përpos atyre të deklaruar, janë: rritja e sigurisë rrugore përmes rritjes së patrullimeve në rrugë dhe përmes forcimit të shtuar të kontrollit mbi territorin; reduktimi i kohës së reagimit ndaj krimit në përgjithësi, me një fokus të posaçëm te krimi brenda familjes; rritja e hetimeve proaktive në bashkëpunim me agjencitë hetimore për krimet e rënda dhe korrupsionin, me një fokus të posaçëm tek identifikimi, konfiskimi dhe sekuestrimi i aseteve kriminale; rritja e numrit të punonjësve të policisë të pajisur me shërbime dhe pajisje IT, sipas standardeve teknologjike duke synuar pajisjen e tyre 100% brenda vitit 2028; përmirësimi i Regjistrit Kombëtar të Gjendjes Civile, që hap rrugë për edhe më shumë shërbime të digjitalizuara 24/7 me vulë elektronike për të gjithë qytetarët shqiptarë brenda apo jashtë vendit; mbështetja e operacionit për vendosjen e plotë të ligjshmërisë në territor lidhur me ndërtimet pa leje, ose përtej lejes së dhënë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg72">Sapo miratuam në Kuvend tri akte normative që forcojnë ndjeshëm mekanizmat e kontrollit, mbikëqyrjes dhe ndëshkimit, duke e bërë praktikisht të pamundur çdo formë abuzimi me territorin.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg73">Të gjitha janë pjesë e një filozofie të re për shtetin, në raport me territorin dhe mbikëqyrjen që shteti duhet t'i bëjë territorit. Pra, do të jetë një territor që nuk do të trajtohet më si plaçkë, por si hapësirë publike që u përket të gjithë qytetarëve dhe që garanton dinjitetin e tyre. Shumë e rëndësishme, gjithashtu, është që mbështet përpjekjen për të ndërtuar pa vonesë një adresar të saktë dhe të detajuar kombëtar, me të gjitha adresat e çdo ndërtimi apo biznesi në Shqipëri.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg74">Në përfundim, më lejoni të konstatoj se ky buxhet, pavarësisht vlerës së vënë në dispozicion, është domethënës për sa u përket ambicieve që ne kemi synim për të realizuar, duke nisur me rritjen e pagave për të gjitha institucionet ligjzbatuese, te roli i shtuar i inovacionit dhe të gjitha projektet e tjera që do të mbështeten. Buxheti i vitit 2026 sjell jo vetëm një rritje të mëtejshme të nivelit të sigurisë në vend, por edhe vazhdimin e atyre reformave transformuese që i hapin rrugë përfundimtare përfundimit të negociatave me Bashkimin Europian dhe anëtarësimit të vendit tonë brenda vitit 2030.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg75">Pa dyshim, lista e detyrave të shtëpisë është shumë e gjatë, shumë prej tyre janë objektiva kompleksë dhe të vështirë, por jam e sigurt që me buxhetin që prezantojmë për vitin 2026, kemi një armë të fuqishme në dorë që na pajis dhe na ofron të gjitha instrumentet dhe mekanizmat për të realizuar objektivat që i kemi vënë vetes.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg76">Shumë faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u13" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg77">Shumë faleminderit, zonja Ministre!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg78">Kalojmë te fjala e relatorit, në këtë rast relatori jam unë, pastaj fjalën e kanë kolegët që kanë pyetje, të cilat mund t’i adresojnë dhe në fund diskutimet.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg79">Atëherë, të nderuar kolegë,</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg80">E nderuar zonja Ministre,</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg81">Të nderuar të ftuar,</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg82">Sot na paraqitet për shqyrtim projektbuxheti i Ministrisë së Punëve të Brendshme për vitin 2026, i cili synon të garantojë edhe më tej forcimin e rendit publik, sigurinë kombëtare dhe shërbimeve ndaj qytetarëve. Dua ta them që në fillim se ka një ekuilibër shumë të mirë për sa i takon përputhjes që ka me objektivat strategjikë të qeverisë për sigurinë dhe mirëqenien.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg83">Gjithashtu, me kënaqësi konstatoj edhe adresimin e shumë shqetësimeve që u ngritën gjatë seancës dëgjimore që ne patëm, të cilat lidhen drejtpërdrejt me çështjet e sigurisë në Shqipëri.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg84">Po të shohim buxhetin e përgjithshëm, vëmë re një rritje të ndjeshme, ndoshta, një nga rritjet më të mëdha që ka pasur buxheti për linjën e Ministrisë së Brendshme në vitin 2026. Ky buxhet është 35,7 miliardë lekë dhe rritja në vlerë absolute është 4,7 miliardë lekë, nga ajo që kishim parashikuar për Ministrinë e Brendshme në vitin 2025, ose e thënë ndryshe, 50 milionë euro, siç e theksoi edhe ministrja, është rritja nga parashikimi i 2025-ës në 2026-ës. Në përqindje kjo rritje është 15% më shumë sesa ai i vitit 2025.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg85">Po ta shohim se ku është alokuar më së shumti kjo rritje, vëmë re se kryesisht e kemi në mbështetje të strukturës së Policisë së Shtetit dhe të Gardës së Republikës. Do t’jua them më poshtë se çfarë zërash lidhen drejtpërdrejt me objektivat që ka qeveria për rritjen e sigurisë dhe të mirëqenies në vend.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg86">Në mënyrë të përmbledhur, sipas zërave:</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg87">Së pari, shpenzimet e personelit janë rritur 11%, krahasuar me 2025-ën, ose 24,8 miliardë lekë më shumë sesa 2025-ta, dhe kjo përbën edhe zërin më të madh, pothuajse 70% të totalit të buxhetit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg88">Së dyti, për shpenzimet për mallra e shërbime rritja është rreth 2% më shumë nga viti 2025 apo 5,9 miliardë lekë; për investime me financim të brendshëm kemi 2,6 miliardë lekë, apo +142% më shumë sesa 2025-a. Së fundi, për investime me financim të huaj rritja është rreth 2,3 miliardë lekë apo me një rritje rreth 34%.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg89">T’i shohim sipas agjencive përkatëse: Buxheti për Policinë e Shtetit për 2026-ën parashikohet të rritet me 17% nga ajo që ne përcaktuam dhe miratuam për vitin 2025. Pa diskutim, këtu shpenzimet e personelit kanë një zë të veçantë dhe rriten me 12%, ndërsa për mallrat e shërbimet me vetëm 2%, pra duket qartë që rritja është fokusuar pikërisht në trajtimin dinjitoz të Policisë së Shtetit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg90">Prioritetet për këtë buxhet, që lidhen me Policinë e Shtetit, përfshijnë: forcimin e sigurisë publike dhe rrugore; rritjen e operacioneve të posaçme; hetimet proaktive kundër korrupsionit dhe pastrimit të parave, si dhe përmirësimin e pajisjeve teknologjike.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg91">Në lidhje me Gardën e Republikës për 2026-ën, Garda e Republikës ka një rritje me 9%.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg92">Edhe këtu kemi një rritje të shpenzimeve të personelit që shoqërohet me rritjen e pagave, ku buxheti parashikon 7% më shumë sesa në 2025-ën; për mallrat dhe shërbimet ka një rritje me 11%, ndërsa për investimet me financim të brendshëm me 67%. Kjo rritje synon përmirësimin e sigurisë së personaliteteve shtetërore dhe objekteve të rëndësisë së veçantë, një nga shqetësimet që e kemi pasur shumë edhe kohët e fundit, madje e diskutuam edhe në seancën dëgjimore me ministren.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg93">Për shërbimin e gjendjes civile prioritet mbetet pa diskutim modernizimi i Regjistrit Kombëtar të Gjendjes Civile; përmirësimi i infrastrukturës teknologjike dhe ndërtimi i një sistemi, të quajtur “Disaster Recovery”, për garantimin e vazhdimësisë së shërbimit. Kjo është një gjë shumë e rëndësishme, dhe besoj se këtë vit do të kemi ndërtuar plotësisht këtë sistem kaq të rëndësishëm.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg94">Në lidhje me masat financiare dhe reformat në mbështetje të punonjësve të policisë, pra një fokus specifik, i cili i adreson të gjitha shqetësimet që kemi pasur për trajtimin dinjitoz të policisë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg95">Projektbuxheti i 2026-ës parashikon indeksimin e pagave dhe vijimin e rritjes në të gjitha gradat deri në vitin 2027, siç e përmendi edhe ministrja, me fashat sipas gradave, pra është një rritje shumë e rëndësishme dhe besoj se tashmë po i japim dinjitetin e duhur, trajtimin e duhur dhe dinjitoz policisë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg96">Për sa i takon pjesës së pagës për vështirësi pune, janë planifikuar 170 milionë lekë; për shtesën e vjetërsisë 176 milionë lekë; për ndryshimin e skemës së kompensimit ushqimor kemi 1,4 miliardë lekë. Këtu vlen për t’u theksuar se ndryshimi i skemës konsiston nga mënyra e kompensimit nëpërmjet një karte, ku kufizohej marrja e këtij kompensimi ushqimor në supermarkete të caktuara, tashmë kemi kaluar në skemën, ku kompensimi financiar shkon drejtpërdrejt në llogaritë e çdo punonjësi të policisë, sipas përkatësisë dhe kategorisë që i ka të ndara.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg97">Në lidhje me orët shtesë dhe pagesat e orëve shtesë apo orët e natës, i cili ka qenë një shqetësim, kemi një financim 100% të këtij kompensimi, përkatësisht këtu janë alokuar 1,2 miliardë lekë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg98">Për sa u përket investimeve kryesore, pa diskutim, investimi kryesor për këtë vit do të jetë “Smart City” me 2,2 miliardë lekë, për sistemin e kamerave digjitale. Besoj se do të ketë një ndryshim cilësor të shumë aspekteve, që lidhen me sigurinë, sidomos me sigurinë rrugore, por jo vetëm me sigurinë rrugore, sepse do të jetë një instrument shumë i mirë edhe për policinë kriminale apo për aspekte të tjera të krimit, që tashmë do të monitorohen në rrugët dhe kryqëzimet kryesore në të gjithë Shqipërinë, si rezultat i këtij investimi shumë ambicioz të “Smart City”.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg99">Gjithashtu, kemi disa rikonstruksione apo ndërtime komisariatesh.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg100">Ministria e Brendshme ka planifikuar Krujën, Elbasanin dhe Sarandën për 2026-ën. Kemi parashikuar pajisje të reja për Policinë e Rendit dhe Gardën e Republikës, siç e thamë dhe rritje të investimeve për këto dy agjenci ligjzbatuese të rëndësishme.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg101">Janë parashikuar blerje automjetesh dhe pajisje në mënyrë specifike për Agjencinë e Mbikëqyrjes Policore dhe është parashikuar përmirësimi i infrastrukturës, siç e përmendëm shifrën, për ICT-në për gjendjen civile.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg102">Në përfundim, me kënaqësi vërej se projektbuxheti i vitit 2026 reflekton një qasje të balancuar ndërmjet rritjes së kapaciteteve njerëzore, teknologjike dhe infrastrukturore, në funksion të një policie më moderne, më efektive dhe më pranë qytetarit. Ndaj unë ftoj komisionin dhe të gjithë kolegët deputetë ta mbështesin këtë projektbuxhet, si një hap të domosdoshëm drejt forcimit të rendit dhe sigurisë në vend.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg103">Ju faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg104">Kalojmë në seancën e pyetjeve nga kolegët.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg105">Kush ka pyetje?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg106">Zonja Xhaçka.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u14" ana="#regular" who="#AL_PERS_OltaXhaçka">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg107">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg108">Disa nga pyetjet që dua të ngre, kanë lidhje me përqindjen e rritjes së buxhetit, krahasuar me 2025-ën, e cila është e dedikuar për sigurinë publike dhe për rendin. Pra, pak a shumë, si i keni prioritizuar këto shpenzime, duke pasur parasysh prioritetet kryesore në fushën e policimit, sidomos në luftën kundër krimit të organizuar, sigurinë rrugore, trafikun e drogës apo të armëve?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg109">Edhe pse kryetari i komisionit, edhe si relator i projektligjit, përmendi disa nga benefitet e “Smart City, për shembull, për sa i takon policimit apo të gjitha fushat që përmenda, por dua të di si e keni prioritizuar ju përqindjen e rritjes për sa i takon sigurisë publike dhe rendit?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg110">Për sa u takon emergjencave civile, si po përgatitet ministria për përballimin e krizave klimatike apo për menaxhimin e rreziqeve natyrore, si: përmbytjet, zjarret, tërmetet, larg qoftë, mos paçim të tilla, por a janë parashikuar fonde për bashkëpunim ndërinstitucional me Ministrinë e Mbrojtjes apo me pushtetin vendor në këtë fushë? Po ashtu, a do të ketë rritje të fondeve për bashkëpunimin me Frontex-in në zbatimin e marrëveshjeve të menaxhimit të kufijve me Bashkimin Europian? Si do të përdoren fondet për të trajtuar flukset e mundshme migratore apo edhe mbështetjen e azilkërkuesve?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg111">Së fundi, a do të zbatohen mekanizma për buxhetimin gjinor në programet e ministrisë, duke qenë se buxheti parashikon që 9,5% e shpenzimeve publike të jenë me bazë gjinore?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg112">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u15" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg113">Faleminderit, zonja Xhaçka!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg114">Marrim edhe disa pyetje të tjera nga kolegët, më pas vazhdojmë me përgjigjet.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg115">Zoti Çelaj.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u16" ana="#regular" who="#AL_PERS_IsufÇelaj">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg116">Faleminderit, zoti kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg117">E nderuar zonja Ministre, faleminderit për prezencën!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg118">Vërej dy gjëra: i kënaqur kryetari i komisionit për buxhetin, e kënaqur edhe ministrja, dhe shoh se situata qenka në rregull! Në praktikën e viteve të kaluara asnjëherë ministrat nuk kanë qenë të kënaqur me, por besoj se edhe ti do ta thuash më vonë në lidhje me buxhetin.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg119">Duke i bërë një analizë projektbuxhetit të vitit 2026 për rendin dhe sigurinë publike, shikojmë se Ministria e Punëve të Brendshme do të ketë 35,7 milionë lekë ose 1,3% të prodhimit të përgjithshëm bruto. Në pamje të parë kjo të krijon idenë e një rritjeje. Në fakt, po t’i hysh analizës së zërave të këtij buxheti, del se pjesa dërmuese shkon për paga dhe mirëmbajtje, pra rreth 60% e saj, ndërsa investimet në logjistikë, në teknologji, në hetime moderne mbeten minimale.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg120">Pyetja që kam: a është e mjaftueshme vlera e përcaktuar prej 2,5 milionë lekësh, një shifër simbolike kjo për një vend si yni, që është korridori i trafikut rajonal për qendrën e menaxhimit të kufirit?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg121">Pyetja e dytë: a janë parashikuar dhe, nëse po, sa është vlera financiare për trajnimet, specializimet e personelit, si dhe furnizimin me pajisje për hetimin e krimit ekonomiko-financiar?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg122">Pyetja tjetër: sa është parashikuar nga ana juaj në vlerë për t’u financuar lidhur me zërin për problematikat e sigurisë kibernetike, si Ministri e Brendshme, pa përfshirë Shërbimin Informativ Shtetëror?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg123">Pyetja e fundit ka të bëjë me gjendjen, në të cilën është Komisariati i Policisë në Tropojë, zonë të cilën e përfaqësoj në qarkun e Kukësit (Kukës, Has dhe Tropojë), i cili ka vite e vite që nuk e ka parë vlerën e investimeve, dhe shoh që as këtë vit, e kam kërkuar edhe vitin që kaloi, çdo vit e kërkoj, nuk keni parashikuar as edhe një gozhdë për ta vendosur në Komisariatin e Policisë në Tropojë. Them se është e domosdoshme për çfarë arsyesh?! Kush nuk e di, për të ardhur nga Tropoja në Tiranë duhet ta kalosh doganën katër herë, vajte-ardhje. Problematikat që ka zona: përsëri, edhe nëse nuk kalojnë kufirin, është një rrugë që është 240 kilometra vajtje-ardhje, si qafa e Luzhës që i themi ne dhe, po t’u siguroni atyre njerëzve, personelit të policisë, efektivëve të policisë Tropojë kushte pune, është edhe më e lehtë për sigurinë publike në vend, por edhe për drejtorinë rajonale në Kukës dhe për Drejtorinë e Policisë së Shtetit. Do të ishte mirë, zonja Ministre, që këtë periudhë të mendoni edhe diçka për rikonstruksionin e Komisariatit të Policisë Tropojë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg124">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u17" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg125">Faleminderit, zoti Çelaj!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg126">Pyetje tjetër?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg127">Po, zoti Balliu.</seg>
+          <vocal type="interruption">
+            <desc>Zoti Balliu flet pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg128">Faleminderit, zoti Balliu!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg129">Zoti Malaj, keni fjalën për të bërë pyetjet.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u18" ana="#regular" who="#AL_PERS_AgronMalaj">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg130">Faleminderit, zoti kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg131">Mendoj se ky është buxheti më i mirë i këtyre 3 dekadave, me një rritje goxha të madhe.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg132">Shikoj se 17% e rritjes është pikërisht për personelin, normalisht duhet, sepse personeli bën të gjithë punën dhe ka gjithë rëndesën e strukturës së sigurisë. Një sugjerim kam për rritjen e mbështetjes financiare për punonjësit të policisë, që punojnë larg vendit të banimit, që është shumë e rëndësishme, si dhe rritjen e vështirësisë në punë për strukturat e specializuara, duke filluar nga Garda e Republikës, RENEA, FNSH-ja, struktura operacionale e mbrojtjes së dëshmitarëve, që me të vërtetë kanë një mision goxha të vështirë. Këto janë sugjerimet nga ana ime, gjithsesi, shumë faleminderit, është një rritje goxha e madhe. Shpresojmë që në buxhetin tjetër ta kemi akoma edhe më lart, që t’i japim personalitetin dhe dinjitetin që ka punonjësi i policisë apo punonjësi i strukturave të sigurisë.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u19" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg133">Faleminderit, zoti Malaj.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg134">A ndonjë pyetje tjetër nga kolegët?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg135">Po, zoti Pendavinji.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u20" ana="#regular" who="#AL_PERS_IlirjanPendavinji">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg136">Faleminderit, zoti kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg137">E dëgjova me vëmendje relatimin tuaj dhe atë të ministres. Është vërtet një buxhet që bazohet në rritjen dhe mirëqenien. Në fakt, zonja Ministre, doja t’ju pyesja: a jeni e kënaqur me buxhetin që keni, apo do të donit ta kishit më shumë? Çfarë mund të bënit, po të kishit më shumë buxhet?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg138">Sa do të jetë buxheti për adresarin që do të krijohet dhe kur mund të mbarojë ky adresar?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg139">Buxheti për shërbimin zjarrfikës Të gjithë jemi koshientë, e pamë edhe sivjet, që kishim një situatë shumë të vështirë në periudhën korrik-gusht, zjarre masive gati në të gjithë Shqipërinë, si pasojë e ndryshimeve klimatike.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg140">Sa do të jetë buxheti për shërbimin zjarrfikës dhe çfarë do të ketë risi 2026-a ndaj 2025-ës për pjesën e shërbimit dhe si do të arrihet që të zgjidhet me sa më shumë efikasitet?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg141">Për pjesën e digjitalizimit në relacionin e buxhetit thuhet se do të rritet numri i shërbimeve, që do të merren në mënyrë digjitale nga gjendja civile, nga 25 shërbime në 2025 në 32, pra janë rreth 7 shërbime më shumë që do të ofrohen online. A mund të kemi një listë të këtyre shërbimeve që ofrohen?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg142">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u21" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg143">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg144">Zoti Kapri, a keni pyetje?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg145">T’i grumbullojmë të gjitha pyetjet dhe të përgjigjet pastaj.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u22" ana="#regular" who="#AL_PERS_EraldKapri">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg146">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg147">Kam një pyetje konkrete në lidhje me investimin prej 2,2 miliardë lekësh, pra 22 milionë euro, që keni parashikuar për vendosjen e kamerave në 20 qytete, por nuk kemi asnjë detaj në lidhje me këtë projekt, sepse tani kjo është një çështje e ndjeshme kudo midis çështjes së sigurisë, çështjes së mbrojtjes së privatësisë dhe përdorimit të të dhënave. Pra, ju jeni drejt modelit kinez, ku skanohet gjithçka me kamera inteligjente, fytyra e njerëzve e të tjera, apo jeni për një model europian, ku këto kamera përdoren edhe për qëllime të tjera? Pra, është diçka shumë sensitive në këtë aspekt dhe ne nuk kemi pasur një detajim të këtij projekti. Dakord, është e nevojshme të kemi kamera sigurie, por çështja është: sa larg shkojnë këto kamerat e sigurisë, sidomos çfarë kemi ratifikuar ne me konventa ndërkombëtare dhe duke pasur parasysh procesin që kemi drejt anëtarësimit në Bashkimin Europian? Pra, duhet ta dimë këtë gjë, para se ju të ndërmerrni tenderin përkatës.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg148">Në lidhje me çështjen e mbështetjes financiare dhe të rritjes së pagave të punonjësve të Ministrisë së Brendshme, të një personeli prej afërsisht 15 mijë vetash, në fakt, zonja Ministre, sërish një oficer i policisë në Shqipëri paguhet më pak se mesatarja e punonjësve publikë në tërësi.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg149">Po të shikojmë vendet e Bashkimit Europian, ne kemi një piramidë të përmbysur. Në fakt, këtë e kemi bërë ndër vite. Çfarë do të thotë kjo?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg150">Pra, në vendet e Bashkimit Europian janë disa shërbime publike, të cilat janë investime jetësore. Po them që mësuesit dhe policët paguhen mbi mesataren e nëpunësve publikë në tërësi.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg151">Unë tani po shikoj se si paguhen forcat e policisë në Gjermani dhe atje paguhen të paktën 20% më shumë krahasuar me mesataren që kanë në përgjithësi nëpunësit publikë. Ne e kemi përmbysur këtë gjë, kuptohet, kjo është një traditë e gjatë, por, edhe pse ju jeni në mandatin e katërt, nuk e keni rishikuar në këtë aspekt.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg152">Fenomeni që unë vë re është se në organikën e forcave të policisë shumica e punonjësve janë me arsim të mesëm, ndërkohë kemi kaq shumë të rinj që kanë studiuar për drejtësi, por nuk kanë interes të punojnë në Ministrinë e Brendshme, sepse pagat janë të ulëta. I njëjti fenomen ndodh edhe në arsim, madje studentët më të dobët janë bërë mësues, sepse pagat janë mizerabël.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg153">Që ta bëj më konkrete, nëse paga mesatare në sektorin publik është diku te 1,1 apo 1,2 milionë lekë, do të thotë që oficerit të policisë duhet t’i shkonte të paktën 1,4 milionë lekë. Në planin tuaj afatmesëm, a keni parashikuar një rritje të vazhdueshme, në mënyrë që të përmirësohet organika e Policisë së Shtetit, sepse është një shqetësim?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg154">Së dyti, në investimet që keni parashikuar vihet re se ka shumë pak teknologji, ka shumë pak mbështetje për hetime që sot konsiderohen si të rëndësishme, siç janë krimi financiar, krimi kibernetik, të cilat nuk i keni adresuar në buxhet.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg155">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u23" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg156">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg157">Fjala për zonjën Ministre, për përgjigjet e pyetjeve që bënë kolegët.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u24" ana="#guest" who="#AL_PERS_AlbanaKoçiu">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg158">Shumë faleminderit për pyetjet!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg159">Po e nis me radhë, pastaj nëse ka gjëra të patrajtuara, do të më plotësojnë kolegët.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg160">Për sa i përket buxhetit për sigurinë, dua ta theksoj edhe një herë, buxheti i vitit 2026 për Policinë e Shtetit parashikon një rritje në masën plus 17% në total. Rritja, sipas zërave të shpenzimeve, parashikohet të jetë si më poshtë: për shpenzimet e personelit rritja do të jetë në masën 12%; për mallrat dhe shërbimet rritja do të jetë në masën 2% dhe për shpenzimet për investime me financim të brendshëm rritja do të jetë në masën 217%, pra dyfish.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg161">Për sa i përket Gardës së Republikës, rritja për vitin 2026 parashikohet në masën 9% në total; për shpenzime personeli në masën 7%; për mallra e shërbime në masën 11% dhe për shpenzime me financim të brendshëm në masën 67%.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg162">Për sa i përket buxhetit për emergjencat civile, ku përfshihet edhe shërbimi zjarrfikës, buxheti i mbrojtjes nga zjarri për të gjitha bashkitë është 2,3 miliardë lekë në total. Në raport me vitin 2025, ka një rritje prej 9%. Shërbimi zjarrfikës ka përfituar rritje të ndjeshme në mbështetje financiare dhe në përmirësim të kushteve të punës.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg163">Ministria e Punëve të Brendshme, në bashkëpunim me strukturën e emergjencave civile dhe Ministrinë e Mbrojtjes, po ndërmerr një reformë për reformimin e shërbimit zjarrfikës. Unë e kam thënë disa herë edhe në dëgjesat që kemi kryer në bashkitë e vendit, ne kemi një shërbim zjarrfikës në nivel lokal të bashkive të organizuar dhe të pajisur mirë, por kur vjen puna në nivel kombëtar, për zjarre kombëtare apo emergjenca të nivelit kombëtar, që prekin 2, 3 apo më shumë bashki, duhet bërë një organizim më i mirë i punës dhe një reformim i strukturave përkatëse në këtë drejtim, duke forcuar më shumë koordinimin dhe bashkëpunimin ndërinstitucional.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg164">Është e vërtetë, ka disa struktura që merren me emergjencat civile dhe, pikërisht, për këtë arsye mendojmë të ngremë në nivel rajonal strukturat e menaxhimit të emergjencave civile, ku të përfshihen brenda jo vetëm shërbimi zjarrfikës, por emergjencat civile, Urgjenca Mjekësore Kombëtare, Forcat e Armatosura dhe Policia e Shtetit, pra të gjitha ato struktura të cilat ndërveprojnë dhe koordinohen bashkërisht kur vjen puna për emergjencat në nivel kombëtar.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg165">Ne sot kemi bashki të vogla, si: Finiqi, Leskoviku apo Delvina, të cilat i kanë të organizuara njësitë e shërbimit zjarrfikës, por e kanë të pamundur, për shkak të kapaciteteve, të organizohen dhe të shuajnë zjarre masive, ndërkohë është shumë më të thjeshtë në bashki të mëdha, si Durrësi apo Tirana, për të reaguar në zjarre masive që bien në pyje.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg166">Për të gjitha këto arsye, ne jemi duke bërë një reformë në organizimin e shërbimit zjarrfikës, ku domosdoshmëri ka edhe ngritja e kapaciteteve të punonjësve të shërbimit zjarrfikës, përmirësimi i infrastrukturës dhe përcaktimi i qartë i kritereve të punësimit në këtë shërbim. Kjo reformë, e cila në përfundim do të ketë edhe një vlerësim të impaktit financiar, do të kryhet në bashkëpunim të ngushtë me Bankën Botërore, që vjen si rezultat i rishikimit të legjislacionit aktual për shërbimin zjarrfikës. E gjithë kjo paketë masash do të diskutohet më shumë edhe këtu.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg167">Për sa i përket pyetjes për sigurinë kibernetike, aktualisht në buxhet kemi planifikuar 117 milionë lekë për problematikën e sigurisë kibernetike. Ndërkohë, nuk duhet të harrojmë që kemi edhe institucione të specializuara në këtë drejtim, siç është Agjencia Kombëtare e Sigurisë Kibernetike, e cila, gjithashtu, bashkëpunon me ne për t’i adresuar këto shqetësime. Ky është një fond i dedikuar në këtë pikë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg168">Për sa u përket përmirësimeve të kushteve të paraburgimit, gjithashtu, kemi të parashikuara një fond prej 15 milionë lekësh për përmirësimin e kushteve të paraburgimit...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg169">Po, në projektzbatim këtë vit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg170">Për sa i përket shqetësimit lidhur me formimin apo të nivelit me shkollë të mesme të punonjësve të policisë, mjafton t’ju them faktin se gjatë vitit 2024 në Akademinë e Sigurisë kanë studiuar dhe janë kualifikuar 1 105 punonjës dhe studentë. Janë 184 studentë të diplomuar në bachelor, 98 studentë janë certifikuar nga programet universitare dhe 823 studentë nga Kolegji Profesional i Formimit Policor. Ndërkohë, për vitin akademik 2025 – 2026 janë regjistruar 150 studentë të rinj në programin bachelor “Siguri dhe hetim” dhe në tetor të vitit 2025 nis programi i ri shkencor, master shkencor “Siguri dhe hetim”. Në total, përmes trajnimeve të specializuara dhe programeve të formimit, akademia ka trajnuar mbi 4 mijë efektivë dhe profesionistë për Policinë e Shtetit dhe agjencitë e tjera ligjzbatuese.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg171">Sigurisht, synimi ynë është që nevojat e Policisë së Shtetit të plotësohen akoma më shumë me kapacitete njerëzore, që kanë formimin e duhur për ta kryer këtë funksion kaq të rëndësishëm dhe profesional, për të ofruar shërbimin e duhur në komunitet.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg172">Për sa u përket kamerave të sigurisë, ky është një projekt që ne synojmë ta fillojmë në vitin 2026. Nëse jeni të interesuar për detaje, mund të vijmë dhe t’i diskutojmë në një seancë të posaçme.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u25" ana="#regular" who="#AL_PERS_ViktorHysaj">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg173">Për çështjen e nivelit të pagave për punonjësit e sistemit me gradë, dua të them se ka një rritje të konsiderueshme në mënyrë të veçantë për Policinë e Shtetit dhe për Gardën, por edhe pjesa e investimeve është rreth 1,1 miliardë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg174">Niveli i pagave sipas nivelit të gradave është ky: 252 mijë lekë për “Drejtuesin madhor”; 230 mijë lekë për “Drejtuesin e lartë”; 178 mijë lekë për “Drejtuesin e parë”; 158 mijë lekë për “Drejtuesin”; 141 mijë lekë për “Kryekomisarin” ose 1,4 milionë lekë me të vjetër; 1,1 milionë për nivelin “Nënkomisar” dhe 93 mijë lekë për punonjësit e rolit bazë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg175">Duhet theksuar se këtu nuk është përfshirë kompensimi ushqimor, që është rreth 15% e pagës së nivelit të ulët. Këtë vit është risi, sepse do të hidhet drejtpërdrejt në llogari dhe jo me produkte ushqimore. Kjo është në favor të punonjësve të policisë. Gjithashtu, në pagë nuk janë të përfshirë as orët shtesë suplementare dhe orët e natës, të cilat në total janë rreth 2,2 miliardë lekë në vit ose rreth 12% e pagës. Pra, për punonjësit e policisë, përveç pagës, që është e detyrueshme, garantohet edhe mbështetja me orët suplementare shtesë dhe kompensimi ushqimor.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u26" ana="#regular" who="#AL_PERS_OltaXhaçka">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg176">Patjetër, por jemi akoma në fazën e pyetjeve.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u27" ana="#regular" who="#AL_PERS_EraldKapri">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg177">Dua një saktësim nga ana juaj për orët shtesë, të cilat kanë qenë një shqetësim i vazhdueshëm për oficerët e Policisë së Shtetit, madje edhe tani që po flasim më çuan një mesazh dhe më pyesin: a do të zgjidhet në mënyrë automatike, që t’u kalojnë çdo muaj me rrogën, apo do t’jua jepni me muaj? Bëhet edhe pa kuptim situata, sepse ata punojnë me muaj të tërë orë shtesë, që mezi i presin oficerët e policisë...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg178">Një minutë, të lutem!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg179">Kjo ka qenë një traditë e shëmtuar e Ministrisë së Brendshme, për të cilën nuk është bërë kurrë transparencë, pra policët punonin me orar të zgjatur dhe orët shtesë nuk u paguheshin.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg180">Së dyti, ju thatë se dieta ushqimore është 15% e pagës, apo jo?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg181">Po, 15%.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg182">Ky ka qenë një shqetësim i mëparshëm, sepse ju nuk ua jepnit lekët në dorë, por u jepnit një kartë për të blerë ushqime në një supermarket të një biznesmeni. A vazhdon akoma kjo praktikë, apo do t’u jepni lekë?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg183">Jo, dua të ma thoni ju, zonja Ministre.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u28" ana="#regular" who="#AL_PERS_ViktorHysaj">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg184">Në këtë moment që po raportojmë, dhe në bazë të dhënave të 10-mujorit, janë paguar rreth 6 milionë euro për orët shtesë dhe për orët e natës, që janë të një kategorie edhe më të rëndësishme, sepse ekzekutohen drejtpërdrejt gjatë periudhës mujore të pagesës.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg185">Për pagesat e orëve suplementare mund të ketë pasur ndonjë situatë gjatë sezonit turistik, por pagesat janë bërë deri në fund të vitit, kjo për shkak të mbingarkesës. Faktikisht orët suplementare nuk mund të planifikohen saktësisht, sepse numri i shërbimeve është në raport me lëvizjet e tyre dhe orët suplementare jo gjithmonë janë në të njëjtin nivel, sepse varet nga aktivitetet, lëvizjet, turizmin dhe me angazhime të tjera. Pra, mund të kemi pasur vjet një situatë gjatë sezonit turistik, që u mbyll në fund të vitit, edhe këtë vit ne e kemi të garantuar, edhe me shtesat që morën me aktin normativ, pjesën e mbikohës së punës dhe nuk ka ndonjë problem. Pra, vitin tjetër, të paktën në bazë të dhënave që ne kemi për projektbuxhetin dhe me rritjen që është bërë, nuk do të ketë ndonjë problem, do të garantohen në masën 100%.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg186">Për pjesën e ushqimit, parvjet është aplikuar me pagesë të drejtpërdrejtë, por edhe këtë vit do të bëhet me pagesë të drejtpërdrejtë në llogari, si element i pagës.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg187">Nuk do të jetë me ato, se e konfirmoi edhe ministrja.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u29" ana="#regular" who="#AL_PERS_OltaXhaçka">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg188">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg189">A ka pyetje të tjera?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg190">Atëherë, fjala për ministren për përgjigjet.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u30" ana="#guest" who="#AL_PERS_AlbanaKoçiu">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg191">Për t’iu përgjigjur shqetësimit lidhur me pagesat për punonjësit e policisë që punojnë larg vendbanimit të tyre, aktualisht jemi duke rishikuar një skemë që trajton, nga njëra anë, largësinë nga vendbanimi, e cila sot që flasim paguhet, por ndërkohë edhe shqetësimin që është në disa zona, ku ka vështirësi në plotësimin me efektiv policie. Kryesisht shqetësimi i përcjellë nga Drejtoria e Përgjithshme e Policisë së Shtetit është për strukturat, të cilat, për shkak të specifikave dhe kompleksitetit që kanë, hasin vështirësi në plotësimin me efektivë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg192">Ne jemi duke punuar për ta qasur këtë problem edhe me instrumente incentivuese dhe motivuese në pagë, duke i dhënë mundësi Drejtorisë së Përgjithshme të Policisë, nëpërmjet fondeve të vëna në dispozicion, që ta qasë edhe këtë element për struktura të posaçme dhe jo vetëm, por edhe për njësi organizative që janë të vendosura në këto territore, që, për shkak të vendosjes së tyre gjeografike kanë vështirësi në rekrutimin e efektivëve të nevojshëm. Kjo do t’u bashkëngjitet të gjitha shtesave, të cilat sot efektivët e policisë marrin për shkak të kushteve të veçanta të punës, për shkak të punës larg vendbanimit të tyre dhe të gjithe elementeve të tjera të kompensimit të pagës, ashtu siç i referuam.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg193">Ndërkohë, për të bërë edhe një qartësim për komisionin, aktualisht me financim të Komisionit Europian jemi duke zbatuar fazën e dytë të projektit EU4LEA, i cili ka në dispozicion një buxhet prej 10 milionë eurosh. Ky projekt ka në fokus dhe targeton ngritjen e kapaciteteve kombëtare për hetime komplekse për krimin e organizuar, krimet financiare, krimet kibernetike, rikuperimin e aseteve dhe bashkëpunimi ndërkombëtar, si dhe pajisjen dhe modernizim e infrastrukturës, teknologjisë dhe informacionit dhe mjete operative të agjencive ligjzbatuese, për të siguruar hetime efektive dhe qëndrueshmëri institucionale.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg194">Në fakt, ky është një projekt i rëndësishëm, sepse prek jo vetëm strukturat e Policisë së Shtetit, por edhe Ministrinë e Punëve të Brendshme, Ministrinë e Drejtësisë dhe institucionet e drejtësisë. Ne besojmë fort se do të jetë një vlerë e shtuar në formimin dhe ngritjen e kapaciteteve të agjencive tona ligjzbatuese në kuptim të përmirësimit të sigurisë publike.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u31" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg195">Faleminderit, zonja Ministre!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg196">A ka ndonjë pyetje që nuk mori përgjigje?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg197">Për cilën pyetje zoti Çela, për komisariatin?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg198">Për paraburgimin?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u32" ana="#regular" who="#AL_PERS_ViktorHysaj">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg199">Me rritjen e buxhetit të investimeve, në diskutim edhe me ministren dhe me grupin e menaxhimit strategjik, investimet mund të rishikohen. Duke pasur parasysh se kemi një shtesë të konsiderueshme në investime, dhe në bazë të legjislacionit financiar mund të rishikohet lista e investimeve, e cila do të diskutohet edhe me strukturat e Policisë së Shtetit, pasi, sipas legjislacionit në fuqi dhe kompetencave që ka në ligj, Policia e Shtetit e propozon vetë detajimin e buxhetit, që mund të jetë objekt rishikimi tek investimet, pasi lista e investimeve është pjesë e ligjit, por nuk e përjashton mundësinë e rishikimit në raport me projektet e tjera të rëndësishme që mund të ketë.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u33" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg200">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg201">Fjala për zotin Balliu, për pyetjen që nuk mori përgjigje.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u34" ana="#regular" who="#AL_PERS_KlevisBalliu">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg202">Pyetja ime ishte në lidhje me buxhetin: si e justifikoni faktin që buxheti nuk pasqyron prioritete strategjike për luftën ndaj krimit të organizuar dhe pastrimit të parave, në veçanti ndaj pastrimit të parave, duke iu referuar këtu raporteve ndërkombëtare?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u35" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg203">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg204">Fjala për zonjën Ministre.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u36" ana="#guest" who="#AL_PERS_AlbanaKoçiu">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg205">Jo pa qëllim referova projektit që jemi duke zbatuar aktualisht, me mbështetjen e Bashkimit Europian, që synon të targetojë edhe këto fenomene, si dhe të përmirësojë akoma më shumë veprimtarinë tonë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg206">Të gjitha buxhetet në një drejtim shkojnë, por e rëndësishme është që, krahas buxhetit të shtetit (se në fund të ditës efektivët dhe punonjësit e Policisë së Shtetit dhe jo vetëm paguhen nga ky buxhet), së bashku me mbështetjen e partnerëve ndërkombëtarë, të gjithë punën e përbashkët do ta çojnë në atë drejtim, me qëllim që të garantojmë, të ruajmë dhe të përmirësojmë akoma më shumë standardet, sigurinë dhe rendin publik në Shqipëri. Pra, të gjitha buxhetet në këtë drejtim shkojnë, së bashku me buxhetin e shtetit dhe me mbështetjen e projekteve, që jemi duke zbatuar aktualisht, te rezultatet e punës së përbashkët.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u37" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg207">Faleminderit, zonja Ministre!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg208">A ka pyetje për ministren nga kolegët, që të kalojmë më pas në diskutim? Ministrja ka një agjendë dhe duhet të ikë, ndërsa përfaqësuesit e ministrisë do të jenë këtu për të diskutuar. Nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg209">Faleminderit, zonja Ministre, që ishit në komision 4 orë dhe për të gjitha diskutimet dhe përgjigjet shteruese që morëm!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg210">Ju urojmë punë të mbarë dhe suksese me buxhetin e ri! Shpresoj që të shpenzohet i gjithë buxheti dhe, më mirë akoma, të merrni edhe shtesa gjatë vitit 2026 për plotësimin e objektivave!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg211">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u38" ana="#guest" who="#AL_PERS_AlbanaKoçiu">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg212">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg213">E vlerësoj të gjithë debatin dhe diskutimin që bëmë bashkërisht, sepse të gjithë së bashku mund të japim një dorë akoma më shumë dhe mund të jemi një vlerë e shtuar për t’i çuar aty ku duhet të gjithë reformat, por edhe objektivin e përbashkëta, për një Shqipëri më të sigurt dhe më të suksesshme.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg214">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u39" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg215">Shumë faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg216">Kalojmë në diskutime.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg217">Fjala për zotin Balliu, për diskutime.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u40" ana="#regular" who="#AL_PERS_KlevisBalliu">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg218">Edhe një herë faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg219">Unë e pyeta dy herë zonjën ministre, herën e parë nuk më ktheu fare përgjigje, ndërsa herën e dytë tha: do të na e zgjidhin ndërkombëtarët, raportet e të cilëve, gjë që e tha një apo dy orë më parë, janë të pasakta, sepse ne i kemi më të sakta. Pra, lloj-lloj agjencish.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg220">Unë nga fondet e Bashkimit Europian nuk pres ndonjë gjë të madhe, sepse ata, siç kanë bërë me fondet IPARD, na shohin si një vend i korruptuar dhe nuk i sjellin fondet, sepse thonë: fondet vidhen. Ndaj unë ju pyeta: a kemi ne ndonjë masë? Pse nuk ka kërkesë nga Ministria e Brendshme në lidhje me një buxhet specifik për ta ndihmuar Policinë e Shtetit që të bëjë hetimet ndaj krimit të organizuar dhe karteleve, që janë ndër më të sofistikuarat, që kanë një buxhet jashtëzakonisht të madh, me fonde të pafundme? Përgjigjja që unë mora ishte: do ta bëjmë me aleatët. Kjo është anormale, sipas mendimit tim, duke referuar këtu se prioriteti i Policisë së Shtetit dhe i Ministrisë së Brendshme duhet të jetë lufta kundër pastrimit të parave, kundër drogës dhe kundër krimit të organizuar. Gjëja e fundit që kërkon në buxhet Ministria e Brendshme është pikërisht kjo.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg221">Dëgjova të thuhej këtu pafund: kemi marrë buxhetin më të madh, kemi buxhetin më të madh. Është normale që keni buxhetin më të madh, sepse keni taksat më të larta në rajon. Nuk keni ndonjë fond tjetër, nuk është se i sjell ministria paratë nga xhepi i ministres. Fondi i buxhetit rritet se u merrni më shumë para qytetarëve shqiptarë dhe kemi taksat më të larta në rajon. Buxheti, për të cilin ju flisni, 68%, jo 60%, shkon vetëm për paga, nuk shkon për të bërë punën, për të luftuar krimin e organizuar apo kartelet. 68% i keni për paga. Nuk ka pse të qeshni, zotëri. Unë po ju them se pse nuk po na kërkoni më shumë para, për t’ju dhënë juve mundësinë që t’i luftoni këta? Këto janë kartele që kanë buxhet ...</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg222">8 miliardë euro i ka vetëm Çopja, për të mos folur për Çelën, të cilit nuk kanë guximin as t’i përmendin emrin. Me çfarë do t’i luftoni ju, me një buxhet 2,5 milionë lekë? Të bëhemi seriozë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg223">Keni kërkuar këtu për infrastrukturën, duke thënë: do të përgjigjemi ne për 13 minuta, ndërkohë që krimi këtu bën namin nga mëngjesi deri në darkë dhe nuk përgjigjeni për 13 ditë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg224">Së dyti, folët për buxhetin dhe thatë se do të rritet me 4%, që për vendet e zhvilluara, dhe ne pretendojmë se jemi, duhet të ishte 7 ose 8%. Ndërkohë, të gjitha këto kërkesa dhe parashikime ju i bëni sipas dëshirës suaj, sepse qoftë Banka Botërore, qoftë edhe FMN-ja tani në fund, jua kanë ulur parashikimin për rritjen ekonomike. FMN-ja e ka 3,3%, ndërsa Banka Botërore thotë 3,1%.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg225">Ju nga e merrni këtë rritje ekonomike, që vini me këtë buxhet? E specifikoj: ka një formë për të thënë kemi 9 miliardë euro. Mirë do të ishte që nga këto 9 miliardë euro një pjesë të shkonte te siguria dhe jo tek tuneli i Llogarasë, që e pamë çfarë është. Shkojnë buxhetet për afera korruptive dhe nuk ka pastaj për Policinë e Shtetit, nuk ka për rritje rrogash, nuk ka për rritje pensionesh, sepse buxheti shkon nëpër xhepat e të tjerëve. Pastaj thonë këtu: ne do të përgjigjemi për 13 minuta kur të kalojë ai me monopatinë, ndërkohë që policët janë në pikë të hallit. Me çfarë do të përballet ai me Suel Çelën në Elbasan?! Çfarë do të bëjë polici i Elbasanit me strukturën e përgjysmuar në Elbasan?!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg226">Në këtë kontekst, po jua them edhe një herë, ne po flasim për t’i ardhur në ndihmë sigurisë, sepse e vlerësojmë si gjënë më të rëndësishme. Për hir të së vërtetës, kërkesat buxhetore janë propagandistike, nuk kanë të bëjnë me punën e rëndë dhe tejet të vështirë që ka kjo ministri, njerëzit që punojë aty, dhe patjetër në veçanti Policia e Shtetit. Në qoftë se do të donim të bënim diçka edhe për të ndihmuar ekonominë, po të doni ju edhe për të ndihmuar buxhetin, që ju e keni kaq shumë merak, do të ishte pikërisht që të goditej krimi i organizuar në palcë. Palca e krimit është paraja, se edhe po të arrestosh një prej tyre, dalin 20 të tjerë nga këta, ndaj merru paratë. Për një njeri që ka një kullë nuk mund të thuash se ke arritur sukses se i more një apartament në Qerret.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg227">Sipas mendimit tonë, në qoftë se duam të luftojmë krimin e organizuar, ky projektbuxhet duhet përqendruar tek armët që duhet të keni ju për t’i luftuar ata. Ata janë shumë herë më të sofistikuar. Po marr vetëm rastin e sulmeve kibernetike që ne kemi pasur, ku ishim komplet të pambrojtur: doli numri i kartës së identitetit, rroga, kur ka punuar si ka punuar, targa e makinës, ku ka fjetur, pse nuk ka fjetur, doli gjithçka dhe ne ishim komplet të pambrojtur. Vjen buxheti për sigurinë kibernetike, që është kriza më e madhe e sigurisë që do të ketë, jo Shqipëria, por e gjithë bota dhe ne vijmë me buxhetin më të ulët në të gjithë rajonin, ndërkohë që në të gjithë rajonin ne jemi të parët dhe të vetmit që jemi sulmuar. Fqinjët tanë e kanë buxhetin të shumëfishtë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg228">Kur themi 9 miliardë, i bie që kemi bërë gjithë këtë buxhet, por nuk mjaftuaka ky buxhet historik, i jashtëzakonshëm dhe kaq i madh që t’i orientojnë paratë te puna juaj, te siguria e vendit?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg229">A e keni parë sa buxhet marrin ministritë e tjera, Infrastruktura dhe Energjia? Kanë 68% të buxhetit. Unë mendoj se jeta e njerëzve këtu është më e rëndësishme. Buxheti për rajonet e policisë apo për Policinë e Shtetit në tërësi është shumë herë më i rëndësishëm, ndërsa ne këtu diskutojmë: a kanë ata kartë për të marrë ushqim në dyqan? Këtu ka degraduar policia jonë. Ndërkohë që ata luftojnë kartelet më të pasura të globit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg230">Zotërinj, përfaqësues të Ministrisë së Brendshme, dua t’ju kërkoj juve që t’u kërkoni kolegëve tuaj të qeverisë që ta rishikojnë buxhetin në lidhje me çështjet e sigurisë, të shohin se mos heqin disa fonde nga këto projektet e tuneleve të korrupsionit dhe t’i kthejnë në dispozicion të Policisë së Shtetit, të Gardës, pra të atyre që përballen çdo ditë duke rrezikuar jetën që ne të flemë gjumë rehat, t’jua kthejnë edhe juve si ministri që ta krijoni atë agjenci që ju kërkova.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg231">Keni krijuar 700 agjenci për turli lloj çështjesh që keni pasur ju dëshirë. Keni nxjerrë akte normative, 1 herë në 4 ditë dilni me akt normativ për të shembur këtë e për të bërë atë. Po pse nuk e merrni me kaq emergjencë ju hetimin e pasurive të krimit të organizuar dhe të kullave? Aty është pastrimi i parave, agjencitë imobiliare janë, ja këto që nxjerr ky, duke thënë: e solla nga Italia unë dhe do vij të blejë gjysmën e Shqipërisë agjencia imobiliare, se do të rriten çmimet. Kush do t’i blejë këtu? Studentët shqiptarë, që nuk mbulojnë dot me 400 apo 500 mijë lekë muajin qiratë, do të blejnë me 7 mijë euro metrin katror?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg232">Pastrimi i parave është nyja ku mund t’i godasim kartelet sot dhe i keni te kullat. Krijojeni këtë, kërkoni buxhet për këtë dhe hajde t’ju mbështesim në luftën kundër tyre. Ju nuk krijoni buxhet për këtë se nuk keni në plan t’i luftoni këta. Unë ju ftoj që, në qoftë se doni të bëni një gjë të rëndësishme, flisni edhe me kolegët e qeverisë suaj, kërkoni buxhet për të luftuar krimin dhe jo të bëni propagandë në televizor. Nuk mund të ngelet Policia e Shtetit shqiptar te karta për të marrë ushqime në supermarket. Rrogat e Policisë së Shtetit janë më të ulëtat në rajon, ndërkohë që ata përballen me bandat më të rrezikshme në Europë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg233">Kaq mjafton për të treguar se çfarë buxheti është ky.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg234">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u41" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg235">Faleminderit, zoti Balliu!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg236">Fjalën për diskutim e ka kërkuar zoti Malaj.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u42" ana="#regular" who="#AL_PERS_AgronMalaj">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg237">Kam diçka në lidhje me pjesën e smart city. Duke qenë se vij nga bashkia dhe kam qenë pjesë e smart city, dua t’ju pyesja: këto 20 qytetet selektohen nisur nga numri i popullsisë? Në projektin e parë smart city ishin 7 bashki si, Mati, Shkodra, Vlora, Tirana, Berati, me sa mbaj mend edhe Kuçova...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg238">Po marr pak kohë nga diskutimi i kolegut.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg239">Ky është mungesë koncepti dhe vizioni, sepse të bësh një krahasim të policisë apo të buxhetit, ndërkohë që ne themi është buxheti më i madh. Mua më kujtohet buxheti i dikurshëm, me keqardhje, duke qenë se vij nga pjesa e uniformave, ku Policia e Shtetit ishte katandisur në një polici, jo që nuk zbatonte misionin e saj, por ishte edhe për të të ardhur keq. Mbaj mend makinat që i shtynin punonjësit e policisë, karburantet 2 apo 3 litërshe që u fusnin makinave apo 1 uniformë në 10 vjet për punonjësit e policisë në rrugë, ndërsa sot normalisht ka një ndryshim shumë të madh.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg240">Kolegu flet për kartele, sepse kolegu është shumë lart te kjo pjesë. Dua t’ju them: shumë përgëzime, sepse ky është një buxhet që i kthen dinjitetin Policisë së Shtetit, shpresojmë që vitet e ardhshme ta keni akoma më të madh buxhetin. Po të bësh një krahasim me pagat e rajonit, nuk e di ku i merr të dhënat, siç duket ka ndonjë ChatGPT personal, por të dhënat janë që edhe në rajon Policia e Shtetit me pagat është shumë më konkurruese se vendet e rajonit të Ballkanit Perëndimor.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg241">Megjithatë, shpresojmë që në të ardhmen do t’i kemi akoma edhe më të larta, ndaj ta mbështesin edhe më shumë.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u43" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg242">Fjalën e ka zoti Balliu për replikë, 2 minuta.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u44" ana="#regular" who="#AL_PERS_KlevisBalliu">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg243">Unë nuk e di pse e keni kap keq me ChatGPT-në. U tha që Diella do të bëhet me 83 kalamaj. Kështu që, ju e keni zyrtare, e keni linjë partie atë punë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg244">Është e vërtetë ajo puna e makinave, pra që ju keni marrë makina të reja, por nuk ka përfituar policia, ka përfituar Papuli me atë punë. I morët ato atje, bëtë një koncesion, bëri disa lekë ai. Unë po ju them që paratë të shkojnë për luftën kundër krimit. Jua thashë edhe më parë që kriminelët në kohën e Partisë Demokratike shkonin në burg, ju i nxorët nga burgu dhe i futët në punë në Bashkinë e Durrësit. Apo jo? Ne e kishim në burg atë. Tani e mori Spanja. Si mund të flasim ne? Ata nuk shkonin në Parlament. Kemi pasur debate dhe nuk kemi rënë dakord për asnjë gjë, por ne nuk kemi pasur trafikantë në Parlament. Nuk ekzistonte. Një njeri me dy vrasje në kurriz vinte në Parlament, ishte koleg.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg245">Ju keni pasur kolegë pedagogë, shkrimtarë, analistë, artistë, i keni pasur të gjithë këta, dhe në krah të tyre vinit edhe njërin që ishte marrë me drogë. Hoqët këta. Pastaj i futët në bashki këta.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg246">E morët atë që merrej me drogë dhe e bëtë kryetar bashkie në Vorë. E la Bashkinë e Vorës dhe shkoi të merrej prapë me drogë. Këto nuk kanë pas ndodhur, por kanë ndodhur me ju. Ne mund të kemi njëmijë e një të zeza, çfarë të duash ti mund të thuash, por këtë nuk na e thotë dot as socialisti më i thekur. Kriminelët në kohën tonë shkonin në burg, jo në Parlament. Edhe për rastin konkret çfarë kërkova unë që ju që doni të bëni debat? Unë po kërkoj që nga buxheti që po kërkon ministria, që është më i madhi, më i miri, më i papari, më i jashtëzakonshmi, 9 miliardë euro, si nuk paska fonde për të krijuar një instrument, një institucion apo çfarë të doni ju quajeni, agjenci apo si keni qejf ta quani, që të merret posaçërisht me pastrimin e parave që po bëhet në Shqipëri.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg247">Antimafia Italiane thotë është problem, Departamenti i Shtetit Amerikan thotë është problem, INTERPOL-i thotë është problem, por vini ju këtu dhe thoni se nuk është problem. Midis jush dhe atyre, besoj ata.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u45" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg248">Faleminderit, zoti Balliu!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg249">A keni ndonjë përgjigje?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u46" ana="#regular" who="#AL_PERS_JulianHodaj">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg250">Po.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg251">Edhe pse jemi te pjesa e diskutimeve, kam diçka për pyetjen. Shkurtimisht, smart city do të ketë tre komponentë kryesorë: siguri rrugore, siguri publike dhe siguri kufitare dhe kjo patjetër ndihmon në parandalimin dhe luftën ndaj krimit të të gjitha llojeve. Përzgjedhja është me të njëjtat parametra për të cilat ju keni qenë dëshmitar, jo thjesht qytetet me më shumë banorë, por qytetet ku ka nevojë për instrumente të tillë. Natyrisht, të mos keqkuptohemi, qytetet ku ka më shumë banorë, patjetër që kanë më shumë problematika, sepse kanë më shumë rrugë, më shumë kryqëzime e të tjera. Por përzgjedhja do të jetë me të njëjtën metodologji, siç është bërë më parë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg252">Po flasim për fillimin me njëzetë qytete, sepse pastaj edhe mund të shtohen.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg253">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u47" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg254">Faleminderit!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg255">Për diskutim?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u48" ana="#regular" who="#AL_PERS_RominaKuko">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg256">Faleminderit, kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg257">Në fakt, e ndiej edhe si detyrë morale, duke qenë se kam shërbyer në Ministrinë e Brendshme për 8 vjet. Fatkeqësisht, ajo godinë tërheq fantazitë më haluçinante kur vjen puna për rendin, sigurinë publike dhe çfarëdolloj trilleri tjetër, por unë dua të flas shkurt fare me fakte, sepse puna e Ministrisë së Brendshme, e Policisë së Shtetit, e atyre 10 mijë burrave dhe grave, nuk mund të përdhoset për politikë, aq më tepër që është një institucion që u shërben të gjithëve.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg258">Lidhur me pjesën e klasifikimit të Shqipërisë, duhet të kemi parasysh që negociatat u hapën pasi kapitujt 23 dhe 24 në fillim apo klasteri I morën dakordësinë nga Komisioni Europian.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg259">Kapitulli 24, “Drejtësia, liria dhe siguria”, në thelbin e tij ka luftën kundër krimit të organizuar, luftën kundër pastrimit të parave, luftën kundër terrorizmit, kundër trafikut e të tjera. Nëse ne nuk do të kishim track record të plotësuar, siç e kërkon edhe Bashkimi Europian, absolutisht që nuk do ta kishim marrë dritën jeshile për të vazhduar me kapitujt e tjerë. Tani, në 17 nëntor, në mos gaboj, kemi grupkapitujt e fundit që do të hapen për pjesën e negociatave.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg260">Ndërkohë, sa i përket pjesës së sigurisë kibernetike, i kujtoj kolegut që nuk është tagër i Ministrisë së Brendshme, në fakt, por është tagër i Agjencisë Kombëtare të Sigurisë Kibernetike, një institucion që merret në mënyrë ekskluzive me këtë pjesë. Siguria kibernetike sa i përket pjesës së Ministrisë së Brendshme ka të bëjë me cenime të rendit dhe të sigurisë publike me një fokus shumë të madh në luftën kundër terrorizmit, radikalizmit, por edhe në pjesën e hetimeve, kur ato kanë një denoncim, por siguria kibernetike në vetvete do të duhet të investohet në një institucion tjetër dhe jo ekskluzivisht në Ministrinë e Brendshme. Sigurisht që nuk mjafton asnjëherë një buxhet për zhvillimet teknologjike, por ky është një zhvillim shumë i mirë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg261">Një pikë tjetër që dua të sqaroj me fakte ka të bëjë me pjesën e pastrimit të parave, gjithashtu, jo tagër ekskluziv i Ministrisë së Brendshme, duke pasur parasysh taskforcën që kemi dhe njësinë e hetimit financiar. Dua t’ju them se në raportin e MONEYVAL-it Shqipëria nuk është në zonën gri. Tani, ose kanë të drejtë ata që shkruajnë raportin e MONEYVAL-it, ku Shqipëria nuk është në zonën gri, ose kemi ne të drejtë, që bëjmë muhabet në Komisionin e Sigurisë duke thënë të pavërteta.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg262">E para, e bëj këtë, sepse ndiej një detyrim moral. Do të doja që kushdo që do ta provonte një herë të punonte në Ministrinë e Brendshme do ta shihte se sa e lehtë është ta thuash këtë gjë pasi ke punuar aty.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg263">E dyta, sepse i detyrohemi vendit tonë për të mos ia nxirë faqen.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg264">E treta, sepse ata 10 mijë burra dhe gra që punojnë në Policinë e Shtetit nuk meritojnë të përgjithësohen për ata, në fakt, që askush prej nesh në këtë tryezë nuk do t’i mbronte nëse janë bërë palë me të keqen. Shumë faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u49" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg265">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg266">A ka ndonjë diskutim tjetër? Nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg267">Falënderoj përfaqësuesit e ministrisë!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg268">Këtu mbledhja mbyllet.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-11-4.seg269">Do të shihemi nesër në dëgjesën me Ministrinë e Mbrojtjes.</seg>
+          <note type="comment">MBYLLET MBLEDHJA</note>
+        </u>
+      </div>
+    </body>
+  </text>
+</TEI>

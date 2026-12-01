@@ -1,0 +1,370 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-09-30" xml:lang="sq" ana="#parla.sitting #reference">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2025-09-30</title>
+        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2025-09-30</title>
+        <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
+        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <respStmt>
+          <resp xml:lang="sq">Përgatitur nga</resp>
+          <resp xml:lang="en">Prepared by</resp>
+          <name>ParlaMint-AL</name>
+        </respStmt>
+        <funder>
+          <orgName xml:lang="sq">CLARIN ERIC</orgName>
+          <orgName xml:lang="en">CLARIN ERIC</orgName>
+        </funder>
+      </titleStmt>
+      <editionStmt>
+        <edition>5.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="35" xml:lang="sq">35 fjalime</measure>
+        <measure unit="speeches" quantity="35" xml:lang="en">35 speeches</measure>
+        <measure unit="words" quantity="7219" xml:lang="sq">7219 fjalë</measure>
+        <measure unit="words" quantity="7219" xml:lang="en">7219 words</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>Kuvendi i Shqipërisë; CLARIN ERIC</publisher>
+        <idno type="URI" subtype="handle">http://hdl.handle.net/11356/2004</idno>
+        <availability status="free">
+          <licence>https://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="sq">Ky punim publikohet nën licencën Creative Commons Attribution 4.0 International License (CC BY 4.0).</p>
+          <p xml:lang="en">This work is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).</p>
+        </availability>
+        <date when="2026-08-28">2026-08-28</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title type="main" xml:lang="sq">Procesverbal i Kuvendit të Shqipërisë</title>
+          <idno type="URI">https://kuvendiwebfiles.blob.core.windows.net/webfiles/202510081041598435Procesverbal KBNI - 30.9.25.pdf</idno>
+          <date when="2025-09-30">2025-09-30</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="sq">ParlaMint-AL: korpus i krahasueshëm i seancave parlamentare, i përputhshëm me ParlaMint v5.</p>
+        <p xml:lang="en">ParlaMint-AL: comparable parliamentary corpus of Albania, conforming to ParlaMint v5.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="text" occurs="1" />
+          <tagUsage gi="body" occurs="1" />
+          <tagUsage gi="div" occurs="1" />
+          <tagUsage gi="note" occurs="1" />
+          <tagUsage gi="u" occurs="35" />
+          <tagUsage gi="seg" occurs="181" />
+          <tagUsage gi="vocal" occurs="10" />
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="address">Kuvendi i Shqipërisë</name>
+          <name type="city">Tiranë</name>
+          <name type="country" key="AL">Albania</name>
+          <date when="2025-09-30">2025-09-30</date>
+        </setting>
+      </settingDesc>
+      <langUsage>
+        <language ident="sq" xml:lang="sq">shqip</language>
+        <language ident="en" xml:lang="en">English</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-08-28">: Initial conversion to ParlaMint 5.0 TEI XML.<name>ParlaMint-AL</name></change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#reference">
+    <body>
+      <div type="debateSection">
+        <u xml:id="ParlaMint-AL_2025-09-30.u1" ana="#chair" who="#AL_PERS_AnilaDenaj">
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg1">Përshëndetje!</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg2">Të nderuar deputetë, anëtarë të Komisionit për Burimet Natyrore, Infrastrukturën dhe Zhvillimin e Qëndrueshëm, kemi thirrur mbledhjen e parë të këtij komisioni të nderuar me këtë rend dite, të cilin e kemi përcjellë nëpërmjet kanaleve të komunikimit zyrtar: konstituimi i Komisionit për Burimet Natyrore, Infrastrukturën dhe Zhvillimin e Qëndrueshëm, si dhe diskutime për draftkalendarin e punimeve të komisionit për periudhën 29 shtator – 17 tetor.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg3">Së pari, uroj që ky komision të ketë një punë sa më të mbarë, të gjithë deputetëve u uroj suksese, paçim debate dhe diskutime të frytshme për të gjithë votuesit që na kanë sjellë në këtë tryezë, dhe, mbi të gjitha, uroj që të realizojmë objektivat, sipas kalendarit të punimeve, të aprovuar në seancën plenare më të fundit, ajo e ditës së djeshme!</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg4">Më lejoni ta quaj këtë komision të konstituuar, duke vlerësuar në vijim vendimin nr. 57/2025 “Për disa ndryshime në vendimin e Kuvendit nr. 166, datë 16.12.2004, “Për miratimin e Rregullores së Kuvendit të Shqipërisë”, të ndryshuar””, ku Komisioni për Burimet Natyrore, Infrastrukturën dhe Zhvillimin e Qëndrueshëm si çështje të veprimtarisë së fushës së tij ka fushën industrinë dhe e energjisë, burimeve natyrore dhe biodiversitetit, telekomunikacionin, rregullimin e territorit, tregtinë dhe mbrojtjen e mjedisit, si dhe çështjet për zhvillimin e qëndrueshëm. infrastrukturën, Vendimet nr. 61/2025 dhe nr. 66/2025 “Për caktimin e kryesisë së komisioneve të përhershme të Kuvendit”, përcaktojnë: Anila Denaj, kryetare; Ceno Klosi, nënkryetar; Blendi Himçi, nënkryetar, dhe Ilva Gjuzi, sekretare.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg5">Vendimi nr. 64/2025, “Për caktimin e anëtarësisë në përbërjen e komisioneve të përhershme të Kuvendit”, përcakton: zotin Klevis Jahaj, anëtar; zotin Ornaldo Rakipi, anëtar; zotin Vullnet Sinaj, anëtar; zonjën Besa Spaho, anëtare; zotin Kliti Hoti, anëtar; zotin Fidel Kreka, anëtar; zonjën Klodiana Çapja, anëtare, dhe zoti Redi Muçi, anëtar.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg6">Vendimi nr. 65/2015, “Për caktimin e anëtarëve zëvendësues në përbërjen e komisioneve të përhershme të Kuvendit”, përcakton: zonjën Bora Muzhaqi, anëtare zëvendësuese; zonjën Hatixhe Konomi, anëtare zëvendësuese; zonjën Antoneta Dhima, anëtare zëvendësuese; zotin Belind Këlliçi, anëtar zëvendësues dhe zotin Artan Luku, anëtar zëvendësues.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg7">Besoj se me këtë informacion ne kemi realizuar pikën e parë të rendit të ditës, konstituimi i të gjithë anëtarësisë së këtij komisioni, gjithashtu edhe anëtarëve zëvendësues. Nëse nuk ka diskutime, pikën e parë të rendit të ditës e quaj të kryer.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg8">Për pikën e dytë, draftkalendari i punimeve të komisionit për periudhën 29 shtator – 17 tetor, sikurse jeni në ndjeni, ditën e djeshme seanca plenare miratoi kalendarin e punimeve dhe përgjegjësitë e këtij komisioni si më poshtë:</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg9">Shqyrtimin e projektligjit “Për menaxhimin e integruar të mbetjeve”, për të cilin ne jemi komision përgjegjës dhe komisionet për dhënie mendimi janë: Komisioni për Çështjet Ligjore dhe Administratën Publike, Komisioni për Europën dhe Punët e Jashtme, Komisioni për Ekonominë, Punësimin dhe Financat. Afati për shqyrtimin e këtij projektligji në seancë plenare do të jetë data 16 tetor.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg10">Shqyrtimin e projektligjit “Për ratifikimin e marrëveshjes së grantit ndërmjet Republikës së Shqipërisë dhe Bankës Europiane për Investime, për projektin “Infrastruktura hekurudhore e Korridorit 8, faza I, Shqipëri””. Komision përgjegjës është ky komision i nderuar, ndërsa komisionet për dhënie mendimi janë: Komisioni për Çështjet Ligjore dhe Administratën Publike, Komisioni për Europën dhe Punët e Jashtme, Komisioni për Ekonominë, Punësimin dhe Financat.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg11">Edhe për këtë projektligj data e shqyrtimit të tij në seancë plenare do të jetë 16 tetori.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg12">Kemi vlerësuar, së bashku me sekretarinë e komisionit, që vlerësimin dhe shtjellimin e të dyja projektligjeve t’i realizojmë në datat 13 dhe 14 tetor, në varësi edhe të tri komisioneve, që do të bëjnë shqyrtimin e tyre përpara komisionit tonë, që është komision përgjegjës.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg13">Ndërkohë, kemi edhe raportimet e dy institucioneve të pavarura, të cilat do të raportojnë në seancë plenare në datën 9 tetor, konkretisht janë: AKEP-i dhe ERE-ja.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg14">Ne kemi propozuar, së bashku me sekretarinë, që në datat 6 dhe 7 tetor të jenë pjesë e kalendarit për dëgjesën e dy institucioneve të pavarura, në varësi edhe të disponibilitetit të tyre, respektivisht 6 apo 7, në mënyrë që 48 orë para seancës plenare, e cila është në datën 9, të kemi mundësi të dëgjojmë dhe të bëjmë pyetje për dy institucionet e pavarura të lartpërmendura.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg15">Nëse ka çështje për diskutim apo pyetje, e deklaroj të hapur këtë mbledhje dhe ua lë fjalën anëtarëve të komisionit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg16">Mirë se erdhët! Një fëmijë në këtë komision është gjithmonë mbarësi!</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg17">Kush e do fjalën për diskutim?</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg18">Zoti Himçi.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-09-30.u2" ana="#regular" who="#AL_PERS_BlendiHimçi">
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg19">Faleminderit, zonja Denaj!</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg20">Ju uroj për pozicionin dhe detyrën që ju është ngarkuar!</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg21">Faktikisht sot kemi konstituimin e Komisionit për Burimet Natyrore, Infrastrukturën dhe Zhvillimin e Qëndrueshëm, por konstatoj se, sa u përket datave në të cilat është planifikuar raportimi i dy institucioneve në komisionin tonë, afatet janë jashtëzakonisht të shkurtra. Sigurisht, ju i jeni referuar afatit 48 orë, që është afati përfundimtar, por nuk ka asnjë arsye që të jetë akoma më përpara. E them këtë, sepse, së pari, ne duhet ta lexojmë dhe ta përpunojmë materialin.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg22">Këtë e shikoj edhe sa i përket projektligjit “Për menaxhimin e integruar të mbetjeve”, që është një projektligj jetik për Shqipërinë, për shkak të skandalit të madh me inceneratorët. Ju po bëni shumë mirë që po i riktheheni vitit 2013 për menaxhimin e integruar të mbetjeve urbane, për të cilat kishte një ligj. Pra, pas rreth 13 vjetësh po i rikthehemi përsëri këtij projektligji. Konstatoj se afatet këtu janë përsëri 48 orë. Komisioni ynë është komisioni më i rëndësishëm që diskuton projektligjin “Për menaxhimin e integruar të mbetjeve”, është po aq i rëndësishëm për projektligjin për ratifikimin e marrëveshjes së grantit ndërmjet Republikës së Shqipërisë dhe Bankës Europiane, për investimet për projektin e infrastrukturës hekurudhore të Korridorit 8, që është faza e parë për sa i përket Shqipërisë. A mundet ta miratojmë këtë brenda ditës?! Ne, si komision, mund të kemi pyetje, qëndrime, diskutime, mund të ketë edhe reflektim nga ana e qeverisë për sugjerimet që do t’i çonim ne para se ta dërgonim në seancë plenare. Ky më duket një moment arrogance e vazhdueshme, që e keni nisur që me konstituimin e komisioneve, duke e ndryshuar Rregulloren në mënyrë të paprecedentë, pra me shkelje të jashtëzakonshme, dhe përsëri po vazhdohet njësoj edhe me planifikimin e një programi.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg23">Nëse ne, si opozitë, nuk na merrni në konsideratë, nëse nuk na konsideroni dhe e quani vetëm punë për t’u mbaruar dhe një pengesë autoritetin e Parlamentit, mbi të gjitha, atëherë pse duhet të jetë Parlamenti, të vendosim një shtet autoritar, të drejtuar nga Edi Rama dhe nuk kemi asnjë arsye tjetër pse të jemi deputetë?! Nëse jemi në pozitat e një deputeti të Shqipërisë, nëse Kuvendi do të qëzojë atë që konstatohet në nenin 1 të Kushtetutës së Republikës së Shqipërisë, ku thuhet: “Shqipëria është republikë parlamentare”, dhe nga ana tjetër nuk po respektohet asnjë aspekt qoftë kushtetues, por qoftë edhe i Rregullores së Kuvendit, konstatoj me keqardhje që duhet të ndryshojmë afatet sa u përket diskutimeve, qoftë për raportin e vlerësimit të autoritetit. Konstatoj se më 28 prill është depozituar raporti i veprimtarisë së komunikimeve elektronike, AKEP-it, dhe më 2 prill raporti i veprimtarisë vjetore të Entit Rregullator, ndaj kërkoj që sekretaria të na i vendosë në dispozicion sot.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg24">Për sa u përket diskutimeve, datave 6 dhe 7, është futur në planifikim në datën 9, pra i keni çuar në limit. Atë për çfarë ne mund të mbajmë qëndrim, ju e keni quajtur si moment thjesht sa për ta kaluar në seancë plenare, ndërkohë që duhet t’i japim rëndësi komisionit për sa u përket fazave të diskutimit. Fazat e diskutimit duan kohën e tyre, duan periudhën e maturimit, të mendimit dhe të qëndrimeve tona qoftë teknike, por edhe politike.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg25">Ndaj, kam idenë që për sa u përket datave për raportin lidhur me veprimtarinë, të ishin pak më të afërta, për të lënë kohën e mjaftueshme për ta kaluar në seancë plenare për një përputhshmëri apo qëndrim tonin qoftë me raportin, qoftë kundër këtij raporti apo një qëndrim pro dhe të pjesshëm ndaj raportit apo pjesërisht kundër.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg26">Do të na duhet që minimalisht datat për projektligjin “Për menaxhimin e integruar të mbetjeve urbane”, si dhe projektligjin për ratifikimin nuk mund të lihen 48 orë para seancës plenare, duke qenë se kemi peshën më të madhe në komision. Nëse komisionet e tjera do të japin vetëm mendimin dhe qëndrimin e tyre në lidhje me projektligjin për të parë përputhshmërinë ligjore apo pjesën e vlerësimit, ne jemi komisioni vendimmarrës për ta kaluar atë më pas në seancë plenare.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg27">Prandaj, zonja Denaj nuk do të dëshiroja ta nisja me kritika që në fillim të kësaj mbledhjeje të komisionit, pasi jemi për herë të parë, por, sigurisht, konstatoj me dhimbje që gjërat nuk janë ashtu siç duhet të jenë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg28">Së dyti, do të kërkoja të kishte një reflektim nga ana e komisionit në planifikimin e datave.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg29">Ju faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-09-30.u3" ana="#chair" who="#AL_PERS_AnilaDenaj">
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg30">Faleminderit, zoti Himçi!</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg31">E hodha për diskutim, në mënyrë që të gjithë të reflektojnë, të japin komentet e tyre, të ndryshojnë edhe datat. Do të kërkoja nga ju të propozonit një datë konkrete, që të jetë në përputhje edhe me rregullin se si një komision përgjegjës mund të trajtojë një ligj, pa kaluar më parë te komisionet për dhënie mendimi. Megjithatë, e lë te hapur diskutimin, por do të vlerësoja edhe një datë konkrete, se çfarë propozoni ju për të realizuar një diskutim për të dyja ligjet.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg32">Për sa u takon institucioneve të varësisë, më lejoni të theksoj edhe një herë, me të drejtë, ju thoni se kemi nevojë të lexojmë fusha veprimtarie, si telekomunikacioni apo energjia, ku shumë nga ne nuk kanë eksperiencë dhe na duhen 1-2 apo 3 ditë, por të mos harrojmë që në seancë plenare ky kalendar është miratuar vetëm ditën e djeshme. Unë menjëherë kam mbledhur komisionin, pikërisht për të bërë këtë diskutim. Para ditës së djeshme asnjë komision nuk mund të vendoste për një kalendar. Nëse ju të gjithë gjykoni se dita e nesërme apo pasnesër është e përshtatshme për të thirrur institucionet e pavarura, pa gjestionuar një material që sot sekretaria e komisionit duhet ta dorëzojë, unë jam e hapur edhe për këtë, por mendoj se na duhen të paktën 3 ditë të lexojmë materialet, prandaj vlerësuam datën 6, ditën e hënë (mund t’i thërrasim të dyja institucionet më datën 6, jo në datën 7), por na duhen disa ditë për t’i lexuar materialet, që do t’i marrim sot.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg33">Për sa i përket ligjit, ne e ripozicionojmë, me propozimin tuaj për një datë konkrete.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg34">Megjithatë, do të dëgjojmë edhe vlerësimin e anëtarëve të tjerë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg35">Ka ndonjë mendim tjetër?</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg36">Po, zoti Jahaj.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-09-30.u4" ana="#regular" who="#AL_PERS_KlevisJahaj">
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg37">Përshëndetje!</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg38">Në radhë të parë, doja t’i uroja të gjithë anëtarët e këtij komisioni kaq të rëndësishëm. Edhe rregullimet, që reflektojnë ndarjen e komisioneve, besoj se kanë mbledhur në këtë komision ekspertizën e duhur të deputetëve nga të dyja krahët, qoftë të mazhorancës, edhe të opozitës, për të pasur një nivel analize dhe vendimmarrjeje para se të shkojnë në seancën plenare, në mënyrë që të japin mendimet dhe reflektimet përkatëse për të gjitha iniciativat ligjore që do të vijnë nga qeveria.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg39">Besoj se të gjithë ne, përtej faktit që datat janë afër, sepse ju e thatë me të drejtë që ditën e djeshme u miratua në Parlament kalendari për periudhën 26 shtator deri më 17 tetor 2025, nëse do të gjejmë frymën e bashkëpunimit, me ekspertizën që kemi në përbërje, me sa shikoj, dhe me njohuritë që kemi në këtë komision, do të arrijmë që për një kohë të shpejtë të marrim dhe të japim mendimet tona për sa i përket kalendarit, i cili propozohet sot, në bazë edhe të miratimit që është bërë ditën e djeshme të kalendarit të Parlamentit. Duhet vlerësuar se të dy... Raportimet nga autoritetet e pavarura janë për vitin e kaluar. Besoj që ne duhet ta bëjmë sa më shpejt këtë, në mënyrë që t’u japim kohë edhe atyre për të përgatitur edhe raportin për vitin e ardhshëm. Besoj se e kemi të gjithë kohën këto tri ditë dhe, në fakt, kjo është detyra jonë, që të merremi pikërisht me këto procese të punës, për t’i lexuar dhe për të dhënë mendimet tona në lidhje me raportin përfundimtar, pasi të dëgjojmë edhe raportimet përkatëse nga institucionet.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg40">Sa i takon projektligjit për ratifikimin e marrëveshjes, është një marrëveshje granti dhe besoj se koha është më se e mjaftueshme për ta vlerësuar ne, kur kjo marrëveshje nuk ka implikime të mëdha financiare, që të kërkohej edhe një mendim tjetër. Patjetër, ne duhet të bëjmë edhe vlerësimin e impaktit që ka ajo në zhvillimin e qëndrueshëm edhe sa i takon infrastrukturës. Si marrëveshje granti, besoj se koha është më se e mjaftueshme për të përcaktuar...</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg41">Është e vërtetë që ligji për menaxhimin e integruar mbetjeve është një nga më të rëndësishmit, sidomos për këtë kohë, por realisht ne, si mazhorancë, besoj se këtë opinion e ndajnë edhe kolegët e tjerë, nuk kemi kohë për të humbur në lidhje me këto procese, për agjendën tonë europiane për Shqipërinë 2030. Duke qenë se ligji është depozituar nga Këshilli i Ministrave më 15 shtator, mendoj se janë të gjitha parashikimet që ne të vazhdojmë me një ritëm më të shpejtë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg42">Patjetër, është e hapur për diskutime, edhe kryetarja e tha se mund të presim një datë tjetër të propozuar, e cila do të ishte prapë e ndikuar nga kalendari që është miratuar nga Parlamenti.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg43">Mendoj se ne e kemi të gjithë kohën në dispozicion për t’i analizuar të dyja projektligjet që janë për këtë komision, si për të dhënë edhe opinionet tona në lidhje me raportimet e dy autoriteteve të pavarura për vitin 2024.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg44">Është kënaqësi, dhe këtu po e mbyll fjalën time, që jam në këtë komision, qoftë edhe për fushën e ekspertizës që kam mbuluar më parë si drejtues i disa institucioneve si në fushën e energjisë, ashtu edhe atë të ujësjellës-kanalizimeve. Jam i sigurt dhe uroj që së bashku me kolegët e opozitës dhe të tjerët, t’i bashkojmë fushat tona të ekspertizës për të dhënë më të mirën për të gjitha ligjet dhe projektvendimet që do të kalojnë në këtë komision.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg45">Shumë faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-09-30.u5" ana="#chair" who="#AL_PERS_AnilaDenaj">
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg46">Shumë faleminderit, zoti Jahaj!</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg47">Fjala për zotin Sinaj.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-09-30.u6" ana="#regular" who="#AL_PERS_VullnetSinaj">
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg48">Faleminderit, kryetare!</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg49">Në radhë të parë, dua t’u uroj suksese të gjithë deputetëve që janë për herë të parë në Parlament!</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg50">Duke shprehur eksperiencën time, dua t’ju them se do të ishte mirë që këtë komision kaq teknik ta përdorim vërtet në mënyrë teknike, me pak politikë, për të dhënë më të mirën e mundshme për vendin. Nga eksperienca që kam, fillojmë me debate politike për gjëra të vogla, duke iu larguar çështjes kryesore. Kështu që, si një deputet me eksperiencë, doja t’u thosha deputetëve të rinj që të përqendrohen më shumë te pjesa teknike.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg51">Zoti Himçi bëri shumë mirë që ngriti shqetësimin e vet, por ne kemi pasur shqetësime në komisione kur nuk kishim kohë për të lexuar materialet dhe për t’u përgatitur për komisionin.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg52">Kështu që ju do t’i keni të gjitha materialet në dispozicion, do të përgatiteni dhe do të diskutoni ditën kur do të vijë projektligji apo do të diskutohet çështja në komision. Pra, e keni kohën e mundshme për t’u përgatitur. Pjesa pas mbledhjes së komisionit, deri në Parlament, është vetëm përgatitja për një fjalim, të cilin ju e keni ezauruar gjatë mbledhjes së komisionit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg53">Kryetare, unë mendoj që të mos kemi ndryshime në rendin e ditës së komisionit, sepse do të kemi shumë projektligje të tjera që do të vazhdojnë më tej dhe do të na krijojnë pastaj ndonjë pengesë në rrugën ku jemi nisur, në rrugën europiane për ta çuar Shqipërinë në Europë, se kemi plot detyra për ta përshtatur legjislacionin tonë me atë të Bashkimin Europian.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg54">Edhe një herë, suksese të gjithëve, deputetëve të opozitës dhe kolegëve të këtij komisioni, duke shpresuar që të gjithë së bashku të bëjmë më të mirën e mundshme për atë që na kanë sjellë shqiptarët në këtë tavolinë dhe në këtë Parlament!</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg55">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-09-30.u7" ana="#chair" who="#AL_PERS_AnilaDenaj">
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg56">Faleminderit, zoti Sinaj! Si deputeti më me eksperiencë në këtë tryezë, shpresoj që të gjithë ne të reflektojmë mbi sugjerimin tuaj!</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg57">Zonja Gjuzi.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg58">Shpresoj të jetë jo vetëm një prezencë e mirë fëmija juaj këtu, por edhe në frymën e objektivave të zhvillimit të qëndrueshëm, sidomos lidhur me barazinë gjinore dhe me politikat respektive, prezenca juaj bashkë me fëmijën këtu e reflekton atë më së miri.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg59">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-09-30.u8" ana="#regular" who="#AL_PERS_IlvaGjuzi">
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg60">Faleminderit, kryetare!</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg61">Përshëndetje të nderuar kolegë, së pari, dua të them se më vjen mirë që jam pjesë e këtij komisioni. Siç e tha edhe deputeti Sinaj, ky është një komision shumë teknik. Unë nuk i di profilet e gjithsecilit prej nesh, por mendoj se një pjesë e konsiderueshme jemi teknikë. Unë e mbështet atë që u tha më parë, që diskutimet politike do të ishte mirë t’i linim për në sallën e seancës plenare, ndërsa diskutimet në komision të orientohen te projektligjet që vijnë këtu, te përmbajtja e tyre teknike, sidomos tek ajo që lidhet me pjesën e përshtatjes së teknologjisë apo kontentit teknik, në raport me përshtatjen e legjislacionit tonë me acquis-në e BE-së.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg62">Ndër të tjera, unë kam qenë zëvendësministre e Turizmit dhe Mjedisit dhe projektligji që po diskutohet ka disa kohë që përgatitet, ka kaluar në disa konsultime publike dhe, mbi të gjitha, është një detyrim, të cilin ne e kemi në raport me agjendën tonë të negociatave.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg63">Kështu që, duke u nisur edhe nga fakti që ky do të jetë një sesion relativisht i shkurtër në raport me sesionet e tjera, ne na intereson që t’i kalojmë sa më shpejt të gjitha çështjet që kemi në kalendar. Thënë të gjitha këto, e përsëris edhe një herë, do të ishte shumë mirë që diskutimet që ne bëjmë në këtë komision të jenë përmbajtësore, teknike dhe të jenë vlerë e shtuar e punës sonë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg64">Ndërkohë, çështjet politike, për të bërë diskurs se duhet bërë diskursi, do të ishte më mirë t’i linim jashtë tryezave teknike.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg65">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg66">Na priftë e mbara të gjithëve në këtë komision!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-09-30.u9" ana="#chair" who="#AL_PERS_AnilaDenaj">
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg67">Faleminderit!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-09-30.u10" ana="#regular" who="#AL_PERS_BesaSpaho">
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg68">Faleminderit që më keni bërë pjesë të këtij komisioni!</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg69">Ky komision ka shumë rëndësi për momentin ku ndodhet Shqipëria në procesin e anëtarësimit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg70">Në fakt, është një emocion i shtuar që sot në sallë kemi edhe një fëmijë të vogël, sepse të gjitha ndërmarrjet që ne bëjmë, të gjithë punën e përditshme që do të bëjmë në komision duhet ta adresojmë tek e mira e fëmijëve tanë, e cila është anëtarësimi i Shqipërisë në BE.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg71">Unë jam inxhiniere ndërtimi, njohëse shumë e mirë e çështjes së pronave, me një eksperiencë shumë të gjatë në administratë, ndaj uroj që në këtë komision, i cili ka një peshë shumë të madhe në vendimmarrjen e të gjithë paketës ligjore që duhet përshtatur me BE-në, të bëjmë më të mirën tonë!</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg72">Pa diskutim, grupi ynë, unë apo kolegët e mi do të fokusohemi vetëm te diskutimet teknike, pasi diskutimet politike një deputet ka mjaftueshëm kohë t’i bëjë në zonën e vet apo në Parlament.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg73">Unë ju uroj të gjithë kolegëve suksese!</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg74">Unë mendoj se kemi mjaftueshëm kohë për t’i parë të gjitha materialet që na vijnë nga sekretariati, sepse, në fakt, puna jonë në komisione kjo është: të punojmë, të lexojmë dhe, pa diskutim, të japim mendimin tonë. Nuk mund të themi se nuk kemi kohë, kemi gjithmonë shumë kohë për të dhënë më të mirën tonë dhe për ta bërë këtë bazë ligjore apo përshtatjen e të gjitha ligjeve sa më shpejt, nuk duhet të ketë vonesa, sepse treni europian nuk pret, anëtarësimi i Shqipërisë në BE nuk pret. Ne kemi gjithmonë shumë kohë për të bërë më të mirën për vendin tonë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg75">Urime kolegëve të këtij komisioni!</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg76">Na priftë e mbara!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-09-30.u11" ana="#chair" who="#AL_PERS_AnilaDenaj">
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg77">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg78">Eksperiencën dhe ekspertizën që ju përfaqësoni në këtë komision e kemi të gjithë të nevojshme.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-09-30.u12" ana="#regular" who="#AL_PERS_BlendiHimçi">
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg79">Më duhet ta rimarr dhe një herë fjalën, sepse më duket se diskutimi im u keqkuptua.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg80">Së pari, që të biem dakord të gjithë: si mazhoranca, ashtu edhe opozita, jemi dakord për integrimin europian, për ta përshpejtuar, sepse është një ëndërr e të gjithë shqiptarëve. Gjithashtu, jemi në të njëjtën gjatësi kohore, në të njëjtën gjatësi vale, për ta çuar sa më shpejt Shqipërinë drejt integrimit europian.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg81">Së dyti, unë e përshëndes deputetin më të vjetër, që na dha një mendim goxha të vyer, për të mos e kthyer këtë komision në politik, dhe për ta pasur sa më teknik, por në qëndrimin e vet vendosi të mbetej po politik, i pandreqshëm në pjesën mosndryshimit të datës. Ne datën e seancës plenare e kemi të planifikuar, nuk lëvizim nga seanca plenare, ajo mbetet e njëjtë, por ne jemi këtu për të diskutuar, dhe një pjesë e kolegëve, edhe të mazhorancës, ramë dakord që duhet ta diskutojmë me përpikëri dhe totalisht në aspektin teknik, por, nëse ne dalim në konkluzione, edhe ju si deputetë të mazhorancës mund të jepni sugjerime në lidhje me projektligjin, për të ndryshuar diçka, nuk mjafton afati kohor 48 orë përpara se ta çojmë në seancë plenare. Neve na intereson të lexohet me përpikëri, por të kishte një afat kohor reflektimi edhe qeveria, për ta paraqitur së bashku me sugjerimet apo ndryshimet tona, sepse brenda 48 orëve qeveria nuk reflekton asgjë. Këtë po kërkojmë. Ne nuk po kërkojmë ndryshim të datës së seancës plenare, ne po kërkojmë që në komisionin që mblidhet në këtë rast të mos jetë “punë për të mbaruar”, por të ketë diskutime serioze, sepse këtu po flasim për projektligje efektet e të cilave do të shtrihen te shqiptarët, qoftë për borxhin publik, qoftë për menaxhimin e integruar të mbetjeve urbane, që është një shqetësim jashtëzakonisht i madh. Nëse ka një gjë ku qeveria “mbetet në klasë” është pikërisht mjedisi.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg82">Kapitulli për mjedisin është më problematiku për të gjithë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg83">Gjithashtu, dua të shtoj që të mos diskutojmë thjesht me sloganet e Kryeministrit, si “Shqipëria përpara”. Unë po diskutoj në fazën teknike, nuk mjaftojnë 48 orë. Ne jemi komisioni teknik, ashtu siç e thatë edhe ju, dhe duhet të diskutojmë me përparësi dhe me përgjegjësi maksimale ndaj shqiptarëve, duke u zhveshur nga koncepti politik dhe bie dakord me ju, por kjo nuk na çon gjëkundi, ta bëjmë thjesht për ta kaluar, sepse “o burra, na iku treni i integrimit!”. Mund të ketë problematika shumë të mëdha për shqiptarët. Ky projektligj mund të ketë ndikime parësore, qoftë pozitive, qoftë negative, në grupe të caktuara. E pamë se çfarë na ndodhi me inceneratorët.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg84">E dini shumë mirë se çfarë ndodhi me inceneratorët. Kam keqardhje për disa kolegë këtu të cilët thonë që kjo të diskutohet kështu apo në këtë projektligj flitet për këtë, në këtë tjetrin flitet për atë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg85">Ne nuk kemi as draftin përpara dhe as e dimë se për çfarë flitet konkretisht. Nëse ne do të diskutojmë apriori, ejani ta diskutojmë!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg86">Po mirë, kur të vijë. Sigurisht kur të vijë, por ne nuk po i hyjmë aspektit teknik. Këtu jemi për çështje të kalendarit. Sa i përket kalendarit, ne duhet t’i referohemi kalendarit dhe nuk duhet ta fusim në hullinë e diskutimit të projektligjeve, pa pasur as letra, dhe të diskutimeve që nuk vlejnë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg87">Ajo që më intereson është që afati të mos jetë 48 orë, por të jetë shumë më përpara, sa i përket diskutimit të këtyre dy projektligjeve shumë të rëndësishme për qytetarët shqiptarë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg88">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-09-30.u13" ana="#chair" who="#AL_PERS_AnilaDenaj">
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg89">Zoti Himçi, për të dytën herë ju nuk dhatë një propozim konkret për datën që do të ishte, ndoshta, arsyeja e marrjes së fjalës për të dytën apo për të tretën herë. Megjithatë, dua t’i bëj me dije të gjithë deputetët që ne e kemi mundësinë që për çështje të cilat lidhen me borxhin, siç ju e thatë, të marrim pjesë, edhe pa qenë anëtarë të Komisionit për Ekonominë dhe Financat, atje ku kjo çështje dhe impakti i saj, nëse do të ketë, trajtohet, siç janë çështjet që lidhen me ndryshimet ligjore të cilat janë te Komisioni i Ligjeve. Në çdo rast, ne mblidhemi për t’i trajtuar dy projektligjet, pasi të tria komisionet për dhënie mendimi i kanë shqyrtuar. Për këtë arsye është vendosur data 13, duke menduar që datat 6 dhe 7 janë dy ditë intensive, kur ne, të gjithë si anëtarë, mund të marrim pjesë si dëgjues në të tria komisionet, nëse kemi nevojë për pjesëmarrje, përtej pjesëmarrjes në Komisionin tonë. Megjithatë, edhe një herë e them që mund të propozoni një datë konkrete herën e tretë të marrjes së fjalës.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg90">Zoti Muçi.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-09-30.u14" ana="#regular" who="#AL_PERS_RediMuçi">
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg91">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg92">Meqenëse është hera e parë për mua që përfaqësoj votuesit tanë në këtë Komision kaq të rëndësishëm, është kënaqësi të jem këtu!</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg93">Sa u përket diskutimeve që po shtrohen, unë jam parimisht dakord me propozimin e zotit Himçi për të lënë më shumë kohë. Pastaj, sa i përket datës konkrete, unë ndoshta nuk kam eksperiencën e mjaftueshme për të vendosur një datë, por po ia lë përsëri atij. Megjithatë, bie dakord me përfaqësuesit e mazhorancës kur thonë se diskutimet në këtë Komision duhet të jenë kryesisht të natyrës teknike dhe jo politike, por, thënë këtë, do t’ju lutesha të mos përsërisnit parullën tashmë jo fort serioze të Edi Ramës: po na ikën treni i Bashkimit Europian. Kjo është një deklaratë tërësisht propagandistike, politike është një deklaratë, e cila në fund të ditës, sa i përket nxitimit të madh që kemi ne, është dëshmuar edhe në të shkuarën që Kryeministri i vendit, siç po e citoj, i nënshkruante VKM-të për inceneratorët tëk e tëk e tëk e tëk. Kësisoj, do të thosha e do të propozoja, e do të doja të ma lejonit që për herë të parë t’i jepet koha e mjaftueshme këtij komisioni për të shqyrtuar çdo projektligj, çdo raport në të mirë të vendit e për të parandaluar ato kumbullat e dardhat që supozohet se janë ngrënë në të shkuarën prapa kurrizit të Kryeministrit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg94">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-09-30.u15" ana="#chair" who="#AL_PERS_AnilaDenaj">
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg95">Zonja Gjuzi!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-09-30.u16" ana="#regular" who="#AL_PERS_IlvaGjuzi">
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg96">Vetëm për të bërë një saktësim. Praktikisht, këto ditë, pas hapjes së kapitujve që qeveria shqiptare bëri në Bruksel, është e rëndësishme të sqarohet se të paktën ne këtu, që jemi persona teknikë, në këtë pozicion, nuk është mirë të bëjmë dezinformime. Dëgjova zotin Himçi, që tha se qeveria mbeti në klasë me kapitullin e mjedisit. Do të ishte mirë të shikonim edhe referencat e vendeve që janë anëtarësuar para nesh, dhe rezulton e vërtetë se Kapitulli 27 është një nga kapitujt më të vështirë për t’u negociuar. Gjithashtu, për t’u arritur implementimi i plotë i atyre akteve dhe asaj acquis të Bashkimit Europian, që ne do të përafrojmë në vendin tonë, patjetër edhe në rastin tonë implementimi do të negociohet për një fazë të mëvonshme, pra për mbas vitit 2030.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg97">Kjo është një praktikë e ndjekur edhe me shumë vende të tjera të Bashkimit Europian, duke marrë si shembull jo më larg se Kroacinë, fqinjin tonë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg98">Pra, është mirë të mos bëjmë dezinformim të kësaj natyre. Procesi i negociatave po shkon pikë për pikë ashtu siç është negociuar në momentin e dakordësimit të kalendarit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg99">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-09-30.u17" ana="#chair" who="#AL_PERS_AnilaDenaj">
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg100">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg101">Zoti Hoti!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-09-30.u18" ana="#regular" who="#AL_PERS_KlitiHoti">
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg102">Falemnderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg103">Unë jam Kliti Hoti. Po prezantohem, sepse një pjesë e juaja mbase nuk e lidh figurën me emrin. Ndoshta do të kishte qenë një sugjerim që secili prej nesh të prezantohet, që të kuptohet se kush është në këtë komision dhe çfarë përfaqëson. Dikush kishte më shumë ekspertizë, dikush kishte më pak.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg104">U fol për pjesën teknike, dhe realisht më pëlqen të diskutoj në pjesën teknike e politike, pavarësisht se shoh se ka shumë konotacion politik sesa teknik. Të paktën me sa po kuptoj unë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg105">Realisht, ne përfaqësojmë votuesit tanë dhe ndodhemi këtu për të ruajtur taksat e shqiptarëve.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg106">Shoh se në këtë komision ka edhe të rinj, 48 orë janë pak për të kuptuar se 90 milionë euro, sa është vlera që do të merret, të paktën me informacionin që kam unë, për fazën e parë të hekurudhës që do të bëhet. Mendoj se ia vlen të kishim disa ditë kohë më shumë për të kuptuar se për çfarë do të votojmë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg107">Ajo që vlerësoj shumë në lidhje me pjesën teknike të komisionit, është të mos ecim me ato parullat e ekspertizës pa ekspertizë, por të përpiqemi të japim më të mirën, e realisht të punojmë fort me pjesën teknike, me qëllim që të japim një produkt më të mirë. Më e bukura te ky komision është se produkti kuantifikohet, nuk është si në disa komisione të tjera, ku është e shumë e vështirë që puna të kuantifikohet.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg108">Siç u tha edhe më parë, për pjesën e inceneratorëve ne e dimë se cili është kuantifikimi i atij produkti. Prandaj, le të bëjmë disa gjëra, të cilat të jenë vlerë për këtë komision, me qëllim që në fund fare të dalim me një produkt, që kur të shkojë në Parlament të ketë vlerë për të gjithë shqiptarët, jo për pozitën apo opozitën, sepse në fund të fundit, pavarësisht krahut politik, të gjithë synojmë Europën. Pra, le të përpiqemi të japim një produkt realisht cilësor.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg109">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-09-30.u19" ana="#chair" who="#AL_PERS_AnilaDenaj">
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg110">Faleminderit, zoti Hoti!</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg111">Zoti Klosi.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-09-30.u20" ana="#regular" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg112">Përshëndetje, të gjithëve!</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg113">Duke ju uruar mbarësi të gjithëve në këtë komision të rëndësishëm, besoj një nga më të rëndësishmit sa u përket komisioneve parlamentare, së pari doja të shprehja keqardhje për faktin se të gjithë po themi të njëjtën shprehje, që duam ta mbajmë komisionin në nivel teknik, por në fakt nga ana juaj si opozitë po na akuzoni se nuk po e mbajmë në nivel teknik.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg114">Unë i dëgjova me shumë vëmendje kolegët e mi, dhe mendoj se ishin shumë korrekt. Edhe shprehja e tipit “po na ikën treni europian” për mendimin tim është shumë korrekte, nuk është aspak politike. Thjesht ne shprehim prioritetin tonë si mazhorancë, pasi kemi vënë edhe afate shumë agresive, sikundër e dini. Pra, e kemi si prioritet. Ju mund ta gjykoni, po për mendimin tim nuk mund ta komentoni. Ne i respektojmë totalisht mendimet tuaja, gjë të cilën do ta shikoni edhe në vijim. Do të jemi shumë korrekt në respektimin e mendimeve, por nuk do të bëjmë komente mbi mendimet tuaja, patjetër që mendimi ndryshe vlerësohet, por në fund fare hidhet në votë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg115">Shpresoj shumë të kemi një marrëdhënie korrekte me njëri-tjetrin, e konsideroj shumë të rëndësishme, sepse mbi një marrëdhënie korrekte edhe produktet do të jenë shumë pozitive, por, siç e thashë, respekti duhet të jetë reciprok. Ju bëtë deklarata totalisht politike, madje ekstreme, me shprehje që mendoj se nuk duhet t’i kemi në vijim, me shprehje që nuk shkojnë fare, duke përmendur Kryeministrin apo ku e di unë, shprehje që nuk i shkojnë këtij komisioni, në qoftë se do ta mbajmë gjithmonë në nivel teknik. Në qoftë se do të flasim për të vlerësuar teknikisht...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-09-30.u21" ana="#chair" who="#AL_PERS_AnilaDenaj">
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg116">Ju lutem, me radhë!</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg117">Zoti Himçi, kur të keni të drejtën e fjalës, mund të diskutoni.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-09-30.u22" ana="#regular" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg118">Po jap mendimin tim, në qoftë se nuk ju pëlqen, mund ta merrni fjalën dhe mund ta shprehësh mendimin tënd lirshëm. Për mendimin tim, në qoftë se do të biem vërtet dakord për ta mbajtur në nivel teknik këtë komision, them ta respektojmë njëri-tjetrin dhe të mos e kalojmë me ato shprehje në nivele politike.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg119">Për sa u përket shqetësimeve tuaja se janë dy ligje të rëndësishme, sqaroj se keni të drejtë që materialet nuk i kemi akoma, por flasim për grant. Pra, për sa i përket marrëveshjes së grantit, flitet për grant, nuk flitet për hua. Kështu që, në eksperiencën time, kur flitet për grant, ai nuk diskutohet që do të merret, sepse është dhuratë, por diskutohet nëse granti do të përdoret për qëllimin e duhur. Kështu që, mendoj ta fokusojmë diskutimin nëse ky grant do të përdoret për një qëllim të vlefshëm dhe në mënyrën e duhur.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg120">Për sa i përket ligjit të trajtimit të mbetjeve, është një nga ligjet më të rëndësishme, prandaj kemi fokus që të ecim sa më shpejt, dhe do të doja që të përkushtohemi te materialet që kemi përpara, pa paragjykuar nëse do të merret apo jo mendimi juaj i vlefshëm, por thjesht të flasim konkretisht me materiale përpara dhe të mos e paragjykojmë punën e komisionit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg121">Këto shqetësime kisha.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg122">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-09-30.u23" ana="#chair" who="#AL_PERS_AnilaDenaj">
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg123">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg124">Do të bëjmë edhe një sqarim. Unë nuk kam të njëjtën eksperiencë, si zoti Sinaj, në jetën parlamentare, por ky është mandati im i dytë, kështu që kam pak eksperiencë për të vlerësuar dy elemente: i pari për sekretarinë, duhet që secili nga deputetët të ketë emrin përpara, aq më tepër në këtë moment konstituimi, që kjo mungon. E gjej me vend atë që ju thatë, edhe pse background-i i secilit prej nesh do të njihet gradualisht, por, mbi të gjitha, përfaqësuesi i popullit ka një background që të flasë me radhë dhe pa e ndërprerë tjetrin. Këtë do ta kërkoja me shumë përulësi nga të gjithë anëtarët. Ne kemi një objektiv të rëndësishëm: të aprovojmë ligje për Republikën e Shqipërisë dhe shqiptarët, por, në qoftë se ne në këtë komision do të bëjmë kakofoni dhe do të debatojmë pa leje dhe pa e marrë fjalën me radhë, nuk do të kuptojmë as veten, por as ata që na kanë votuar, nuk do të na kuptojnë. Kështu që, këtë jua kërkoj edhe si kryetare, por besoj që për të gjithë ne është një përfaqësim dinjitoz.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg125">Zoti Luku, fjala për ju.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-09-30.u24" ana="#regular" who="#AL_PERS_ArtanLuku">
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg126">Atëherë, të prezantohem: jam Artan Luku, deputet i qarkut të Durrësit. U uroj suksese të gjithëve dhe komisionit. Në fakt, ky është komisioni më i bukur dhe do të doja të isha anëtar, por jam anëtar zëvendësues në këtë komision. Them të kalojmë te propozimet konkrete, sepse zoti Himçi po kërkon që ta bëjmë më shpejt mbledhjen tonë për t’u dhënë kohë atyre që do të punojnë me materialin. Do të propozoj datën 8 për datën 10, ose datën 10 për datën 13 për të shqyrtuar projektligjet.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg127">Data 8 dhe data 10, duke qenë se data 9 është ditë e enjte dhe, në dijeninë time, duhet të ketë seancë plenare, pastaj mbeten datat 10 dhe 13, sepse kështu u japim disa orë më tepër atyre që duhet të punojnë me materialin që të gjykojnë. Në diskutimin e zotit Himçi kuptova që atyre duhet t’u lëmë më shumë kohë, sepse seanca është planifikuar dhe nuk ndryshon më, gjithsesi e hedhim në votim.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-09-30.u25" ana="#chair" who="#AL_PERS_AnilaDenaj">
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg128">Ja, të marrim edhe opinione të tjera.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg129">Faleminderit, zoti Luku.!</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg130">Zonja Çapja, fjala për ju.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-09-30.u26" ana="#regular" who="#AL_PERS_KlodianaÇapja">
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg131">Përshëndetje, jam Klodiana Çapja, deputete e qarkut të Elbasanit. Jam shumë e lumtur, sikurse secili prej jush, që të jem pjesë e këtij komisioni, duke qenë se prej 10 vjetësh jap kontribut në industrinë e ndërtimit. Besoj se është ndër komisionet më të bukur, por edhe më të rëndësishmit dhe më me impakt në jetën e qytetarëve. Në vijim të atyre që thanë kolegët Himçi, Redi dhe shumë kolegë të tjerë, do të kërkoja që t’i jepej një kohë më e gjatë në dispozicion, secilit prej nesh, për të trajtuar çështje kaq të rëndësishme, siç është projektligji “Për menaxhimin e integruar të mbetjeve”.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg132">Duke qenë se jam deputete e qarkut të Elbasanit, pjesa e inceneratorit ka qenë një ndër problemet më të mëdha që ka pasur Bashkia e Elbasanit. Nuk do të doja kurrsesi që një çështje me kaq impakt në jetën e qytetarëve të Elbasanit, të kalojë me kaq nxitim. Te mos harrojmë, nxitimi na bëri që 7 ministri në të njëjtën ditë të jepnin mendim për çështjen e inceneratorit, duke shkaktuar një borxh dhe një hendek aq të madh në buxhetin e shtetit. Kështu që, nuk kemi pse ta marrim aspak me nxitim këtë çështje kaq të rëndësishme, siç është ky projektligj.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg133">E nderuar zonja kryetare, kërkoj nga ju që t’i jepni kohën e merituar këtij projektligji dhe ta konsideroni kërkesën e zotit Himçi.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg134">Na shkoftë mbarë!</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg135">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-09-30.u27" ana="#chair" who="#AL_PERS_AnilaDenaj">
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg136">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg137">Na shkoftë mbarë!</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg138">Një datë konkrete nuk e dhatë.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-09-30.u28" ana="#regular" who="#AL_PERS_KlodianaÇapja">
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg139">Duke qenë se sapo jemi njohur me kalendarin, më duhet edhe mua pak kohë që ta marr në konsideratë, madje akoma nuk kam një kopje të tij.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-09-30.u29" ana="#chair" who="#AL_PERS_AnilaDenaj">
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg140">A ka një datë tjetër përveç datës që dha zoti Luku.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg141">A ke një datë konkrete, zoti Himçi, apo do të mbetemi te diskutimi midis dy datave?</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg142">Aktualisht jemi duke folur për datën 13 dhe datën 10.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg143">Edhe një herë, ju ftoj të gjithëve të hapim kalendarin dhe të shikojmë që të vendosim me racionalitet aspektin kohë, jo për objektiva të tjerë, vetëm për objektivin ligjor, i cili e lidh veprimtarinë tonë me të tria komisionet, si: Komisioni i Ligjeve, Komisioni për Ekonominë dhe Financat dhe Komisioni për Europën dhe Punët e Jashtme, të cilat do ta shqyrtojnë dhe do të japin mendim. Më pas ne, si komision, do të marrim mendimet e të tria komisioneve dhe do të vijojmë diskutimin tonë me propozime konkrete.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg144">Ne, si deputetë të Parlamentit të Shqipërisë, kemi mundësi të marrim pjesë, jo vetëm si anëtarë të këtij komisioni, në të tria këto komisione, por për sa kohë ne nuk e kemi kalendarin e tyre, i cili do të jetë hartuar për dy ditët e javës tjetër ose tri ditët e para, mendoj se alternativa e datës 13 për të dyja ligjet do të ishte një alternativë e vlefshme, por, nëse ka çështje të tjera ne e shtyjmë edhe për datën 14. Pra, kemi datën 13 për të dyja ligjet, jo në dy ditë të veçanta, dhe, nëse ka çështje vijojmë edhe në datën 14.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg145">Kjo është një kohë më se e pranueshme që edhe ne të analizojmë të gjitha çështjet teknike, edhe çështjet për marrje dhe dhënie mendimi nga komisionet e tjera, sepse edhe këtë ne duhet ta sqarojmë me njëri-tjetrin. Mbetet propozimi i datës 8 ose 10, por jemi në varësi të komisioneve të tjera, ndërsa datën 13, ndryshe nga propozimi i parë, që ishte 14, për të dyja ligjet unë e hedh për diskutim.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg146">Zoti Himçi, do të ta jap fjalën pasi të mbaroj.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg147">Për të qenë të qartë, kemi datën 13 për të dyja ligjet, mundësia për datën 14, ose do të vendosim datën 10, siç tha zoti Luku.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg148">Fjalën e ka zoti Himçi.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-09-30.u30" ana="#regular" who="#AL_PERS_BlendiHimçi">
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg149">Zonja Denaj, për sa i përket datës, nga dy data, po e fut në një datë. Kjo është akoma edhe më skandaloze, po jua them sinqerisht.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg150">Domethënë, ju duhet të keni të paktën minimumin e përgjegjësisë, sepse janë dy projektligje njëri më i rëndësishëm se tjetri, ndërkohë që ju thoni hajdeni t’i kalojmë shpejt e shpejt.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg151">Çfarë do të bëjmë ne?! Do të ketë debat, diskutim për ta kaluar nga njëra tek tjetra?! Nuk mund ta kalosh komisionin në një maratonë pa fund për të diskutuar.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg152">Unë këtë e kërkova në nivelin e përgjegjësisë teknike, ju vazhdoni dhe e mbani në linjën e përgjegjësisë politike, sepse ashtu ju është dhënë urdhri. Në mënyrë të padiskutueshme, ju mund ta bëni, sepse keni mazhorancën e votave. Por, është e patolerueshme dhe e paprecedentë që dy projektligje, njëri më i rëndësishëm se tjetri, t’i fusni në një datë. Nuk e di!</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg153">Nëse do të na trajtoni si “qentë e Pavlovit”, hiqi bukën të harrojë djathin, unë ju sugjeroj, zonja Denaj, që të paktën të mos na fyeni inteligjencën. Këtë e them, sepse projektligji “Për menaxhimin e integruar të mbetjeve” është nga më të rëndësishmit dhe ka impakt tek të gjithë qytetarët. Të mos harrojmë, ju keni dështuar me inceneratorët.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg154">Ju për të kaluar menaxhimin e integruar të mbetjeve urbane nuk mund të vini në një situatë të tillë, ku t’i kaloni të dyja.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg155">Ju lutem, kërkoj të reflektoni dhe të ktheheni në hullitë e drejtimit të komisionit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-09-30.u31" ana="#chair" who="#AL_PERS_AnilaDenaj">
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg156">Për herë të tretë ju nuk dhatë një datë! Në dijeninë time, ju jeni jurist dhe mund të na ndihmoni me udhëzime se si mund të kalohet nga një komision në tjetrin. Në mungesë të dhënies së një date nga ana juaj dhe, meqenëse sot do të diskutojmë kalendarin për dy projektligje të rëndësishme, unë ose i mbetem diskutimit që u zhvillua pak më parë që të vendosim dy data të ndryshme, ose t’i kalojmë të dyja projektligjet në datën 13 ose në datën 14.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg157">Nëse ka ndonjë mendim tjetër, e mirëpresim.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg158">Po, por e kemi në varësi të komisioneve të tjera.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg159">Fjala për zotin Jahaj.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-09-30.u32" ana="#regular" who="#AL_PERS_KlevisJahaj">
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg160">Të lutem, kryetare, po bëjmë të njëjtën përsëritje, po themi ca gjëra, më pas nuk bëjmë asgjë, por bëjmë vetëm politikë për retorikë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg161">Për të kursyer kohën dhe në të mirë të ekspertizës, që e kemi shqetësim të gjithë, mendoj ta kalojmë në votim propozimin tuaj të datës 13, që ndoshta jep edhe një ditë më shumë për të reflektuar ndryshimet, të marrim një vendim, më pas të shikojmë materialet, në mënyrë që të kemi më shumë kohë, sepse, nëse përsëritim pa bërë propozime konkrete, mendoj se s’do ta kemi gjithë kohën të vlefshme për të vazhduar me procese të tjera.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg162">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-09-30.u33" ana="#chair" who="#AL_PERS_AnilaDenaj">
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg163">Shumë faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg164">E hedhim në votim propozimin për datën 13...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg165">Jo, nuk mund ta merrni mikrofonin, pa ju dhënë unë leje! Nëse keni opinion, do t’ju kërkoja...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg166">Jo, proceduralisht...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg167">Të lutem, zoti Himçi! Ju do ta merrni patjetër fjalën, por duhet të kuptojmë që nuk mund të marrim fjalën pa fund, pa qenë konkretë dhe për të folur në mënyrë të përgjithshme.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg168">Sot në rendin e ditës kemi vendosjen e një date në kalendar. Ju ishit i pari që e morët tri herë të drejtën e fjalës, por nuk dhatë asnjë datë. Nëse nuk keni ende një datë, duhet të reflektoni ju, asnjë nga ne tjerët, sepse ju jeni ai që flisni pa dhënë një propozim konkret.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg169">Nëse keni propozim konkret për një datë, jeni shumë i lutur të na e thoni se cila është data që i plotëson të dyja kriteret, edhe afatin kohë, se ndoshta data 14 nuk i plotëson kriteret, prandaj sugjeruam datën 13. Ne këtu për punë kemi ardhur, nuk kemi ardhur që të rrimë 1 orë në komision!</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg170">Mund të rrimë 5-6 orë, sepse kemi pasur komisione, zoti Sinaj, të cilat kanë zgjatur deri në orën 1 të natës, sepse di që kemi ardhur të punojmë dhe të shqyrtojmë çdo shqetësim që vjen edhe nga komisionet e tjera. Prandaj, argumenti për t’i bashkuar në datën 13, në mënyrë që të kemi edhe datën 14, qëndron si propozim për t’u hedhur në votim. Nëse keni datë tjetër, jepni argumente konkrete, ju lutem!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-09-30.u34" ana="#regular" who="#AL_PERS_BlendiHimçi">
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg171">Zonja Denaj, kur njëri nga përfaqësuesit tanë sugjeroi një datë, ju e rrëzuat me argumentin se duhet të shprehin konsideratë edhe të tjerët. Nëse ne japim një datë, ju nuk do ta merrni në konsideratë fare këtë datë, sepse keni vendosur që të dyja projektligjet të kalojnë në datën 13. Pra, nga dy data, 13 dhe 14, dy ligjet shumë të rëndësishme po i futni në të njëjtën ditë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg172">Kjo, për mua, është e patolerueshme.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg173">Për sa u përket afateve, ju thashë edhe një herë tjetër që ju mund të koordinoheni edhe me kryetarët e komisioneve të tjera për agjendën dhe kalendarin e mbledhjeve të komisioneve. E keni shumë të lehtë për ta bërë këtë me kolegët tuaj, aq më tepër që i keni të së njëjtës forcë politike.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg174">Sigurisht, ju nuk doni ta bëni këtë, ndaj edhe qëndrimi ynë do të jetë që nuk do të marrim pjesë në votim për sa i përket datës 13.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-09-30.u35" ana="#chair" who="#AL_PERS_AnilaDenaj">
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg175">Dakord.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg176">Hedhim në votim kalendarin.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg177">Në datat 6 dhe 7 ftojmë dy institucione të pavarura për të prezantuar raportin e veprimtarisë së tyre për vitin 2024, konkretisht AKEP-in dhe ERE-n. Në datën 13 kemi nisjen e diskutimit për dy projektligje: “Për menaxhimin e integruar të mbetjeve” dhe “Për ratifikimin e marrëveshjes së grantit ndërmjet Republikës së Shqipërisë dhe Bankës Europiane për Investime për projektin “Infrastruktura hekurudhore e Korridorit 8, faza I-Shqipëri””, me mundësinë që sesioni i diskutimit të datës 13 të vijojë edhe në datën 14.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg178">E hedhim në votim. Kush është pro? Kundër?</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg179">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg180">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-09-30.seg181">Ditë të mbarë!</seg>
+          <note type="comment">MBYLLET MBLEDHJA</note>
+        </u>
+      </div>
+    </body>
+  </text>
+</TEI>

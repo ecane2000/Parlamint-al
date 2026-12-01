@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2026-04-07-2" xml:lang="sq" ana="#parla.committee.standing #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2026-04-07-2" xml:lang="sq" ana="#parla.sitting #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Burimet Natyrore, Infrastrukturën dhe Zhvillimin e Qëndrueshëm, 2026-04-07</title>
-        <title type="main" xml:lang="en">Parliament of Albania, Committee on Natural Resources, Infrastructure and Sustainable Development, 2026-04-07</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2026-04-07</title>
+        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2026-04-07</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL_COM_BNIZ" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
+        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -21,10 +21,10 @@
         <edition>5.0</edition>
       </editionStmt>
       <extent>
-        <measure unit="speeches" quantity="11" xml:lang="sq">11 fjalime</measure>
-        <measure unit="speeches" quantity="11" xml:lang="en">11 speeches</measure>
-        <measure unit="words" quantity="2914" xml:lang="sq">2914 fjalë</measure>
-        <measure unit="words" quantity="2914" xml:lang="en">2914 words</measure>
+        <measure unit="speeches" quantity="23" xml:lang="sq">23 fjalime</measure>
+        <measure unit="speeches" quantity="23" xml:lang="en">23 speeches</measure>
+        <measure unit="words" quantity="2773" xml:lang="sq">2773 fjalë</measure>
+        <measure unit="words" quantity="2773" xml:lang="en">2773 words</measure>
       </extent>
       <publicationStmt>
         <publisher>Kuvendi i Shqipërisë; CLARIN ERIC</publisher>
@@ -39,7 +39,7 @@
       <sourceDesc>
         <bibl>
           <title type="main" xml:lang="sq">Procesverbal i Kuvendit të Shqipërisë</title>
-          <idno type="URI">https://kuvendiwebfiles.blob.core.windows.net/webfiles/202610061054362169Procesverbal datë 07.04.2026.pdf</idno>
+          <idno type="URI">https://kuvendiwebfiles.blob.core.windows.net/webfiles/202604220828462826Procesverbal%2C datë 7.4.2026.pdf</idno>
           <date when="2026-04-07">2026-04-07</date>
         </bibl>
       </sourceDesc>
@@ -54,9 +54,9 @@
           <tagUsage gi="text" occurs="1" />
           <tagUsage gi="body" occurs="1" />
           <tagUsage gi="div" occurs="1" />
-          <tagUsage gi="note" occurs="1" />
-          <tagUsage gi="u" occurs="11" />
-          <tagUsage gi="seg" occurs="96" />
+          <tagUsage gi="note" occurs="2" />
+          <tagUsage gi="u" occurs="23" />
+          <tagUsage gi="seg" occurs="87" />
           <tagUsage gi="vocal" occurs="11" />
         </namespace>
       </tagsDecl>
@@ -82,156 +82,172 @@
   <text ana="#reference">
     <body>
       <div type="debateSection">
-        <u xml:id="ParlaMint-AL_2026-04-07-2.u1" ana="#chair" who="#AL_PERS_AnilaDenaj">
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg1">Mirëmbrëma, të nderuar kolegë deputetë!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg2">Fillojmë mbledhjen e Komisionit për Burimet Natyrore, Infrastrukturën dhe Zhvillimin e Qëndrueshëm. Në rendin e ditës kemi projektligjin “Për një shtesë në ligjin nr. 9710, datë 10.4.2007, “Për portet turistike në Republikën e Shqipërisë”, të ndryshuar”. Kjo është një nismë e deputetes Zamira Sinaj.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg3">Të ftuar nga Ministria e Ekonomisë dhe Inovacionit kemi zonjën Blerta Rama, zëvendësministre e Ekonomisë dhe Inovacionit; zonjën Elida Sokoli, drejtore në Drejtorinë e Politikave të Zhvillimit të Pronës Shtetërore; zonjën Adriana Sheti, përgjegjëse sektori në Sektorin e Politikave të Përdorimit të Pronës; zotin Rudolf Papa, këshilltar, si dhe zotin Enea Beqiri, këshilltar.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg4">Të ftuar nga Ministria e Turizmit, Kulturës dhe Sportit kemi zotin Elton Orozi, drejtor i Drejtorisë së Standardeve të Turizmit, si dhe zonjën Esmeralda Demiraj, këshilltare për çështjet juridike.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg5">Njëkohësisht, nga AIDA kemi të ftuar zonjën Valbona Legisi. A është prezente? Po.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg6">Shumë faleminderit!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg7">Mirë se erdhët!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg8">Zonja Sinaj, fjala për ju. Besoj se për çdo pyetje dhe koment shtesë, përfaqësuesit e ministrive do të shtojnë sipas kërkesave që do të kemi.</seg>
+        <u xml:id="ParlaMint-AL_2026-04-07-2.u1" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg1">Mirëdita!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg2">Fillojmë mbledhjen e sotme të Sekretariatit për Procedurat, Votimet dhe Etikën.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg3">Kuorumi është i plotë për të vazhduar me shqyrtimin e kërkesave që kemi sot nga grupet parlamentare. E nisim fillimisht me kërkesën për marrje mase disiplinore ndaj deputetit Flamur Noka.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg4">Si?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg5">Më falni, ndaj zonjës Elda Hoti!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg6">Pra, janë në një kërkesë? Më keni vënë dy kërkesa përpara, prandaj.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg7">Ja ku është për zotin Balla. Më keni sjellë nga dy kërkesa.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg8">Pikërisht pra, se më ngatërroni. E kuptoni?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg9">Pra, kemi një kërkesë të një grupi deputetësh të Partisë Socialiste (janë 13 deputetë):</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg10">Erio Mile, Antoneta Dhima, Besa Spaho, Ilva Gjuzi, Bora Muzhaqi, Evis Kushi, Zegjine Çaushi, Sara Mila, Asfloral Haxhiu, Kiduina Zaka, Genti Lakollari, Ana Nako dhe Briseida Çakërri, të cilët kanë kërkuar marrjen e masës disiplinore “përjashtim nga pjesëmarrja në komisione dhe në seancë plenare për 30 ditë”, referuar nenit 65/1, pika 6, për deputeten Elda Hoti, e cila, me veprimet e saj të qëllimshme, pengoi zhvillimin normal të seancës plenare, fyeu dhe ofendoi deputetët e mazhorancës, si dhe hoqi funksionalitetin e pajisjes së deputetes Bora Muzhaqi gjatë fjalës së saj për diskutim. Kjo është kërkesa për deputeten Elda Hoti.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg11">Për deputetin Flamur Noka kërkohet “përjashtimi nga pjesëmarrja në komisione dhe në seancë plenare për 60 ditë”, referuar nenit 65/1, pika 7, i cili, edhe pas dhënies së masave disiplinore në mënyrë të përshkallëzuar nga Kryetari i Kuvendit, me sjelljet e tij të qëllimshme dhe agresive bllokoi foltoren e Kuvendit, duke i mos lejuar deputetët të merrnin fjalën në foltore; me sjelljet e tij të qëllimshme cenoi rendin e seancës plenare, duke shkaktuar kaos në sallë, ofendoi me fjalë shumë të rënda fyese Kryetarin e Kuvendit dhe deputetët e mazhorancës, si dhe në mënyrë të përsëritur kërcënoi me jetë, në sallën e Kuvendit, kryetarin e grupit të PS-së. Deputeti Flamur Noka, me veprimet e tij me dashje, përdori mjete të rënda, duke goditur për shkak të detyrës kryetarin e Grupit të PS-së.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg12">Marrjen e masës disiplinore “përjashtim nga pjesëmarrja në komisione dhe në seancë plenare për 30 ditë”, referuar nenit 65/1, pika 1, shkronja “a”, për deputeten Albana Vokshi, e cila, me veprimet e saj agresive, pengoi zhvillimin normal të seancës plenare dhe kërcënoi deputeten Bora Muzhaqi gjatë fjalës së saj.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg13">Tani, sipas nenit 65/2 të Rregullores së Kuvendit, deputetët, ndaj të cilëve propozohet marrja e masës, janë njoftuar për të qenë prezentë sot në mbledhjen e Sekretariatit dhe rezulton se nuk janë paraqitur, ndaj shqyrtimin e kësaj kërkese do ta bëjmë në mungesë të deputetëve. Dakord?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg14">Tani, ta fillojmë me deputeten...</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg15">Pra, kjo është kërkesa për të tre deputetët.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg16">A ka ndokush për të shtuar ndonjë gjë?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg17">Procedurale, pa filluar te diskutimi...</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-07-2.u2" ana="#regular" who="#AL_PERS_ZamiraSinaj">
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg9">Faleminderit!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg10">E nderuar zonja kryetare,</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg11">Të nderuar kolegë deputetë,</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg12">Kjo nismë vjen si përgjigje ndaj një problemi konkret që kemi hasur në praktikë, sidomos në zhvillimin e turizmit dhe infrastrukturën bregdetare. Sot Shqipëria ka një rritje të fortë në turizëm, por, nga ana tjetër, kemi një mungesë të theksuar të porteve turistike dhe marinave moderne. Kjo po kufizon potencialin e Shqipërisë, sidomos në turizmin detar dhe atë elitar, që sjell më shumë të ardhura për ekonominë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg13">Problemi kryesor që kemi identifikuar në praktikë është se, kur një port turistik është pjesë përbërëse e një investimi strategjik, investitori përballet me dy kuadro ligjore që mbivendosen, konkretisht, me ligjin nr. 9710/2007 dhe ligjin nr. 55/2015 për investimet strategjike.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg14">Pra, nga njëra anë janë procedurat klasike konkurruese për portet dhe, nga ana tjetër, procedurat e përshpejtuara dhe të veçanta për investimet strategjike. Në praktikë, kjo ka sjellë dhe sjell vonesa dhe pasiguri, madje shpesh edhe bllokim të projekteve.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg15">Ajo që propozon kjo nismë është shumë e qartë: në rastet kur kemi një investim strategjik të miratuar dhe porti turistik ndodhet brenda njësisë, atëherë porti të realizohet dhe të operohet nga vetë investitori strategjik. Projektligji parashikon shtimin e një paragrafi të ri në nenin 6, të ligjit nr. 9710, të miratuar në datën 10.4.2007, me anë të të cilit përcaktohet se kur një subjekt ka përfituar statusin investim/investitor strategjik, procedurë e asistuar apo e veçantë, dhe porti ose portet turistike janë pjesë përbërëse e investimit strategjik të miratuar nga Komiteti i Investimeve Strategjike, ndërtimi dhe operimi i tyre përjashtohet nga procedura e përgjithshme e koncesionit dhe realizohet nga vetë subjekti investues.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg16">Pra, në këtë rast, ne nuk po heqim rregullat, por po heqim mbivendosjen dhe burokracinë. Kjo ndërhyrje do të ketë një ndikim të drejtpërdrejtë në ekonomi dhe në turizëm; do të përshpejtojë investimet; do të rrisë besimin e investitorëve të huaj dhe atyre vendas, duke u garantuar atyre një siguri juridike; do të krijonte sa më shumë vende pune, si dhe do të ndihmonte në zhvillimin e zonave bregdetare.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg17">Ky projektligj është në përputhje me Kushtetutën e Republikës së Shqipërisë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg18">Nga ana fiskale, projektligji nuk ka kosto për buxhetin e shtetit, por përkundrazi, pritet të gjenerojë sa më shumë të ardhura dhe nxitje ekonomike.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg19">Në thelb, kjo është një nismë që synon të kthejë potencialin turistik të vendit tonë në një zhvillim konkret ekonomik, duke e bërë procesin më të shpejtë dhe më funksional. Ndaj, ju lutem, të nderuar deputetë, ta miratoni këtë nismë!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg20">Faleminderit!</seg>
+        <u xml:id="ParlaMint-AL_2026-04-07-2.u2" ana="#regular" who="#AL_PERS_SaimirKorreshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg18">Po, procedurale.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-07-2.u3" ana="#chair" who="#AL_PERS_AnilaDenaj">
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg21">Shumë faleminderit, zonja Sinaj!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg22">Fjalën e ka relatori, zoti Ceno Klosi.</seg>
+        <u xml:id="ParlaMint-AL_2026-04-07-2.u3" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg19">Me Rregulloren, jemi në rregull?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-07-2.u4" ana="#regular" who="#AL_PERS_CenoKlosi">
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg23">Faleminderit, kryetare!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg24">Të nderuar kolegë,</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg25">Sot kemi një nismë nga kolegia, deputetja Zamira Sinaj, të cilën sipas kalendarit të punimeve të Kuvendit, Komisioni për Burimet Natyrore, Infrastrukturën dhe Zhvillimin e Qëndrueshëm e shqyrton atë në cilësinë e komisionit përgjegjës, bazuar në nenet 32-38 të Rregullores së Kuvendit.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg26">Projektligji “Për një shtesë në ligjin nr. 9710, datë 10.4.2007, “Për portet turistike në Republikën e Shqipërisë”, të ndryshuar”, është propozim i deputetes, zonjës Zamira Sinaj, i cili paraqitet për shqyrtim Kuvendit bazuar në nenin 81, pika 1, të Kushtetutës së Republikës së Shqipërisë. Në dokumentacionin e paraqitur, projektligji shqyrtohet me relacionin përkatës, sipas kërkesave të nenit 68 të Rregullores së Kuvendit të Shqipërisë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg27">Qëllimi i këtë projektligji është harmonizimi i dispozitave të ligjit aktual me legjislacionin “Për investimet strategjike në Republikën e Shqipërisë”. Aktualisht, ligji nr. 9710, datë 10.4.2007, “Për portet turistike në Republikën e Shqipërisë”, i ndryshuar, parashikon si rregull të përgjithshëm realizimin e porteve turistike përmes procedurave konkurruese dhe koncesionare, ndërsa ligji për investime strategjike përcakton procedura të posaçme administrative për projekte që klasifikohen si strategjike dhe që konsiderohen me interes publik.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg28">Nevoja e ndërhyrjes në këtë ligj vjen si pasojë e konstatimit të faktit se, kur portet turistike janë pjesë përbërëse e investimeve strategjike turistike, zbatimi i paralel i këtyre dy ligjeve sjell mbivendosje procedurash dhe vështirësi në realizimin e projekteve. Pikërisht, ndryshimi i propozuar në këtë projektligj synon qartësimin e situatës juridike, duke garantuar unitetin e projektit strategjik, si dhe përshpejtimin e proceseve administrative për realizimin e projekteve.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg29">Kjo nismë legjislative mbështetet në politikat për zhvillimin e turizmit elitar dhe rritjen e rolit të investimeve me ndikim të lartë ekonomik dhe social, në përputhje me Strategjinë Kombëtare të Zhvillimit dhe integrimit evropian.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg30">Ky projektligj synon të rregullojë disa aspekte, ku ndër më të rëndësishmit përfshin: përshpejtimin e realizimit të projekteve strategjike turistike; rritjen e investimeve në sektor; krijimin e vendeve të reja të punës, si dhe zhvillimin e qëndrueshëm rajonal dhe përmirësimin e konkurrueshmërisë së turizmit shqiptar.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg31">Projektligji “Për një shtesë në ligjin nr. 9710, datë 10.4.2007, “Për portet turistike në Republikën e Shqipërisë”, të ndryshuar”, nuk sjell efekte financiare për buxhetin e shtetit.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg32">Sa i përket vlerësimit të këtij projektligji: në aspektin formal, projektligji është i propozuar në përputhje me nenin 81, pika 1 të Kushtetutës; në aspektin procedural, projektligji është në përputhje me nenin 68 të Rregullores së Kuvendit dhe shoqërohet me relacionin përkatës dhe në aspektin e teknikës legjislative, projektligji përbëhet gjithsej nga dy nene, në të cilat nuk konstatohen pasaktësi në hartimin e tyre.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg33">Faleminderit!</seg>
+        <u xml:id="ParlaMint-AL_2026-04-07-2.u4" ana="#regular" who="#AL_PERS_SaimirKorreshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg20">Deri tani, e ke qarë!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-07-2.u5" ana="#chair" who="#AL_PERS_AnilaDenaj">
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg34">Faleminderit, zoti Klosi!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg35">A ka pyetje, të nderuar kolegë deputetë?</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg36">Zoti Redi Muçi, fjala për ju.</seg>
+        <u xml:id="ParlaMint-AL_2026-04-07-2.u5" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg21">Pra, a është garantuar e drejta e mbrojtjes, njoftimi e të gjitha; janë në rregull këto?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-07-2.u6" ana="#regular" who="#AL_PERS_RediMuçi">
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg37">Faleminderit, zonja kryetare!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg38">Në radhë të parë, më lejoni të shpreh konsideratën time: mendoj se është e padenjë për këtë komision që të organizojë një mbledhje, për të shqyrtuar një projektligj kaq të kontestuar dhe kaq të debatuat, që ka marrë orë të tëra në komisionet e tjera, pa praninë e përfaqësuesve të tjerë të opozitës, kur kjo mbledhje parashikohej të zhvillohej që në orën 12:00. Pikërisht se bëhet fjalë për portet detare, si infrastrukturë gjeostrategjike me rëndësi kombëtare, madje edhe për partnerët tanë strategjikë, një çështje kaq të rëndësishme, si dhënia e porteve si infrastrukturë strategjike, ta kryejmë pa praninë e opozitës, në këtë orë të vonë, me një nxitim të pashpjegueshëm, do të thosha, vetëm se duhet që projektligji të shkojë, me se s’bën, në seancë ditën e enjte! Aq më tepër që ne në këtë komision kemi folur dhe kemi diskutuar edhe për projektligje të tjera dhe, kur ka rënë rasti, ndërmjet rreshtave kemi lexuar që mund të bëjë fjalë për shkelje procedurash. Në rastin konkret, nëpërmjet këtij projektligji për portet, bëhet haptazi, pasi shkruhet në projektligj që nuk do të ketë procedura si ato të tenderimit publik, ndërkohë që procedura, rregullat dhe dokumentacioni do të përcaktohen nga Këshilli i Ministrave.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg39">Kështu që, të shkohet në këtë mënyrë, pa praninë e kolegëve të opozitës, për mendimin tim, është e papranueshme!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg40">Sidoqoftë, pyetjen time po ia drejtoj deputetes që e kanë ndërmarrë iniciativën, meqenëse ne kemi eksperiencë sa i përket edhe aplikimit të ligjit të investitorit strategjik, edhe tjetërsimit të porteve tona detare, ku e patë, le të themi...</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg41">Se u fol këtu, edhe nga relatori, për rritje të supozuar ekonomike, për shtimin e vendeve të punës, për rritjen e konkurrueshmërisë në turizmin rajonal e me radhë, ju lutem, më jepni një shembull suksesi, që e kemi aplikuar më parë dhe, prej të cilit, tashmë po ndërmarrim një projektligj që e thjeshton këtë procedurë për të tjetërsuar portet tona detare.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg42">Po ju citoj disa unë: Porti i Limionit, për shembull, është nën sekuestro nga SPAK-u, me katër vendime gjykate deri në Gjykatën e Lartë; nën hetim kolegia juaj Olta Xhaçka, Shefqet Kastrati dhe Artan Dulaku;</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg43">Porto Romano, për të cilin SPAK-u ka nisur hetimet dhe ka sekuestruar dosjen e tenderimit. Bëhet fjalë që është ndërhyrë në hidrovorin që mundëson largimin e ujit nga zona e Durrësit, është ndërhyrë me ndërtime në një zone ushtarake dhe në një zonë të trashëgimisë kulturore, ndërkohë që tenderi ka dështuar.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg44">Porti i Durrësit, porti më i madh i vendit, është tjetërsuar, po kthehet në një resort turistik, dhe kanë nisur shitjet pa u hedhur asnjë tullë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg45">Meqenëse jeni edhe deputete e Vlorës, Porti i Vlorës, ose ai që quhet tashmë Vlora Marina, që i është dhënë për 1 euro Geron Çelës dhe Samir Manes për të ndërtuar aty 663 apartamente dhe hotele, mbi një sipërfaqe prej 57 000 metrash katrorë, çfarë përfitimi ka sjellë?</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg46">Çfarë kanë përfituar qoftë qytetarët e Vlorës, qoftë shteti shqiptar, me faktin që e ka dhënë, po e theksoj, për 1 euro, ndërkohë që aty do të ndërtohen të gjitha këto resorte?</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg47">Dhe, tre përfituesit më të mëdhenj të pronave publike për projektet e marinave të Durrësit, të Vlorës dhe të Limionit në Sarandë, të tre së bashku, kanë përfituar rreth 1,1 milion metra katrorë truall. Si ky tjetërsim, po e përsëris, i infrastrukturës gjeostrategjike të vendit, pronës publike, është përkthyer deri në këtë moment në të mirë të shtetit shqiptar, ekonomisë shqiptare, të banorëve lokalë, që ju tashmë të propozoni një projektligj që i heq fare procedurat e tenderimit publik? E keni të shkruar në projektligj. Doni t’jua citoj projektligjin?</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg48">Mirë, atëherë: kur një subjekti i është dhënë statusi investitor strategjik, nga Komiteti i Investimeve Strategjike, miratuar nga... ndërtimi dhe operimi i porteve turistike përjashtohet nga parashikimi...</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg49">Ndërtimi dhe operimi kryhet nga subjekti...</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg50">Procedurat, rregullat dhe dokumentacioni i nevojshëm për lidhjen e kontratës për ndërtimin dhe operimin e portit/eve turistike përcaktohen me vendim të Këshillit të Ministrave.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg51">Pra, përjashtohet nga procedurat e tenderimit publik.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg52">Dhe, për ta mbyllur, pyetjen e kam edhe për kolegët e mazhorancës, të cilët po përgatiten ta votojnë këtë projektligj, dhe për ata që e kanë votuar edhe në komisionet e tjera: më thoni, si ky projektligj nuk është një projektligj që hartohet për interesa të caktuara dhe që nuk është në dëm, në afatgjatë, për vendin tonë? Një vend që ndodhet në mes të Mesdheut, i cili duhet të kishte prioritet portet tregtare, të gjitha portet po i kthen në resorte turistike për interesa private.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg53">Faleminderit!</seg>
+        <u xml:id="ParlaMint-AL_2026-04-07-2.u6" ana="#regular" who="#AL_PERS_SaimirKorreshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg22">Po.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-07-2.u7" ana="#chair" who="#AL_PERS_AnilaDenaj">
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg54">Zoti Muçi, së pari, unë ju falënderoj për pjesëmarrjen tuaj këtu! Edhe pse është një orë e vonë, ky komision i nderuar, për të zbatuar ligjshmërinë e një komisioni përgjegjës, është mbledhur menjëherë, sapo komisionet e tjera, përfshirë atë të Ekonomisë i fundit, e kanë shqyrtuar projektligjin si komisione për dhënie mendimi. E kundërta, në qoftë se ne do të ishim mbledhur në orën 12:00, orë kur ishte parashikuar mbledhja e radhës, ajo do të ishte e paligjshme, sepse duhet të përfundonin të gjitha komisionet e tjera për dhënie mendimi, që të mblidheshim ne.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg55">Së dyti, po jua theksoj, si juve, ashtu edhe të gjithë kolegëve deputetë që janë njoftuar, se në kalendarin që kemi aprovuar në këtë komision, projektligjin e kemi për shqyrtim në seancë këtë të enjte. Ne nuk kemi asnjë mundësi të dalim jashtë kalendarit të aprovuar nga mbledhja e kryetarëve. Në rast se do të ishim njoftuar sot që komisionet e mëparshme, edhe të kolegëve të tjerë, deputetë të opozitës, do ta çonin përtej orarit shqyrtimin, mund ta kishim ndryshuar sot në seancë dhe të ishim brenda ligjshmërisë. Ky komision funksionon vetëm brenda ligjshmërisë, edhe në orë të vona të natës.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg56">Për sa i takon pyetjes suaj dhe, strikt, në mënyrë të kufizuar, vetëm te pjesa e përmbajtjes së ligjit, por edhe për çdo gjë tjetër që lidhet me të investimet e tjera, patjetër që të gjitha pyetjet tuaja meritojnë përgjigje, por meritojnë përgjigje në një dëgjesë publike të ministrisë.</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg57">Ndërsa, për pjesën që lidhet me nenin e cituar dhe procedurat e përjashtuara, ju lutem, zonja Sinaj, përgjigja nga ju!</seg>
+        <u xml:id="ParlaMint-AL_2026-04-07-2.u7" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg23">Atëherë, përderisa...</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-07-2.u8" ana="#regular" who="#AL_PERS_ZamiraSinaj">
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg58">Faleminderit, e nderuar kryetare!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg59">Tani, të flasësh për dhënie asetesh pa garë, zoti Muçi, ose nuk e keni lexuar nismën dhe të gjithë projektligjin, ose është keqdashje për të dezinformuar publikun. Ky projektligj nuk shpik asnjë gjë të re. Ai harmonizon dy ligje ekzistuese për të shmangur mbivendosjen procedurale që për vite ka penguar ose mund të pengojë investime serioze në vijën bregdetare.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg60">Por problemi i vërtetë, me sa po kuptoj, nuk është ligji, por është problemi i mentalitetit.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg61">Pasi të demonizojmë çdo investim strategjik, siç bëtë ju, duke i quajtur klientelizëm, është një refleks i vjetër politik që, më vjen keq për moshën që keni, po e përdorni edhe në këtë komision!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg62">Madje, as komunistët e sotëm evropianë nuk flasin kështu për instrumentet e zhvillimit ekonomik! Në të gjithë Evropën projektet strategjike trajtohen me procedura të posaçme, sepse janë motor rritjeje, punësimi dhe modernizimi. Portet turistike nuk janë trofe politikë, por janë infrastrukturë zhvillimi, janë punë për komunitetet bregdetare, janë rritje ekonomike.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg63">Për sa i përket konkurrencës së lirë, përzgjedhja e investitorit zhvillohet në fazën e investimit strategjik, ku investimi e kalon filtrin e parë të garës. Aktualisht, kemi rreth 88 investime që kanë aplikuar për statusin strategjik, sepse pak më parë u tha që presupozohet ta marrin të gjithë këtë status, gjë që nuk është e vërtetë. Nga 88, vetëm 40 janë kualifikuar, 44 janë skualifikuar. Pra, kalojnë në një garë. Nuk është e vërtetë që nuk kalojnë në garë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg64">Duke qenë se më përmendët qarkun nga vij, dhe jam krenare që vij nga Vlora: unë detin dua ta shikoj si një burim ekonomik dhe jo si një potencial, ashtu siç e shohin sot vendet e rajonit. Çdo jaht që kalon në vijën bregdetare të Jonit dhe të Adriatikut dhe nuk ndalon në Shqipëri, është minus të ardhura për ekonominë e vendit, pse jo, edhe për qarkun e Vlorës.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg65">Ndaj, kjo nismë thjesht përshpejton një procedurë dhe shmang procedurat që mbivendosen, procedurat ligjore, duke i dhënë një siguri investitorit.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg66">Aktualisht, për Ishullin e Sazanit ka interes nga investitorë të huaj. Ne si shtet nuk jemi serioz t’i themi investitorit të huaj: urdhëro, ne po ta miratojmë këtë investim, zotëri, e kalon dhe filtrin e garës së investitorit strategjik, por porti, si njësi që e ke brenda projektit tënd, duhet t’i nënshtrohet edhe një gare të dytë. Si do ta aksesojë investitori ishullin kur nuk ka portin?</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg67">Çfarë garancie i jap unë këtij investitori kur i them: ky port do të kalojë në një garë tjetër? Nëse garën e përfiton një operator tjetër, e para, kemi fragmentizim të projektit dhe, e dyta, do të kishim konflikt kontraktual midis investitorit dhe operatorit.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg68">Faleminderit!</seg>
+        <u xml:id="ParlaMint-AL_2026-04-07-2.u8" ana="#regular" who="#AL_PERS_SaimirKorreshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg24">Edhe për bodyguard.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-07-2.u9" ana="#chair" who="#AL_PERS_AnilaDenaj">
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg69">Zonja Sinaj, unë besoj se çështjet që lidhen me ligjin ju i shpjeguat.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg70">Ndërsa, sa u takon të gjitha çështjeve të tjera që ngriti deputeti, mendoj se edhe me Ministrinë e Ekonomisë, veçanërisht me AIDA-n, neve na lind e drejta të bëjmë një diskutim më të qenësishëm.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg71">Në qoftë se edhe zëvendësministrja është dakord, në një moment tjetër, deri në korrik, të përcaktojmë një ditë (dhe do t’i kërkoj koordinatorit të komisionit që të jenë prezentë të gjithë deputetët, edhe të opozitës) ku të bëjmë një diskutim jo vetëm për investimet strategjike të lidhura me këtë pikë, por edhe për çështje të tjera të Ministrisë së Ekonomisë, që i kemi pasur gjatë kësaj kohe.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg72">Gjithashtu, kërkoj mirëkuptimin tuaj që në këtë projektligj të shtohet një nen, i cili lidhet me afatin se kur do të jetë koha maksimale që vendimi i Këshillit të Ministrave të botohet në Fletoren Zyrtare, i vendosur si një rregull i shkruar dhe i nevojshëm për t’u zbatuar.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg73">Për këtë arsye, do të kërkoj që pas nenit 1 të shtohet neni 1.1, të cilin gjatë aprovimit nen për nen ta kemi të përcaktuar. Në këtë pikë pyes përfaqësuesit e Ministrisë së Ekonomisë: a është e mjaftueshme periudha 6-mujore? Dakord.</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg74">Nëse ka lidhje me këtë nen.</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg75">Zoti Muçi, në qoftë se ka lidhje me përgjigjen, jo. Ne nuk e kemi debatin për përgjigjet, për nenin. Shpjegimi për nenin ishte i qartë. Nëse do të keni nevojë për dëgjesën...</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg76">Për çfarë, për Sazanin, për portin? Jo. Për këtë kërkova...</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg77">Jo, nuk mund t’jua jap. Për këtë kërkova një ditë veçantë për një dëgjesë të plotë.</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg78">Për atë thatë “po”.</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg79">Për nenin e dha përgjigjen dhe besoj se nuk ka nevojë për përgjigje tjetër.</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg80">Nuk ka mundësi të kënaqemi...</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg81">Do të bëhemi gati për votim.</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
+        <u xml:id="ParlaMint-AL_2026-04-07-2.u9" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg25">Atëherë, përderisa me Rregulloren e Kuvendit dhe Kodin e Etikës jemi në rregull, fjalën tani e ka zoti Korreshi, për të mbajtur një qëndrim lidhur me kërkesën.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-07-2.u10" ana="#regular" who="#AL_PERS_RediMuçi">
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg82">Ka marrë nga 2 orë në komisionet e tjera, këtu nuk po më jepni mundësinë as t’i përgjigjem një pyetjeje...</seg>
+        <u xml:id="ParlaMint-AL_2026-04-07-2.u10" ana="#regular" who="#AL_PERS_SaimirKorreshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg26">Po.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg27">Tani, ne jemi bërë, kështu, si ajo telenovela. Shkurt e kemi, me thënë të drejtën, por ngelëm duke dënuar kolegë. Jemi bërë si ata, çfarë të them, gaztorët e lagjes!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg28">Tani, ai tobe estagfirulla vend, prandaj është si arenë boksi, aty do të përplasen të gjitha inatet tona! Ne kemi kaq kohë që merremi me njëri-tjetrin: ma tha, ta thashë, ia the, ia thashë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg29">Në gjykimin tim, një pjesë e këtyre ngjarjeve kanë ndodhur edhe kur seanca ka qenë e ndërprerë. Prandaj, këto dënimet kështu, si gjyqet e shokut Laver, e mira është t’i evitojmë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg30">E dyta, sa u përket këtyre masa, fakti që sot kolegët s’janë, edhe në qoftë se ka pasur ndonjë ofendim, ka qenë në gjaknxehtësi e sipër, sepse atje edhe nervat nuk na mbajnë. Qysh të bëjmë autokritikë! Në qoftë se keni ndër mend të merrni masë 60 ditë pune, i bie të vijë kur të kandidojë për mandatin tjetër, pas zgjedhjeve lokale.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg31">Kështu që, për t’u dhënë mundësi, që para zgjedhjeve lokale të mbajnë edhe ata një qëndrim në Parlament, t’i ndryshojmë këto lloj masash. E mira është të mos dënohen fare, por meqë partia nuk e quan pa i vënë një çikë njollë, ia vëmë njollën pak. Ja, kaq! Pra, edhe ata të kenë mundësi të reflektojnë e të mos vijnë të mërzitur pas ca ditësh, meqë edhe sot e kanë bërë normal... Kaq.</seg>
           <vocal type="interruption">
             <desc>Ndërhyrje pa mikrofon.</desc>
           </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg32">Përfundimisht, t’ua ulim, se nuk mund t’ua lëmë kaq dënimin. Pra, duhet ulur. Tani, a jemi ne... që t’ua ulim?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-07-2.u11" ana="#chair" who="#AL_PERS_AnilaDenaj">
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg83">Kush është dakord në parim me projektligjin?</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg84">7 vota pro. Kundër? 1 votë. Abstenim?</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg85">Miratohet.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg86">Kalojmë në votimin nen për nen.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg87">Neni 1. Kush është dakord me nenin 1? Kundër? Abstenim?</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg88">Miratohet.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg89">Neni 2: pas nenin 1 shtohet neni 1.1 “Nxjerrja e akteve nënligjore”, me këtë përmbajtje: “Ngarkohet Këshilli i Ministrave për nxjerrjen e aktit nënligjor, sipas përcaktimit të nenit 1, brenda 6 muajve nga hyrja në fuqi e këtij ligji”.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg90">Kush është dakord? Kundër? Abstenim?</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg91">Miratohet.</seg>
+        <u xml:id="ParlaMint-AL_2026-04-07-2.u11" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg33">E pranoni që ka ndodhur si ngjarje, me një fjalë, por jeni për uljen e masës?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-2.u12" ana="#regular" who="#AL_PERS_SaimirKorreshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg34">Ja thashë unë që s’ndodhi, do të pyesni ju për këtë pjesë?! Jo.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-2.u13" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg35">Dakord.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-2.u14" ana="#regular" who="#AL_PERS_SaimirKorreshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg36">Kështu që, siç tha ai: më mirë thuaj që ka ndodhur, e hapi, s’e hapi... Domethënë, partia... kjo jua heq njollën.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-2.u15" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg37">Me një fjalë, gjykim të shkurtuar?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-2.u16" ana="#regular" who="#AL_PERS_SaimirKorreshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg38">Gjykim të shkurtuar, pra!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg39">Po, por janë shumë orë pune, të vendosim nenin 63, ta bëjmë orë komuniteti, t’i çojmë të pastrojnë ato shkallët te ndërmarrja, dhe e kemi kryer!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg40">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-2.u17" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg41">Faleminderit, zoti Korreshi!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg42">Zoti Himçi e ka fjalën.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-2.u18" ana="#regular" who="#AL_PERS_BlendiHimçi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg43">Unë besoj se duhet të ketë një lloj diferencimi, zoti Manja, të paktën sa i përket rastit të fundit të deputetes Albana Vokshi. Pra, kërkesa e një pjese të grupit të deputetëve të Partisë Socialiste, niset për masën disiplinore të përcaktuar te neni 65/1, pika 1, shkronja “a”. Nuk ka pasur tërheqje vëmendjeje nga ana e drejtuesit të seancës plenare.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg44">Domethënë, që të shkosh në masë disiplinore, së pari, duhet të ketë vërejtje nga drejtuesi, të paktën kështu e thotë Rregullorja. Pra, në atë moment nuk ka pasur vërejtje nga drejtuesi për deputeten Vokshi. Është ngritur dhe i ka thënë: mos më përmend fëmijët. Ky ka qenë debati, nuk ka pasur as vërejtje, as tërheqje vëmendjeje dhe asgjë tjetër. Besoj se, të paktën për deputeten Albana Vokshi, kjo duhet të përjashtohet, sepse nuk plotëson kushtet eksplicite sa i përket kësaj mase. Të paktën për të qenë mot a mot në funksion të Rregullores. Pra, ndodh, kur ndoshta kemi ofendime e të gjitha, por kur, së pari, është tërhequr vëmendja nga drejtuesi i seancës. Nuk ka pasur as tërheqje vëmendjeje, asgjë. Kjo ishte sa i përket deputetes Albana Vokshi, për të cilën pretendoj të mos ketë asnjë masë disiplinore.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg45">Për sa i përket deputetes Elda Hoti, nuk mund të thuhet se ka qenë një situatë, siç thuhet në referim nga deputetët, normale në seancën plenare. Sigurisht, ka pasur një debat midis deputetëve të Partisë Demokratike dhe drejtuesit të seancës për dhënien e fjalës për procedurë, e cila është ndërprerë nga drejtuesi i seancës. Gjatë diskutimit të zotit Noka është ndërprerë fjala në mënyrë të menjëhershme dhe nuk është lejuar ta vazhdonte më diskutimin e tij. Ky ka qenë reagimi. Drejtuesi i seancës ia ka kaluar fjalën një deputeti tjetër të Partisë Demokratike dhe më pas ia ka dhënë Bora Muzhaqit. Nuk mund të themi se ishte një seancë normale. Ndaj, edhe kjo pjesa e 30-ditëshit më duket e tepërt, pavarësisht se sigurisht që karta është hequr. Pra, zonja Muzhaqi nuk e ka ndërprerë fjalën, por është ndihmuar nga palët për ta vazhduar fjalën e saj, pavarësisht veprimit të zonjës Hoti, që është tërhequr pjesa e kartës.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg46">Pra, funksionaliteti i të drejtës së fjalës ka vazhduar, ndaj besoj që të paktën të ketë një lloj mase më të lehtë në pikëpamjen e 30 ditëve, që parashikon neni. Ndërsa për zotin Noka, po e rithem edhe një herë tjetër që reagimi i zotit Noka është pasojë e ndërprerjes së fjalës për sa i përket pjesës së diskutimit, i cili ka qenë në fazën e diskutimit; ka qenë pasojë e një diskutimi, ku, siç pretendohet, janë përdorur fjalë ofenduese ndaj drejtuesit të seancës plenare, pra Kryetarit të Kuvendit, gjithmonë në funksion të dhënies së fjalës. Reagimi ka qenë më se i drejtë për shkak të ndërprerjes së vazhdueshme dhe provokimit të vazhdueshëm që i bëhet fjalës.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg47">Të fyesh datën 2 Prill, e cila është një ditë e shenjtë për demokratët, dhe të kujtohesh në mes të seancës plenare, kur ka vetëm 10 veta në sallë, për të kërkuar që të ngrihemi të mbajmë një minutë heshtje, është një moment shumë provokativ nga ana e kryetarit të grupit, zotit Balla.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg48">Pa diskutim, nuk mund ta mohoj që sjellja ka qenë agresive, por nuk ka qenë vetëm nga ana e Flamur Nokës, por ka qenë nga të gjithë deputetët e Partisë Demokratike për sa i përket një momenti provokativ në fjalën e zotit Balla, i cili nuk la aspak shije të mirë për sa i përket këtij lloj diskutimi. Unë besoj që terma të tillë duhet të kufizohen nga të dyja palët.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg49">Ndërkohë që ishim në një seancë totalisht të qetë, zoti Manja, forma të tilla provokative për të prishur mbledhjen dhe për ta futur opozitën në qorrsokak nëpërmjet diskutimeve provokative nuk mund të lejohen. Ky nuk është rasti i parë, por është rast i shumëhershëm që ndodh të paktën nga zoti Balla, që nga “zonja 0900” e të gjitha me radhë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg50">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-2.u19" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg51">Ka dikush tjetër për të shtuar? Po, zoti Balla.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-2.u20" ana="#regular" who="#AL_PERS_ArkendBalla">
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg52">Faleminderit, zoti kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg53">Edhe unë e mbështes qëndrimin e dy kolegëve të opozitës, që për zonjën Vokshi të mos marrim masë, ndërsa për zotin Noka dhe zonjën Hoti, meqë kanë shkelur Rregulloren duke përdorur gjuhë joetike, normalisht të marrim një masë, por më të zbutur. Siç e tha edhe zoti Korreshi, t’u japim një gjykim të shkurtuar. Për sa ditë, do ta vendosim me shumicë votash, por propozoj të kemi një masë më të reduktuar. Thjesht dua që masa të jetë e njëjtë për të dy, që mos të krijojmë pakënaqësi.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg54">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-2.u21" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg55">Faleminderit, zoti Balla!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg56">Këtu e mbyllim shqyrtimin e kërkesës së grupit të deputetëve të Partisë Socialiste.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg57">Të mbyllim edhe shqyrtimin e kërkesës së Grupit Parlamentar të Partisë Demokratike.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg58">Një grup prej 7 deputetësh të Partisë Demokratike, Gazment Bardhi, Klodiana Çapja, Klevis Balliu, Ina Zhupa, Xhelal Mziu, Kliti Hoti dhe Fatmir Mediu, kanë kërkuar marrjen e masës disiplinore “përjashtim nga pjesëmarrja në komisione dhe në seancë plenare për 60 ditë” ndaj deputetit Taulant Balla, të cilën e arsyetojnë me përsëritjen e rasteve të ngjashme. Pra: nuk respektojnë as normat minimale të etikës në raport me koleget vajza dhe gra, deputete të Kuvendit të Shqipërisë, prandaj, bazuar në nenet 62, 63, 65/1, 65/2, të Rregullores së Kuvendit të Shqipërisë, si dhe në nenet 3, 5, 6, të Kodit të Sjelljes së deputetit kërkojnë marrjen e menjëhershme të masës disiplinore "Përjashtim nga pjesëmarrja në komisione dhe në seancë plenare 60 ditë" ndaj deputetit Taulant Balla. Kjo është kërkesa e 7 deputetëve të Grupit Parlamentar të Partisë Demokratike. Nuk e di për çfarë ka ardhur kjo kërkesë, por ka ardhur. Këtu nuk thuhet konkretisht se çfarë ka bërë deputeti Taulant Balla, por thjesht thonë se ne po e sjellim këtë kërkesë për të parandaluar përsëritjen e rasteve të ngjashme në të ardhmen.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg59">Zoti Korreshi e ka kërkuar fjalën.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-2.u22" ana="#regular" who="#AL_PERS_SaimirKorreshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg60">Ju edhe kur thatë 0900-ta, prapë e nxorët te nafta në Irak dhe jo më kësaj radhe. Nuk kemi dyshime për këtë, por jepi shpejt, Ulsi, mos na mbaj këtu, a të keqen.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg61">Edhe Sajmo tha që po të duhej të merrje informacion për kometat, për NASA-n, për këtë Artemis II-in, ia shtypje 0900-tën Taulantit dhe...</seg>
           <vocal type="interruption">
             <desc>Ndërhyrje pa mikrofon.</desc>
           </vocal>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg92">Edhe neni 3, ju kërkoj ndjesë. Kush është dakord? Kundër? Abstenim?</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg93">Miratohet.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg94">Hedhim projektligjin në votim në tërësi.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg95">Kush është dakord? Kundër? Abstenim?</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg96">Miratohet Shumë faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg62">Jepi drejtim, sepse kur merrje një 6 tjetër nga mbrapa të dilte ajo që thoshte Taulanti.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-2.u23" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg63">E vetmja gjë që kishit të drejtë për atë, ishte që ishin dy numra për në...</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg64">Pra, ishte njëri që na lidhte me komisionin, tjetri që na lidhte me naftën.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg65">A ka propozim? Jo, nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg66">Atëherë, këtu e mbyllim shqyrtimin e të dyja kërkesave dhe ne si deputetë të mazhorancës në Sekretariat, pasi dëgjuam qëndrimet e palëve politike, sepse deputetët nuk ishin prezentë sot, as deputetët e opozitës, zoti Noka, zonja Hoti dhe zonja Vokshi, dhe as zoti Balla, megjithëse janë njoftuar, kërkojmë pesë minuta pushim të konsultojmë vendimin.</seg>
+          <note type="comment">Pas pushimit</note>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg67">Atëherë, pasi i shqyrtuam të dyja kërkesat e të dyja grupeve parlamentare lidhur me marrjen e masave disiplinore ndaj kolegëve deputetë, respektivisht 7 deputetëve të Partisë Demokratike për zotin Balla, ne si deputetë të shumicës në Sekretariat gjykojmë se kësaj kërkese i mungon objekti. Pra, jo vetëm që nuk ka vend për masë, por i mungon edhe objekti.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg68">Kështu që, propozoj ta rrëzojmë kërkesën.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg69">3 me 2 rrëzohet kërkesa për zotin Balla, s’ka objekt kërkese.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg70">Lidhur me kërkesën e deputetëve të Partisë Socialiste për marrje masash disiplinore ndaj deputetëve: Flamur Noka, Elda Hoti dhe Albana Vokshi, po e nisim nga deputetja Albana Vokshi. Ne mendojmë se nuk ka vend për masë ndaj deputetes Albana Vokshi, pasi ka qenë një debat normal parlamentar, me tone të ngritura, por brenda kornizës së Kodit të Etikës dhe Rregullores së Kuvendit. Në emër edhe të Sekretariatit, të gjithë kolegët deputetë të të gjitha grupeve parlamentare të vetëpërmbahen dhe të ruajnë qetësinë në seancë plenare, sepse, në fund të fundit, qëndrimet politike janë qëndrime politike, rregullat e bashkëjetesës në sallën e seancave plenare janë rregulla bashkëjetese, jemi kolegë, partitë i kemi të ndara, por do të sugjeroja që herë tjetër debati të jetë brenda debatit parlamentar, pa kaluar nga njëra anë e sallës tek ana tjetër, sepse kjo do të përbënte provokim edhe për veprime të ardhshme të dhunshme, fizike e kështu me radhë, sepse janë seanca me ngarkesë politike.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg71">Për deputeten Elda Hoti, e cila duke i hequr kartën deputetes Bora Muzhaqi, në bazë të germës “b”, pika 6 e nenit 65/1: “Kur deputeti, përmes veprimeve të qëllimshme, dëmton pajisjet dhe orenditë ose heq funksionalitetin e tyre logjistik në sallën e seancave të mbledhjeve”, pra, heqja e kartës, tashmë është konsoliduar kjo praktikë në Sekretariat, e bën jofunksional mikrofonin. Në këto raste jepet masë deri në 30 ditë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg72">Unë propozoj që deputetes Elda Hoti t’i jepet masa: “Përjashtim nga seanca plenare dhe komisionet 10 ditë pune”. Kjo masë është në bazë të nenit 65/2, pika 4, të Rregullores së Kuvendit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg73">Ndërsa ndaj deputetit Flamur Noka, masa disiplinore e të cilit propozohet në bazë të nenit 65/1, pika 7: “Kur përdor mjete të tjera të ngjashme brenda sallës, pra mjete piroteknike, tymuese, bojëra dhe materiale apo mjete të tjera të ngjashme brenda sallës” (bidoni i ujit futet te materialet ose mjete të tjera), duke qenë se është përjashtuar për këtë legjislaturë nuk e di sa herë që nga fillimi...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg74">Po, 3 herë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg75">Unë mospjesëmarrjen në Sekretariat e konsideroj ndjesë. Pra, ata pajtohen me veprimin...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg76">Pra, unë propozoj masën: “Përjashtim nga seanca plenare dhe mbledhjet e komisioneve 20 ditë pune”, me paralajmërimin që të rrijë te vendi i tij, të flasë sa të dojë. Atje përpara te foltorja të dalë e ta bllokojë, të bëjë çfarë të dojë, por këtej, nga ky krahu këtej, zoti Korreshi, zoti Himçi, porositeni që të mos kalojë më.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg77">Pastaj po shkoi puna për t’u ngritur në këmbë dhe për të bërtitur se kush bërtet më shumë, të jeni të bindur që zoti Hasalla, zoti Balla dhe unë e kemi zërin bori makine.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg78">Këto janë vendimet që marrim sot.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg79">Për efekt rekordesh, sinqerisht, dhe këtu e kam shumë serioz diskutimin, jo se nuk ishim seriozë deri tani, sepse procedura u respektua pikë për pikë, sipas Rregullores dhe Kodit të Etikës, t’ju them të drejtën, nuk ndihemi në pozitë komode që përjashtojmë kolegë deputetë, kur e kemi tërësisht vetë në dorë qoftë në komisione, qoftë atje, për të diskutuar dhe për të debatuar si njerëzit. Kështu që, edhe ju si anëtarë të opozitës në këtë Sekretariat, do t’ju lutesha që ta përcillni këtë frymë të këtij diskutimi në këtë Sekretariat, sepse ne të tre e kemi bërë këtë diskutim me grupin tonë parlamentar, ose pastaj le të vijnë pesë të tjerë këtu, sepse ne nuk jemi komodë me këtë gjë. Ndaj, ju lutem, të mos e vëmë më veten në këto pozita!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg80">Përcilleni edhe ju mesazhin te grupi juaj parlamentar. Nuk jemi aty as për t’u goditur me bidonë uji, as për t’u goditur fizikisht.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg81">Unë këtë punën e kartës e kam kaluar vetë, sepse në mandatin e parë 2013-2017, më është marrë dhe më është hedhur karta 100 herë. Nuk është nevoja, përsëri kemi folur. Çfarë është kjo: merrni kartën që mos të flasë kolegia, aq më tepër që janë edhe zonja deputete?!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg82">Tani ka ngelur që të rrimë urtë ne burrat! Na ka ngelur neve që të rrimë urtë!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg83">A jeni dakord me masat?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg84">Ngrijeni dorën edhe ju, sepse me gjykim të shkurtuar ishte...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg85">Pro? 3 vota pro. Kundër? 2 vota kundër.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg86">Këtu mbyllet mbledhja e Sekretariatit për Procedurat, Votimet dhe Etikën për ditën e sotme.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-2.seg87">Uroj të mos kemi më mbledhje të këtij Sekretariati!</seg>
           <note type="comment">MBYLLET MBLEDHJA</note>
         </u>
       </div>

@@ -24,54 +24,13 @@ from pdfminer.high_level import extract_text
 from pdfminer.layout import LAParams
 
 from .config import RAW_DIR, CLEANED_DIR, PDF_URLS, PROJECT_ROOT, DEFAULT_CRAWL_FROM_DATE
+from .error_logger import DEFAULT_ERROR_LOG, CrawlErrorLogger, ProcessingErrorLogger
 from .utils import ensure_dir, read_text, write_text, filename_stem_from_url
 from .extract import (
     pdf_to_text as extract_pdf_to_text,
     clean_text,
     clean_folder,
 )
-
-DEFAULT_ERROR_LOG = Path("logs/crawl_errors.log")
-
-
-class CrawlErrorLogger:
-    """Append structured crawl/extraction errors to both a human-readable .log and a .csv file."""
-
-    CSV_FIELDS = ["timestamp", "stage", "error_type", "filename", "url", "detail"]
-
-    def __init__(self, log_path: Path | str = DEFAULT_ERROR_LOG):
-        self.log_path = Path(log_path)
-        self.csv_path = self.log_path.with_suffix(".csv")
-        ensure_dir(self.log_path.parent)
-        self.count = 0
-
-    def log(
-        self,
-        stage: str,
-        error_type: str,
-        url: str = "",
-        filename: str = "",
-        detail: str = "",
-    ) -> None:
-        ts = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-        self.count += 1
-        line = f"[{ts}] [{stage.upper()}] [{error_type}] file={filename or '-'} | url={url or '-'} | {detail}\n"
-        with self.log_path.open("a", encoding="utf-8") as f:
-            f.write(line)
-
-        write_header = not self.csv_path.exists() or self.csv_path.stat().st_size == 0
-        with self.csv_path.open("a", newline="", encoding="utf-8") as cf:
-            writer = csv.DictWriter(cf, fieldnames=self.CSV_FIELDS)
-            if write_header:
-                writer.writeheader()
-            writer.writerow({
-                "timestamp": ts,
-                "stage": stage,
-                "error_type": error_type,
-                "filename": filename,
-                "url": url,
-                "detail": detail,
-            })
 
 
 def _candidate_download_urls(url: str) -> List[str]:

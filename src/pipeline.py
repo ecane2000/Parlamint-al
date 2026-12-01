@@ -47,6 +47,7 @@ from .utils import (
     filename_stem_from_url,
 )
 from .crawl import crawl_urls, crawl_to_txt
+from .error_logger import DEFAULT_ERROR_LOG, ProcessingErrorLogger
 from .extract import clean_folder, extract_header_block
 from .segment import segment_document
 from .collect_metadata import reconstruct_all_metadata
@@ -92,18 +93,24 @@ def convert_inbox_to_tei(
     out_root: Path | str,
     metadata_dir: Path | str = METADATA_DIR,
     country_code: str = COUNTRY_CODE,
+    years_filter: Optional[List[str]] = None,
+    error_log: Path | str | None = DEFAULT_ERROR_LOG,
 ) -> List[Path]:
     """
     Stage 'tei':
     Read cleaned transcripts in inbox_root, segment into sitting and speech turns,
     resolve speaker entities against persons.csv/affiliations.csv/org_relations.csv,
     serialize to out_root/plain/YYYY/*.xml, and export speech_metadata_export.tsv.
+    Appends any per-file processing errors to error_log without overwriting existing entries.
     """
     inbox_path = Path(inbox_root)
     out_plain = Path(out_root) / "plain" if not str(out_root).endswith("plain") else Path(out_root)
+    err_logger = ProcessingErrorLogger(error_log) if error_log else None
+    allowed_years = {y.strip() for y in (years_filter or []) if y.strip()}
     if out_plain.exists():
         for old_xml in out_plain.rglob("*.xml"):
-            old_xml.unlink()
+            if not allowed_years or old_xml.parent.name in allowed_years:
+                old_xml.unlink()
     ensure_dir(out_plain)
 
     meta_path = Path(metadata_dir)
@@ -132,74 +139,116 @@ def convert_inbox_to_tei(
         return generated_files
 
     date_seen_fallback: Dict[str, int] = {}
+    used_doc_ids: set[str] = set()
 
     for txt_file in txt_files:
-        text = read_text(txt_file)
-        if not text.strip():
-            continue
-
-        hdr_info = extract_header_block(text)
         stem = txt_file.stem
-        date = hdr_info.get("date") or guess_date_from_url(stem) or "2025-01-01"
-
-        meta = get_document_metadata(stem, url_index=url_index, metadata_table=doc_table)
-        if not meta.date or meta.date == "2025-01-01":
-            meta.date = date
-        if not meta.doc_id or "0000" in meta.doc_id or "2025-01-01" in meta.doc_id:
-            date_seen_fallback[meta.date] = date_seen_fallback.get(meta.date, 0) + 1
-            idx = date_seen_fallback[meta.date]
-            meta.doc_id = make_document_id(country_code, meta.date, index=idx if idx > 1 else 0)
-        if hdr_info.get("chair_name") and not meta.chair_name:
-            meta.chair_name = hdr_info["chair_name"]
-            meta.chair_role = hdr_info.get("chair_role")
-
-        # Segment document
-        sitting = segment_document(text, doc_id=meta.doc_id, date=meta.date)
-
-        # Resolve speakers with date-sensitive affiliations & party status
-        resolutions = resolve_speeches(
-            sitting.speeches,
-            date=meta.date,
-            persons=persons,
-            sitting_chair_name=meta.chair_name or sitting.chair_name,
-            orgs=orgs,
-            org_relations=org_relations,
-        )
-        unresolved_all.update(resolutions)
-
-        for sp in sitting.speeches:
-            res = resolutions.get(sp.speech_id)
-            if not res:
+        source_url = url_index.get(stem, "")
+        try:
+            text = read_text(txt_file)
+            if not text.strip():
+                print(f"[WARN] Skipping empty cleaned transcript: {txt_file.name}")
+                if err_logger is not None:
+                    err_logger.log(
+                        stage="tei",
+                        error_type="empty_transcript",
+                        url=source_url,
+                        filename=txt_file.name,
+                        detail="Cleaned transcript file is empty; skipped TEI XML generation.",
+                    )
                 continue
-            speech_tsv_rows.append({
-                "Speech_ID": sp.speech_id,
-                "Doc_ID": meta.doc_id,
-                "Date": meta.date,
-                "Speaker_ID": res.person_id or "",
-                "Speaker_name": res.speaker_name or res.raw_label or "",
-                "Speaker_role": res.role,
-                "Speaker_MP": "yes" if res.is_mp else "no",
-                "Speaker_minister": "yes" if res.is_minister else "no",
-                "Speaker_party": res.speaker_party or "",
-                "Group_ID": res.group_id or "",
-                "Party_ID": res.party_id or "",
-                "Party_status": res.party_status or "",
-                "Speaker_gender": res.speaker_gender or "",
-                "Speaker_birth": res.speaker_birth or "",
-                "Provenance_basis": res.provenance_basis,
-                "Reliability": res.reliability,
-            })
 
-        # Write plain TEI component file
-        year = meta.date[:4]
-        if len(year) != 4 or not year.isdigit():
-            raise ValueError(f"Invalid document date for TEI output: {meta.date!r}")
-        year_dir = out_plain / year
-        ensure_dir(year_dir)
-        out_file = year_dir / f"{meta.doc_id}.xml"
-        segmented_to_tei(sitting, meta, out_file, resolutions=resolutions)
-        generated_files.append(out_file)
-        print(f"[OK] TEI component: {txt_file.name} -> {out_file.relative_to(PROJECT_ROOT) if out_file.is_relative_to(PROJECT_ROOT) else out_file}")
+            hdr_info = extract_header_block(text)
+            doc_date = hdr_info.get("date") or guess_date_from_url(stem) or "2025-01-01"
+
+            meta = get_document_metadata(stem, url_index=url_index, metadata_table=doc_table)
+            if not meta.date or meta.date == "2025-01-01":
+                meta.date = doc_date
+
+            year = meta.date[:4]
+            if len(year) != 4 or not year.isdigit():
+                raise ValueError(f"Invalid document date for TEI output: {meta.date!r}")
+            if allowed_years and year not in allowed_years:
+                continue
+
+            if not meta.doc_id or "0000" in meta.doc_id or "2025-01-01" in meta.doc_id or meta.doc_id in used_doc_ids:
+                date_seen_fallback[meta.date] = date_seen_fallback.get(meta.date, 0) + 1
+                idx = date_seen_fallback[meta.date]
+                cand_id = make_document_id(country_code, meta.date, index=idx if idx > 1 else 0)
+                while cand_id in used_doc_ids:
+                    date_seen_fallback[meta.date] += 1
+                    cand_id = make_document_id(country_code, meta.date, index=date_seen_fallback[meta.date])
+                meta.doc_id = cand_id
+            used_doc_ids.add(meta.doc_id)
+            if hdr_info.get("chair_name") and not meta.chair_name:
+                meta.chair_name = hdr_info["chair_name"]
+                meta.chair_role = hdr_info.get("chair_role")
+
+            # Segment document
+            sitting = segment_document(text, doc_id=meta.doc_id, date=meta.date)
+            if not sitting.speeches and err_logger is not None:
+                err_logger.log(
+                    stage="tei",
+                    error_type="zero_speeches",
+                    url=meta.source_url or source_url,
+                    filename=txt_file.name,
+                    detail=f"Segmented {meta.doc_id} with 0 detected speeches.",
+                )
+
+            # Resolve speakers with date-sensitive affiliations & party status
+            resolutions = resolve_speeches(
+                sitting.speeches,
+                date=meta.date,
+                persons=persons,
+                sitting_chair_name=meta.chair_name or sitting.chair_name,
+                orgs=orgs,
+                org_relations=org_relations,
+            )
+            unresolved_all.update(resolutions)
+
+            for sp in sitting.speeches:
+                res = resolutions.get(sp.speech_id)
+                if not res:
+                    continue
+                speech_tsv_rows.append({
+                    "Speech_ID": sp.speech_id,
+                    "Doc_ID": meta.doc_id,
+                    "Date": meta.date,
+                    "Speaker_ID": res.person_id or "",
+                    "Speaker_name": res.speaker_name or res.raw_label or "",
+                    "Speaker_role": res.role,
+                    "Speaker_MP": "yes" if res.is_mp else "no",
+                    "Speaker_minister": "yes" if res.is_minister else "no",
+                    "Speaker_party": res.speaker_party or "",
+                    "Group_ID": res.group_id or "",
+                    "Party_ID": res.party_id or "",
+                    "Party_status": res.party_status or "",
+                    "Speaker_gender": res.speaker_gender or "",
+                    "Speaker_birth": res.speaker_birth or "",
+                    "Provenance_basis": res.provenance_basis,
+                    "Reliability": res.reliability,
+                })
+
+            # Write plain TEI component file
+            year_dir = out_plain / year
+            ensure_dir(year_dir)
+            out_file = year_dir / f"{meta.doc_id}.xml"
+            segmented_to_tei(sitting, meta, out_file, resolutions=resolutions)
+            generated_files.append(out_file)
+            print(f"[OK] TEI component: {txt_file.name} -> {out_file.relative_to(PROJECT_ROOT) if out_file.is_relative_to(PROJECT_ROOT) else out_file}")
+        except Exception as e:
+            print(f"[ERROR] TEI processing error on {txt_file.name}: {e}")
+            if err_logger is not None:
+                err_logger.log(
+                    stage="tei",
+                    error_type=type(e).__name__,
+                    url=source_url,
+                    filename=txt_file.name,
+                    detail=str(e),
+                )
+
+    if err_logger is not None and err_logger.count > 0:
+        print(f"[WARN] Appended {err_logger.count} TEI processing errors -> {err_logger.log_path} and {err_logger.csv_path}")
 
     # Write unresolved speakers audit report and v5 speech metadata export
     audit_report = Path(out_root) / "unresolved_speakers_report.csv"
@@ -323,6 +372,8 @@ def run_pipeline(
     before_date: Optional[str] = None,
     after_date: Optional[str] = None,
     until_date: Optional[str] = None,
+    years_filter: Optional[List[str]] = None,
+    error_log: Path | str | None = DEFAULT_ERROR_LOG,
 ) -> None:
     """Run the pipeline end-to-end or execute a single stage."""
     inbox_p = Path(inbox_dir)
@@ -351,14 +402,15 @@ def run_pipeline(
             after_date=effective_after,
             until_date=effective_until,
             do_clean=True,
+            error_log=error_log,
         )
         if stage == "crawl":
             print("\n[SUCCESS] Crawl, extraction, cleaning, normalization, and curation completed.")
             return
 
-    elif clean_first or (stage in ("tei", "all") and PATH_INBOX_RAW.exists() and any(PATH_INBOX_RAW.glob("*.txt"))):
+    elif clean_first:
         print(f"[*] Stage: Cleaning raw text files from {PATH_INBOX_RAW} -> {inbox_p}...")
-        clean_folder(PATH_INBOX_RAW, inbox_p)
+        clean_folder(PATH_INBOX_RAW, inbox_p, error_log=error_log)
 
     print(f"[*] Executing pipeline stage: '{stage}'")
 
@@ -370,7 +422,13 @@ def run_pipeline(
     if stage in ("tei", "all"):
         if stage == "all":
             print("[*] --- Step 2/3: Generating component TEI plain files & Speech Metadata TSV ---")
-        convert_inbox_to_tei(inbox_root=inbox_p, out_root=out_p, metadata_dir=meta_p)
+        convert_inbox_to_tei(
+            inbox_root=inbox_p,
+            out_root=out_p,
+            metadata_dir=meta_p,
+            years_filter=years_filter,
+            error_log=error_log,
+        )
 
     if stage in ("root", "all"):
         if stage == "all":
@@ -405,11 +463,14 @@ def main(argv: Optional[List[str]] = None):
     parser.add_argument("--clean", action="store_true", help="Clean raw transcripts before running stages")
     parser.add_argument("--inbox", type=str, default=CLEANED_DIR, help="Directory containing cleaned transcripts")
     parser.add_argument("--out", type=str, default=OUT_TEI_DIR, help="Output directory for TEI XML files")
+    parser.add_argument("--years", type=str, default=None, help="Optional comma-separated years to output in stage 'tei' (e.g. 2025,2026)")
+    parser.add_argument("--error_log", type=str, default=str(DEFAULT_ERROR_LOG), help="Append-only error log path (.log and .csv)")
     parser.add_argument("--metadata_dir", type=str, default=METADATA_DIR, help="Directory containing metadata CSV files")
     parser.add_argument("--annotator", choices=["stanza", "udpipe"], default="stanza", help="Annotator for stage 'ana'")
     parser.add_argument("--with_ana", action="store_true", help="Include .ana linguistic annotation when running stage all")
 
     args = parser.parse_args(argv)
+    years_list = [y.strip() for y in args.years.split(",") if y.strip()] if args.years else None
 
     run_pipeline(
         stage=args.stage,
@@ -424,6 +485,8 @@ def main(argv: Optional[List[str]] = None):
         before_date=args.before,
         after_date=args.after,
         until_date=args.until,
+        years_filter=years_list,
+        error_log=args.error_log,
     )
 
 

@@ -14,6 +14,7 @@ from pdfminer.high_level import extract_text as pdfminer_extract
 from pdfminer.layout import LAParams
 
 from .config import RAW_DIR, CLEANED_DIR
+from .error_logger import DEFAULT_ERROR_LOG, ProcessingErrorLogger
 from .utils import (
     read_text,
     write_text,
@@ -331,11 +332,13 @@ def extract_pdfs_folder(
     pdf_dir: Path | str,
     raw_dir: Path | str,
     skip_existing: bool = True,
+    error_log: Path | str | None = DEFAULT_ERROR_LOG,
 ) -> list[Path]:
-    """Extract raw text from every *.pdf in pdf_dir into raw_dir/*.txt."""
+    """Extract raw text from every *.pdf in pdf_dir into raw_dir/*.txt (appending any errors to error_log)."""
     p_dir = Path(pdf_dir)
     r_dir = Path(raw_dir)
     r_dir.mkdir(parents=True, exist_ok=True)
+    err_logger = ProcessingErrorLogger(error_log) if error_log else None
     out_files: list[Path] = []
 
     for pdf_path in sorted(p_dir.glob("*.pdf")):
@@ -343,13 +346,33 @@ def extract_pdfs_folder(
         if skip_existing and txt_path.exists() and txt_path.stat().st_size > 0:
             out_files.append(txt_path)
             continue
-        text = pdf_to_text(pdf_path)
-        write_text(txt_path, text)
-        if not text.strip():
-            print(f"[WARN] Empty/near-empty text for {pdf_path.name} (possible scan; check OCR).")
-        else:
-            print(f"[OK]   Extracted {pdf_path.name} -> {txt_path.name}")
-        out_files.append(txt_path)
+        try:
+            text = pdf_to_text(pdf_path)
+            write_text(txt_path, text)
+            if not text.strip():
+                print(f"[WARN] Empty/near-empty text for {pdf_path.name} (possible scan; check OCR).")
+                if err_logger is not None:
+                    err_logger.log(
+                        stage="extract",
+                        error_type="empty_text_or_scan",
+                        filename=pdf_path.name,
+                        detail="Extracted text is empty or near-empty (likely scanned PDF requiring OCR).",
+                    )
+            else:
+                print(f"[OK]   Extracted {pdf_path.name} -> {txt_path.name}")
+            out_files.append(txt_path)
+        except Exception as e:
+            print(f"[ERROR] Failed to extract {pdf_path.name}: {e}")
+            if err_logger is not None:
+                err_logger.log(
+                    stage="extract",
+                    error_type=type(e).__name__,
+                    filename=pdf_path.name,
+                    detail=str(e),
+                )
+
+    if err_logger is not None and err_logger.count > 0:
+        print(f"[WARN] Appended {err_logger.count} extraction errors -> {err_logger.log_path} and {err_logger.csv_path}")
 
     return out_files
 
@@ -358,11 +381,13 @@ def clean_folder(
     raw_dir: Path | str,
     cleaned_dir: Path | str,
     skip_existing: bool = False,
+    error_log: Path | str | None = DEFAULT_ERROR_LOG,
 ) -> list[Path]:
-    """Clean, normalize, and curate every *.txt in raw_dir into cleaned_dir."""
+    """Clean, normalize, and curate every *.txt in raw_dir into cleaned_dir (appending any errors to error_log)."""
     raw_path = Path(raw_dir)
     cleaned_path = Path(cleaned_dir)
     cleaned_path.mkdir(parents=True, exist_ok=True)
+    err_logger = ProcessingErrorLogger(error_log) if error_log else None
     out_files: list[Path] = []
 
     for p in sorted(raw_path.glob("*.txt")):
@@ -370,12 +395,32 @@ def clean_folder(
         if skip_existing and target.exists() and target.stat().st_size > 0:
             out_files.append(target)
             continue
-        raw = read_text(p)
-        out = clean_text(raw)
-        write_text(target, out)
-        out_files.append(target)
+        try:
+            raw = read_text(p)
+            out = clean_text(raw)
+            write_text(target, out)
+            if not out.strip():
+                if err_logger is not None:
+                    err_logger.log(
+                        stage="clean",
+                        error_type="empty_cleaned_text",
+                        filename=p.name,
+                        detail="Cleaned text is empty (raw text was empty or contained only stripped artifacts).",
+                    )
+            out_files.append(target)
+        except Exception as e:
+            print(f"[ERROR] Failed to clean {p.name}: {e}")
+            if err_logger is not None:
+                err_logger.log(
+                    stage="clean",
+                    error_type=type(e).__name__,
+                    filename=p.name,
+                    detail=str(e),
+                )
 
     print(f"[OK] Cleaned, normalized, and curated {len(out_files)} text files -> {cleaned_path}")
+    if err_logger is not None and err_logger.count > 0:
+        print(f"[WARN] Appended {err_logger.count} cleaning errors -> {err_logger.log_path} and {err_logger.csv_path}")
     return out_files
 
 
@@ -386,12 +431,13 @@ def main() -> None:
     ap.add_argument("--pdf_in", default=None, help="Optional PDF directory (e.g. pdfs) to extract into --raw_dir first")
     ap.add_argument("--raw_dir", default=RAW_DIR, help="Directory for raw extracted .txt files (default: inbox/raw)")
     ap.add_argument("--cleaned_dir", default=CLEANED_DIR, help="Directory for cleaned/curated .txt files (default: inbox/cleaned)")
+    ap.add_argument("--error_log", default=str(DEFAULT_ERROR_LOG), help="Append-only error log path (.log and .csv)")
     ap.add_argument("--force", action="store_true", help="Re-extract existing .txt files from PDFs")
     args = ap.parse_args()
 
     if args.pdf_in:
-        extract_pdfs_folder(args.pdf_in, args.raw_dir, skip_existing=not args.force)
-    clean_folder(args.raw_dir, args.cleaned_dir)
+        extract_pdfs_folder(args.pdf_in, args.raw_dir, skip_existing=not args.force, error_log=args.error_log)
+    clean_folder(args.raw_dir, args.cleaned_dir, error_log=args.error_log)
 
 
 if __name__ == "__main__":

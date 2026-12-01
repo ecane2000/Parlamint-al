@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2026-03-10-3" xml:lang="sq" ana="#parla.committee.standing #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2026-03-10-3" xml:lang="sq" ana="#parla.sitting #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Bujqësinë, Ushqimin dhe Zhvillimin Rural, 2026-03-10</title>
-        <title type="main" xml:lang="en">Parliament of Albania, Committee on Agriculture, Food and Rural Development, 2026-03-10</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2026-03-10</title>
+        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2026-03-10</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL_COM_BUZH" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
+        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -21,10 +21,10 @@
         <edition>5.0</edition>
       </editionStmt>
       <extent>
-        <measure unit="speeches" quantity="24" xml:lang="sq">24 fjalime</measure>
-        <measure unit="speeches" quantity="24" xml:lang="en">24 speeches</measure>
-        <measure unit="words" quantity="6743" xml:lang="sq">6743 fjalë</measure>
-        <measure unit="words" quantity="6743" xml:lang="en">6743 words</measure>
+        <measure unit="speeches" quantity="37" xml:lang="sq">37 fjalime</measure>
+        <measure unit="speeches" quantity="37" xml:lang="en">37 speeches</measure>
+        <measure unit="words" quantity="4856" xml:lang="sq">4856 fjalë</measure>
+        <measure unit="words" quantity="4856" xml:lang="en">4856 words</measure>
       </extent>
       <publicationStmt>
         <publisher>Kuvendi i Shqipërisë; CLARIN ERIC</publisher>
@@ -39,7 +39,7 @@
       <sourceDesc>
         <bibl>
           <title type="main" xml:lang="sq">Procesverbal i Kuvendit të Shqipërisë</title>
-          <idno type="URI">https://kuvendiwebfiles.blob.core.windows.net/webfiles/202610091128093812Procesverbal datë 10.3.2026.pdf</idno>
+          <idno type="URI">https://kuvendiwebfiles.blob.core.windows.net/webfiles/202607141244081952Komisioni për Çështjet Ligjore dhe Administratën Publike 10.3.2026.pdf</idno>
           <date when="2026-03-10">2026-03-10</date>
         </bibl>
       </sourceDesc>
@@ -55,9 +55,9 @@
           <tagUsage gi="body" occurs="1" />
           <tagUsage gi="div" occurs="1" />
           <tagUsage gi="note" occurs="1" />
-          <tagUsage gi="u" occurs="24" />
-          <tagUsage gi="seg" occurs="157" />
-          <tagUsage gi="vocal" occurs="15" />
+          <tagUsage gi="u" occurs="37" />
+          <tagUsage gi="seg" occurs="220" />
+          <tagUsage gi="vocal" occurs="3" />
         </namespace>
       </tagsDecl>
     </encodingDesc>
@@ -82,255 +82,308 @@
   <text ana="#reference">
     <body>
       <div type="debateSection">
-        <u xml:id="ParlaMint-AL_2026-03-10-3.u1" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg1">Mirëdita, të nderuar kolegë!</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg2">Para se të fillojmë mbledhjen e sotme të Komisionit për Bujqësinë, Ushqimin dhe Zhvillimin Rural, dua t'u kërkoj ndjesë, sidomos kolegëve të opozitës, për mosrakordimin ditën e djeshme, për orarin e zhvillimit të takimit, pasi kishim një mbledhje politike. Ndjesë për ditën e djeshme dhe, njëherazi, ju falënderoj që jeni sot këtu!</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg3">Në rendin e ditës së sotme kemi projektligjin “Për disa ndryshime dhe shtesa në ligjin nr. 52/2024 "Për etiketimin e produkteve me ndikim në energji"', nismë e deputetit Ceno Klosi. Relator është kolegu Genti Lakollari. Komisioni ynë është komision për dhënie mendimi.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg4">Të ftuar për këtë pikë janë përfaqësuesit e Ministrisë së Infrastrukturës dhe Energjisë: zonja Enkelejda Muçaj, zëvendësministre, dhe zoti Besjan Kadiu, sekretar i Përgjithshëm. Ndjesë edhe kolegëve për ditën e djeshme, por agjenda u ndërlikua!</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg5">Do t'ia japim fjalën deputetit prezantues, për të paraqitur nismën, dhe më pas përfaqësuesve të ministrisë dhe kolegut tonë relator, për të hapur më tej procesin e pyetje-përgjigjeve.</seg>
+        <u xml:id="ParlaMint-AL_2026-03-10-3.u1" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg1">Përshëndetje të gjithëve!</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg2">Fillojmë mbledhjen e Komisionit për Çështjet Ligjore dhe Administratën Publike, për ditën e sotme, e martë 10 mars, ora 11.05 minuta.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg3">Sot në rendin e ditës kemi tri çështje.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg4">Çështja e parë është shqyrtimi i projektligjit “Për aderimin e Republikës së Shqipërisë në Konventën e Metrit, nënshkruar në Paris, më 20 maj 1875, të ndryshuar me konventën e nënshkruar në Sèvres, më 6 tetor 1921, dhe rregulloren përkatëse” Në lidhje me shqyrtimin e këtij projektligji, komisioni ynë është komision për dhënie mendimi. Relator do të kemi kolegun Ani Dyrmishi.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg5">Kanë konfirmuar pjesëmarrjen nga Ministria e Ekonomisë dhe Inovacionit:</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg6">Zoti Enkelejd Musabelliu – zëvendësministër.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg7">Zonja Alkida Llakaj – drejtoreshë e Përgjithshme e Metrologjisë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg8">Zonja Majlinda Senka – drejtoreshë në Drejtorinë e Metrologjisë Shkencore dhe Industriale.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg9">Zoti Enea Beqiri - këshilltar Mirë se keni ardhur të gjithë në komisionin tonë!</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg10">Zoti Musabelliu, unë do t’jua kaloj fjalën për të bërë një prezantim në lidhje me faktin se ku konsistojnë këto ndryshime, që ju propozoni në këtë projektligj.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg11">Më pas do t’ia kaloj fjalën relatorit. Në vijim mbledhja do të jetë e hapur për pyetje e përgjigje.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg12">Fjala është për ju.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-03-10-3.u2" ana="#regular" who="#AL_PERS_CenoKlosi">
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg6">Faleminderit, kryetar!</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg7">Faleminderit, të nderuar kolegë!</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg8">Nisma në fjalë ka të bëjë me disa ndryshime në ligjin nr. 52/2024 “Për etiketimin e produkteve me ndikim në energji”, synime të cilat synojnë të zgjerojnë fushën e ligjit ekzistues, duke përfshirë për herë të parë kërkesat e projektimit ekologjik për produktet me ndikim në energji.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg9">Qëllimi i kësaj nisme ka të bëjë me ndërhyrjen ligjore, ku ka tre objektiva strategjikë: harmonizimin me direktivën 2009/125 të BE-së mbi projektimin ekologjik, uljen e ndikimit mjedisor të produkteve gjatë ciklit të jetës së tyre, si dhe rritjen e cilësisë, sigurisë dhe konkurrueshmërisë së produkteve në tregun shqiptar.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg10">Ky projektligj plotëson një boshllëk të rëndësishëm, pasi ligji aktual rregullon vetëm etiketimin energjetik, por jo mënyrën se si produkti projektohet nga fillimi. Pse është i domosdoshëm ky ndryshim?</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg11">Shqipëria tashmë është duke ndjekur hapat e përafrimit të legjislacionit kombëtar me atë të BE-së, për të mundësuar zhvillimin e mëtejshëm të vendit në çështjet e qëndrueshme dhe mjedisit, ku energjia është një ndër sektorët më të rëndësishëm dhe ndikues në këtë fushë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg12">Paralelisht me zhvillimin e kapaciteteve nga burimet e rinovueshme, një element i rëndësishëm që shoqëron zhvillimin ekonomik të vendit drejt qëndrueshmërisë është edhe eficienca energjetike. Për eficiencën, nga ana e qeverisë shqiptare janë ndërmarrë hapa për përafrimin e legjislacionit në çështjet e performancës së energjisë së ndërtesave, eficiencës së energjisë, por edhe performancës energjetike të produkteve nëpërmjet ligjit të etiketimit.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg13">Në këtë kontekst, por edhe në përputhje me qëllimin për vijimin e përmbylljes së përafrimit të legjislacionit, propozoj që ligji "Për etiketimin e produkteve me ndikim në energji" të projektohet edhe me parashikime për projektimin ekologjik. Projektimi ekologjik nënkupton produkte më të qëndrueshme, më jetëgjata, të riparueshme, të riciklueshme dhe me konsum më të ulët energjie. Ajo çfarë ndryshon konkretisht ky ligj është se sjell disa ndryshime thelbësore sa i përket zgjerimit të objektit dhe fushës së zbatimit të këtij ligji, ku përfshihen kërkesat e projektimit ekologjik, eficienca e burimeve, qëndrueshmëria dhe zvogëlimi i substancave të rrezikshme. Projektligji shton, gjithashtu, përkufizime të reja, që futen për herë të parë si koncepte, siç janë: projektimi ekologjik, cikli i jetës së produktit, kërkesat e projektimit ekologjik, klasa e performancës dhe zinxhiri i vlerës, që krijon një bazë të qartë juridike për zbatim.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg14">Së treti, projektligji krijon edhe një kre të ri për kërkesat e projektimit ekologjik, ku vendosen detyrime për operatorët ekonomikë, dosje teknike të detyrueshme, shtohet roli për doganat dhe strukturat e mbikëqyrjes së tregut, si dhe kompetencat për Këshillin e Ministrave për aktet zbatuese.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg15">Së katërti, ndryshohen sanksionet e reja, ku parashikohet një gjobë prej 350 mijë lekësh për shkeljet e kërkesave të projektimit ekologjik.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg16">Ndikimi i pritshëm të këtij ligji ka disa pika kryesore, ku në ekonomi pritet të ketë rritje të konkurrueshmërisë, nxitje të inovacionit dhe standardizim të tregut. Ndërkohë, ndikimet që do të ketë në familje kanë të bëjnë me uljen e faturave të energjisë, si dhe me produkte më cilësore dhe më të sigurta, ndërsa ndikimet në mjedis kanë lidhje me uljen e emetimeve, me reduktimin e konsumit energjetik, më pak mbetje elektronike, çka sjellin kontribut real në tranzicionin e gjelbër.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg17">Duhet të jemi të qartë se projektligji nuk ka ndikim të drejtpërdrejtë në buxhetin e shtetit, po ashtu, nuk ka ndikim as në buxhetin e konsumatorëve.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg18">Produktet me efikasitet të ulët energjetik dhe me përbërje të dëmshme rrisin konsumimin e energjisë, shtojnë mbetjet elektronike dhe përkthehen në kosto më të larta për familjarët shqiptarë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg19">Projektimi ekologjik kërkon produkte më jetëgjata, më të riparueshme, më të riciklueshme dhe me konsum më të ulët energjie, çka nënkupton më pak mbetje, më pak ndotje dhe më pak fatura për të paguar për qytetarët. Këto produkte të prodhuara në vend, pjesë e listës së produkteve që janë objekt i projektimit ekologjik në kontekstin e acquis-së, për tregun vendas vijnë kryesisht nga importi, siç janë: pajisjet shtëpiake, pajisjet e ngrohjes, ftohjes dhe ventilimit, pajisjet frigoriferike komerciale, motorët dhe pajisjet energjetike, pajisjet, produktet e IT-së dhe ato elektronike, produktet e ndriçimit dhe pajisjet industriale.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg20">Në total janë 31 akte nënligjore që do të duhet të përgatiten dhe të miratohen për çdo produkt objekt të këtij ligji pas ndryshimeve.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg21">Në përfundim, ky projektligj përforcon procesin e integrimit evropian, përafron legjislacionin me acqui-të e BE-së, vendos standarde moderne për tregun shqiptar, forcon kontrollin institucional dhe mbron konsumatorin dhe mjedisin. Në thelb, ky është një ligj që nuk flet vetëm për etiketa energjie, por edhe për mënyrën se si ndërtohen produktet që përdorim çdo ditë. Ai kalon nga informimi i konsumatorit, te përgjegjësia e prodhuesit.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg22">Projektligji synon përafrimin e pjesshëm me legjislacionin e BE-së, direktivën 2009/125 të Parlamentit Evropian dhe Këshillit, të datës 21 tetor 2009 "Për përcaktimin e kërkesave për projektimin ekologjik të produkteve me ndikim në energji", si dhe pjesërisht me rregulloren 2024/1781 të BE-së, të Parlamentit Evropian dhe Këshillit, datë 13 qershor 2024 "Për përcaktimin e kërkesave për projektimin ekologjik të produkteve të qëndrueshme".</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg23">Projektligji, gjithashtu, synon të krijojë mundësitë, duke dhënë autorizimet përkatëse për ekzekutivin, për rregullimin me akte nënligjore të standardeve të produkteve në treg dhe ka ndikim në energji dhe në mjedis.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg24">Faleminderit!</seg>
+        <u xml:id="ParlaMint-AL_2026-03-10-3.u2" ana="#regular" who="#AL_PERS_EnkelejdMusabelliu">
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg13">Shumë faleminderit, i nderuar kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg14">Të nderuar deputetë!</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg15">Siç e përmendët edhe ju në fjalën tuaj, sot kemi propozuar ratifikimin e një nga marrëveshjeve më të vjetra, sa i përket të drejtës ndërkombëtare, që e ka nismën me dakordësinë e shtatëmbëdhjetë shteteve anëtare për të unifikuar sistemet metrike, ose si të themi, sistemin e matjeve dhe peshave në mbarë botën.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg16">Kjo konventë, që pas themelimit të OKB-së ka marrë edhe formën e konventës pastaj, është një nga arritjet më të rëndësishme sa i përket tregtisë, sepse duke unifikuar sistemet metrike të matjeve të peshave dhe të njësive të tjera matëse, ndihmon shumë në lehtësimin e tregtisë ndërmjet vendeve dhe atë që njihet ndryshe edhe si vlerësimi i konformitetit për mallrat dhe produktet e ndryshme.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg17">Pjesëmarrja e Shqipërisë në këto organizma ndërkombëtare evropiane është gjithashtu kyçe edhe sa i përket integrimit evropian, sidomos Kapitullit I, që ka të bëjë me lëvizjen e lirë të mallrave. Ratifikimi i kësaj konvente është thelbësor për harmonizimin e sistemit metrologjik me standardet ndërkombëtare, duke siguruar integritetin dhe besueshmërinë e të gjitha matjeve që përdoren në Shqipëri, në industri, në shkencë, në tregti e me radhë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg18">Pjesëmarrja në këto organizma ndërkombëtare nuk është vetëm angazhim formal, por është edhe detyrim strategjik, që siguron harmonizimin e standardeve kombëtare të matjeve me ato ndërkombëtare, duke përfshirë krahasime ndërkombëtare që demonstrojnë ekuivalencën e etalonëve kombëtarë, shkëmbimin e ekspertizës dhe zhvillimin e kapaciteteve teknike e shkencore, si dhe rritjen e besueshmërisë së sistemit tonë metrologjik në arenën ndërkombëtare.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg19">Konventa e Metrit, siç e theksuam, është një nga marrëveshjet diplomatike më të vjetra në botë, Shqipëria është anëtare e asociuar e kësaj konvente që në vitin 2007, dhe përmes këtij projektligji ne bëhemi anëtarë me të drejta të plota. Kjo konventë i jep autoritet tre institucioneve ndërkombëtare, që janë: Konferenca e Përgjithshme e Peshave dhe Masave, Komiteti Ndërkombëtar i Peshave dhe Masave, si dhe Byroja Ndërkombëtare e Peshave dhe Masave, të cilat, janë institucionet që koordinojnë të gjithë punën për sa i përket njehsimit të sistemeve të matjeve dhe njohjes së rezultateve të matjeve për të gjitha vendet që aderojnë në këtë konventë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg20">Sa i përket përfitimeve që ka Shqipëria nga aderimi në Konventën e Metrit, mund të përmendim: saktësi më të lartë të të gjitha matjeve fizike dhe teknike; krahasueshmëri ndërkombëtare e standardeve kombëtare të Shqipërisë; besueshmërinë e produkteve shqiptare të certifikuara në Shqipëri, në tregjet ndërkombëtare; pjesëmarrje aktive në zhvillimin e metrologjisë dhe teknologjive moderne të matjes.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg21">Siç besoj se jemi të informuar të gjithë, metrologjia përbën bazën e besueshmërisë së matjeve në treg, industri, shëndetësi, energji, mjedis dhe siguri publike. Pa një sistem metrologjik të harmonizuar me standardet evropiane e ndërkombëtare nuk mund të garantohet as tregtia, as lëvizja e lirë e mallrave, as njohja reciproke e rezultateve të testimeve e certifikimeve, dhe as mbrojtja efektive pastaj e konsumatorit, të cilin shteti ka detyrimin ta mbrojë nga mashtrimet, sa u përket peshës, sasisë dhe me radhë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg22">Në nivel teknik, përfitimet që do të kishte Shqipëria nga aderimi në këtë konventë mund të përmblidhen në: pjesëmarrjen në punën e komiteteve konsultative, që përbëjnë nivelin më të lartë shkencor që përcaktojnë njësitë e matjes në mbarë botën; pjesëmarrje në punën shkencore të Byrosë Ndërkombëtare të Peshave dhe Masave; sigurimin e gjurmueshmërisë së matjeve; sigurimin e një etaloni reference prej platin-iridiumi një kilogram, si etalon kombëtar i Shqipërisë; mundësim për të lidhur sistemin kombëtar të orës zyrtare të Shqipërisë me rrjetin botëror të kohës; dhe mundësim për të marrë pjesë në takimet e komunitetit të ekspertëve botërorë të metrologjisë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg23">Sa u përket angazhimeve financiare, nga ky angazhim është e detyrueshme pagesa e një tarife vjetore anëtarësimi, e cila është e barabartë me gjashtëdhjetë mijë e gjashtëqind e dyzet e tetë euro në vit, e cila do të mbulohet nga fondi për infrastrukturën e cilësisë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg24">Ju faleminderit.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-03-10-3.u3" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg25">Faleminderit, koleg!</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg26">Po ia kaloj fjalën përfaqësuesve së ministrisë për të paraqitur opinionin e saj, më pas relatorit.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg27">Faleminderit!</seg>
+        <u xml:id="ParlaMint-AL_2026-03-10-3.u3" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg25">Faleminderit, zoti zëvendësministër!</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg26">Fjalën e ka kolegu Ani Dyrmishi si relator.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-03-10-3.u4" ana="#regular" who="#AL_PERS_EnkelejdaMuçaj">
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg28">I nderuar kryetar,</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg29">Të nderuar anëtarë të Komisionit për Bujqësinë dhe Zhvillimin Rural, Ministria e Infrastrukturës dhe Energjisë i mbështet tërësisht argumentet që u detajuan edhe nga i nderuari zoti Klosi, propozimin dhe nismën e ndërmarrë, edhe për arsye të cilat do të donim t’i ravijëzonim më tej. Ky akt në vetvete, kjo nismë, përmbush në mënyrë thelbësore kërkesa, të cilat, në kuadër të negociatave me Bashkimin Evropian në Kapitullin 15, që ka të bëjë me energjinë, plotësohen në raport me kërkesat që produktet, për të cilat ne kemi qenë para këtij komisioni (i quajtur dikur Komisioni për Veprimtaritë Prodhuese) për të diskutuar pikërisht kërkesat për etiketimin e produkteve me ndikim në energji, tashmë shton ato kërkesa që lidhen me projektimin, në lidhje me ekodizenjon apo me projektimin e produkteve që në fazën e projektimit, në mënyrë që ato të mund të sigurojnë pikërisht ato të mira dhe avantazhe që lidhen me reduktimin e mëtejshëm të konsumit të energjisë, me mundësinë që, qysh në krye të herës, pjesa e ndikimit mjedisor të vendoset në kryefjalë të të gjithë pjesës, sidomos në rastin konkret të pjesës së prodhimit, por më pas edhe tregtimit dhe shpërndarjes dhe përdorimit nga konsumatori, me përfitime të cilat u detajuan në mënyrë shumë elokuente nga propozuesi i nismës.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg30">Për sa i përket Ministrisë së Infrastrukturës dhe Energjisë, si institucioni lider në negociatat për Kapitullin 15, nënkuptojnë arritjen e një objektivi shumë të rëndësishëm në ato çka janë objektivat tona në lidhje me klimën dhe mjedisin, pasi ky akt në vetvete, në mënyrë të qartë, u shërben edhe objektivave të Kapitullit 27, të themi, të gjithë ndikimit mjedisor të përdorimit të produkteve, duke rritur qëndrueshmërinë e tyre në kohë, riparueshmërinë dhe jetëgjatësinë e këtyre produkteve. Çfarë do të thotë kjo? Do të thotë që, së pari, çdo konsumator, që do të duhet t’i drejtohet tregut për të blerë produktet, të jetë i mirinformuar që në fillim për efektet që ka me ligjin aktual, por në lidhje me kërkesat e ekodizajnit ai do të kuptojë cilat janë ato produkte që sjellin konkurrueshmëri ndërmjet të gjithë operatorëve që do të tregtojnë produkte të tilla në treg, cilat prej atyre produkteve do t'i japin atij avantazhin e vlerës së parasë për produktin. Pra, çdo produkt i blerë të ketë jetëgjatësi më të madhe, qëndrueshmëri më të madhe, riparueshmëri më të madhe, mbi të gjitha, edhe konsum energjetik shumë më të reduktuar, në mbështetje të objektivave të mjedisit.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg31">Në këtë kuptim, përveç këtyre objektivave madhorë, në kuadër të negociatave, të cilat për qeverinë dhe të gjithë ne, për shtetin shqiptar, është vendosur të mund të mbyllen teknikisht brenda vitit 2026.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg32">Mbështetja juaj për ne është e jashtëzakonshme dhe e rëndësishme, në mënyrë që këta objektiva të arrihen, duke pasur parasysh këta objektiva ambiciozë për të mbyllur të gjithë paketën e negociatave në kuptimin teknik brenda këtij viti. Mbështetja juaj është thelbësore. Çfarëdolloj diskutimi, komenti juaj në lidhje me këtë nismë është po ashtu shumë i vlefshëm, në mënyrë që ta përmirësojë të gjithë këtë proces dhe ta lidhë atë sa më shumë me mjedisin.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg33">Qartësisht, edhe të gjithë konsumatorët, për sa kohë ky është një akt, fitore mbi fitore, si të themi, win-win në të gjitha drejtimet, mbetemi gjithsesi të hapur që ky komision të mund të trajtojë dhe të paraqesë çfarëdolloj komenti në lidhje me këtë nismë, në mënyrë që të kuptojmë se si mund të përmirësohet më tej edhe puna jonë në nivel ekzekutiv.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg34">Faleminderit edhe një herë për mundësinë që na dhatë sot të shprehemi në mbështetje të saj dhe të Objektivave të Zhvillimit të Qëndrueshëm në një sektor kaq të rëndësishëm, siç janë produktet joushqimore që janë në treg, pra me gjithçka ka të bëjë me të gjithë komponentët e lëvizjes, tregtimit, prodhimit dhe shpërndarjes së këtyre produkteve në tregun shqiptar.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg35">Mbetemi të hapur për çdo pyetje që mund të keni për Ministrinë e Infrastrukturës dhe Energjisë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg36">Shumë faleminderit për vëmendjen tuaj!</seg>
+        <u xml:id="ParlaMint-AL_2026-03-10-3.u4" ana="#regular" who="#AL_PERS_AniDyrmishi">
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg27">Faleminderit kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg28">Të nderuar kolegë,</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg29">Të nderuar pjesëmarrës të institucioneve,</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg30">Sot në Komisionin e Ligjeve po shqyrtojmë projektligjin “Për aderimin e Republikës së Shqipërisë në Konventën e Metrit, nënshkruar në Paris më 20 maj 1875, të ndryshuar me Konventën e nënshkruar në Sèvres më 6 tetor 1921 dhe rregulloren përkatëse”.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg31">Ky ligj është i propozuar nga Këshilli i Ministrave, dhe ne e shqyrtojmë në cilësinë e komisionit për dhënie mendimi. Konventa e Metrit është një nga marrëveshjet ndërkombëtare më të rëndësishme në fushën e metrologjisë dhe krijon bazën institucionale të sistemit ndërkombëtar të matjeve përmes strukturave përkatëse, si Konferenca e Përgjithshme e Peshave dhe Masave, Komiteti Ndërkombëtar i Peshave dhe Masave, dhe Byroja Ndërkombëtare e Peshave dhe Masave.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg32">Anëtarësimi në këtë konventë do t’i mundësojë Shqipërisë të marrë pjesë në mekanizma ndërkombëtarë të metrologjisë dhe të përfitojë nga bashkëpunimi shkencor e teknik në këtë fushë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg33">Aderimi në këtë konventë do të kontribuojë në harmonizimin e sistemit metrologjik të vendit me standardet ndërkombëtare, në rritjen e saktësisë dhe besueshmërisë së matjeve në sektorët ekonomikë, industrialë dhe shkencorë, si dhe në forcimin e infrastrukturës së cilësisë në vend. Ky proces mbështet të gjitha përpjekjet e Shqipërisë për t’u përafruar me standardet dhe praktikën ndërkombëtare, në kuadër të procesit të integrimit evropian.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg34">Projektligji është hartuar në përputhje me nenin 81 të Kushtetutës së Republikës së Shqipërisë dhe me ligjin nr. 43/2016 “Për marrëveshjet ndërkombëtare në Republikën e Shqipërisë”, dhe vlerësohet në përputhje me Kushtetutën e legjislacionin në fuqi. Nga pikëpamja financiare, aderimi në Konventën e Metrit parashikon një pagesë hyrëse në vlerën rreth gjashtëdhjetë mijë e gjashtëqind e dyzet e tetë euro, e cila duhet të paguhet në momentin e dorëzimit të instrumentit të aderimit. Kjo pagesë është e barabartë me kontributin vjetor të parë, që i caktohet shtetit anëtar, sipas rregullave financiare të Byrosë Ndërkombëtare të Peshave dhe Masave. Për vitet në vijim, Republika e Shqipërisë do të ketë detyrimin të paguajë kontribute vjetore të cilat përcaktohen në bazë të formulës standarde të institucionit ndërkombëtar dhe shkallës së kontributeve të Kombeve të Bashkuara. Këto kontribute do të planifikohen dhe përfshihen në buxhetin e institucionit përgjegjës për metrologjinë, në përputhje me vendimet periodike të Konferencës së Përgjithshme të Peshave dhe Masave.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg35">Në përfundim, projektligji konsiderohet një hap i rëndësishëm për forcimin dhe modernizimin e sistemit kombëtar të metrologjisë, për rritjen e besueshmërisë së matjeve në vend dhe për përafrimin e mëtejshëm të Shqipërisë me standardet ndërkombëtare dhe evropiane. Për këtë arsye, në cilësinë e relatorit, unë i propozoj komisionit miratimin e tij.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg36">Faleminderit!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-03-10-3.u5" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg37">Faleminderit përfaqësuesve të Ministrisë së Energjisë!</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg38">Fjalën e ka kolegu Genti Lakollari për komentet e tij.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2026-03-10-3.u6" ana="#regular" who="#AL_PERS_GentiLakollari">
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg39">Faleminderit, kryetar!</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg40">Faleminderit edhe kolegut, edhe nismëtarit!</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg41">Atëherë, duke qenë se kolegu Klosi, ashtu edhe përfaqësuesit nga ministria, ishin tejet shterues sa i përket projektligjit, ashtu do të mundohem edhe unë të jem konçiz dhe përmbledhës te pjesët e ligjit.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg42">Projektligji “Për disa shtesa dhe ndryshime në ligjin nr. 52/2024 ‘Për etiketimin e produkteve me ndikim në energji’” ka të bëjë me shumë produkte që lidhen me energjinë, që kanë një potencial të konsiderueshëm për përmirësimin dhe me qëllim uljen e ndikimeve mjedisore dhe arritjen e kursimeve të energjisë përmes një projektimi më të mirë, i cili sjell njëkohësisht përfitime ekonomike për bizneset dhe përdoruesit fundorë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg43">Projektligjit paraqet një ndërhyrje të domosdoshme ligjore për të përafruar legjislacionin kombëtar me Acqui-të e Bashkimit Evropian në fushën e projektimit ekologjik të produkteve që lidhen me energjinë. Nevoja për këtë projektligj lindi, së pari, nga mungesa e një kuadri të plotë dhe të harmonizuar për vendosjen e kërkesave minimale të performancës mjedisore dhe energjetike për produktet e caktuara dhe, së dyti, nga nevoja për rritjen e eficiencës së energjisë, uljen e konsumit dhe reduktimin e ndikimeve negative në mjedis, forcimin e mbrojtjes së konsumatorit dhe rritjen e konkurrueshmërisë së tregut.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg44">Projektligji synon përafrimin e plotë të legjislacionit kombëtar me direktivën 2009/125 të BE-së "Për përcaktimin e kërkesave të projektimit ekodizajn të produkteve me ndikim në energji", krijimin e një kuadri të përgjithshëm për vendosjen e kërkesave të projektimit ekologjik për produkte që lidhen me energjinë, përmirësimin e performancës mjedisore të produkteve me ndikim në energji gjatë gjithë ciklit të tyre jetësor, nxitjen e inovacionit dhe teknologjive të qëndrueshme, garantimin e funksionimit të tregut të brendshëm dhe shmangien e barrierave teknike për tregti.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg45">Parashikimet kryesore të këtij projektligji fokusohen në zgjerimin e objektivit dhe fushës së zbatimit të ligjit në fuqi për çështje që lidhen me përcaktimin e kërkesave të projektimit ekologjik për produktet që lidhen me energjinë, përcaktimin e kërkesave të projektimit ekologjik, sipas direktivës së BE-së, që synohet të përafrohet ekodizajni.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg46">Projektligji përcakton detyrimet e prodhuesve, importuesve dhe shpërndarësve të këtyre produkteve me ndikim në energji, përcakton kompetencat e strukturave përgjegjëse për verifikimin e projektimit ekologjik, si dhe verifikimin e konformitetit të këtyre produkteve të vendosura në treg.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg47">Risia kryesore e këtij projektligji konsiston në futjen e konceptit të projektimit ekologjik si kriter i detyrueshëm ligjor. Për herë të parë, qasja ndaj produkteve bazohet në analizën e ciklit të tyre jetësor, duke marrë në konsideratë ndikimet mjedisore, nga faza e projektimit deri në fund të jetës së produktit.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg48">Zbatimi i këtij projektligji pritet të sjellë përfitime të rëndësishme mjedisore, ekonomike dhe sociale. Ndër përfitimet kryesore janë: ulja e konsumit të energjisë dhe kostove për përfituesit finalë, reduktimi i ndotjes dhe emetimeve të gazeve serrë, rritja e cilësisë dhe qëndrueshmërisë së produkteve në treg, rritja e konkurrencës së ndershme dhe aksesit të produkteve vendase në tregun e BE-së, përfitime afatgjata ekonomike dhe mjedisore.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg49">Dua të ndalem te pjesa që i përket komisionit ku ne po e shqyrtojmë si projektligj. Në bujqësi përdoren shumë pajisje që hyjnë në fushën e ekodizajnit: pompa për ujitje, sisteme ventilimi në serra, sisteme ftohjeje për magazinimin e produkteve, motorë elektrikë në impiante për përpunimin e produkteve bujqësore, sisteme ndriçimi në serra ose ferma.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg50">Detyrimet e ekodizajnit kërkojnë që këto pajisje të kenë standarde minimale dhe me efikasitet në energji, gjë që ul koston e energjisë në fermë. Pajisjet më eficiente në energji ulin konsumin e energjisë elektrike ose karburantit, reduktojnë kostot operacionale të fermës, si dhe rrisin konkurrueshmërinë e prodhimit bujqësor. Bujqësia është një sektor me konsum të konsiderueshëm energjie dhe emetime indirekte, ndaj përdorimi i pajisjeve me ekodizajn ndihmon në reduktimin e emetimeve të dioksidit të karbonit, përdorimin më efikas të energjisë dhe të ujit, si dhe mbështetjen e kalimit të drejtë në bujqësinë e qëndrueshme.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg51">Si përfundim, integrimi i kërkesave të ekodizajnit në sektorin bujqësor ndihmon për dekarbonizimin e sektorit agro-ushqimor, uljen e konsumit të energjisë në zonat rurale, rritjen e efikasitetit të përdorimit të burimeve natyrore, harmonizimin e politikave të energjisë me politikën bujqësore dhe mjedisore.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg52">Për sa u përket efekteve financiare, siç e tha edhe kolegu, projektligji nuk parashikon kosto të drejtpërdrejta të konsiderueshme për buxhetin e shtetit. Efektet financiare lidhen kryesisht me kostot administrative për zbatimin dhe mbikëqyrjen, si dhe me investimet fillestare të operatorëve ekonomikë për përshtatjen dhe kërkesat e tjera.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg53">Si përfundim, ekodizajni për produktet me ndikim në energji përbën një instrument thelbësor për arritjen e objektivave të eficiencës energjetike dhe mbrojtjes së mjedisit, duke integruar kërkesat mjedisore që në fazën e projektimit. Ekodizajni mundëson uljen e konsumit të energjisë dhe burimeve natyrore gjatë gjithë ciklit të produktit, nga prodhimi dhe përdorimi deri në fundin e jetës së tij. Kjo qasje parandaluese, jo vetëm redukton emetimet dhe ndikimet negative mjedisore, por, gjithashtu, rrit konkurrueshmërinë e prodhuesve, nxit inovacionin, teknologjinë dhe sjell kursime ekonomike për përdoruesit fundorë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg54">Për produktet që ndikojnë drejtpërdrejt ose tërthorazi me konsumin e energjisë, ekodizajni kontribuon në përdorimin më efikas të energjisë dhe mbështet përmbushjen e angazhimeve kombëtare dhe evropiane në fushën e tranzicionit energjetik dhe zhvillimit të qëndrueshëm.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg55">Thënë këto, i propozoj komisionit miratimin e këtij projektligji.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg56">Faleminderit!</seg>
+        <u xml:id="ParlaMint-AL_2026-03-10-3.u5" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg37">Faleminderit, zoti Dyrmishi!</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg38">Ka pyetje dhe diskutime për projektligjin? Nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg39">Po, një marrëveshje...</seg>
           <vocal type="interruption">
             <desc>Ndërhyrje pa mikrofon.</desc>
           </vocal>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg57">Në fakt, kam edhe dy-tre sugjerime për teknikë legjislative.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg58">Sa i takon nenit 2, të formulohet struktura e tij pa e ndryshuar përmbajtjen konkretisht, sepse është i gjithi në një. Pra, në nenin 2 të bëhet shtesa me ndryshimin si më poshtë: "Pas pikës 1 të shtohet pika 1 si vijon" dhe b) në pikën 3, shkronja “a”, ndryshohet si vijon, si më poshtë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg59">Edhe neni 4, që shton kreun 2/1, të ndahet në dy nene: 7/1 dhe 7/2, ku a) neni 7/1 të përmbajë pikat 1 deri në 5, që lidhen me kërkesat, miratuesin e tyre dhe detyrimin e prodhuesve për t’i prodhuar, dhe neni 7/2 të përmbajë pikat 6 deri në 8, që lidhen me strukturat përgjegjëse për verifikimin e këtyre kërkesave.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg60">Së treti, neni 6 të riformulohet si vijon: "Ngarkohet Këshilli i Ministrave për nxjerrjen e akteve nënligjore", sepse këtu nuk ka një afat të përcaktuar; brenda 12 muajve.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg40">Me qëllim që të mos kalojë pa pyetje si projektligj, mund ta bëni një pyetje.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-03-10-3.u7" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg61">Po, faleminderit!</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg62">Atëherë, hapim pjesën e diskutimeve.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg63">Fjalën i pari e ka kërkuar kolegu Mziu.</seg>
+        <u xml:id="ParlaMint-AL_2026-03-10-3.u6" ana="#regular" who="#AL_PERS_ErmalPacaj">
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg41">Pse s’kemi aderuar më përpara ne në këtë Konventë të Metrit? Pse na ra ndërmend pas njëqind e pesëdhjetë vjetëve?</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg42">Faleminderit!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-03-10-3.u8" ana="#regular" who="#AL_PERS_XhelalMziu">
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg64">Faleminderit, kryetar!</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg65">Është bërë e udhës të prishet tradita e funksionimit të Parlamentit, ku grupet e interesit janë parësore. Nuk ka qenë praktikë në Parlament, nuk është pjesë e standardit të Bashkimit Evropian, ku kërkon të aderojë Shqipëria. Bashkimi Evropian në frymën e tij nuk ka centralizimin, por ka grupet e interesit. Ndaj më duket absolutisht e pavend që çdo gjë të bëhet, po themi, nga lart, kur ato që e vuajnë janë grupet e interesit, aq më tepër kur vjen nga një deputet, i cili në njëfarë mënyre është edhe në konflikt interesi në këto çështje, sepse, duke marrë shkas edhe nga një person aktiv në qarkun e Dibrës dhe në qarkun e Fierit, e ka përdorur autoritetin e tij në shkelje të ligjit. Bie fjala, nëse i referohemi qarkut të Dibrës, disa zona janë dhënë për prodhim të energjisë fotovoltaike, ku, duke përdorur autoritetin e ministrisë dhe ndërkohë centralizmin, nuk janë pyetur grupet e interesit dhe vazhdojnë të shfrytëzohen toka me bonitet të lartë prodhues për prodhimin e energjisë. E njëjta gjë ndodh edhe në Lushnjë, edhe në Fier, ku ka toka pa fund, ku edhe si ish-komisionerë të Veprimtarisë Prodhuese në katër vitet e kaluara kemi parë në vendngjarje, po themi, prodhimin e fotovoltaikëve në një zonë produktive për bujqësinë dhe është kthyer në prodhimin e energjisë elektrike, çka do të thotë se devijimi i grupeve të interesit dhe delegimi te propozimi i një deputeti është absolutisht anormal, është në kundërshtim me frymën e Bashkimit Evropian dhe pas tij ka interesa të mëdha afere korruptive.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg66">Nëse do ta shohësh, thuhet se duhen 12 muaj për të nxjerrë aktet nënligjore. A nuk do të ishte normale që të paktën në 6 muaj të vazhdonim me grupet e interesit për të parë problematikat që mund të kenë dhe zgjidhjet e tyre? Por e kaloni me emergjencë me një propozim deputeti, ndërkohë, pastaj duhen 12 muaj për të nxjerrë aktet normative, çka nënkupton një tjetër mundësi afere korruptive, siç janë investimet strategjike, por që asnjë strategji s’kanë, apo siç mund të jenë paketat e maleve, në të cilën ju e keni parë betejën e pafundme që bëhet në Rrjoll apo kudo ku pronat, të cilat ju i konsideroni publike, por që, në fakt, nuk ka pak a shumë ndonjë pronë publike në një zonë, ku pronarë të saj janë vetëm banorët e asaj zone. Pra, duket qartë edhe njëherë angazhimi i kësaj mazhorance për të përdorur çdo lloj resursi kombëtar në interes të grupeve të caktuara.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg67">Nuk e mora vesh në relatimin e vetë deputetit propozues cilat ishin produktet që përfitoheshin dhe ato që do të certifikoheshin. Nëse ai nuk i di, do të ishte mirë që të paktën t’i kishte thënë zëvendësministrja apo relatori, sepse jo pak herë ka ndodhur që deputetët propozues janë absolutisht të paazhornuar, thjesht japin projektin dhe, ndërkohë, detyrohen për të firmosur; nuk dinë asgjë se çfarë do të ndodhë. Unë nuk dyshoj te zoti Ceno, se nuk i di, por ndoshta nuk dëshiron të shkojë në thellësi të atyre produkteve dhe mjaftohet për të folur larg asaj se çfarë duhet.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg68">Edhe një herë, ngul këmbë se konsultimi publik është themelor, madje do të dëshiroja që kryetari i komisionit të luante një rol, sepse ka qenë ministër i Turizmit, që ky projektligj të marrë vullnetin e grupeve të interesit, sepse është në të mirë jo vetëm të grupeve të interesit, por edhe të Shqipërisë, për të pasur një produkt që është koherent jo vetëm me Bashkimin Evropian, por edhe me frymën e Bashkimit Evropian, pra larg centralizmit dhe pro decentralizimit apo marrjes së opinioneve të të gjithë aktorëve dhe faktorëve në këtë proces.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg69">Nuk pamë ndonjë analizë shoqëruese, as u tha, as kemi ndonjë material, kush do të jetë, po themi, standardi, arritja apo përfitimi që do të merret nga ky projektligj. Ndaj shpresoj që gjatë fjalës së deputetit të marrim një informacion cila do të jetë tendenca, produktet, përfitimi, ata që humbin dhe përfitojnë nga ky projektligj. Pra, duhet një analizë konkrete dhe të paktën, meqenëse nuk kemi aktorët kryesorë, duhet ta mbarsim opinionin publik me gjetjet të cilat ju kanë shtyrë për të shkuar te ky projektligj.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg70">Shohim se është vendosur një gjobë prej 350 mijë lekësh. Nuk kam parë ndonjë projektligj tjetër, ndonjë akt normativ apo ndonjë ligj që kufizohet vetëm me një gjobë. Kudo ka gjoba me disa nivele, që varen edhe nga dëmi që shkaktohet, por të vendosësh një gjobë 350 mijë lekë më duket pak absurde, pa asnjë argument, vetëm me një shifër, çka do të thotë se produkti që kjo do të nxjerrë është shumë i rëndësishëm, që në njëfarë mënyre është i rëndësishëm në aspektin e përfitimit, ndoshta korruptiv, sepse nuk mund të aplikosh një gjobë të tillë të majme. Domethënë, për të konkurruar në këtë drejtim pritet të ketë shumë aktorë: kujt t’i jepni lejen do të veprojë, në të kundërt kush të ketë një gjobë të madhe ndaj atij personi. Pra, është një gjobë e paargumentuar, vetëm me një shifër, siç e jepni ju, dhe nuk ka asnjë lloj proporcionaliteti apo cilat janë rastet e kësaj gjobe.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg71">Këto janë disa nga shqetësimet, për të cilat do të dëshiroja që relatori të na e shpjegojë edhe një herë përse u arrit te propozimi i një deputeti duke përjashtuar grupet e interesit, cilat janë produktet dhe standardet që do të arrihen, dhe pse u aplikua një penalitet kaq i madh dhe vetëm me një shifër ndaj të gjithë atyre, të cilët do të jenë jashtë vullnetit të këtij akti normativ, pavarësisht se ju keni lënë një kohë prej 12 muajsh, kur normalisht kemi akoma ligje që i kemi aprovuar prej vitesh, por që nuk kanë akte nënligjore apo nuk janë të zbatueshëm. Ama, shpresoj të shkohet drejt standardeve të Bashkimit Evropian, duke qenë edhe një herë koherentë me grupet e interesit dhe me ligjet që janë në rezonancë të plotë me direktivat e Bashkimit Evropian, atje ku ne aspirojmë të shkojmë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg72">Faleminderit!</seg>
+        <u xml:id="ParlaMint-AL_2026-03-10-3.u7" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg43">Faleminderit, zoti Pacaj!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-03-10-3.u9" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg73">Faleminderit, koleg!</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg74">Fjalën e ka prezantuesi i projektaktit, ndoshta edhe përfaqësuesit e ministrisë duan të shtojnë diçka.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2026-03-10-3.u10" ana="#regular" who="#AL_PERS_CenoKlosi">
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg75">Së pari, kryetar, unë dua të ngre një shqetësim sa i përket deputetit Xhelal: unë nuk kam hasur deri tani, të paktën në disa muaj eksperiencë që kam, të ketë një ofendim midis kolegëve në këtë formë, duke përdorur terma të tipit “afera korruptive”, “mungesë profesionalizmi”, “konflikt interesi”, ndërkohë që jemi në diskutimin e një nisme. Pra, unë jam një deputet, si të gjithë ju, i cili ka menduar të propozojë një nismë dhe ju, besoj si komision, siç kam qenë edhe unë në pozicionet tuaja, siç ka ardhur Jorida dikur apo ku di unë, japim shembullin e kolegut Xhelal, japim mendime pro e kundër, por nuk përmendim as profesionalizëm te nisma, sepse, në fund të fundit, kështu kam gjykuar ta bëj këtë nismë dhe nuk jap këtu llogari ndaj askujt nëse kam apo jo profesionalizëm te nisma.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg76">Së dyti, sa u përket aferave korruptive tek të cilat i ka ngelur mendja Xhelalit, ne nuk jemi mbledhur këtu, domethënë, për t'i bërë pyetje vetes për historinë e jetës së njërit apo tjetrit, se kështu i bie tani që unë në komision të harroj nismën dhe të merrem me çfarë ka ndodhur në Bashkinë e Kamzës: pyetje për Bashkinë Kamëz, aferat korruptive në Bashkinë Kamëz e të tjera me radhë...</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg77">Ndërkohë, ne jemi këtu për një nismë që ka lidhje me një ndryshim ligjor sa i përket etiketimit të produkteve elektronike.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg78">Tani, pyetja që unë u mundova të kuptoja në të gjithë atë tregim ishte, të paktën me sa kuptova, cilat ishin produktet, se nuk u mor vesh? Kryetar, nuk besoj se bën sens që unë ta rilexoj prezantimin tim, por po citoj shkurt çfarë përmenda në mënyrë shumë të detajuar, pa bezdisur kolegët, pajisjet shtëpiake.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg79">Nuk besoj se kolegu Xhelal dëshiron që unë t'i përmend me emra pajisjet shtëpiake. Përmenda pajisjet për ngrohje, ftohje, ventilim, për të cilat besoj se jemi të qartë; pajisjet frigoriferike komerciale, që mund t'i përmblidhja edhe me shprehjen "pajisje elektronike", sepse, në fund të fundit, të gjithë ne këtu kemi aq eksperiencë dhe ekspertizë sa të kuptojmë çfarë domethënë pajisje elektronike.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg80">Do t'i kërkoja kolegut Xhelal të ishte më i vëmendshëm, kur kolegu nismëtar lexon dhe shpjegon në mënyrë të detajuar propozimin e tij.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg81">Së treti, sa i përket pjesës së gjobave, nëse do të lexoni ligjin, që unë kam propozuar të ndryshohet, është një ligj që parashikon gjoba. Pra, këtu nuk ka shtesë gjobash, thjesht citohet që këto gjoba duhet të parashikohen edhe për këtë ndryshim ligjor. Ky është propozim nga ana ime, si nismëtar i këtyre ndryshimeve, të cilat, siç e thashë, nuk janë nisma për një ide personale, por kanë një mision primar, që është përafrimi i kuadrit tonë ligjor me direktivat e BE-së. Ky është misioni ynë primar, ndaj edhe kjo nismë ka ardhur me këtë qëllim, jo me qëllimin për të ndryshuar diçka pa asnjë lloj shpjegimi, por gjithmonë duke pasur këtë qëllim primar, që besoj se e kemi të gjithë bashkë dhe këtu nuk ndahemi.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg82">Për sa u përket analizave, unë u mundova të shpjegoja, por besoj se edhe kolegia këtu nga ministria do ta shpjegojë, ne kemi fatin që në këtë sektor, pra në këto ndryshime që ne po bëjmë, edhe pse nuk e kemi këtë kusht ligjor gjatë importimit, ne aktualisht e zbatojmë për produktet, sepse pjesa më e madhe e produktevetë këtij lloji, të cilat ne i importojmë, vijnë nga vendet e Bashkimit Evropian. Madje edhe Kina, që është një vend eksportues i madh i këtyre produkteve, ka filluar ta zbatojë këtë standard, sepse synon tregjet evropiane. Pra, ne nuk kemi një afektim të konsiderueshëm sa u përket ndryshimeve, ama, siç e thashë më përpara, kemi qëllimin primar për pjesën e përafrimit me legjislacionin evropian, siç edhe synojmë të rregullojmë disa çështje që i kemi tashmë të trashëguara prej shumë vitesh, ku këto ndryshime japin efekte, sidomos në pjesën e ndotjes mjedisore, ku, siç jeni në dijeni, kemi bërë ndryshime madhore dhe të rëndësishme sa i përket trajtimit të mbetjeve të produkteve të ndryshme. Ky ligj është gjithashtu në këtë frymë, pra bën një kompletim të pjesës së rregullimit të produkteve elektronike në Republikën e Shqipërisë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg83">Faleminderit!</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2026-03-10-3.u11" ana="#regular" who="#AL_PERS_XhelalMziu">
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg84">Zoti Ceno, unë ju bëra një pyetje, dhe shpresoj ta keni pasur vëmendjen ose nuk e keni kujtesën për të kthyer përgjigje, së pari, përse ju ndërmorët një iniciativë të tillë dhe nuk operuat siç kërkon Bashkimi Evropian dhe i gjithë historiku i Parlamentit, që ky propozim të mos kalojë shkallët e normalitetit duke pasur grupet e interesit? Pra, përse i anashkaluat grupet e interesit? Unë nuk mora një përgjigje, sado dëshiroj që ju të më jepni përgjigje për këtë: përse u anashkaluan grupet e interesit, të cilët kanë një efekt jo vetëm te prodhimi i energjisë elektrike, siç unë ju argumentova se ka efekt edhe te sektorë të tjerë, siç jemi ne, Komisioni i Bujqësisë, pasi çdo ditë e më tepër po kafshohen prona, të cilat janë produkti numër 1 i prodhimeve bujqësore, dhe po kalojnë te prodhimi i energjisë alternative? Nuk dhatë një përgjigje as për këtë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg85">Unë ju kërkova konkretisht produktet dhe prapë u mjaftuat me një shprehje "pajisje elektronike".</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg86">Unë nuk e kuptoj cilat janë ato pajisje elektronike, ndaj a mund të ma shpjegoni, që ta kuptojnë edhe qytetarët, cilat janë konkretisht?</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg87">Nuk keni nevojë t'i lexoni, sepse ju keni bërë projektligjin, mund t’i thoni edhe pa e shfletuar relacionin, që mund ta kenë dhënë të tjerë, se cilat janë produktet dhe cili është standardi që do të arrihet nga standardi që është sot, me propozimin tuaj të këtij projektligji, që do të jetë nesër apo pas një viti, për të cilin ju keni lënë kohë 12 muaj për përcaktimin e akteve nënligjore për ta bërë eficient këtë ligj.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg88">Por ju përsëri nuk dhatë një përgjigje, se të paktën nga aq material sa ne kemi pasur në dispozicion, shohim që ka vetëm një shifër. Nëse ju nuk i keni shënuar shifrat e tjera të gjobës, atëherë mund t’i thoni ose mund t’i vendosni në dispozicion.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg89">Unë pyeta: përse është aplikuar vetëm një gjobë? Pse një gjobë kaq e majme, po themi, në raport me të tjerat? Dhe mund të jepni një argument përse është vendosur kjo gjobë: është vendosur në raport me standardin e Bashkimit Evropian, që kanë vetëm një gjobë apo ku di unë, pra mund të jepni argumentet përse ju keni shkuar tek aplikimi i një gjobe të pajustifikueshme ose mund të jetë edhe e justifikuar, por ju duhet të jepni argumentet përse është aplikuar, po themi, kjo masë gjobe.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg90">Për këto aspekte kërkova të më jepni informacion.</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg91">Jo, jo, e dua nga propozuesi.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2026-03-10-3.u12" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg92">S'ka gjë, sepse zëvendësministrja ka më shumë informacion dhe do të na ndihmojë me informacionin e saj.</seg>
+        <u xml:id="ParlaMint-AL_2026-03-10-3.u8" ana="#regular" who="#AL_PERS_EnkelejdMusabelliu">
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg44">Shumë faleminderit për pyetjen!</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg45">Atëherë, siç e përmenda edhe në fjalim, ne kemi qenë anëtar i asociuar që prej vitit 2007, ndërsa sot propozojmë që të bëhemi anëtarë me të drejta të plota. Nuk është se ka një arsye se pse Shqipëria nuk ka aderuar më herët në këtë konventë. Ka qenë vendim politik. Nuk është se lidhet me ndonjë kusht apo parakusht, që do të duhet të plotësonim për t’u bërë anëtar. Thjesht ka qenë vendim.</seg>
           <vocal type="interruption">
             <desc>Ndërhyrje pa mikrofon.</desc>
           </vocal>
         </u>
-        <u xml:id="ParlaMint-AL_2026-03-10-3.u13" ana="#regular" who="#AL_PERS_XhelalMziu">
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg93">Po të jetë ministria, unë i drejtohem ministrisë. Ndërkohë, unë po i drejtohem propozuesit.</seg>
+        <u xml:id="ParlaMint-AL_2026-03-10-3.u9" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg46">Po s’ka si të mos jesh i qartë, sepse është një konventë që e nënshkruar në 1875 dhe i ka rezistuar kohës për kaq vite. I qartë duhet të jesh.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg47">Tani kalojmë në votimin në parim.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg48">Kush është dakord në parim me projektligjin?</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg49">Pro. Kundër s’ka. Abstenim s’ka.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg50">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg51">Kalojmë në shqyrtimin dhe miratimin nen për nen.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg52">Neni 1.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg53">Pro? Kundër s’ka. Abstenim s’ka.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg54">Miratohet!</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg55">Neni 2. “Hyrja në fuqi e ligjit” Pro? Kundër s’ka. Abstenim s’ka.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg56">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg57">Kalojmë në votimin në tërësi të projektligjit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg58">Pro? Kundër s’ka. Abstenim s’ka.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg59">Miratohet edhe në tërësi ky projektligj.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg60">Të bëhet gati raporti për komisionin përgjegjës, e më pas për ditën e enjte në seancë plenare.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg61">Kënaqësi që ju kishim në komision!</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg62">Ditë të mbarë e punë të mbarë!</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg63">REPUBLIKA E SHQIPËRISË</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg64">KUVENDI</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg65">Komisioni për Çështjet Ligjore dhe Administratën Publike</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg66">PROCESVERBAL</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg67">Tiranë, më 10.3.2026, ora 11:30</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg68">Drejton mbledhjen:</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-03-10-3.u10" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg69">kryetar i Komisionit</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg70">Rendi i ditës:</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg71">Shqyrtimi i projektligjit “Për ratifikimin e marrëveshjes së huas ndërmjet Republikës së (huamarrësi), përfaqësuar nga Ministria e Financave, dhe Korporatës Shqipërisë Elektroenergjetike Shqiptare (KESH) (Agjencia Zbatuese e Projektit) dhe KFW, Frankfurt am Main (KfW), për rehabilitimin e hidrocentralit të Fierzës”</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg72">Marrin pjesë:</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg73">Ulsi Manja, Oerd Bylykbashi, Aurora Mara, Ani Dyrmishi, Arian Ndoja, Ermal Pacaj, Gent Strazimiri, Olsi Komici, Saimir Korreshi, Tedi Mula, Tedi Blushi, Zegjine Çaushi, Erjo Mile, Arkend Balla, Gjin Gjoni.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg74">Mungojnë: Damian Gjiknuri.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg75">Të ftuar:</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg76">Edona Bilali- zëvendësministre e Infrastrukturës dhe Energjisë</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-03-10-3.u11" ana="#regular" who="#AL_PERS_ErjonaSerjani">
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg77">drejtore e Programeve të Zhvillimit në Fushën e Energjisë dhe Eficiencën e Energjisë</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-03-10-3.u12" ana="#regular" who="#AL_PERS_ErmalNuri">
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg78">drejtor i Divizionit Teknik</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-03-10-3.u13" ana="#guest" who="#AL_PERS_FatosBundo">
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg79">drejtor i Njësisë të Zbatimit të Projekteve</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-03-10-3.u14" ana="#regular" who="#AL_PERS_KesjanaHalili">
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg80">drejtoreshë e Përgjithshme e Borxhit Shtetëror në Ministrinë e Financave</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-03-10-3.u15" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg81">Kalojmë në çështjen tjetër që kemi sot në rend dite, që është shqyrtimi i projektligjit “Për ratifikimin e marrëveshjes së huas ndërmjet Republikës së Shqipërisë (huamarrësi), përfaqësuar nga Ministria e Financave dhe Korporatës Elektroenergjetike Shqiptare (KESH) (agjencia e zbatimit të projektit) dhe KfW, Frankfurt am Main (KfW), për rehabilitimin e hidrocentralit të Fierzës”.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg82">Edhe te ky projektligj jemi komision për dhënie mendimi.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg83">Relator do të kemi kolegun Ermal Pacaj.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg84">Nga Ministria e Infrastrukturës dhe Energjisë kemi prezent Edona Bilali – Zëvendësministre.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg85">Zonja zëvendësministre, mirë se erdhët në Komisionin e Ligjeve! Kënaqësi që ju kemi sot në komision! Riktheheni sot në pozicionin e zëvendësministres, nga kolegë që kemi qenë këtu në këtë tryezë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg86">Zonjën Erjona Seriani – drejtoreshë e Programeve të Zhvillimit në Fushën e Energjisë dhe Eficiencës së Energjisë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg87">Zotin Ermal Nuri – drejtor i Divizionit Teknik.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg88">Zotin Fatos Bundo – drejtor i Njësisë së Zbatimit të Projekteve.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg89">Nga Ministria e Financave kemi prezent zonjën Kesjana Halili – drejtoreshë e Përgjithshme e Borxhit Shtetëror.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg90">Edhe ju mirë se keni ardhur në komision!</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg91">Me sa duket, kjo është një marrëveshje e rëndësishme huaje. Ne vazhdojmë të kemi marrëveshje të tilla me KfW, por këtë radhë është për rehabilitimin e hidrocentralit të Fierzës.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg92">Zonja Bilali, fjala është për ju!</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg93">Ku konsistojnë këto ndryshime në këtë marrëveshje? Çfarë të re sjell kjo marrëveshje?</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg94">Pastaj, me radhë, zoti Pacaj, me pyetje-përgjigje.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg95">Fjala është për ju!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-03-10-3.u16" ana="#regular" who="#AL_PERS_EdonaBilali">
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg96">Faleminderit, i nderuar kryetar i komisionit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg97">Rikthehem me shumë emocion në Kuvend.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg98">Të nderuar anëtarë të Komisionit për Çështjet Ligjore dhe Administratën Publike, ju falënderoj për mundësinë për të paraqitur para jush dhe për të argumentuar projektligjin për ratifikimin e marrëveshjes së huas ndërmjet Republikës së Shqipërisë dhe KfW-së.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg99">Në fakt, ky projektligj flet për një marrëveshje 40 milionë euro, e cila është nënshkruar në 15 dhjetor të vitit të kaluar, ndërmjet Ministrisë së Financave, si përfaqësuese e Republikës së Shqipërisë, KESH-it dhe KfW-së.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg100">Kjo është një marrëveshje shtesë për rehabilitimin e hidrocentralit të Fierzës. Ka pasur më përpara edhe një marrëveshje tjetër, e cila është miratuar në vitin 2022, por u pa e udhës që rehabilitimi i hidrocentralit të bëhej i plotë, meqenëse për herë të fundit i është nënshtruar një riparimi, një ndërhyrjeje rehabilituese të thellë para tridhjetë e nëntë vitesh. Objektivi kryesor është modernizimi i komponentëve elektromekanikë dhe rritja e sigurisë, eficiencës dhe jetëgjatësisë së hidrocentralit, për të garantuar funksionimin e qëndrueshëm për të paktën tridhjetë vjetët e ardhshme.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg101">Nga këndvështrimi i integrimit evropian kjo marrëveshje është veçanërisht e rëndësishme për disa arsye:</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg102">Së pari, financimi sigurohet në kuadër të bashkëpunimit financiar ndërmjet Republikës së Shqipërisë dhe Republikës Federale të Gjermanisë, dhe është pjesë e instrumentit të asistencës zhvillimore, në përputhje me kriteret ndërkombëtare të OECD-së.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg103">Së dyti, projekti bashkëfinancohet nga Kuadri i Investimeve të Ballkanit Perëndimor (WBIF), çka e lidh drejtpërdrejt këtë investim me prioritetet e Bashkimit Evropian.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg104">Së treti, në fakt projekti kontribuon për realizimin e objektivave kombëtare, por edhe evropiane. Fillimisht për sigurimin e furnizimit me energji, rritjen e prodhimit nga burimet e rinovueshme, rritjen e fleksibilitetit të sistemit për integrimin e kapaciteteve të reja në energji të gjelbër, dhe forcimin e qëndrueshmërisë e stabilitetit të sistemit elektroenergjetik.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg105">Sa u takon kushteve financiare të kësaj kredie, ato janë të favorshme: 3. 9% norma e interesit në vit, pesë vjet grace period. Shlyerja e kredisë fillon në vitin 2030, e do të përfundojë në vitin 2040. Gjithashtu, huaja mbështetet nga garancia e Republikës Federale të Gjermanisë dhe përfiton subvencion interesi nga buxheti gjerman, çka reflekton nivel të lartë besimi edhe nga partnerët tanë strategjikë në sektorin energjetik shqiptar.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg106">Nga ana e zbatimit, marrëveshja vendos një standard shumë të lartë, sepse do të implementohen standardet ndërkombëtare, qoftë kur bëhet studimi mjedisor e social, qoftë procedurat e prokurimit bëhen sipas rregullave të KfW-së, por edhe raportimi dhe monitorimi i vazhdueshëm bëhet nga institucioni financiar, që e mbështet këtë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg107">Nga ana strategjike duhet të theksohet që aktualisht KESH-i siguron 55 % të prodhimit vendas të energjisë elektrike, dhe Fierza është elementi kryesor rregullues i të gjithë kaskadës së Drinit. Modernizimi i saj është thelbësor në stabilitetin energjetik të vendit, e gjithashtu ndihmon edhe në integrimin e burimeve të reja të energjisë së rinovueshme, energjisë së gjelbër.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg108">Të nderuar deputetë, ky nuk është vetëm një akt financiar, por është një investim strategjik në sigurinë energjetike të vendit, në tranzicionin në të gjelbër, në qëndrueshmërinë ekonomike dhe në forcimin e partneritetit tonë me Bashkimin Evropian e vendet anëtare. Ratifikimi i marrëveshjes mundëson vijimin pa ndërprerje të një projekti kritik kombëtar, i cili garanton që një nga asetet më të rëndësishme të sistemit tonë energjetik të mbetet fillimisht i sigurt, eficient, por edhe i qëndrueshëm për të paktën tre dekadat e ardhshme. Për këto arsye ju ftoj ta mbështesni.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg109">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-03-10-3.u17" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg110">Po, faleminderit, zonja Bilali!</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg111">Zoti Pacaj!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-03-10-3.u18" ana="#regular" who="#AL_PERS_ErmalPacaj">
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg112">Faleminderit, kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg113">Të nderuar kolegë,</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg114">Sa i përket marrëveshjes për ratifikimin...</seg>
           <vocal type="interruption">
             <desc>Ndërhyrje pa mikrofon.</desc>
           </vocal>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg115">Zoti Balla, të lutem!</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg116">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg117">Atëherë, sa i përket projektligjit “Për ratifikimin e marrëveshjes së huas nëpërmjet Republikës së Shqipërisë, në rolin e huamarrësit, përfaqësuar nga Ministria e Financave dhe Korporata Elektroenergjetike, ose KESH-i si agjenci zbatuese dhe KfW-së, për rehabilitimin e hidrocentralit të Fierzës”, komisioni ynë është komision për dhënie mendimi.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg118">Projektligji i propozuar është në përputhje me legjislacionin e brendshëm, si dhe në përputhje me legjislacionin ndërkombëtar. Ky projektligj synon ratifikimin e marrëveshjes së huasë për rehabilitimin e hidrocentralit të Fierzës, nëpërmjet të cilës qeveria e Republikës Federale të Gjermanisë, nëpërmjet KfW-së, akordon një hua për dyzet milionë euro.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg119">Qëllimi i huas është zhvillimi social-ekonomik i vendit, duke siguruar një rritje në vepra gjeneruese në kaskadën e lumit Drin, përmirësimin teknologjik të tyre, të eficiencës në prodhim nga burimet e rinovueshme, pa impakt në klimë, duke zgjatur periudhën e shfrytëzimit dhe jetëgjatësinë e hidrocentralit deri në tridhjetë vjet. Parashikon financimin e aktiviteteve për rehabilitimin elektromekanik të hidrocentralit të Fierzës në shumën 48, 35 milionë euro, bazuar në raportin paraprak të hartuar nga Banka Botërore, në vitin 2017, për të cilin KESH ka hasur vështirësi në përmbushjen e objektivave të saj.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg120">Sa i përket raportit të vlerësimit për shpenzimet buxhetore, marrëveshja e huasë, që propozohet të ratifikohet nëpërmjet këtij projektligji ka termat financiarë si më poshtë:</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg121">Shuma është dyzet milionë euro; interesi tre pikë 9 %, i pandryshueshëm në vit; tarifa e menaxhimit 1 % e shumës së huasë, tarifa e angazhimit parashikohet në masën 0, 125 % në vit nga muaji i dymbëdhjetë deri në muajin e njëzetekatërt pas nënshkrimit të marrëveshjes, dhe 0, 25 % në vit pas muajit të njëzetekatërt për shumën e padisbursuar të huasë. Maturimi është 15 vjet, duke përfshirë periudhën prej pesë vjetësh pa pagesë të principalit. Programi është parashikuar për programin buxhetor afatmesëm aktual 2025-2027 dhe në programin 2026-2028, në programin "Mbështetje për energjinë" të Ministrisë së Infrastrukturës dhe Energjisë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg122">Pra, vlerësoj rëndësinë e miratimit të këtij projektligji, dhe u kërkoj kolegëve të komisionit tonë që ta miratojnë. Kjo është një hua që merret me 3, 9 %, ndërkohë që sot një kredi shtëpie nuk mund ta marrësh pa 5 %.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg123">Faleminderit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg124">Nëse mundem, do të doja të bëja edhe një pyetje.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-03-10-3.u14" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg94">Dakord.</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg95">Saimir, të lutem: mbledhjen e drejtoj unë dhe fjalën e ka zëvendësministrja, për të vijuar me deputetin Fadil Nasufi. Do të mbarojmë të gjitha pyetjet e deputetëve dhe pastaj do të kemi përgjigjet nga...</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg96">Zonja zëvendësministre, urdhëroni: fjala për ju!</seg>
+        <u xml:id="ParlaMint-AL_2026-03-10-3.u19" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg125">Po, po, patjetër.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-03-10-3.u15" ana="#regular" who="#AL_PERS_EnkelejdaMuçaj">
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg97">I nderuar zoti Mziu, është shumë e qartë e gjithë pjesa e pyetjeve, për të cilat, në fakt, Ministria e Infrastrukturës dhe Energjisë kërkon ta mbështesë realisht këtë nismë. Ndodhemi këtu pikërisht për këtë element dhe duam ta kuptojmë edhe së bashku shqetësimin që mund të ketë ndër ju, që për ne është primar, pasi jeni ju ata që në njëfarë mënyre do të certifikoni vijueshmërinë e këtij akti në Kuvend, mundësinë që ai ndërkohë të mund të miratohet në Kuvend dhe të kuptojmë shkaqet për të cilat një deputet, i cili ndërkohë ka qenë pjesë e menaxhimit dhe drejtimit më të lartë të kësaj ministrie pikërisht në çështjet e energjisë, të mos ketë të drejtën të vijë në Kuvend dhe të flasë në lidhje me dhe për shkak të informacionit të detajuar që ai ka për planin e integrimit të Republikës së Shqipërisë, ta konsiderojë atë si pjesë të avangardizmit të tij, të mënyrës së tij për t’u shprehur dhe për të thënë se çështja e ekodizajnit për mua duhet të jetë, pavarësisht çfarë ka ministria, kur ka ndërmend ministria ta sjellë, unë dua ta bëj këtë nismë, ta realizoj si pjesë të objektivave që unë kam pasur në rolin tim të zëvendësministrit të Infrastrukturës dhe Energjisë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg98">Dhe, në fakt, ka harmoni të plotë, i nderuar zoti Mziu, harmoni të plotë për të cilën edhe deputetë të tjerë, të cilët mendojnë se ne duhet të ecim përpara, në një kohë kur ministria nuk ka qenë...</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg99">Më ndjeni!</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg100">Po pra, kjo është pyetja.</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg101">Me qetësi, zoti Mziu; do t'u jap përgjigje të gjithave!</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
+        <u xml:id="ParlaMint-AL_2026-03-10-3.u20" ana="#regular" who="#AL_PERS_ErmalPacaj">
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg126">Atëherë, në bazë të raportit të Banka Botërore, që në fakt ishte ratifikuar me ligj që në 2017-ën, vlera ishte 48, 5 milionë euro për ndërhyrjen në hidrocentralin e Fierzës.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg127">Të paktën ashtu është në relacion. Ndërkohë, huaja që ne po marrim është dyzet milionë euro.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg128">Pjesa tjetër mbetur, 8, 5 milionë euro, parashikohet të jetë nga buxheti i shtetit, është punë e kryer, apo është bërë rishikim i projektit?</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg129">Faleminderit!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-03-10-3.u16" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg102">Kjo është përgjigjja që ministria mendon.</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg103">Po, dakord.</seg>
+        <u xml:id="ParlaMint-AL_2026-03-10-3.u21" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg130">Po, zonja Bilali.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-03-10-3.u17" ana="#regular" who="#AL_PERS_EnkelejdaMuçaj">
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg104">Kjo është përgjigjja që ne mund t’jua japim si ministri.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg105">E dyta, i nderuar zoti Mziu, në lidhje me listën e produkteve, po jua listojmë.</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg106">Me qetësi, pasi jemi në harmoni të plotë midis nesh, mund t’ju garantojmë për këtë gjë. Pra, nuk shohim konflikt në këtë diskutim, asnjëlloj problematike.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg107">Në lidhje me pajisjet shtëpiake, që sapo i detajoi deputeti, përfshihen: frigoriferë, lavatriçe, tharëse, lavastovilje, furrë, pianurë, aspirator, fshesa elektrike, freskuese dhe elektromotor; ngrohës të ambientit.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg108">Në lidhje me grup-pajisjet, që kanë të bëjnë me ngrohje, ftohje dhe ventilim, përfshihen: ngrohës ambienti, kaldaja, ngrohës uji dhe depozita, kondicioner, njësi ventilimi fancoil dhe chiller.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg109">Në lidhje me pajisjet frigoriferike tregtare, përfshihen: kabinetet frigoriferike profesionale, pajisje për ftohje në shitje direkte dhe njësitë e kondensimit.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg110">Në lidhje me grup-pajisjet e motorëve dhe pajisjeve energjetike, përfshihen: motorë elektrikë dhe të gjitha variablat që lidhen me çështjen e të gjithë pjesës motorike në lidhje me shpejtësinë, pompat e ujit dhe qarkullues, transformatorë.</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg111">Në lidhje me grup-produktet e IT-së, pra të produkteve të shoqërisë së informacionit dhe atyre elektronike, përfshihen: smartfonë dhe tabletë, telefona pa kabllo, kompjuterë dhe serverë, ekran elektronik, furnizues energjie të jashtëm, pajisje në stand by.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg112">Në lidhje me grup-produktet e ndriçimit dhe pajisjeve industriale, përfshihen: burime drite, të gjithë motorët që lidhen me kontrollin e këtyre burimeve, pajisje saldimi.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg113">Të nderuar deputetë, do të donim, gjithashtu, të plotësonim një element shumë të rëndësishëm, që e përmendi zoti Mziu, që ka të bëjë me çështjen e grupeve të interesit dhe diskutimit me ta: nëse ne po flasim për grupe interesi, në rastin konkret është vetëm një dhe i vetëm, është konsumatori i Republikës së Shqipërisë. Të gjithë grup-personat e tjerë, që lidhen me importin, shpërndarjen, vënien në përdorim, riparimet që lidhen me këto produkte në treg, janë ndërmjetësit e fuqishëm që duhet të sigurojnë çfarë? Atë çka ne sot kemi në place me ligjin nr. 54/2024, e kemi tashmë në lidhje me etiketimin e produkteve me ndikim në energji, ta plotësojnë edhe në lidhje me kërkesat e projektimit për ekodizajn.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg114">Nuk ndryshon asgjë në lidhje me këtë grup-ndërmjetësish, ata duhet të jenë të gjithë të interesuarit e parë për të sjellë, te kush? Grupi i madh i interesit dhe i vetmi në rastin konkret janë konsumatorët e këtyre produkteve në Republikën e Shqipërisë: blerësit, përdoruesit, ata që përthithin ajrin, ata që marrin shërbimin në bujqësi e të tjera, të cilët do të jenë përfituesit fundorë në ekonomi, në efekt mjedisi, se do të jetojnë më mirë fëmijët e tyre dhe ata vetë në ambientim dhe do të kenë mundësi të harxhojnë më pak në lidhje me të njëjtat produkte. Në këtë kuptim, se ndoshta nuk u kuptua, janë 31 akte nënligjore, janë 31 rregullore të posaçme që do të dalin për këto grup-produktesh dhe po ju informojmë për këtë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg115">Afati 12-mujor nuk është më realisht efektiv, është shumë më i ngushtë dhe normalisht do të punojmë intensivisht me miratimin që do të na jepni ju në komision dhe në Kuvend, në mënyrë që ne të hartojmë atë që është qëllimi ynë i përbashkët.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg116">Pra, ne e falënderojmë deputetin realisht, që, për shkak të njohurive dhe kompetencave të tij të mëparshme, e pa mundësinë para nesh që kjo nismë të vijë në Kuvend!</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg117">Ne, si ministri, do të kemi detyrën pas kësaj, me miratimin dhe certifikimin nga ana juaj, të shkojmë përpara me hartimin e akteve nënligjore, që janë akte që shkojnë në harmoni të plotë me të gjitha planet për integrimin europian të Republikës së Shqipërisë. Në kuptimin teknik, kemi vendosur t’i mbyllim brenda 31 dhjetorit të vitit 2026, vit në të cilin ne po jetojmë. Nisma në fjalë na ndihmon shumë, në mënyrë që ne të nxisim pjesën e punës sonë të brendshme, në mënyrë që ta plotësojmë këtë objektiv.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg118">Ju falënderojmë realisht shumë për të gjithë vëmendjen dhe mirëkuptimin tuaj lidhur me nismën: faleminderit!</seg>
+        <u xml:id="ParlaMint-AL_2026-03-10-3.u22" ana="#regular" who="#AL_PERS_EdonaBilali">
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg131">Siç e cekët edhe ju, i nderuar deputet, në vitin 2017, me asistencën e Bankës Botërore është bërë një inspektim dhe është dorëzuar një raport paraprak. Sipas raportit paraprak të bërë nga konsulentë ndërkombëtar, është parashikuar që ndërhyrja rehabilituese për Fierzën të ishte afërsisht në 43 milionë euro. Kjo kaloi dhe u miratua në vitin 2022. Ndërkohë, nga KfW-ja dhe me ekspertët e KfW-së u bë një rishikim i projektit. Këtu duhet të theksoj se rishikimi i nevojës për ndërhyrjen në turbina është një proces veçanërisht i vështirë, sepse turbina nuk duhet të rrijë për kohë të gjatë jashtë pune dhe gjithmonë është në gjenerim. Por, pas studimit të thelluar nga ekspertët ndërkombëtarë, u pa se ka nevojë për ndërhyrje shumë të thellë, sepse është agregat relativisht i amortizuar, tridhjetë e nëntë vite nga hera e fundit që është bërë një ndërhyrje e qenësishme. Gjithashtu, vlera 40 milionë euro i shtohet 43-milionëshit të ndërhyrjes së parë. Pra, është rishikim i vlerës.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg132">Faleminderit!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-03-10-3.u18" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg119">Faleminderit, zonja Zëvendësministre, qoftë edhe për pasionin tuaj!</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg120">Fjalën e ka kërkuar zoti Nasufi dhe pastaj zoti Luku.</seg>
+        <u xml:id="ParlaMint-AL_2026-03-10-3.u23" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg133">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg134">Unë kam një pyetje para se të kalojmë në votim.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg135">Pra, thoni se afati i përfundimit është viti 2030. Janë procese teknike, që zgjasin katër vjet?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-03-10-3.u19" ana="#regular" who="#AL_PERS_FadilNasufi">
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg121">Zoti kryetar, unë e përshëndes këtë nismë të deputetit Ceno Klosi: është një nismë shumë funksionale, në raport me përmbushjen edhe të kërkesave për qasjen me legjislacionin e Bashkimit Evropian, edhe për kërkesat e tregut, dhe në akord me të gjithë teknologjinë bashkëkohore që ka të bëjë me projektimin ekologjik.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg122">Siç e argumentoi propozuesi, po edhe zëvendësministrja, po edhe relatori, përfitimet dhe pritshmëritë janë në fushën mjedisore: do të ketë ulje të ndikimit mjedisor të produkteve gjatë gjithë ciklit të tyre të jetës, do të ketë reduktim të energjisë dhe të emetimeve të gazeve. Kjo është sot primarja e të gjitha teknologjive që implementohen në të gjithë sektorët dhe, siç u argumentua, pajisjet që do të futen në zbatim në treg do të kenë edhe jetëgjatësi më të gjatë, bashkë me aspektet e riciklueshmërisë së tyre.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg123">Përfitueshmëria është, gjithashtu, ekonomike. Ne kemi gjithandej kërkesa për ta futur në teknologjinë dhe energjinë alternative në treg, e kërkojnë të gjithë prodhuesit. Kjo çon edhe në rritje të konkurrencës, në plotësim të standardeve nga operatorët që operojnë dhe të zbatimit të inovacioneve.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg124">Padyshim, ka edhe përfitueshmëri sociale, sepse ka të bëjë me mbrojtjen më të mirë të konsumatorëve dhe me ulje të kostove të energjisë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg125">Disa sqarime u dhanë këtu, por unë e kam si pyetje: si do të ishte me plotësime të tjera? U tha se do të ketë 31 akte. Unë do të kërkoja të përshpejtohet ritmi i nxjerrjes së akteve, siç e thatë edhe ju në fjalën e fundit, që periudha tranzitore të jetë sa më e shkurtër dhe përfitueshmëria dhe eficienca të jenë sa më produktive në zbatim.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg126">Ajo që kemi ne si defekt në përgjithësi të ligjeve është forcimi i mekanizmave të kontrollit dhe përgatitja e administratës për zbatimin e ligjshmërisë. Ndaj duhet të kemi kapacitete të përgatitura, të ecin në akord me miratimin e legjislacionit, me nxjerrjen e akteve dhe pastaj me mbikëqyrjen e çdo produkti që përfitojmë nga legjislacioni që zbatojmë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg127">Unë e përshëndes dhe e votoj plotësisht nismën e deputetit Klosi!</seg>
+        <u xml:id="ParlaMint-AL_2026-03-10-3.u24" ana="#regular" who="#AL_PERS_ErmalNuri">
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg136">Ky është proces teknik, sepse ne nuk mund të fillojmë në të njëjtën kohë rehabilitimin e katër turbinave, sepse na duhet të gjenerojmë energji. Pra, sipas rregullit demontohet turbina e parë, komisionohet, e pas komisionimit të saj jepet e drejta për t’u demontuar e dyta. Një turbinë kërkon afërsisht dymbëdhjetë deri në katërmbëdhjetë muaj demontim dhe riasamblim, për shkak se dërgohen pjesët jashtë shtetit, rregullohen dhe kthehen. Është një proces shumë i gjatë, dhe ky është edhe ngërçi që ka ndërmjet raportit të Bankës Botërore, sepse është bërë pa u demontuar turbina. Ndërsa në vitin 2022 për shkak të defekteve të rënda që kishte agregati numër tre, u demontua pjesa kundërmuese, ku u evidentuan edhe gjëra shtesë. Ne nuk mund të fillojmë paralelisht në të katër turbinat e Fierzës.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-03-10-3.u20" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg128">Faleminderit!</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg129">Fjalën e ka deputeti Luku.</seg>
+        <u xml:id="ParlaMint-AL_2026-03-10-3.u25" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg137">Pra, i bie që remonti do të fillojë duke qenë një pjesë e turbinave në punë, ndërkohë që ajo që del nga puna do t’i nënshtrohet remontit teknik.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-03-10-3.u21" ana="#regular" who="#AL_PERS_ArtanLuku">
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg130">Përshëndetje, kryetar!</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg131">Faleminderit për fjalën!</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg132">Së pari, cili është thelbi i asaj pse nuk duhet të përdoret më një strategji e tillë, që ligjet t’i vishen një deputeti për të shmangur dëgjesat publike?</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg133">Zëvendësministrja tha pak më parë se është i rëndësishëm konsumatori. Unë, të them të drejtën, nuk i njoh shumë mirë këto fjalimet populiste, kur do të prezantojmë ligje, aq më tepër kur ligjet janë shumë teknike dhe të drejtpërdrejta. Pse duhet të funksionojnë dëgjesat publike, zëvendësministre? Sepse kjo prek tregun. Duket sikur nuk ka asnjë ndikim në treg, por kjo prek tregun, sidomos tregtarin e brendshëm, importuesin e vogël dhe të mesëm. Importuesi i vogël dhe i mesëm nuk ka kohë të përshtatet... Ju tashmë e dini, me krizat që ka Kanali i Suezit, një import nga Kina ka shkuar nga 5 deri në 6 muaj së fundi.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg134">Kështu që, duke mos bërë dëgjesat publike, ne nuk e sensibilizojmë importuesin dhe nuk i japim kohë atij të përgatitet për tregun dhe për standardet që tregu kërkon në të ardhmen.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg135">Ne të gjithë jemi dakord që ligje të tilla duhen miratuar, ligjet për krijimin e një tregu të përbashkët me një standard të unifikuar të Bashkimit Evropian, të gjithë jemi dakord për këtë dhe askush nuk e kundërshton. Ama, Bashkimi Evropian ka edhe disa standarde për të gjitha ligjet që aprovon. Në disa vende ne ecim me standardet e Bashkimit Evropian dhe në ca vende të tjera nuk jemi. Kjo nuk shkon.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg136">Unë ju garantoj që importuesit e elektroshtëpiakeve janë të papërgatitur për standardet që kërkohen, edhe pse prodhuesit, zoti Klosi e tha pak më parë dhe, po, është shumë e drejtë, prodhuesit kanë filluar ta ngrenë vetë standardin që ka të bëjë me eficiencën dhe me eco-n, por kemi importuesit e mesëm dhe të vegjël, të cilët mund të kenë ngarkesa që janë duke ardhur dhe janë jashtë standardit. Çfarë do të bëjnë këta pastaj me këto ngarkesa? Do t’i hedhin, do t’i bëjnë write-off pa dalë në treg fare? Ndaj dëgjesat duhet të funksionojnë. Madje, zoti Mziu ka shumë të drejtë, kur thotë se kjo mënyra që disa ligje të vijnë nga një deputet, ndoshta zotit Klosi i ka vajtur vetë mendja për këtë ligj (nëse i ka vajtur mendja vetë, bravo i qoftë), por, gjithsesi, duhet të funksionojë dëgjesa publike dhe ligji duhej të vinte nga ministria, sipas mendimit tim.</seg>
+        <u xml:id="ParlaMint-AL_2026-03-10-3.u26" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg138">Jam i qartë. Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg139">Kalojmë në votimin në parim të kësaj marrëveshjeje.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg140">Kush është dakord në parim?</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg141">Pro? Kundër s’ka. Abstenim s’ka.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg142">Miratohet në parim projektligji “Për ratifikimin e marrëveshjes së huasë ndërmjet Republikës së Shqipërisë, në cilësinë e huamarrësit, përfaqësuar nga Ministria e Financave dhe Korporata Elektroenergjetike Shqiptare, agjencia e zbatimit të projektit dhe KfW-së, për rehabilitimin e hidrocentralit të Fierzës.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg143">Kalojmë në shqyrtimin dhe miratimin nen për nen.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg144">Neni 1. Kush është dakord në parim?</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg145">Pro? Kundër s’ka. Abstenim s’ka.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg146">Miratohet!</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg147">Neni 2. Kush është dakord në parim?</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg148">Pro? Kundër s’ka. Abstenim s’ka.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg149">Miratohet!</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg150">Kalojmë votimin në tërësi.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg151">Kush është dakord në tërësi me projektligjin?</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg152">Pro? Kundër s’ka. Abstenim s’ka.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg153">Miratohet!</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg154">Me votimin në tërësi e mbyllim edhe pikën e dytë të rendit të ditës, duke falënderuar zonjën Bilali dhe përfaqësuesit e tjerë, që e shoqërojnë në këtë mbledhje të komisionit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg155">Faleminderit dhe ditë mbarë!</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg156">REPUBLIKA E SHQIPËRISË</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg157">KUVENDI</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg158">Komisioni për Çështjet Ligjore dhe Administratën Publike</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg159">PROCESVERBAL</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg160">Tiranë, më 10.3.2026, ora 12:00</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg161">Drejton mbledhjen:</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-03-10-3.u22" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg137">Faleminderit!</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg138">Me sa duket, diskutimet e kolegëve u mbyllën.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg139">Deputeti prezantues ka diçka të fundit, apo të kalojmë direkt në proces votimi?</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg140">Atëherë, për sa u përket komenteve që relatori bëri për ndryshimet, ministria ose deputeti kanë dakordësi? T'ia kalojmë komisionit përgjegjës dhe aty e diskutoni?</seg>
+        <u xml:id="ParlaMint-AL_2026-03-10-3.u27" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg162">kryetar i Komisionit</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg163">Rendi i ditës:</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg164">Shqyrtimi dhe miratimi i planit strategjik të Kuvendit të Shqipërisë 2026 – 2030”</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg165">Marrin pjesë:</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg166">Ulsi Manja, Oerd Bylykbashi, Aurora Mara, Ani Dyrmishi, Arian Ndoja, Ermal Pacaj, Gent Strazimiri, Olsi Komici, Saimir Korreshi, Tedi Mula, Tedi Blushi, Zegjine Çaushi, Erjo Mile, Arkend Balla, Gjin Gjoni.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg167">Mungojnë: Damian Gjiknuri.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg168">Të ftuar:</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-03-10-3.u23" ana="#regular" who="#AL_PERS_EnkelejdaMuçaj">
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg141">Ne jemi dakord që ta kalojmë në komisionin përgjegjës.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg142">Faleminderit!</seg>
+        <u xml:id="ParlaMint-AL_2026-03-10-3.u28" ana="#regular" who="#AL_PERS_BesartaVladi">
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg169">drejtore e Përgjithshme e Institutit Parlamentar</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-03-10-3.u24" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg143">Dakord, atëherë kalojmë në procesin e votimit të projektligjit.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg144">Kush është dakord në parim? Kundër? Abstenim? S’ka. Miratohet.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg145">Kalojmë në votimin nen për nen.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg146">Neni 1. Kush është dakord? Kundër? S’ka. Miratohet.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg147">Neni 2. Pro? Kundër? S’ka. Abstenim? S’ka. Miratohet.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg148">Neni 3. Pro? Kundër? S’ka. Abstenim? S’ka. Miratohet.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg149">Neni 4. Pro? Kundër? S’ka. Abstenim? S’ka. Miratohet.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg150">Neni 5. Pro? Kundër? S’ka. Abstenim? S’ka. Miratohet.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg151">Neni 6. Pro? Kundër? S’ka. Abstenim? S’ka. Miratohet.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg152">Neni 7. Pro? Kundër? S’ka. Abstenim? S’ka. Miratohet.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg153">Votojmë në tërësi projektligjin e propozuar nga deputeti Ceno Klosi.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg154">Kush është dakord? Kundër? S’ka. Abstenim? S’ka. Miratohet.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg155">Shumë faleminderit, të nderuar kolegë!</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg156">Për mbledhjen e ardhshme të komisionit do t'ju njoftojmë përsëri.</seg>
-          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg157">Faleminderit!</seg>
+        <u xml:id="ParlaMint-AL_2026-03-10-3.u29" ana="#regular" who="#AL_PERS_EldaZenelaj">
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg170">drejtore e Sekretariatit Teknik të Këshillit Kombëtar të Integrimit Evropian.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-03-10-3.u30" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg171">Ndërkohë, vazhdojmë me pikën e fundit që kemi në rend dite:</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg172">Shqyrtimi dhe miratimi i Planit Strategjik të Kuvendit të Shqipërisë për periudhën 2026-2030. Jemi komision për dhënie mendimi. Relator do të jetë zoti Pacaj.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg173">Kanë konfirmuar pjesëmarrjen zonja Besarta Vladi – drejtoreshë e Përgjithshme e Institutit Parlamentar dhe zonja Elda Zenelaj – drejtore e Sekretariatit Teknik të Këshillit Kombëtar të Integrimit Evropian.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg174">Do t’ju lutesha të bënit një prezantim të shkurtër të Planit Strategjik të Kuvendit të Shqipërisë 2026-2030 në vijat kryesore të këtij dokumenti strategjik.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg175">Më pas, mbledhja do të jetë e hapur për pyetje dhe diskutime.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg176">Fjala është për ju.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-03-10-3.u31" ana="#regular" who="#AL_PERS_BesartaVladi">
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg177">Përshëndetje!</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg178">Faleminderit, i nderuar kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg179">Të nderuar anëtarë të këtij komisioni,</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg180">Unë jam Besarta Vladi, dhe jam këtu në emër të grupit të punës së ngritur me urdhër të Sekretarit të Përgjithshëm. Ashtu sikundër kryetari e përmendi, do të prezantojmë shumë shkurtimisht përmbajtjen e planit strategjik. Në vijim do të jemi këtu për t’iu përgjigjur çdo pyetjeje që mund të keni.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg181">Grupi i punës është ngritur në tetor të vitit 2024 dhe ka pasur në përbërjen e vet administratën e Kuvendit, drejtuesit e çdo shërbimi. Ky dokument ka si qëllim organizimin e punës së administratës së Kuvendit dhe përcaktimin e prioriteteve strategjike për periudhën 2026-2030.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg182">Është një dokument i dytë strategjik, i cili vijon pas atij të periudhës 2020-2025. Të dy dokumentet janë hartuar me mbështetjen e OSBE-së në Shqipëri.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg183">Qëllimi kryesor i dokumentit është të vërë në zbatim e vizionit të Kuvendit të Shqipërisë, i cili është një institucion gjithëpërfshirës, transparent e modern, që luan një rol kyç në forcimin e demokracisë dhe në përshpejtimin e procesit të negociatave me Bashkimin Europian përmes një legjislacioni cilësor dhe të harmonizuar me standardet e Bashkimit Europian, si dhe një mbikëqyrjeje të fortë parlamentare.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg184">Shtatë janë fushat prioritare të draft-dokumentit strategjik.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg185">Prioriteti i parë është efektiviteti i ushtrimit të funksionit ligjvënës, i cili ka pesë objektiva.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg186">Prioriteti i dytë, efektiviteti i ushtrimit të funksionit mbikëqyrës, katër objektiva.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg187">Prioriteti i tretë, efektiviteti i ushtrimit të funksionit zgjedhës, dy objektiva.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg188">Prioriteti katërt, forcimi i rolit të Kuvendit në procesin e negociatave me Bashkimin Europian, pesë objektiva.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg189">Prioriteti pesë, forcimi i rolit të Kuvendit në diplomacinë parlamentare, katër objektiva strategjike.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg190">Prioriteti i gjashtë është rritja e transparencës, pjesëmarrjes dhe edukimit qytetar në veprimtarinë parlamentare, me pesë objektiva.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg191">Prioriteti i shtatë është përmirësimi i kuadrit rregullator, forcimi i kapaciteteve të burimeve njerëzore dhe përmirësimi i infrastrukturës fizike e digjitale, me katër objektiva secili prej tyre.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg192">Të gjitha objektivat ju ka ardhur edhe me e-mail, kështu që nuk po ndalem te secili prej tyre. Megjithatë, nëse keni pyetje mund t’i diskutojmë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg193">Draft-plani i veprimit është dokumenti shoqërues i dokumentit strategjik, i cili ka në tërësinë e vet 133 aktivitete konkrete, për të cilat janë përcaktuar treguesit e performancës, struktura përgjegjëse për zbatimin e tij, afati i realizimit, efekti financiar shtesë, nëse ka, e që mbulohet nga Kuvendi ose nga donatorë jashtë Kuvendit, si dhe rezultatet e pritshme për secilin prej tyre.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg194">Procesi i hartimit të draft-planit strategjik të Kuvendit është bazuar në disa elementë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg195">Elementi i parë është pikërisht analiza e bërë për planin e parë strategjik, pra të periudhës 2020-2025, dhe vlerësimi i dalë si rezultat i atij dokumenti. Është bazuar në raportet e vetëvlerësimit institucional, i hartuar në bazën e standardeve të Unionit Ndërparlamentar (IPU), në analizën e procesit të negociatave të anëtarësimit në Bashkimin Europian, gjetjet dhe rekomandimet kryesore të dhëna për Kuvendin në aktet e institucioneve të BE-së, por patjetër edhe në standardet ndërkombëtare e në modelet më të mira parlamentare, sa i përket hartimit të këtij dokumenti.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg196">Sa i përket procesit të konsultimit të planit strategjik, ka qenë një proces gjithëpërfshirës.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg197">Ka nisur vitin e kaluar me një takim të parë të realizuar nga kryetari i Kuvendit në atë kohë, me përfaqësues të trupës diplomatike dhe shoqërisë civile. Është publikuar në platformën e konsultimit publik dhe ka qëndruar për rreth katër muaj i hapur, me mundësinë për të marrë komente apo pyetje. Është dërguar elektronikisht me e-mail tek të gjithë deputetët e legjislaturës së kaluar dhe te deputetët e legjislaturës aktuale, për të marrë mendim, dhe së fundi është dërguar nga komisioni përgjegjës Për Nismat Qytetare dhe te komisionet e tjera të përhershme në Kuvend, për marrje mendimi.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg198">Elementi i fundit që dua të theksoj ka të bëjë me mënyrën e monitorimit. Ky është një dokument, i cili do të monitorohet në mënyrë periodike gjashtëmujore e vjetore. Plani i veprimit është një dokument, i cili sidoqoftë do t’i nënshtrohet ndryshimeve të herëpashershme, sipas nevojave të institucionit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg199">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg200">Mbetemi të hapur për pyetje.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-03-10-3.u32" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg201">Po, zoti Pacaj.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-03-10-3.u33" ana="#regular" who="#AL_PERS_ErmalPacaj">
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg202">Faleminderit, kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg203">Të nderuar kolegë!</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg204">Projektvendimi për miratimin e Planit Strategjik të Kuvendit të Shqipërisë 2026-2030 dhe planit të tij të veprimit vjen në zbatim të pikës një të nenit 78 Kushtetutës dhe pikës 1 të nenit 55 të Rregullores së Kuvendit. Draft-plani strategjik i Kuvendit për periudhën 2026-2030 dhe plani i tij i veprimit është një dokument strategjik, i cili shërben si udhërrëfyes për përmbushjen e veprimtarisë së Kuvendit në mënyrë të qëndrueshme e të konsoliduar. Draft-plani u përgjigjet kërkesave të kohës dhe fazës në të cilën gjendet vendi ynë në procesin e integrimit në Bashkimin Europian. Ky projektplan vjen në vijim të planit të parë strategjik të Kuvendit për periudhën 2020-2025, si një dokument shumë i rëndësishëm për përcaktimin e fushave prioritare, objektivave konkrete dhe marrjen e masave për arritjen dhe përmbushjen e këtyre objektivave.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg205">Draftplani i ri strategjik përcakton 29 objektiva strategjike të Kuvendit për periudhën 2026-2030. Për zbatimin e tij është hartuar edhe plani i veprimit, i cili përmban aktivitetet konkrete për realizimin e secilit objektiv strategjik, që pritet të realizohet gjatë periudhës 2026-2030. Pra, gjithsej janë 133 aktivitete. Për çdo aktivitet të parashikuar në planin e veprimit janë përcaktuar edhe treguesit e performancës, struktura përgjegjëse për zbatimin e tij, afatet për realizimin dhe efekti financiar shtesë, nëse ka, sipas burimeve të financimit. Pra, draft-plani strategjik i Kuvendit 2026-2030 shoqërohet edhe me planin e veprimit për zbatimin e tij, në të cilin përcaktohen masat konkrete, indikatorët, si dhe afate të qarta për realizimin e këtyre masave. Ky draft-plan nuk ka efekte financiare të shprehura drejtpërdrejt apo të konstatuara në vlerë numerike. Plani i veprimit në zbatimin e tij ka të parashikuar treguesit, objektivat dhe buxhetimin e tyre sipas rastit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg206">Faleminderit për vëmendjen!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-03-10-3.u34" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg207">A ka pyetje nga kolegët?</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg208">Është dokumenti strategjik i punës së Kuvendit të Shqipërisë 2026-2030.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg209">Para se ta kalojmë në votim, kam unë një pyetje: ky dokument strategjik pason dokumentin e parë 2020-2025. Çfarë të reje sjell ky dokumenti strategjik 2026-2030, në raport me planin e parë strategjik?</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg210">Pra, e para: a janë realizuar objektivat sipas planit të parë strategjik, dhe çfarë të reja sjell kjo e 2026-2030? Shumë shkurt.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-03-10-3.u35" ana="#regular" who="#AL_PERS_BesartaVladi">
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg211">Faleminderit për pyetjen, kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg212">Dokumenti i parë, në të cilin jemi mbështetur për hartimin e planit të dytë strategjik ka qenë pikërisht vlerësimi i bërë për planin e parë, që ka pasur një nivel realizueshmërie mbi 80 %.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg213">Realizimi i objektivave ka qenë në nivele të kënaqshme dhe sipas pritshmërisë. Elementet e rinj në shtatë prioritetet strategjike të Kuvendit janë disa, por fokusi kryesor janë dy prej prioriteteve: njëri është digjitalizimi i Kuvendit, që nuk ka qenë prioritet strategjik absolut në planin e parë, ndërsa tjetri është fokusi te procesi i integrimit europian. Nëse kolegia dëshiron, mund të bëjë një plotësim.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-03-10-3.u36" ana="#regular" who="#AL_PERS_EldaZenelaj">
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg214">Vetë hartimi i këtij plani strategjik dhe i draft-planit të veprimit përbën një nga masat që ne kemi te udhërrëfyesi për funksionimin e institucioneve demokratike. Shumë nga masat e parashikuara në këtë plan strategjik. janë elemente që përfshihen në tre udhërrëfyesit e miratuar nga qeveria shqiptare, si dhe përbëjnë një element kyç për procesin e negociatave.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg215">Faleminderit.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-03-10-3.u37" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg216">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg217">Atëherë kalojmë në miratimin e projektvendimit për miratimin e Planit Strategjik të Kuvendit të Shqipërisë për periudhën 2026-2030.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg218">Kush është pro? Kundër s'ka. Abstenim s'ka.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg219">Miratohet edhe projektvendimi për miratimin e Planit Strategjik të Kuvendit të Shqipërisë 2026-2030. Të bëhet gati raporti për komisionin përgjegjës, e më pas për në seancë plenare. Me këtë votim, ne e mbyllim mbledhjen e Komisionit të Ligjeve për ditën e sotme.</seg>
+          <seg xml:id="ParlaMint-AL_2026-03-10-3.seg220">Shumë faleminderit të gjithëve! Mbledhja e radhës do t'ju njoftohet nga sekretaria e komisionit.</seg>
           <note type="comment">MBYLLET MBLEDHJA</note>
         </u>
       </div>

@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-12-03-3" xml:lang="sq" ana="#parla.committee.standing #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-12-03-3" xml:lang="sq" ana="#parla.sitting #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Bujqësinë, Ushqimin dhe Zhvillimin Rural, 2025-12-03</title>
-        <title type="main" xml:lang="en">Parliament of Albania, Committee on Agriculture, Food and Rural Development, 2025-12-03</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2025-12-03</title>
+        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2025-12-03</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL_COM_BUZH" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
+        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -21,10 +21,10 @@
         <edition>5.0</edition>
       </editionStmt>
       <extent>
-        <measure unit="speeches" quantity="7" xml:lang="sq">7 fjalime</measure>
-        <measure unit="speeches" quantity="7" xml:lang="en">7 speeches</measure>
-        <measure unit="words" quantity="966" xml:lang="sq">966 fjalë</measure>
-        <measure unit="words" quantity="966" xml:lang="en">966 words</measure>
+        <measure unit="speeches" quantity="41" xml:lang="sq">41 fjalime</measure>
+        <measure unit="speeches" quantity="41" xml:lang="en">41 speeches</measure>
+        <measure unit="words" quantity="8628" xml:lang="sq">8628 fjalë</measure>
+        <measure unit="words" quantity="8628" xml:lang="en">8628 words</measure>
       </extent>
       <publicationStmt>
         <publisher>Kuvendi i Shqipërisë; CLARIN ERIC</publisher>
@@ -39,7 +39,7 @@
       <sourceDesc>
         <bibl>
           <title type="main" xml:lang="sq">Procesverbal i Kuvendit të Shqipërisë</title>
-          <idno type="URI">https://kuvendiwebfiles.blob.core.windows.net/webfiles/202610090957285924Procesverbal datë 3.12.2026%2C ora 12%3B00.pdf</idno>
+          <idno type="URI">https://kuvendiwebfiles.blob.core.windows.net/webfiles/202604011258296934Komisioni për Çështjet e Brendshme dhe Mbrojtjen 3.12.2025.pdf</idno>
           <date when="2025-12-03">2025-12-03</date>
         </bibl>
       </sourceDesc>
@@ -54,9 +54,10 @@
           <tagUsage gi="text" occurs="1" />
           <tagUsage gi="body" occurs="1" />
           <tagUsage gi="div" occurs="1" />
-          <tagUsage gi="note" occurs="2" />
-          <tagUsage gi="u" occurs="7" />
-          <tagUsage gi="seg" occurs="49" />
+          <tagUsage gi="note" occurs="1" />
+          <tagUsage gi="u" occurs="41" />
+          <tagUsage gi="seg" occurs="262" />
+          <tagUsage gi="vocal" occurs="46" />
         </namespace>
       </tagsDecl>
     </encodingDesc>
@@ -81,69 +82,487 @@
   <text ana="#reference">
     <body>
       <div type="debateSection">
-        <u xml:id="ParlaMint-AL_2025-12-03-3.u1" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg1">Fillojmë mbledhjen e komisionit. Sot në rendin e ditës kemi votimin e projektligjit “Për gjuetinë”, pasi i kemi mbyllur diskutimet. Dua të falënderoj shumë anëtarët e këtij komisioni, të cilët, nga të dyja krahët e komisionit, ishin dakordësuar për të pasur një diskutim fundor me shumë faktorë për përgatitjen e këtij ligji. Natyrisht, nga diskutimi doli që kjo çështje ka shumë nevojë të jetë permanente dhe ne të kemi një monitorim të këtij procesi.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg2">Megjithëse jemi komision për dhënie mendimi, besoj se projektligji “Për gjuetinë” na takon shumë neve si komision, pasi ka të bëjë me disa aspekte.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg3">E para, ka të bëjë me gjuetinë si ekonomi për zonat rurale, ku ky aspekt mund të jetë një ndihmesë shumë e madhe. Nëpërmjet këtij aspekti mund të transformohet në ekonomi për zonat rurale jo vetëm gjuetia, por e gjithë politika e pyjeve në Shqipëri. Ne e kemi detyrë funksionale këtë. Ashtu siç doli shumë mirë nga diskutimi, sa i përket këtij projektligji, unë i kërkoj edhe Nënkomisionit të Mbrojtjes së Konsumatorit, pra të mbrojtjes së ushqimit, që të bëjë një diskutim më të thelluar me përfaqësuesit e shoqatës së veterinarisë për kontrollin e ushqimit që vjen nga gjuetia, në rast se ky ligj do të hyjë në fuqi.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg4">Pra, ne si komision kemi një dimension permanent, por, siç e thashë, duke qenë se komisioni ynë ka të bëjë me bujqësinë në tërësi, pjesën e faunës e ka jashtëzakonisht të rëndësishme, në raport me shtimin e faunës shqiptare.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg5">E thashë, nga të gjitha diskutimet ne e kuptuam qartazi që është një projektligj, i cili ka dritëhijet e tij në shumë këndvështrime. Nuk ka një ndarje të madhe politike, por ka një ndarje (dhe më vjen shumë mirë që ky debat është bërë tashmë në Shqipëri) që ka të bëjë me ruajtjen e mjedisit, me ruajtjen e biodiversitetit, për një Shqipëri më turistike, për një Shqipëri më të qetë dhe një Shqipëri që e kufizon edhe këtë fenomen, ku jo pak raste janë negative.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg6">Megjithatë, meqenëse ne i kemi mbyllur diskutimet, kalojmë në procesin e votimit të projektligjit në tërësi.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg7">Para se të kalojmë te procesi i votimi, fjalën e ka zoti Mziu për diskutim, për procedurë.</seg>
+        <u xml:id="ParlaMint-AL_2025-12-03-3.u1" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg1">Mirëdita!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg2">Meqenëse kuorumi është sipas kërkesave ligjore, e deklaroj të hapur mbledhjen e komisionit, me këtë rend dite:</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg3">Pika e parë: Miratimi i programit të punës së komisionit për periudhën 1-19 dhjetor 2025.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg4">2025. Pika e dytë: Miratimi i kalendarit të punës së komisionit për periudhën 1-19 dhjetor Pika e tretë: Shqyrtimi i projektligjit “Për disa ndryshime dhe shtesa në ligjin nr. 8378, datë 22.7.1998, “Kodi Rrugor i Republikës së Shqipërisë”, i ndryshuar”. Për këtë projektligj jemi komision për dhënie mendimi.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg5">Pika e katërt: Shqyrtimi i projektligjit “Për disa shtesa dhe ndryshime në ligjin nr. 7895, datë 27.1.1995, “Kodi Penal i Republikës së Shqipërisë”, i ndryshuar”, nismë e depozituar nga deputeti Bledi Çomo.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg6">Pika e pestë: Shqyrtimi i projektligjit “Për disa shtesa në ligjin nr. 7895, datë 27.1.1995, “Kodi Penal i Republikës së Shqipërisë”, i ndryshuar”, nismë e depozituar nga deputetja Jorida Tabaku.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg7">Atëherë, fillojmë me pikën e parë dhe të dytë, me miratimet përkatëse për programin dhe kalendarin e punimeve. Kush është dakord me programin e punë së komisionit për periudhën 1-19 dhjetor 2025? Kundër nuk ka. Abstenim nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg8">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg9">Kush është dakord me kalendarin e punës së komisionit për periudhën 1-19 dhjetor 2025? Kundër nuk ka. Abstenim nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg10">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg11">Vazhdojmë me pikën e tretë, shqyrtimin e projektligjit “Për disa ndryshime dhe shtesa në ligjin nr. 8378, datë 22.7.1998, “Kodi Rrugor i Republikës së Shqipërisë”, i ndryshuar”.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg12">Kanë konfirmuar pjesëmarrjen nga Ministria e Infrastrukturës dhe Energjisë zonja Enkelejda Muçaj, zëvendësministre, si dhe zoti Nikolin Berxhiku, përgjegjës në sektorin e Sigurisë Rrugore. Mirëserdhët!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg13">Relator për këtë projektligj do të jetë zoti Agron Malaj. Pa humbur kohë, i japim fjalën zëvendësministres, zonjës Enkelejda Muçaj, për të paraqitur nismën.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg14">Fjala është për ju.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-03-3.u2" ana="#regular" who="#AL_PERS_XhelalMziu">
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg8">Në fakt, unë e dua fjalën për procedurë.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg9">Nga dëgjesat publike që ne kemi bërë deri ditën e sotme, por edhe nga komunikimet që kishim sot si me ministrinë, ashtu edhe me përfaqësuesit e ministrive, me shoqatat dhe me përfaqësuesit e pushtetit vendor ka paqartësi dhe ky projektligj nuk e realizon atë që duhet.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg10">Kështu që, në këto kushte, duke parë që edhe brenda mazhorancën ka qëndrime të ndryshme, unë propozoj që, duke marrë shkas nga çfarë përfituam, votimi të shtyhet për një seancë tjetër për t’u dakordësuar, si dhe për të qenë më të qartë në krijimin e një klime, në të cilën të gjithë aktorët të jenë koherentë.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg11">Sepse edhe nëse i futemi ligjit shikojmë që nuk ka një koherencë, ka probleme.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg12">Për shembull, gjuetinë e menaxhon apo nuk e menaxhon bashkia, ndërkohë që i merr të gjitha kompetencat. Pra, ka disa probleme që kanë nevojë për një kohë të dytë, me qëllim që të mbërrijmë te përfundimi i tij.</seg>
+        <u xml:id="ParlaMint-AL_2025-12-03-3.u2" ana="#regular" who="#AL_PERS_EnkelejdaMuçaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg15">Shumë faleminderit, kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg16">Të nderuar anëtarë të komisionit, ndodhem përpara jush sot për të diskutuar për projektligjin “Për disa ndryshime dhe shtesa në ligjin nr. 8378, datë 22.7.1998, “Kodi Rrugor i Republikës së Shqipërisë”, i ndryshuar”, i cili vjen si një kërkesë për të përafruar legjislacionin e Bashkimit Europian për sa i përket direktivës nr. 96/53 të BE-së, të 25 korrikut 1996, mbi përcaktimin për disa mjete që qarkullojnë në komunitet, të përmasave maksimale të tyre, në territor kombëtar dhe atë ndërkombëtar, por edhe të peshave maksimale që duhet të përmbajnë mjetet, sidomos ato të autorizuara për trafikun ndërkombëtar.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg17">Në vetvete ky projektligj ka ndjekur të gjitha fazat e tij dhe prezantohet mbi bazën e nenit 100 të Kushtetutës. Është konsultuar që në fillim të këtij viti me të gjitha palët e interesuara, në përputhje me ligjin “Për konsultimin publik”, dhe në thelb të vet përcakton pikërisht ato ndryshime në Kodin Rrugor dhe në vendimin e Këshillit të Ministrave, që përcakton rregulloren zbatuese të tij për vendosjen e disa standardeve që përdoren sot në Bashkimin Europian lidhur me përmasat, por edhe me peshën që mjetet duhet të kenë, duke përfshirë realizimin e disa objektivave.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg18">E para dhe më kryesorja është vendosja e konkurrencës së ndershme në treg. Shumë prej operatorëve edhe sot ndjekin konceptin sipas së cilit pesha mbi mjet në vetvete e tejkalon atë të lejuarën, me qëllim reduktimin e kostos për transportin e mallrave që ata kryejnë, por, në fakt, janë duke e kaluar këtë kosto në infrastrukturë, e cila do të duhet të mirëmbahet, apo në atë çka është kostoja për aksidentet që mund të ndodhin në rrugë, me pasoja qoftë në infrastrukturë, qoftë për sigurinë e jetës së qytetarëve, duke shkaktuar aksidente, të cilat ndërkohë bëhen pjesë e kostos kolektive sociale dhe asaj ekonomike të vendit. Pra, ky qëllim është shumë i rëndësishëm.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg19">Po ashtu, kemi edhe një objektiv tjetër shumë të rëndësishëm. Pra, përveç reduktimit të aksidenteve, mbrojtjes së jetës së qytetarëve, por edhe asaj ekonomike për sa u përket kostove të rritura të mirëmbajtjes, që mund të shkojë te bashkitë apo në nivel qendror, kemi reduktimin e ndotjes mjedisore, pasi mjetet që do të kenë elementë teknologjikë brenda në raport me këto përmasa të lejuara dhe me peshën ndjekin dhe kanë në strukturën e tyre të ndërtimit një mënyrë të tillë dhe teknologji të tilla, të cilat reduktojnë emetimet në ambient, duke sjellë përfitime të jashtëzakonshme edhe për sa i përket ambientit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg20">Në këtë kuptim, ky projektligj, i cili vjen si një ushtrim i përafrimit të legjislacionit të Bashkimit Europian, duke vendosur standardin e mjeteve tona në përputhje me ato të Bashkimit Europian, do të mundësojë, gjithashtu, integrimin edhe më të lehtë në kuptimin edhe të mjeteve të transportit ndërmjet Shqipërisë dhe territorit të Bashkimit Europian, duke siguruar arritjen e një sërë qëllimeve, të cilat ne sapo i përmendëm.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg21">Nga ana tjetër, mbeten të njëjtat organe ligjzbatuese, monitoruese dhe mbikëqyrëse për sa i përket zbatimit të drejtë të këtij akti, dhe këtu është Drejtoria e Përgjithshme e Policisë së Shtetit, Drejtoria e Përgjithshme e Shërbimeve të Transportit Rrugor, Task-Forca e Transportit Rrugor dhe Autoriteti Rrugor Shqiptar. Nuk ka kosto të reja, paçka se kemi parashikime që lidhen me kapacitete më të qenësishme, në mënyrë që të kemi një kontroll më të mirë të territorit dhe të kontrollit të mjeteve që lëvizin, me qëllim që këto standarde të plotësohen nga të gjithë operatorët. Në parim ai konsiderohet si një akt pa pasoja në kuptimin e buxhetit të shtetit, por si pjesë e ristrukturimit dhe aktivitetit të rritur që të gjitha këto institucione do të duhet të kryejnë në kuadër të integrimit dhe të përputhjes me standardet e Bashkimit Europian edhe në kuptim të këtyre mjeteve dhe të respektimit të mobilitetit të mjeteve mbi bazën e këtyre standardeve.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg22">Këto ishin disa shpjegime përmbledhëse për aktin. Mbetemi të hapur për pyetje dhe koment nga ana juaj.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg23">Shumë faleminderit për vëmendjen!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-03-3.u3" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg13">E vlerësoj komentin tuaj, zoti Mziu, por ne jemi komision për dhënie mendimi.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg14">Ne do t’ia kojmë projektligjin komisionit përgjegjës, i cili ka detyrën para Parlamentit që të mbajë qëndrim, në bazë edhe të komenteve që ne do t’i çojmë.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg15">Kështu që, duke i rivlerësuar qëndrimet tuaja në disa dëgjesa, ose disa seanca që kemi bërë për këtë projektligj, në emër të detyrës funksionale që kam, edhe si përfaqësues i mazhorancës, kërkoj që të kalojmë në procesin e votimit.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg16">E votojmë projektligjin në parim. Kush është dakord? Kundër? Abstenim?</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg17">E miratojmë ligjin në parim.</seg>
+        <u xml:id="ParlaMint-AL_2025-12-03-3.u3" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg24">Shumë faleminderit, zonja zëvendësministre!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg25">Ia kalojmë fjalën relatorit të kësaj nisme, zotit Malaj.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-03-3.u4" ana="#regular" who="#AL_PERS_XhelalMziu">
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg18">A mund të them pse jam kundër?</seg>
+        <u xml:id="ParlaMint-AL_2025-12-03-3.u4" ana="#regular" who="#AL_PERS_AgronMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg26">I nderuar kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg27">Të nderuar kolegë deputetë!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg28">Të nderuar përfaqësues të institucioneve!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg29">Sot shqyrtojmë projektligjin “Për disa ndryshime dhe shtesa në ligjin nr. 8378, datë 22.7.1998, “Kodi Rrugor i Republikës së Shqipërisë”, i ndryshuar”, nismë që vjen në momentin kur sfidat e sigurisë rrugore, standardet teknike të mjeteve dhe përafrimi i legjislacionit tonë me atë europian kërkojnë vëmendje të posaçme dhe reagim të kohës. Ky projektligj synon të sjellë qartësi, rregull dhe modernizim në trajtimin e mjeteve rrugore që tejkalojnë përmasat dhe peshat e lejuara, si dhe teknologjive të reja që janë duke hyrë në treg.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg30">Ndryshimet janë të orientuara drejt sigurisë, parandalimit dhe harmonizimit me standardet ndërkombëtare, duke adresuar njëkohësisht edhe sfidat praktike që prekin transportin, industrinë dhe kontrollin teknik.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg31">Së pari, projektligji sjell riformulim të nenit 10, ku parashikohet futja e kategorisë së re të mjeteve që kanë të vendosura teknologji të reja ose shpikje, të cilat ende nuk plotësojnë kushtet e përmasave gabarite apo peshave. Kjo është një qasje moderne dhe fleksible, që i jep mundësi industrisë të zhvillohet, duke lejuar përdorimin e kontrolluar për qëllime prove dhe testimi. Ky është një hap i rëndësishëm drejt inovacionit, por pa cenuar sigurinë publike.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg32">Së dyti, në nenet 61 dhe 62 projektligji rregullon qartë përmasat dhe peshat kufitare të mjeteve rrugore, duke i lidhur ato me vendimet e Këshillit të Ministrave. Kjo i jep legjislacionit fleksibilitetin e nevojshëm për t’u përshtatur me zhvillimet teknike dhe me rregulloret europiane. Ndryshimet saktësojnë se, me përjashtim të rasteve të përkufizuara në nenin 10, çdo tejkalim i përmasave dhe peshave përbën shkelje dhe sjellë sanksione. Kjo garanton uniformitet dhe shmang interpretimet e paqarta.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg33">Së treti, projektligji ndërhyn me saktësi në nenin 165, duke përditësuar rregullat për mjetet jashtë norme dhe transportet në kushte jo normale. Këtu ndahet qartë pesha kufitare e lejuar, mënyra e llogaritjes dhe aktet nënligjore ku mbështetet. Saktësimi që vlerat numerike rrumbullakosen me 100 kg është një element teknik, që shmang keqinterpretimet, gabimet në matje dhe abuzimet me interpretimin e përqindjeve. Kjo rrit transparencën dhe lehtësinë e zbatimit për operatorët e transportit dhe organet e kontrollit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg34">Së katërti, projektligji përcakton një detyrim të qartë për Këshillin e Ministrave që brenda një viti të miratojë aktet nënligjore në zbatim të neneve 61 dhe 62. Kjo siguron që ndryshimet të mos mbeten në letër, por të kenë zbatim konkret dhe të unifikojnë rregullat e qarkullimit me standardet më të fundit. Dua të nënvizoj se ky projektligj është i harmonizuar pjesërisht me direktivën nr. 9653 të Bashkimit Europian, që rregullon përmasat maksimale dhe peshat e autorizuara të mjeteve që qarkullojnë në hapësirat europiane. Përshtatja me këtë direktivë është jetike për transportin ndërkombëtar, për industrinë e logjistikës dhe për rritjen e konkurrueshmërisë sonë në tregun europian.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg35">Të nderuar kolegë, ndryshimet që propozon ky projektligj nuk kanë karakter vetëm teknik, ato ndikojnë drejtpërdrejt në sigurinë rrugore, cilësinë e infrastrukturës, funksionimin e tregut të transportit dhe respektimin e standardeve europiane. Duke përditësuar rregullat, ne rrisim sigurinë publike, shmangim dëmtimet e rrugëve nga pesha e tepërt, rrisim disiplinën në qarkullim dhe krijojmë kushte më të mira për operimin e industrisë së transportit. Ky projektligj është i qartë, teknikisht i nevojshëm dhe i harmonizuar me parimet e shtetit të së drejtës dhe kërkesat e zhvillimit të qëndrueshëm. Ai i jep sistemit të qarkullimit rrugor një instrument më të saktë kontrolli dhe një kuadër më të mirë për zbatimin e rregullave. Në këtë këndvështrim, ju ftoj të gjithëve ta mbështesim dhe ta miratojmë këtë projektligj.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg36">Faleminderit!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-03-3.u5" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg19">Po.</seg>
+        <u xml:id="ParlaMint-AL_2025-12-03-3.u5" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg37">Faleminderit, zoti Malaj!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg38">Kalojmë në pjesën e diskutimeve dhe të pyetjeve, që t’i ezaurojmë bashkarisht. I pari po filloj unë me disa sqarime, zonja zëvendësministre, dhe më pas edhe me një pyetje për disa përkufizime. Së pari, mendoj që afati njëvjeçar që keni nxjerrë për aktet nënligjore është shumë i gjatë. Unë besoj se, aq më tepër që jemi në proces përafrimi, duhet të vendoset një afat më i shkurtër. Ndoshta ju do të na sqaroni se mund të ketë akte që kërkojnë një përgatitje shumë më të gjerë, por besoj se afati gjashtë muaj do të ishte i mjaftueshëm. Gjithsesi, kjo është edhe për një koment nga ana juaj, por e rëndësishme është që të përcaktohet qartë çfarë do të jetë akti nënligjor: do të jetë vendimi i Këshillit të Ministrave, do të jetë udhëzimi i ministrit apo do të jetë urdhri, sepse edhe Kushtetuta e dikton që duhet përcaktuar qartë kur i referohet me një akt nënligjor organit i cili e nxjerr, sepse përbën një akt normativ. Kështu që, është edhe në formën e sugjerimit që të përcaktohet qartë nëse akti nënligjor që duhet nxjerrë është një vendim qeverie apo një udhëzim i ministrit. Po ashtu, dua edhe një koment nga ana juaj për propozimin tim që afati për nxjerrjen e akteve nënligjore të jetë gjashtë muaj, dhe nëse do të jetë shumë i gjatë, nxjerrja e akteve nënligjore të mos pezullojë zbatimin e plotë të dispozitave që do të miratojmë. Pra, unë besoj se ka një hapësirë që mund të përdoret që dispozitat e tjera të hyjnë në fuqi pa u miratuar akti nënligjor dhe vetëm dispozita që duhet pasuruar me akt nënligjor të hyjë në fuqi pasi hyn në fuqi akti nënligjor përkatës. Besoj se isha i qartë te kjo pjesë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg39">Pjesën tjetër të shqetësimit e kam për përkufizimet. Domethënë, besoj se për përkufizimet si “peshë e përgjithshme me ngarkesë të plotë” apo “peshë maksimale e autorizuar” duhet bërë një përcaktim i qartë çfarë janë. Pra, duhet bërë një lloj përkufizimi te pjesa e hyrjes së Kodit Rrugor, ku ka përcaktime, ku sqarohen përkufizime të ndryshme, ose ndoshta, dhe kjo është në formë pyetjeje, e keni në legjislacionin sektorial, në një ligj të caktuar, sepse unë, për të thënë të drejtën, nuk e kam gjetur, por ndoshta mund të jetë diku, në një nga aktet tuaja nënligjore, përcaktimi i këtyre dy togfjalëshave, siç është “pesha e përgjithshme me ngarkesë të plotë” dhe “pesha maksimale e autorizuar”, sepse ndryshe lë vend për interpretim dhe abuzim edhe në zbatimin e ligjit. Këto të dyja kisha si shqetësime dhe komente, për të cilat dua një opinion tuajin, pasi të mbarojmë me pyetjet dhe komentet e kolegëve.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg40">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg41">Kush e do fjalën? Zoti Balliu, fjala për ju.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-03-3.u6" ana="#regular" who="#AL_PERS_XhelalMziu">
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg20">Unë e theksova edhe pak më parë që prisja të kishim një ligj koherent me atë se çfarë duhet, aq më tepër që ne kërkojmë të aderojmë në Bashkimin Evropian.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg21">Absolutisht, jo vetëm ne si opozitë, por edhe ju jeni të dyzuar se çfarë duhet të jetë realisht ligji. Duke qenë se ligji nuk është koherent me atë që u kërkua të jetë, duke e copëtuar në aspektin e dhënies së kompetencës sa bashkive, sa penaliteteve, aq edhe masës së dënimit, si duke parë dhënien e menaxhimit shoqatave apo njësive vendore, vota jonë është kundër. Ne kërkojmë që ky projektligj të mos kalojë me ngut, sepse kjo na bën të dyshojmë që nuk është një projektligj për t’i shërbyer gjuetisë apo biodiversitetit të vendit, por për t’i shërbyer një grupi të caktuar, njësoj si me Paketën e Maleve.</seg>
+        <u xml:id="ParlaMint-AL_2025-12-03-3.u6" ana="#regular" who="#AL_PERS_KlevisBalliu">
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg42">Faleminderit, kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg43">Unë nuk di si t’ju drejtohem, zëvendësministre apo ministre, se nuk e di cili është protokolli dhe kush e merr drejtimin kur pezullohet ministrja, por, gjithsesi, si përfaqësues të Ministrisë së Infrastrukturës dhe meqenëse ky projektligj lidhet me sigurinë rrugore, mendoj se të paktën ditët e fundit është treguar që siguria rrugore në Shqipëri ka rënë për shkak të rrugëve të dobëta që ndërtohen. Gjithsesi, ju e keni trumbetuar që kjo është një kërkesë e Bashkimit Europian dhe e tillë është, por nuk më duket se me këto ndryshime plotësohen kërkesat e Bashkimit Europian. Ju e keni mbushur këtë projektligj me burokraci të pafundme.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg44">Shumica e përmbajtjes shtyhet edhe me akte nënligjore. Të gjitha ndryshimet thelbësore që kërkon Bashkimi Europian janë për një kohë tjetër në të ardhmen, jo tani. Pra, kjo që po propozoni ju nuk lidhet me ndryshimet thelbësore që kërkon Bashkimi Europian, ato i keni lënë për më vonë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg45">Së dyti, ka disa çështje për standardet teknike, peshat, përmasat, të cilave nuk u referoheni dhe nuk ka specifikime se cilat janë, sa janë, sa do të duhet, sa s’do të duhet. Ka një mungesë transparence për opinionin publik dhe prandaj nuk janë këto çështje. Gjithashtu, e shoh me shumë problem heqjen e kontrollit parlamentar mbi normat teknike. Duhet të ketë një kontroll, s’mund të vendosen të gjitha nga një grup njerëzish në një ministri.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg46">Argumenti teknik që ju keni përdorur më duket shumë i varfër. Ju thoni se këto ndryshime do të sjellin siguri, por nuk sillni asnjë statistikë dhe asnjë studim që e fakton që këto ndryshime sjellin apo mund të sjellin siguri. Direktiva nr. 9653 e Bashkimit Europian është pjesërisht e përafruar dhe listoni një sërë nenesh për të cilat thoni se do të përafrohen më vonë. Pra, ka një nonsens logjik të vetë propozimit. Ose është e përafruar, ose me këto ndryshime të këtyre dhjetëra neneve do të përafrohet në një të ardhme, siç e thoni dhe ju vetë në ligj. Nuk ka një sens logjik kjo.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg47">Ka një mungesë total transparence për kostot dhe ndikimin ekonomik. Ju thoni se nuk ka kosto. Si ka mundësi që kjo nuk do ketë kosto për industrinë e transportit publik, sepse do të hiqen, do të jenë pesha më shumë, pesha më pak? Ka një kosto ajo. Nuk ka kosto për operatorët e përshtatjes? Patjetër që ka një kosto. Nuk ka kosto për efektet në infrastrukturë, ndërkohë që kemi gjithë këto rrugë të amortizuara për shkak të kamionëve që lëvizin me ngarkesë mbi peshën e lejuar, edhe sot, orar pa orar, në mes Tiranës, ku do doni ju. A do të paguajmë qytetarët për t’i rregulluar ato rrugë? Pra, ka kosto. S’mund të themi që nuk ka kosto buxhetore, se ashtu ne mashtrojmë qytetarët dhe kjo s’është e drejtë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg48">Fshehja e detajeve të rëndësishme dhe fakti që peshat nuk specifikohen tregon një mungesë të vullnetit për një debat publik dhe, për sa kohë këto janë para publike, mendoj se duhet të dëgjohen edhe ata. Për sa kohë kjo prek segmente të ndryshme të biznesit, mendoj që duhet të dëgjohen edhe ata përpara se të merren këto vendime. Po harrojmë që në fund të ditës jemi këtu për t’i shërbyer këtij vendi dhe qytetarëve, jo për t’i shërbyer thjesht një pëlqimi që mund të ketë njëri apo tjetri. Ne që jemi këtu nuk i dimë të gjitha, ndaj është mirë që të pyesim, të kemi një diskutim publik për çdo çështje, vetëm mirë na bën informacioni, s’na bën keq.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg49">Thënë të gjitha këto për sa i përket projektligjit (besoj se ju e dini vetë edhe më mirë se unë), mendoj se siguria në rrugët e Shqipërisë është kthyer në sa qesharake, aq edhe dramatike.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg50">Rrugët tona po prishen me reshje jo më me kamionë me mbipeshë, nga rruga Korçë-Ersekë, te rruga Qukës-Qafë Plloçë, që është një tmerr.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg51">E vërteta është (ju e dini edhe më mirë se unë), se kjo vjen edhe si rrjedhojë që inxhinierët po i caktoni vetë. Shkon inxhinieri i ARRSH-së dhe thotë se rruga është në rregull, që s’ka si të ndodhë. Ndërkohë, bëni tendera supervizimi dhe supervizimin e merr inxhinieri juaj. Si mund të ndodhë kjo? Dhe pastaj del që rruga nuk ka hekur, që nuk është investuar siç duhet, që nuk është projekti i duhur dhe pastaj ne duhet të marrim përsëri para, duhet t’i shtojmë përsëri para, por ndërkohë mund të ndodhë një tragjedi. Çështjet e infrastrukturës nuk janë çështje politike, janë çështje të të gjithëve, të gjithë kalojnë tek ato rrugë; kaloj unë, kaloni ju.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg52">Në qoftë se rrugët bëhen në këtë formë dhe atje ndodh një fatkeqësi, edhe ne në këtë komision do të kemi përgjegjësi në qoftë se nuk marrim masa.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg53">Kam edhe një pyetje për mungesën e kolaudimit. Pse e keni lënë rrugën Korçë-Ersekë pa kolaudim? Pse e keni lënë rrugën Qukës-Qafë Plloçë pa kolaudim, se inaugurimin e bëni, kolaudimin jo. Nuk mund të bëhet inaugurimi pa u bërë kolaudimi, nuk ekziston në asnjë vend të botës. Apo për të thënë nesër: fajin e ka operatori, ne nuk dimë gjë? Nuk jemi më as shtet.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg54">Unë dua të di, kush do ta firmosë këtë tani? Belinda Balluku nuk e firmos dot. Do ta firmosni ju?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg55">Dua ta di, kush i firmos, se tani nuk kemi as zëvendëskryeministre, as ministre të Infrastrukturës? Si do të funksionojë kjo gjë, se është një çështje me shumë rëndësi?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg56">I nderuar deputet, unë...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg57">Jo, nuk dihet kush e firmos, se kanë ikur dy...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg58">Meqenëse po më ndërpret...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg59">Dakord, dakord, por kanë ikur dy zëvendësministra, sepse nuk kanë pranuar të firmosin...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg60">Erion Braçe, i pari, dhe Ahmetaj, i dyti. Shko pyeti! Dakord? Të dy.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg61">Jo, mund t’i pyesni, se nuk i kam unë kolegë, ju i keni.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg62">Edhe një herë, unë e kuptoj se ju nuk e keni fare hall këtë, por na i lini neve hallet.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg63">Ndryshimi është i domosdoshëm, por duhet të specifikohet. Si qenka i domosdoshëm ndryshimi dhe nuk thuhet sa është pesha?! Po cila është pesha që po votuakemi ne?!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg64">Për sa e voton ti peshën?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg65">Po si do të firmosim një gjë që nuk e dimë? Po sikur pas 2 vjetësh të mos ta kenë bërë ende, a do të habiteshe? Sa ligje kanë kaluar dhe në fund është thënë: do të rishikohet, sepse nuk është kryer siç duhet?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg66">Nuk ka nevojë, se më propozon partia. Por unë propozoj që çështjet e rrugëve t’i marrim më seriozisht, sepse ajo që ndodhi në Qukës-Qafë Plloçë, bie fjala, mund të kishe qenë ti në makinë duke kaluar atje, mund të kisha qenë unë, mund të kishte qenë çdo njeri...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg67">Rruga Korçë-Ersekë...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg68">Të lutem, një sekondë!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg69">Sot është hera e dytë që prishet rruga Korçë-Ersekë. Nga hera e parë, cilat masa u morën? A u prish vjet, zonjë? Cilat masa u morën që të mos prishej sivjet? Unë nuk po kërkoj ndonjë gjë këtu, që të them: ik ti apo të vijë ai, por po flas për infrastrukturën.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg70">Tani, të themi se nuk e kemi problem infrastrukturën, ne edhe qorr, me zor, nuk bëhemi.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg71">Dhe po pyes se kush do ta firmosë, sepse ka dokumente që janë lënë pa firmosur dhe janë sot në hetim për këtë arsye. Kjo është e vërteta. Në qoftë se unë po qënjej për këtë, më thoni dhe tërhiqem. Por ne sot, për çështje të infrastrukturës, kemi njerëz në hetim, sepse nuk kanë firmosur. Se është shkelje edhe kur firmos, edhe kur refuzon të firmosësh, në qoftë se je në përgjegjësi të detyrës, pasi ngelen shkresat rrugëve. Apo jo, zonjë? Mund t’ia thoni kolegut.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg72">Shpjegojani!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg73">Prandaj po pyes...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg74">Ty, ty!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg75">...kush do ta firmosë këtë letër? Kush do t’i firmosë këto ndryshime ligjore, të cilat janë pa specifikë? Unë bie plotësisht dakord të realizojmë çdo kërkesë të Bashkimit Europian, por në këtë formë, pa specifika, nuk janë budallenj në BE, që t’i thuash ti: do ta bëj unë më vonë, kur të kem kohë! Ata duan të dinë shifrat: sa do ta vendosësh? Do ta barazosh peshën njësoj me BE-në? Infrastruktura jonë nuk ka të njëjtin standard me të BE-së, o zotëri! Peshën që mbajnë rrugët në Gjermani, rruga që kemi ndërtuar ne këtu, nuk e mban. Prandaj nuk e specifikoni peshën, se do të duhet të bëhet kolaudimi atje, por ata nuk e bëjnë. Ta garantoj unë: këtu e 2 vjet, të vijmë prapë këtu, kolaudimin nuk e bëjnë, sepse duan t’ia ngecin fajin operatorit, se e dinë që 260 milionë euro te rruga Qukës-Qafë Plloçë kanë shkuar dëm!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg76">Ke mungesë hekuri në çdo kthesë; është e tmerrshme!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg77">Unë këto kisha, Agron. Po deshe ta bësh për çështje partiake, bëje. Unë po të them...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg78">I nderuar, në qoftë se një nga këto bie poshtë, unë tërhiqem në sekondë. Madje, po të them: pyete vetë zëvendësministren dhe, në qoftë se ajo të thotë se një nga këto shqetësime që ngrita unë këtu është i pavërtetë, unë tërhiqem nga të gjitha. E ke të shkruar tek ajo që lexove ti për Bashkimin Europian.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg79">Rruga jonë në Qukës-Qafë Plloçë, e mban të njëjtën peshë si rrugët në Gjermani, në Itali e në Francë?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg80">Patjetër? Por kjo nuk po mban dot shiun, o Agron! Nuk po mban dot shiun, jo më kamionët! Të thuash “patjetër”, është të tallesh!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg81">Faleminderit!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-03-3.u7" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg22">A ka ndonjë opinion tjetër?</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg23">Dakord.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg24">Zoti Mziu shprehu qëndrimin kundër.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg25">Kalojmë në votimin nen për nen të projektligjit.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg26">Neni 1. Kush është pro? Kundër?</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg27">Miratohet.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg28">Neni 2. Pro? Kundër?</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg29">Miratohet.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg30">Neni 3. Pro?</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg31">Te përkufizimet unë kam një koment për sa i përket ministrisë. Megjithatë, ne do të duhet t’ia çojmë opinionin tonë komisionit përgjegjës, se cila është ministria përgjegjëse për gjuetinë. Është një fushë shumë specifike dhe besoj se do të jetë edhe më e gjerë. Unë gjykoj se përgjegjëse duhet të jetë ministria që merret me biodiversitetin, megjithatë është qëndrimi juaj.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg32">Neni 4. Pro? Kundër? Ka. Abstenim? Nuk ka.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg33">Miratohet.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg34">Neni 5. Pro? Kundër? Abstenim? Nuk ka.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg35">Miratohet.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg36">Neni 6. Pro? Kundër? Sa vota janë kundër që ta dimë? Pra, 4 vota kundër.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg37">Abstenim? Nuk ka.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg38">Miratohet.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg39">Neni 7. Pro? Kundër? 4 vota kundër.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg40">Miratohet.</seg>
-          <note type="comment">Nga neni 8 deri te neni 51 miratohen me të njëjtë procedurë votimi.</note>
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg41">Neni 52? Pro? Kundër? 4 vota kundër. Abstenim? 1 votë abstenim.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg42">Miratohet.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg43">Neni 53? Pro? Kundër? Abstenim? 1 votë abstenim.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg44">Miratohet.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg45">E votojmë në tërësi projektligjin.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg46">Kush është pro në tërësi? Kundër? Abstenim? Nuk ka.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg47">Miratohet.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg48">Shumë faleminderit, kolegë deputetë!</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg49">Mendimet tona do t’ia kalojmë komisionit përgjegjës. Ju ftoj të gjithëve që të marrim pjesë aktive në debatin parlamentar për këtë projektligj!</seg>
+        <u xml:id="ParlaMint-AL_2025-12-03-3.u7" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg82">Faleminderit, zoti Balliu!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg83">Në lidhje me shqetësimin tuaj, sigurisht, për nga teknika legjislative, nisma është plotësisht sipas përcaktimeve kushtetuese dhe është krejt normale që ne përcaktojmë parime, rregulla të përgjithshme dhe pastaj me detaje teknike... Janë akte nënligjore, sepse edhe dinamika e ndryshimit të tyre është e tillë, pra nuk kërkohet që të përcaktohen në ligj apo që ne të mblidhemi këtu sa herë të ketë një dinamikë të caktuar dhe të ndryshojmë përcaktime në detaje të peshave apo të...</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg84">Pra, besoj se kjo është shumë e qartë këtu, prandaj kërkova të ketë edhe një kohë më të shkurtër, në mënyrë që të bëhet sa më shpejt, të hyjnë në fuqi edhe ndryshimet për të cilat ne do të votojmë dhe që janë të domosdoshme për të rritur sigurinë rrugore, siç e tha zëvendësministrja. Pa diskutim, kjo është një sfidë e vazhdueshme. Jo vetëm në Shqipëri, por në të gjithë botën siguria rrugore është një sfidë e vazhdueshme. Vërej me shumë kujdes se të paktën dinamikave të zhvillimit po u përgjigjemi në kohë dhe ky ndryshim është pikërisht një nga këto përgjigje.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg85">Fjala për zotin Malaj.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-3.u8" ana="#regular" who="#AL_PERS_AgronMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg86">Dua t’ju falënderoj shumë për nismën që keni ndërmarrë, është shumë e domosdoshme, por më vjen keq që kolegu i opozitës çdo gjë do ta ngjyrosë nga pikëpamja politike!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg87">Në fakt, unë dua të bëj edhe një falënderim tjetër për ju, sepse me të vërtetë Ministria e Infrastrukturës dhe Energjisë është një shembull në ndërtimin e disa segmenteve rrugore shumë të mëdha...</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg88">Mos u mërzit, Klevis!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg89">Mbaj mend se një Rrugë Kombi bënë dhe e trumbetuan sikur çfarë ka ndodhur! Po të marrim se sa rrugë janë bërë sot, krahasuar me 10 vjet më parë, i bie të kemi kilometra. Këta, kur i deklaronin rrugët, deklaronin edhe rrugët e pabëra.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg90">E dyta, këta kanë një veçori: janë mbifuqi natyrore dhe përcaktojnë edhe kur do të shembet rruga, edhe kur do të ketë ndonjë stuhi, se, për këto ndryshimet klimaterike nuk shikojnë asgjë; jetojnë vetëm nën atë guaskën e tyre rreth e përqark, nga Unaza e Re, në qendër, te Kryesia e Kuvendit, te Parlamenti dhe flasin kështu. Pra, nuk ua kanë akoma haberin të gjitha këtyre ndryshimeve klimaterike që kalojmë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg91">Unë mendoj se projektligji është shumë i domosdoshëm dhe duhet ta miratojmë të gjithë bashku. Pastaj, sa u përket specifikimeve teknike, janë të tjerë që e bëjnë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg92">Shumë faleminderit për nismën dhe...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg93">Nuk të përmenda unë, që të më kthesh përgjigje.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-3.u9" ana="#regular" who="#AL_PERS_KlevisBalliu">
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg94">M’u referove: Klevis.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-3.u10" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg95">Faleminderit, zoti Malaj!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-3.u11" ana="#regular" who="#AL_PERS_KlevisBalliu">
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg96">Një minutë!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-3.u12" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg97">Po, një fjali.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-3.u13" ana="#regular" who="#AL_PERS_KlevisBalliu">
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg98">Agron, po ta tregoj këtu: 12 700-a është më e madhe se 1400 kilometrat që keni bërë ju. 12 700 i kemi bërë ne, 1400 i keni bërë ju.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg99">Të gjitha rrugët në Shqipëri, përveç Qukës-Qafë Plloçë, që ju ka rënë, i kemi bërë ne:</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg100">Rrugën e Kombit, rrugën Levan-Tepelenë; të gjitha rrugët. Nuk ka rrugë këtu...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg101">I nderuar, unë të dëgjova!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg102">Të gjitha...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg103">Të dëgjova!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-3.u14" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg104">Mirë, pa kaluar në...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-3.u15" ana="#regular" who="#AL_PERS_KlevisBalliu">
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg105">Ty, zotëri, të duheshin nja 3 ditë për të shkuar deri në Vlorë, sot shkon për 2 orë dhe kjo se rrugët i kemi bërë ne! Ty të duheshin 4 orë të shkoje në Elbasan...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg106">Po, po!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg107">...ndërkohë, sot shkon për 20 minuta.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-3.u16" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg108">Këtu është...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-3.u17" ana="#regular" who="#AL_PERS_KlevisBalliu">
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg109">Vetëm për rrugët e Partisë Demokratike mos u qani!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg110">Edhe një gjë tjetër, Agron, po ta tregoj edhe një herë: 12 700-ta...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg111">Pse e keni problem? Pse më ndërprisni?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-3.u18" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg112">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-3.u19" ana="#regular" who="#AL_PERS_KlevisBalliu">
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg113">Pse më ndërprisni?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg114">Edhe një herë, Agron: 12 700-ta është më e madhe se 1400-ta që keni bërë.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-3.u20" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg115">Faleminderit, zoti Balliu!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-3.u21" ana="#regular" who="#AL_PERS_KlevisBalliu">
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg116">Më falni, edhe dy gjëra: asnjëra prej atyre rrugëve nuk është prishur nga shiu dhe asnjërës prej atyre rrugëve nuk u bën 20 milionë euro kilometri. Asnjërës!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg117">Dakord?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg118">Jo, jo, asnjë nuk bën.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg119">Po, po, të gjitha i ke!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg120">Rruga më e shtrenjtë ka kushtuar 4,3 milionë euro kilometri, kurse ju e keni 25 milionë euro vetëm tek Unaza e Tiranës. Dakord?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-3.u22" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg121">Faleminderit, zoti Balliu!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg122">Fjala për...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg123">Nejse, nuk është vendi këtu për të shkruar shifra 12 000, 1000, 7000, se me ato shifra i bie të dalim përtej Serbisë. E kupton? Se janë 12 000...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg124">Nuk ka rëndësi. Shqiptarët i kanë parë, mbi të gjitha, standardet e rrugëve, se si ndërtohen, dhe këtu është një ndryshim i qartë, është pasqyra më e qartë e fytyrës së një qeverie dhe të një qeverie tjetër.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg125">Rrugët që kemi ndërtuar, sot i kemi me standarde europiane. Një rrugë që ndërtohet është me standarde europiane.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-3.u23" ana="#regular" who="#AL_PERS_KlevisBalliu">
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg126">Më jep vetëm një emër rruge.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-3.u24" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg127">Edhe Rrugën e Kombit e kemi kthyer ne me standarde europiane, sepse ishte...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg128">Jo, e ke gabim!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg129">Megjithatë, sot nuk jemi këtu për t’u matur me kilometra, por për të forcuar, për të miratuar, për t’i dhënë përkrahjen qeverisë, që të miratojmë ndryshimet përkatëse për të rritur sigurinë rrugore.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg130">Fjala për deputetin Çelaj.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-3.u25" ana="#regular" who="#AL_PERS_IsufÇelaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg131">Faleminderit, zoti kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg132">Faleminderit, zonja zëvendësministre dhe zoti përfaqësues i Policisë Rrugore!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg133">Në vazhdën e diskutimit që pati zoti Balliu me zotin Malaj, do t’i thosha zotit Malaj se, atë që ka bërë qeveria e Partisë Demokratike, me Kryeministër Sali Berishën, në mandatin 2005-2013, juve do t’ju duhen edhe 4 mandate të tjera t’i arrini.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg134">Zonja Xhaçka, ju lutem, më ndiqni, sepse jeni edhe kolege e vjetër dhe ju respektoj!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg135">Sa për Rrugën e Kombit, partia juaj, Kryeministri juaj donte të futej në grevë: ç’na duhet Rruga e Kombit? Dhe ishte Sali Berisha ai që i çau malet për t’i bashkuar shqiptarët, por ju i vutë traun, në vazhdim të asaj që thotë zoti Çuçi. I vutë traun për t’i rrjepur ata qytetarë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg136">Madje, sa për atë turizmin, që shisni mend për turistin, se është i 8-milionti, i 18-milionti, i 19-milionti, është kosovari, por ju i vini traun.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg137">Për ta vazhduar logjikën, sado që nuk desha të futesha këtu, do ta kishit bërë nga Rrësheni deri në Milot shtesën tjetër të autostradës, por nuk e bëtë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg138">E keni Milot-Balldrenin... 6 vjet.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg139">7 vite janë, zonja Xhaçka, se keni qenë edhe ministre (e dini, se keni qenë edhe pjesë e kabinetit), ia dhatë atij që ia dhatë dhe dështoi; prapë dështoi, dhe akoma nuk...</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg140">Rrugën Balldren-Shkodër as e keni në listë, që ta dinë këta kolegët e mi.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg141">Sa për rrugët që keni bërë, jua tha zotëria.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg142">Po futem tek tema.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg143">Zonja zëvendësministre, unë kam dy pyetje.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg144">E para, cilat pika të direktivës 96/53 të BE-së mbeten ende të papërafruara dhe pse?</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg145">E dyta, a ka garanci që aktet nënligjore nuk do të vonohen?</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg146">Kjo vonesë, në vazhdim të asaj që tha zoti Çuçi, do të krijojë një vakum dhe problematikë me qytetarët që mund të kenë mjete, që dalin jashtë këtij gabariti apo që ju keni menduar t’i përfshini në këtë ndryshim.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg147">Pastaj, nisur nga situata e trafikut, Shqipëria është vendi me trafikun më të rrëmujshëm në rajon: nuk respektohen korsitë, parkimi është i çrregullt, sinjalistika mungon dhe, aty ku është, është e dëmtuar. Për të gjitha këto nuk mban askush përgjegjësi.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg148">E keni kthyer Kodin Rrugor për gjoba dhe nuk ka aspak rol edukues dhe parandalues, por vetëm gjobitës. Çfarë ndodh? Për të njëjtën shkelje, ka 3-4 lloj mase gjobash, për shembull, për gjobën që vë në Tropojë, në Kukës apo në Tiranë. Pra, jemi shteti i vetëm... Më kujton vetëm Republikën Srbska të Bosnjës, atë pjesë, ku polici del pas shkurres.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg149">Por a e ke modernizuar...?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg150">Të lutem!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg151">Nuk është ashtu, se e njoh policinë pak më mirë se ty, dhe unë e shoh në këtë sferë: polici pas shkurres. Pra, qëllimi i tij është vetëm vendosja e gjobës te qytetarët. Nuk shkon kjo pjesë. Detyra dhe misioni i patrullës, duke qenë se mori një përqindje te gjobat, është sa gjoba do të vendosë dhe jo sa gjëra do të ndreqë në këtë katrahurë trafiku.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg152">Prandaj, do të kërkoja që puna me qytetarët, ndërgjegjësimi i tyre për shkeljet, të jetë ajo që të sjellë si produkt edhe minimizimin e këtyre aksidenteve, gjë që besoj se Policia Rrugore do ta ketë parasysh, në mënyrë që të mos jetë gogol për qytetarët dhe të mos rëndojë gjithçka në xhepin e qytetarit të varfër të Shqipërisë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg153">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-3.u26" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg154">Faleminderit, zoti Çelaj!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg155">Kishit kërkuar fjalën?</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg156">Dakord, zoti Rexha. Fjala për ju.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-3.u27" ana="#regular" who="#AL_PERS_BujarRexha">
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg157">Faleminderit, zoti kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg158">Ndryshimet në Kodin Rrugor nuk dua t’i trajtoj nga ana politike. Siguria rrugore është shumë e rëndësishme për qytetarët dhe e të gjitha ngjyrimeve politike.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg159">Për të kaluar tek ana teknike, qeveria na ka sjellë këtu disa ndryshime të rëndësishme, sidomos në masat që do të merren në tejkalimin e peshave, sidomos edhe madhësive të mjeteve të tonazhit të rëndë, që, siç e tha zëvendësministre, sjellin kosto në riparimin e rrugëve, në shkaktimin e aksidenteve e të tjera. Ndaj është shumë e rëndësishme edhe koha, siç tha kryetari, që duhej të ishte më e shkurtër, që këto masa të hynin në fuqi, të viheshin në forcë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg160">Pyetja ime është: a keni menduar si do ta vini në forcë këtë verifikim të përmasave të mjeteve dhe të peshave, që ju do t’i specifikoni, normalisht, duke marrë si shembull transportin ndërkombëtar, sidomos në Europë? Si do ta zgjidhni këtë? Ku do t’i peshoni? Sepse kam vënë re se në rrugët e rëndësishme lidhëse me botën e jashtme, nuk ka weigh station, siç quhen, apo peshore që t’i peshojnë dhe t’i kontrollojnë nga ana teknike, sidomos mjetet e rënda, të cilat shkaktojnë aksidente shumë të rrezikshme dhe i dëmtojnë rrugët nacionale më shumë se të gjitha mjetet e tjera? Kjo ishte sa pyetje, edhe sugjerim, se duhet sa më shpejt të jepen fonde dhe të ngrihen këto stacione peshimi dhe kontrolli teknik. Këto funksionojnë në të gjithë botën.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg161">Në qoftë se ju, në qoftë se Policia e Shtetit apo kontrolli i transportit rrugor i ndalon mjetet e rënda, në rrugët që kemi sot, do të shkaktonte kaos në trafik, ndoshta do të ishte e pamundur që gjatë inspektimit të verifikoheshin pesha dhe madhësia.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg162">Këtë sugjerim kisha, që ju duhet ta keni në konsideratë në të ardhmen.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg163">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-3.u28" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg164">Faleminderit, zoti Rexha!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg165">Zoti Brahimi, fjala për ju.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-3.u29" ana="#regular" who="#AL_PERS_BesnikBrahimi">
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg166">Faleminderit, zoti kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg167">Faleminderit, deputetë!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg168">Faleminderit, zonja zëvendësministre!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg169">Unë, si deputet i qarkut të Shkodrës, dua të shpreh shqetësimin më të madh që ka gjithë zona e Veriut, jo vetëm e Shkodrës, lidhur me rrugën për të cilën flitet prej kohësh, Milot-Shkodër, se akoma nuk po shohim një projekt, se kur do të fillojë të bëhet. Është rruga më e domosdoshme, pasi në sezonin e verës duhen 4-5 orë për të ardhur në Tiranë dhe qarkullimi bllokohet nga Lezha deri tek Ura e Milotit. Nga Lezha deri në Milot duhen 2-3 orë, aq më ka shkuar mua, por aq u shkon të gjithëve në zonën veriore.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg170">Ardhja në Tiranë është shumë problematike, sidomos gjatë verës. Edhe tani që vijmë përditë në Tiranë, duhet të çohesh në orën 6 për të ardhur, për të kaluar pa u rënduar qarkullimi.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg171">Në verë është shumë problematike rruga Shkodër-Tiranë, sidomos nga Shkodra deri tek Ura e Milotit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg172">Është folur prej kohësh: do të fillojë, do të fillojë... A mund ta dimë: kur e ka në plan qeveria për ta filluar bërjen e kësaj rruge?</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg173">Kaq kisha, sepse është rruga më e domosdoshme për zonën veriore.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg174">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-3.u30" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg175">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg176">Atëherë, nëse nuk ka ndonjë gjë tjetër nga kolegët, fjala për ju, zonja zëvendësministre.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-3.u31" ana="#regular" who="#AL_PERS_EnkelejdaMuçaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg177">Të nderuar, shumë faleminderit për pyetjet tuaja të detajuara!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg178">Në fakt, do të filloja pikërisht nga shënimi që kryetari, me të drejtë, bëri që në krye të herës në lidhje me çështjen e afatit 1-vjeçar për nxjerrjen e aktit nënligjor që lidhet edhe me çështjen e përafrimit të pjesshëm apo të plotë të direktivës.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg179">Në fakt, kemi të bëjmë me një përafrim të plotë; në gjuhë kemi qenë më fiskalistë dhe kemi thënë se projektligji në vetvete e përafron pjesërisht edhe me ndryshimet që bëhen në dispozitat e vendimit të Këshillit të Ministrave, që përbën rregullat zbatuese të Kodit Rrugor, pra aktin më të rëndësishëm, ku jepen të gjitha detajet dhe zbatohen parimet e vendosura në Kod.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg180">Në fakt, ato ndryshime ne i cekim edhe nëpërmjet gjuhës dhe që kryetari me të drejtë tha se është akti nënligjor. Në rastin konkret, Këshilli i Ministrave do të parashikojë ndryshime, pikërisht në aktin nënligjor, që është vendimi i Këshillit të Ministrave, i cili përmban të gjitha rregullat zbatuese të Kodit Rrugor në Republikën e Shqipërisë dhe ku përmblidhen të gjitha ato sete dokumentacionesh, të dhënash apo edhe përcaktimesh shumë të sakta, që përfshijnë dhe ngërthejnë edhe përmasat, edhe peshat për mjetet e llojit të veçantë, që ne sapo i përmendëm.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg181">Në lidhje me afatin, sepse u cek nga shumë këtu (megjithatë, ne e lamë mundësinë që të mund diskutohet gjerësisht), ky akt është tashmë gati dhe vendimi i Këshillit të Ministrave po pret vetëm autorizimin ligjor, siç ju me të drejtë dhe me elokuencë shpjeguat. Pra, do të presim autorizimin ligjor, në mënyrë që ne të mund t’i reflektojmë ato në një akt që tashmë është gati. Pra, kini parasysh, ky akt është hartuar që në vitin 2024 dhe pret në Kuvend që prej muajit shkurt apo mars, nëse mund ta themi.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg182">Kështu që, në këtë kuptim, koha është maturuar dhe drejtoritë tona respektive i kanë marrë të gjitha masat. Pra, ndodhemi para një akti që është gati për miratim, sapo Kuvendi të na japë dritën jeshile për efekt të vijimit me pjesën tjetër.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg183">Pse nëpërmjet një akti nënligjor? Kryetari e ceku dhe e rikonfirmoi, jo për shkak të ndonjë paracaktimi, dëshire apo vullneti specifik, por pikërisht për t’u dhënë mundësinë akteve që përcaktojnë përmasat, mënyrat e operimit, modalitetet, pra të dhënave të karakterit teknik, që, normalisht, sipas teknikës tonë legjislative, nuk vendosen në kode, por vendosen në akte nënligjore. Pra, ato i japin mundësi edhe ndryshimit për shkak të ekonomisë legjislative të tyre, pasi kanë një fleksibilitet kohor dhe facilitet, në mënyrë që të reflektohen edhe këto ndryshime që ndodhin në mënyrë të vazhdueshme në nivel evropian.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg184">Një element tjetër shumë i rëndësishëm, që u përmend këtu, është se duam të saktësojmë që kemi përafrim të plotë me ligjin dhe me ndryshimet që do të bëhen në dispozitat e vendimit të Këshillit të Ministrave për zbatimin e Kodit Rrugor.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg185">Për sa i përket çështjes së kostos, me të drejtë, u përmend kostoja që do të kenë operatorët shqiptarë. Edhe në aktet që kanë shoqëruar këtë projektligj, është bërë një diskutim në lidhje me kostot, por ne konsiderojmë se këto kosto, që janë kosto të përshtatjes me standardin, ekzistojnë edhe sot, pa këto përmasa apo pesha kufitare në lidhje me peshën për mjete të caktuara, apo nevojën që ata të marrin një autorizim kur i tejkalojnë ato. Kjo do të thotë një mundësi që sistemi jep nëpërmjet sinjalistikës, për të kontrolluar hyrjen në rrugë të caktuara të mjeteve me përmasa apo me sasi, por, nga ana tjetër, edhe për të vendosur tarifa përdorimi nëpërmjet autorizimeve të veçanta për mjetet që i tejkalojnë ato masa.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg186">Pra, kemi një instrument kontrolli, menaxhimi substancial, përveç atij parandalues, dhe do ta diskutojmë në vijim se çfarë duhet të bëjnë organet zbatuese, në mënyrë që, çfarë themi në letër, të përkthehet në realitet në një veprim konkret të limitimit të riskut. Cili është risku, të nderuar? Operatorët, njësoj si sot, në përmasat e rishikuara në nivelet e tyre kufitare maksimale do të duhet të ndjekin rregullat. Asnjë operator nuk duhet të ngarkojë një mjet që mban 5 tonë mall, me 6 tonë, duke shkuar në total 7 tonë mall, sepse kjo do të thotë edhe shkelje e ligjit aktual.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg187">Çfarë ndodh me pjesën e kontrollit? Ne duam të ndajmë diçka me ju, që edhe në publik është bërë e ditur: Qendra Kombëtare e Monitorimit të Trafikut, që është operacionale dhe ka qenë edhe pjesë e një komunikimi të gjerë publik, do të merret edhe me kontrollin automatik të mjeteve. Pra, do të ketë mjete digjitale, tashmë pjesë e rrugëve kombëtare kryesore, por në ekspansion të gjerë, ku, përveç mjeteve të policisë, siç mund ta mendojmë ne, që dalin dhe verifikojnë, do të kemi një qendër që monitoron në kohë reale raportin ndërmjet mjeteve, rrugës dhe proporcionit që ata duhet të kenë në raport me këtë rrugë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg188">Pra, ky është një zhvillim shumë i rëndësishëm për sa i përket çështjes së monitorimit, i cili, gjithsesi, ndjek rrugën. Pra, kemi të bëjmë me kompetenca që do të ushtrohen nga Drejtoria e Përgjithshme e Policisë, nga Drejtoria e Transportit Rrugor, si dhe nga task forca që ndërkohë është në terren. Dua të përmend një element shumë të qenësishëm, që e ndajmë totalisht me ju, i cili ka të bëjë pikërisht me çështjen e ndërgjegjësimit. Në mënyrë të drejtë, disa prej jush përmendën çështjen: a do të shkojmë në penalizim? Pra, është një Kod Rrugor që kryesisht ka një natyrë sanksionuese dhe penalizuese për përdoruesit, apo do të jetë një Kod Rrugor që në aplikimin dhe në orientimin e tij i orienton palët dhe i edukon ato? Pra, ai krijon një informacion të gjerë në lidhje me këtë komponent. Ky është një komponent që, siç e kemi trajtuar dhe në akte, do të merret përsipër nga të gjitha organet që ne sapo përmendëm, si dhe do të jetë pjesë e detyrave të tyre, por edhe e ministrisë për efekt të akteve që ajo po nxjerr. Por dua të nënvizoj një akt që aktualisht është në moment konsultimi, që është Strategjia e Sigurisë Rrugore të Republikës së Shqipërisë. Ministria ka shkëmbyer komente me palët e interesuara, por në kuadër edhe të këtij takimi shumë të rëndësishëm, jeni të ftuar që, nëpërmjet ekspertizës që ju mund të angazhoni apo interesave të grupeve të interesit që ju përfaqësoni, të mund ta shikoni këtë akt, në mënyrë që ai të përmirësohet në nivelin e të gjithë kërkesave që u diskutuan dhe po diskutohen. Por, në mënyrë të veçantë, për çfarë, për cilin element? Shqipëria do të duhet të ketë një sjellje në raport me territorin dhe me grupet e interesit, patjetër, më të përmirësuar, diçka që të mund të sigurojë një raport të drejtë ndërmjet ligjit, atyre që e zbatojnë dhe e shfrytëzojnë atë në përditshmëri dhe atyre që e monitorojnë ligjin, gjithmonë në të mirën e uljes së kostos së shkeljes. Normalisht, duke reduktuar shkeljet, ne ulim dhe kostot, por, nga ana tjetër, nuk do të duhet ta kalojmë këtë kosto në mënyrë të padrejtë nga operatorët që përfitojnë në kurriz të operatorëve të tjerë, që i ndjekin rregullat, duke përdorur dhe hedhur masa dhe pesha, të cilat nuk duhet t’i hedhim. Ndërkohë, operatorit që punon, i cenohet konkurrenca, sepse ai, pa të drejtë, paguan një kosto më të lartë për të siguruar një transport më të sigurt të mallrave.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg189">Pra, këtu, nëpërmjet këtij akti, nuk po sjellim risi, por sjellim në vlerë absolute cilat mund të jenë (për sa kohë ne jemi në një sistem gjithnjë e më të ndërlidhur dhe të dashur me rrjetet europiane), mjetet që vijnë nga Bashkimi Europian dhe lëvizin nëpërmjet territorit të Shqipërisë, sepse do të duhet të kenë, në njëfarë mënyre, një lloj harmonizimi për sa u përket standardeve, përmasave dhe peshave. Në këtë kuptim, ne do t’i përgjigjemi kësaj kërkese (siç po përgjigjemi për rrjetet tona të infrastrukturës rrugore) në përputhje me nivelet dhe cilësinë e rrugëve që kemi, pra klasifikimit të rrugëve, në mënyrë që ky sistem të jetë gjithnjë e më shërbyes për shtetasit dhe operatorët shqiptarë, por edhe për operatorë ndërkombëtarë, sepse tashmë qeveria shqiptare po bën përpjekje të vazhdueshme qoftë për Korridorin VIII, qoftë për Korridorin Mesdhetar, në mënyrë që ne të kemi mundësi për një mobilitet multimodal. Kështu, të kemi mundësi që, me investimet në hekurudha, në rrugë, në porte dhe në aeroporte, të mundësojmë atë që quhet harmonizimi i standardeve që duhet të kenë mjetet e transportit, që do të lëvizin në të gjitha këto nivele.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg190">Shumë të nderuar, vendimi i Këshillit të Ministrave, që do të jetë shumë shpejt i publikuar për qëllim konsultimi, në vetvete, në mënyrë shumë të detajuar, përcakton se cilat mjete do të duhet të kenë përmasa dhe pesha në mënyrë të veçantë. Edhe për këtë jeni të ftuar të shikoni se cilat mund të jenë elementet përmirësuese, por do të jeni të kufizuar në raport me këto standarde, të cilat janë kryesisht teknike, sepse niveli ose fasha e interpretimit që lejojnë këto akte, është relativisht e ulët, pasi, siç e thamë, janë kritere teknike për një mjet me një përmasë dhe peshë të caktuar. Ky detajim do të jetë në nenet e vendimit të Këshillit të Ministrave, të cilat, ndërkohë, do të jenë të detajuara dhe të hapura dhe për komentet tuaja.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg191">Për sa i përket fibrës shumë të rëndësishme të lidhjes ndërmjet Shkodrës dhe Tiranës, në mënyrë të posaçme për lidhjen ndërmjet Shkodrës dhe Urës së Milotit, ne kemi pasur rastin, në kohë të vazhdueshme, të deklarojmë që të gjitha segmentet e kësaj rruge, për shkak të ekonomisë dhe vlerës së lartë të investimit (po flasim vetëm për territorin e Shqipërisë), shkojnë në 1 miliard euro investim. Në këtë kuptim, shteti shqiptar ka vendosur që të mundësojë ngritjen e këtij sistemi rrugor dhe këtyre segmenteve që u përmendën, nëpërmjet partneritetit publik-privat.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg192">Për segmentet për të cilat u fol këtu, për Milot-Balldrenin, ne ndodhemi në fazën e vlerësimit të ofertave të palëve dhe kemi pasur rast ta diskutonim dhe gjatë prezantimit të projektit.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg193">Keni shumë të drejtë, u përmend fakti i dështimit, sepse ndodh që procedurat edhe mund të dështojnë, por e rëndësishme është që praktikisht procesi po ecën përpara. Ne shpresojmë që, në mes të vitit që vjen, të fillojnë punimet në këto segmente kaq të rëndësishme. Pra, në kuptimin e financës, përdorimit dhe investimit, do të jenë kontrata me financim publik-privat, të cilat kanë funksionuar në gjithë botën dhe heqin koston paraprake që shteti do të duhet të paguajë në lidhje me investime kaq të rëndësishme nga pikëpamja financiare.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg194">Sigurisht, në lidhje me kohën, ne ndajmë me ju të njëjtin shqetësim, sepse të gjithë kemi interesin që kjo zonë, kjo arterie kaq e rëndësishme e zhvillimit kulturor, historik, ekonomik, social të vendit, të shërbehet në momentin më të parë, në mënyrë që të ketë...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg195">Po, është e domosdoshme.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg196">Pra, gjeni edhe te ne të njëjtën ndjesi, të njëjtin interes. Procedurat janë duke u zhvilluar dhe ne duam ta ndajmë me ju në vijim edhe ndarjen e procedimit, sepse do të jetë një fakt publik, të cilin do të kemi kënaqësinë ta ndajmë me ju, dhe ju pastaj me zgjedhësit tuaj në të gjitha zonat ku operoni.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg197">Nuk e di nëse kam lënë ndonjë element tjetër pa sqaruar.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg198">I nderuar deputet, do të jemi në komunikim, për fazën e zhvillimit dhe për çdo fazë, kur do të shpallen fituesit, kur do të nënshkruhet kontrata, që më pas të vazhdohet me fillimin e punimeve në të gjitha segmentet që ju përmendët, që kanë të bëjnë me pjesën Milot-Balldren dhe Balldren-Murriqan. Pra, po flasim për këto dy segmente që janë nga më të rëndësishmit.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg199">Pastaj Milot-Shkodër.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg200">Por mbetemi të hapur për të diskutuar, në mënyrë të veçantë, për këto segmente që përbëjnë një pjesë të interesit edhe të investimeve në infrastrukturë të Ministrisë së Infrastrukturës dhe Energjisë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg201">Edhe një herë, shumë faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg202">Nëse ka mbetur ndonjë gjë, mbetemi të hapur për t’ju ofruar përgjigje.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-3.u32" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg203">Faleminderit, zonja Muçaj!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg204">Zoti Balliu nuk ka marrë përgjigje dhe ka një shqetësim për nja dy pyetje që ka bërë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg205">Kështu që po ia jap edhe një herë fjalën.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-3.u33" ana="#regular" who="#AL_PERS_KlevisBalliu">
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg206">Unë pyeta për rrugën Korçë-Ersekë. Çfarë masash u morën, që u përsërit prapë shembja, për çështjen e sigurisë, se rruga u shemb një herë vjet, dhe tani u shemb prapë? Pra, çfarë masa morët, apo pse s’u morën masa?</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg207">E dyta, në lidhje me peshat, po i referohemi Bashkimit Europian, po standardet e rrugëve tona, a përputhen me standardet e Bashkimit Europian? A i mbajnë dot peshat që cakton Bashkimi Europian për rrugët tona?</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg208">E treta, këto burokracitë që keni vendosur aty dhe fakti që ne do t’i plotësojmë më vonë kriteret që kërkon Bashkimi Europian... Kur më vonë, a ka ndonjë specifikë? E tha edhe kryetari që kohën duhet ta afrojmë, domethënë të jetë pak më specifike, sepse, në bazë të tratativave dhe diskutimeve që ka vendi me Bashkimin Europian, çdo gjë ka afate të kohës.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg209">Kapitujt i hapëm, por ato edhe duhen mbyllur. Për t’i hapur është e lehtë, por çështja është t’i mbyllësh!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg210">Pyetja e katërt ishte: kush do ta firmosë? Belinda s’është, dhe dua të di, kush i firmosë këto tani? Kush do të mbajë përgjegjësi? Kjo është shumë e rëndësishme, sepse tani më vjen lajmi që edhe çështja për rrugën Korçë-Ersekë, që ne po diskutojmë, është në hetim. Shpresoj të mos keni firmosur ju atje, se është bërë katrahurë, por shikojeni dhe atë pjesë! Prandaj po them, dua ta di, kush do të firmosë? Kush mban përgjegjësi tani?</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg211">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-3.u34" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg212">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg213">Zonja Muçaj, përgjigjuni brenda kompetencës suaj, kuptohet.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-3.u35" ana="#regular" who="#AL_PERS_EnkelejdaMuçaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg214">Edhe një herë, shumë faleminderit për pyetjet!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg215">Dua ta filloj nga çështja e afatit kohor për aktin nënligjor. Siç edhe e sqaruam, vendimi i Këshillit të Ministrave është gati, pret vetëm miratimin e ligjit, në mënyrë që të ketë autorizimin ligjor, pasi vendimet e Këshillit të Ministrave dalin mbi bazën e autorizimit ligjor, sipas nenit 183 të Kushtetutës. Pra, nuk mund të nxjerrim një akt nënligjor pa pasur autorizimin që miratohet me këtë akt.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg216">Ndërkohë, për sa i përket çështjes së peshave, a i mbajnë rrugët tona peshat kufitare, nuk është e thënë që të gjitha mjetet në Republikën e Shqipërisë duhet të lëvizin me pesha kufitare apo me përmasa kufi. Pra, kufiri do të thotë “jo më larg se”, “jo më shumë se”. Kjo do të thotë se të gjitha mjetet që shkojnë poshtë, mund të lëvizin pa kufizim; të mos duket sikur ne po japim një licencë për mjetet e mëdha, që duhet të lëvizin nëpër të gjithë Shqipërinë. Jo, janë të gjitha llojet e mjeteve me motor, të cilat do të detajohen sa u përket peshës, përmasave dhe gjithçkaje tjetër që duhet të kenë.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg217">Një sekondë, ju lutem!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg218">Kjo do të thotë se rrugët kanë kualifikime dhe klasifikime, pra klasifikohen mbi bazën e standardeve dhe në secilën prej tyre përcaktohet kufizimi që ti mund të kesh. Normalisht, mund të ketë rrugë që kanë një kufizim deri në 5 tonë apo deri në 30 tonë, por ndërkohë, nëpërmjet sinjalistikës, ka informacion për të gjithë përdoruesit e rrugës, që tregon sa duhet të jetë përmasa, gjatësia, gjerësia, si edhe pesha e lejuar. Kjo do të thotë se çdo rrugë do të demonstrojë kapacitetin dhe mjeti nuk duhet të futet në qoftë se është mbi atë peshë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg219">Patjetër, çështjen e standardit ne e kemi vendosur në kuadër të integrimit. Çdo rrugë do të ndërtohet mbi bazën e kualifikimit, sepse një rrugë rurale nuk mundet (teorikisht, të themi) të jetë gjithmonë për mjete shumë të rënda, nuk është e thënë. Pra, kjo do të varet shumë nga kërkesat e zhvillimit ekonomik të zonës, nga industritë që do të duhet të shërbehen nga rruga, në mënyrë që edhe parashikimi i investimit, edhe lloji i saj t’i shërbejë asaj rruge.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg220">Nuk e di, vazhdoni akoma ta keni të paqartë këtë pjesë?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg221">Pra, të gjitha rrugët do të jenë sipas standardeve të Bashkimit Europian për atë klasifikim. Pra, një rrugë e klasit “A” do të ketë të njëjtat standarde, madje kemi marrë përsipër në kuadër të Korridorit VIII...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg222">Janë ndërtuar tashmë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg223">Për shembull, të gjitha rrugët e reja që janë ndërtuar në Republikën e Shqipërisë, në vetvete, mbi bazën e klasifikimit, janë të gjitha sipas standardeve të Bashkimit Europian për atë klasë rruge, për atë klasifikim. Pra, themi që klasi “A” i përket të njëjtit standard rrugor me të gjitha elementet e ndërtimit në Bashkimin Europian. Pse? Sepse ka të bëjë...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg224">Kjo është një garanci e padiskutueshme, që vjen nga pikëpamja teknike. Kur ti vendos dhe ke një limit për përdorimin, ai është i certifikuar teknikisht nga të gjitha institucionet përkatëse të Republikës së Shqipërisë. Kjo është e padiskutueshme, i nderuar deputet.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg225">Pra, çfarë është limiti dhe përtej atij limiti jo, është e garantuar nga...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg226">Tani, unë nuk po flas për kolaudimin.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg227">Ju thoni në përgjithësi apo në veçanti?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg228">Po flasim për parimin. Nëse shkojmë në veçanti...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-3.u36" ana="#regular" who="#AL_PERS_KlevisBalliu">
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg229">Që të jem i qartë, po bëj një pyetje. Ju thoni: kjo rruga apo ajo rruga është bërë kështu apo ashtu, është bërë me standardet e BE-së, dhe unë ju thashë: dakord, si të doni ju. Tani, më thoni: ju këto analiza i merrni nga kolaudimi që keni bërë apo jua thotë dikush? Sepse rrugës i bëhet një kolaudim, që ju të caktoni nëse ajo i plotëson të gjitha standardet. Unë po ju them se katër rrugë të ndërtuara nuk e kanë kolaudimin, që kanë vite që janë ndërtuar, ku përfshihen rruga Korçë-Ersekë, Qukës-Qafë Plloçë dhe rruga tjetër e Burrelit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg230">Pra, të gjitha rrugët ju i keni pa kolaudim. Tani, më thoni, si e nxirrni këtë siguri që keni, kur kolaudimin nuk e bëni? Inaugurimin po, kolaudimin jo, por ndërkohë e keni bërë dhe analizën.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg231">Ku bëhet analiza?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-3.u37" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg232">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg233">Atëherë, thjesht përgjigjuni nëse janë kolauduar apo jo këto rrugët që përmendi kolegu dhe kur pritet kolaudimi. Kaq, dhe jemi në rregull.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-3.u38" ana="#regular" who="#AL_PERS_EnkelejdaMuçaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg234">Të nderuar, teknikisht unë këtë nuk e kam, pra çështja e kolaudimit për këto segmente rrugore nuk është, por, normalisht, mund t’jua japim me shkrim përgjigjen për secilën nga pyetjet.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-3.u39" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg235">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg236">Po, na i sillni me shkrim.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-3.u40" ana="#regular" who="#AL_PERS_EnkelejdaMuçaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg237">Shumë faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-3.u41" ana="#chair" who="#AL_PERS_BledarÇuçi">
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg238">Faleminderit, zonja zëvendësministre!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg239">Atëherë, nëse nuk ka ndonjë gjë tjetër nga kolegët, do të kalojmë në pikën e katërt dhe në pikën e pestë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg240">Faleminderit, zotëri!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg241">Jeni të lirë të largoheni!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg242">Kolegë, pika e katërt dhe pika e pestë janë dy propozime nga dy kolegë për ndryshime në Kodin Penal, por meqenëse të dy kolegët kanë kërkuar ta shtyjnë paraqitjen e propozimeve, pra edhe zonja Tabaku ka sjellë me shkrim kërkesën për ta shtyrë, edhe zoti Çomo, ne nuk i shqyrtojmë dot sot, pa qenë propozuesit. Kështu që të dyja pikat do t’i shtyjmë për një mbledhje tjetër.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg243">Atëherë, kalojmë në votimin dhe miratimin e projektligjit “Për disa ndryshime dhe shtesa në ligjin nr. 8378, datë 22.7.1998, “Kodi Rrugor i Republikës së Shqipërisë”, të ndryshuar”. Kush është dakord në parim? Kundër? Abstenim? Nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg244">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg245">Kalojmë në votimin nen për nen.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg246">Neni 1. Kush është dakord? Kundër? Abstenim? Nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg247">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg248">Neni 2. Kush është dakord? Kundër? Abstenim? Nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg249">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg250">Neni 3. Kush është dakord? Kundër? Abstenim? Nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg251">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg252">Neni 4. Kush është dakord? Kundër? Abstenim? Nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg253">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg254">Neni 5. Kush është dakord? Kundër? Abstenim? Nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg255">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg256">Neni 6 “Hyrja në fuqi”. Kush është dakord? Kundër? Abstenim? Nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg257">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg258">Kalojmë në votim në tërësi.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg259">Kush është dakord? Kundër? Abstenim? Nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg260">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg261">Shumë faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-3.seg262">Për mbledhjen tjetër do t’ju njoftojmë.</seg>
           <note type="comment">MBYLLET MBLEDHJA</note>
         </u>
       </div>

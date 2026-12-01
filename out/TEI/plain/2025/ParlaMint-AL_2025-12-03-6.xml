@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-12-03-6" xml:lang="sq" ana="#parla.committee.standing #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-12-03-6" xml:lang="sq" ana="#parla.sitting #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Bujqësinë, Ushqimin dhe Zhvillimin Rural, 2025-12-03</title>
-        <title type="main" xml:lang="en">Parliament of Albania, Committee on Agriculture, Food and Rural Development, 2025-12-03</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2025-12-03</title>
+        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2025-12-03</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL_COM_BUZH" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
+        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -21,10 +21,10 @@
         <edition>5.0</edition>
       </editionStmt>
       <extent>
-        <measure unit="speeches" quantity="7" xml:lang="sq">7 fjalime</measure>
-        <measure unit="speeches" quantity="7" xml:lang="en">7 speeches</measure>
-        <measure unit="words" quantity="966" xml:lang="sq">966 fjalë</measure>
-        <measure unit="words" quantity="966" xml:lang="en">966 words</measure>
+        <measure unit="speeches" quantity="213" xml:lang="sq">213 fjalime</measure>
+        <measure unit="speeches" quantity="213" xml:lang="en">213 speeches</measure>
+        <measure unit="words" quantity="10678" xml:lang="sq">10678 fjalë</measure>
+        <measure unit="words" quantity="10678" xml:lang="en">10678 words</measure>
       </extent>
       <publicationStmt>
         <publisher>Kuvendi i Shqipërisë; CLARIN ERIC</publisher>
@@ -39,7 +39,7 @@
       <sourceDesc>
         <bibl>
           <title type="main" xml:lang="sq">Procesverbal i Kuvendit të Shqipërisë</title>
-          <idno type="URI">https://kuvendiwebfiles.blob.core.windows.net/webfiles/202610091125244989Procesverbal datë 3.12.2026%2C ora 12%3B00.pdf</idno>
+          <idno type="URI">https://kuvendiwebfiles.blob.core.windows.net/webfiles/202604290911356805Komisioni per Kulturen%2C Turizmin dhe Diasporen   3.12.2025.pdf</idno>
           <date when="2025-12-03">2025-12-03</date>
         </bibl>
       </sourceDesc>
@@ -54,9 +54,10 @@
           <tagUsage gi="text" occurs="1" />
           <tagUsage gi="body" occurs="1" />
           <tagUsage gi="div" occurs="1" />
-          <tagUsage gi="note" occurs="2" />
-          <tagUsage gi="u" occurs="7" />
-          <tagUsage gi="seg" occurs="49" />
+          <tagUsage gi="note" occurs="1" />
+          <tagUsage gi="u" occurs="213" />
+          <tagUsage gi="seg" occurs="395" />
+          <tagUsage gi="vocal" occurs="86" />
         </namespace>
       </tagsDecl>
     </encodingDesc>
@@ -81,69 +82,1084 @@
   <text ana="#reference">
     <body>
       <div type="debateSection">
-        <u xml:id="ParlaMint-AL_2025-12-03-6.u1" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg1">Fillojmë mbledhjen e komisionit. Sot në rendin e ditës kemi votimin e projektligjit “Për gjuetinë”, pasi i kemi mbyllur diskutimet. Dua të falënderoj shumë anëtarët e këtij komisioni, të cilët, nga të dyja krahët e komisionit, ishin dakordësuar për të pasur një diskutim fundor me shumë faktorë për përgatitjen e këtij ligji. Natyrisht, nga diskutimi doli që kjo çështje ka shumë nevojë të jetë permanente dhe ne të kemi një monitorim të këtij procesi.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg2">Megjithëse jemi komision për dhënie mendimi, besoj se projektligji “Për gjuetinë” na takon shumë neve si komision, pasi ka të bëjë me disa aspekte.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg3">E para, ka të bëjë me gjuetinë si ekonomi për zonat rurale, ku ky aspekt mund të jetë një ndihmesë shumë e madhe. Nëpërmjet këtij aspekti mund të transformohet në ekonomi për zonat rurale jo vetëm gjuetia, por e gjithë politika e pyjeve në Shqipëri. Ne e kemi detyrë funksionale këtë. Ashtu siç doli shumë mirë nga diskutimi, sa i përket këtij projektligji, unë i kërkoj edhe Nënkomisionit të Mbrojtjes së Konsumatorit, pra të mbrojtjes së ushqimit, që të bëjë një diskutim më të thelluar me përfaqësuesit e shoqatës së veterinarisë për kontrollin e ushqimit që vjen nga gjuetia, në rast se ky ligj do të hyjë në fuqi.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg4">Pra, ne si komision kemi një dimension permanent, por, siç e thashë, duke qenë se komisioni ynë ka të bëjë me bujqësinë në tërësi, pjesën e faunës e ka jashtëzakonisht të rëndësishme, në raport me shtimin e faunës shqiptare.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg5">E thashë, nga të gjitha diskutimet ne e kuptuam qartazi që është një projektligj, i cili ka dritëhijet e tij në shumë këndvështrime. Nuk ka një ndarje të madhe politike, por ka një ndarje (dhe më vjen shumë mirë që ky debat është bërë tashmë në Shqipëri) që ka të bëjë me ruajtjen e mjedisit, me ruajtjen e biodiversitetit, për një Shqipëri më turistike, për një Shqipëri më të qetë dhe një Shqipëri që e kufizon edhe këtë fenomen, ku jo pak raste janë negative.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg6">Megjithatë, meqenëse ne i kemi mbyllur diskutimet, kalojmë në procesin e votimit të projektligjit në tërësi.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg7">Para se të kalojmë te procesi i votimi, fjalën e ka zoti Mziu për diskutim, për procedurë.</seg>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u1" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg1">Përshëndetje!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg2">Të nderuar kolegë, hapim mbledhjen e Komisionit për Kulturën, Turizmin dhe Diasporën.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg3">Sot në rendin e ditës kemi diskutimin dhe miratimin e kalendarit të punës së komisionit për periudhën 1 - 19 dhjetor 2025. Para se të nisim me kalendarin, besoj se është një shqetësim i përbashkët situata që shumë nga kolegët e diskutuan edhe dje në seancën plenare, që lidhet me përmbytjet e qytetarëve.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg4">Më vjen keq për urdhrin që kishte dhënë, me sa duket, Partia Socialiste për të mos diskutuar për hallet e qytetarëve, por për të vazhduar seancën e buxhetit. Unë këtë e kuptova edhe si një lapsus frojdian, se në fund të ditës buxheti është halli më i madh që kanë shqiptarët, sepse ju i keni çuar paratë të gjitha te klientët, tek oligarkët, tek ata që doni të mbështesni dhe jo te qytetarët. Uroj t’i merrni parasysh amendamentet e Partisë Demokratike për t’i çuar paratë te qytetarët, sidomos për gjendjen e përmbytjes që po kalojnë shumë qarqe, ku një nga qarqet më të prekura është edhe ai i Vlorës, deputete e të cilit jam edhe unë, edhe kolegia Çakërri, sidomos Delvina, Konispoli, Novosela dhe Saranda. Uroj shumë që në këtë drejtim edhe si deputetë qarku, por edhe si deputetë, pa dallime partiake, t’i mbështesni amendamentet e Partisë Demokratike.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg5">Për sa i përket projektkalendarit, ne kemi parashikuar 3 projektligje; vizitë monitoruese dhe seancë dëgjimore në periudhën deri më19 dhjetor.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg6">I pari është shqyrtimi i projektligjit “Për disa ndryshime dhe shtesa në ligjin “ Për diasporën”, ku jemi komision përgjegjës dhe do të kalojë në seancën e datës 11 dhjetor. Relator nga komisioni ynë do të jetë zoti Skënder Pashaj.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg7">Më pas do të kemi seanca dëgjimore, diskutime dhe prezantim të një projektligji të propozuar nga deputetja Evis Kushi për projektligjin “Për disa shtesa dhe ndryshime në ligjin nr. 35/ 2016 “ Për të drejtat e autorit dhe të drejtat e lidhura me të”, edhe për këtë jemi komision përgjegjës. Relator do të jetë deputeti, kolegu Loer Kume. Do të nisim me prezantimin e projektligjit nga propozuesja në datën 10, në prani të Ministrisë së Kulturës, do të kemi seanca dëgjimore me agjencitë për mbrojtjen e të drejtave të autorit, pastaj do të kemi diskutimin dhe miratimin e projektligjit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg8">Çështja e tretë ka të bëjë me një shtesë në ligjin “Për sponsorizimet”, që e ka propozuar deputeti Elton Korreshi. Ne jemi komisioni për dhënie mendimi. Në fakt, do të duhej të kishim qenë komision përgjegjës, por, me sa duket, e kanë lidhur sponsorizimin me çështjet ligjore; të gjitha janë çështje ligjore. Nuk ka rëndësi, ne do të jemi komision për dhënie mendimi. Relatore do të jetë kolegia Briseida Çakërri.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg9">Ndërkohë kemi programuar, siç jemi dakordësuar edhe në komision, një vizitë monitoruese të komisionit në Drejtorinë e Përgjithshme të Arkivit, e lamë dhe gjatë kohës që diskutonim buxhetin, parimisht është për datën 17 dhjetor.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg10">Kemi seancën dëgjimore për projektin “TID” në Durrës, e dakordësuar edhe kjo, por e shtyrë në disa kalendarë dhe janë diskutuar datat 16 apo 17 dhjetor. Në fakt, e kemi diskutuar edhe kur ka qenë ministri dhe kolegët kanë ndërhyrë, për të thënë se do të kemi seancë të veçantë dhe do të përqendroheshim te buxheti dhe ashtu kemi bërë. Seanca parashikon një dëgjesë me përfaqësues të Bashkisë së Durrësit, me banorët e prekur të Durrësit, si dhe me përfaqësues të Ministrisë së Turizmit, Kulturës dhe Sporteve.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg11">Planifikojmë një vizitë monitoruese të komisionit në Sarandë.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg12">Ta mbaroj!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg13">Këto janë deri në datën 19 dhjetor.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg14">Nuk e kam kaluar kufirin, sepse do më shumë përgatitje nga ana e stafit të Kuvendit dhe besoj se Saranda e përmbush misionin që ne kemi për të monitoruar qoftë pjesët e trashëgimisë kulturore dhe historike, qoftë edhe diskutimet me shoqatat e turizmit, me aktorët dhe faktorët, sepse është një qytet që e ka prioritet dhe është një nga qytetet më të frekuentuara nga turistët.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg15">Për procedurë, nënkryetari, zoti Malaj.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-03-6.u2" ana="#regular" who="#AL_PERS_XhelalMziu">
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg8">Në fakt, unë e dua fjalën për procedurë.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg9">Nga dëgjesat publike që ne kemi bërë deri ditën e sotme, por edhe nga komunikimet që kishim sot si me ministrinë, ashtu edhe me përfaqësuesit e ministrive, me shoqatat dhe me përfaqësuesit e pushtetit vendor ka paqartësi dhe ky projektligj nuk e realizon atë që duhet.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg10">Kështu që, në këto kushte, duke parë që edhe brenda mazhorancën ka qëndrime të ndryshme, unë propozoj që, duke marrë shkas nga çfarë përfituam, votimi të shtyhet për një seancë tjetër për t’u dakordësuar, si dhe për të qenë më të qartë në krijimin e një klime, në të cilën të gjithë aktorët të jenë koherentë.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg11">Sepse edhe nëse i futemi ligjit shikojmë që nuk ka një koherencë, ka probleme.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg12">Për shembull, gjuetinë e menaxhon apo nuk e menaxhon bashkia, ndërkohë që i merr të gjitha kompetencat. Pra, ka disa probleme që kanë nevojë për një kohë të dytë, me qëllim që të mbërrijmë te përfundimi i tij.</seg>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u2" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg16">Faleminderit, zonja kryetare!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg17">Ndërhyrja ime ka të bëjë me një ndryshim që propozoj për kalendarin, për periudhën kohore, jo për të hequr apo shtuar diçka, por për një arsye shumë të thjeshtë: në agjendën që kemi për këtë muaj, ka një ngarkesë shumë të madhe në komisione, ashtu siç ka edhe në seanca plenare.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg18">Kjo do të thotë që, ne përveç seancës që do të kemi ditën e nesërme, kemi çdo ditë punë në komisione, ku duhet që disa nga anëtarët e këtij komisioni të jenë aktivë këtu dhe në ndonjë komision tjetër, ku janë anëtarë zëvendësues. Njëkohësisht, në datën 18 kemi një tjetër seancë parlamentare, e kërkuar pikërisht nga opozita, për një çështje të caktuar që është ajo e sigurisë në vend. Për këtë arsye, ne nuk mundemi një-dy ditë më parë të zhvillojmë seancat dëgjimore, që kanë të bëjnë me projektin “TID” në Durrës. Prandaj, propozoj që këto seanca dëgjimore të zhvillohen në janar, sepse nuk është ky momenti i përshtatshëm për t’i bërë, kur ne jemi duke diskutuar për buxhetin, që do të votohet në datën 11, që është seanca për votimin e buxhetit, pastaj në datën 18 kemi seancën tjetër, që do të zgjasë tërë ditën, ku do të flasim për sigurinë në vend.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg19">Duke parë këtë ngarkesë në komision dhe në seancat plenare, dëgjesat në këtë moment nuk mund të kenë asnjëherë efektin e duhur. Absolutisht nuk jam kundër që të gjithë të dëgjohen, të shihen interesat e qytetarëve, të dëgjohet këndvështrimi i ministrisë, ashtu si ai i bashkisë, ashtu si i banorëve, por, ju lutem, propozimi im është që ne t’i spostojmë që këto dëgjesa t’i bëjmë në janar.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg20">Për këtë arsye do të doja ta hidhnim në votim këtë propozim.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-03-6.u3" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg13">E vlerësoj komentin tuaj, zoti Mziu, por ne jemi komision për dhënie mendimi.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg14">Ne do t’ia kojmë projektligjin komisionit përgjegjës, i cili ka detyrën para Parlamentit që të mbajë qëndrim, në bazë edhe të komenteve që ne do t’i çojmë.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg15">Kështu që, duke i rivlerësuar qëndrimet tuaja në disa dëgjesa, ose disa seanca që kemi bërë për këtë projektligj, në emër të detyrës funksionale që kam, edhe si përfaqësues i mazhorancës, kërkoj që të kalojmë në procesin e votimit.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg16">E votojmë projektligjin në parim. Kush është dakord? Kundër? Abstenim?</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg17">E miratojmë ligjin në parim.</seg>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u3" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg21">Faleminderit, zoti Malaj!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg22">Në fakt, fatkeqësia është se nuk ka ndonjë surprizë, nuk jeni surprizues në propozimet që bëni, sepse kemi që në tetor që e diskutojmë dëgjesën dhe gjithmonë del justifikimi se kemi shumë punë dhe nuk kemi kohë për qytetarët.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg23">E filluam në tetor dhe thamë se tani jemi në prag të buxhetit dhe kemi shumë ngarkesë, se do të vijnë institucionet për buxhetin; iku nëntori, tani kemi shumë ngarkesë se do të bëjmë mocione në seancë. Tani kjo është puna: do të kemi ngarkesë, mundohuni të bëheni më të fortë, ta mbani ngarkesën dhe t’u përgjigjemi halleve të qytetarëve, sepse nuk ka asnjë kuptim që për një VKM, e cila efektet e veta i ka deri në fund të dhjetorit, pra supozohet që deri në fund të dhjetorit do të duhet të nisë ky proces, pavarësisht se ata kanë dinjitetin dhe zgjuarsinë për ta mbrojtur veten dhe për të shkuar në procese gjyqësore, që e ngadalësojnë edhe procesin tuaj të shpronësimeve, por kjo nuk do të thotë që ne ta kthejmë çështjen në kalendat greke, sepse nuk mund të fillojmë të kërkojmë një seancë dëgjimore në mes të tetorit dhe të përfundojë me kësmet nga fundi i janarit, sepse ti thua në janar, por kini parasysh agjendën e Kuvendit, e cila parashikon që ne fillojmë të hënën e tretë të janarit, sepse kështu e ka Rregullorja e Kuvendit. Ne fillojmë të hënën e tretë, sa mblidhet Konferenca e Kryetarëve, vendos një kalendar, sa mblidhemi ne, vendosim një projektkalendar, pastaj t’i mbledhim më 14 shkurt. Pastaj do të thoni që jemi të zënë se kemi festën dhe nuk i mbledhim dot, pastaj do të vijë marsi, se me këtë arsyetim kjo është thjesht dhe vetëm shtyrje. Nëse ju duket lodhje e madhe të dëgjosh qytetarët, përfaqësuesit e bashkisë dhe përfaqësuesit e ministrisë, nuk jeni duke kryer në mënyrë korrekte funksionet tuaja si deputetë, se kjo është. Unë them më mirë të shtyjmë një projektligj, më mirë të shtyjmë një kërkesë nga ministritë apo edhe nga kolegët tanë deputetë dhe të dëgjojmë për hallet e qytetarëve, ta hapim komisionin për hallet e qytetarëve. E kemi bërë komisionin, jo vetëm ne, por çdo komision dhe seancë... Shikoni çfarë kemi nesër! Kemi 20 pika të rendit të ditës, të cilat janë të gjitha projektligje të qeverisë; e kemi bërë noter të qeverisë, por ne nuk jemi noterë të qeverisë. Sjell qeveria ligje, fap i fusim me vrap, kemi kohë, nuk lodhemi, 20 në ditë, rrimë deri në orën 17:00. Kur kemi dëgjesa me qytetarët, nuk kemi kohë; kur kemi projektligjet e kolegëve deputetë, nuk kemi kohë, gjithmonë të atyre të opozitës, se kolegëve tuaj deputetë ua kaloni me korsinë e shpejtë, korsinë e emergjencës, edhe pa kaluar 2 javë në Kuvend. Ky është një standard i dyfishtë; është thjesht një strategji manipulimi që të mos dilni përpara qytetarëve të Durrësit dhe të thoni që e refuzuam dëgjesën dhe thoni: e shtyjmë, e shtyjmë, e shtyjmë deri në vitin 2027, që janë zgjedhjet dhe bëni ndonjë skemë tjetër. Kështu që, nuk jam dakord me propozimin tuaj. Mendoj që është një propozim kundër interesit publik dhe kundër interesit të qytetarëve të Durrësit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg24">Po, zoti Malaj, patjetër që është fjala për ju.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-03-6.u4" ana="#regular" who="#AL_PERS_XhelalMziu">
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg18">A mund të them pse jam kundër?</seg>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u4" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg25">Faleminderit, zonja kryetare!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg26">Mund ta kuptoj shqetësimin tuaj për qytetarët. Ajo që nuk kuptoj, është pse bëni sikur nuk e keni të njëjtën agjendë kalendarike me ngarkesën në seancat plenare dhe në komisione që kam edhe unë. Nuk e caktojmë as unë as ju, por kjo është një ngarkesë që vjen, për shkak se jemi në mes të diskutimeve dhe të votimit të buxhetit, njëkohësisht, si asnjëherë më parë, ju e dini se kemi një numër të lartë të projektligjeve, që do të diskutohen në të gjitha komisionet dhe do të kalojnë në seanca plenare. Kjo nuk ka të bëjë fare me faktin që ne nuk duam të bëjmë dëgjesa. Dëgjesat do t’i bëjmë të gjitha; jemi të interesuar absolutisht, jo aq sa ju, por edhe më shumë sesa ju që t’i bëjmë këto dëgjesa, sepse jemi mazhorancë dhe do të thotë që në fund të ditës jemi ne që e drejtojmë këtë vend dhe prandaj duhet t’i dëgjojmë qytetarët. Pra, ashtu siç keni ju interesin, patjetër e kemi edhe ne që të shikojmë se çfarë kërkesash kanë ata; çfarë këndvështrimi ka ministria, ashtu siç duhet të shikojmë edhe pozicionimin dhe këndvështrimin që ka bashkia. Për këtë arsye, për të mos e bërë “shkel e shko”, sa për të thënë që unë jua bëra qokën, po them që këtë gjë ta shtyjmë. Propozoj ta hedhim në votim që të shtyhet në vijim dhe të mos zhvillohet në muajin dhjetor, sepse nuk është e mundur të bëhet në standardin dhe në cilësinë që duhet bërë. Nuk ka asnjë arsye tjetër pse po e bëj këtë propozim. Prandaj, të lutem, ta hedhim në votim!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-03-6.u5" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg19">Po.</seg>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u5" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg27">Faleminderit, zoti Malaj!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg28">Nuk kishe nevojë të na e përsërisje se e drejtoni ju, se dallohet qartësisht që e drejtoni ju, sepse po drejtohet shumë keq, ndryshe nuk do të kishim nevojë të bënim dëgjesa me qytetarët, pra nëse do të kishin një qeveri të përgjegjshme, një bashki të përgjegjshme, që do t’i kishte dëgjuar paraprakisht, që do të kishte bërë një proces të konsultuar, që do të kishte bërë një projekt realisht në shërbim të qytetarëve, në shërbim të Durrësit turistik dhe në shërbim të Durrësit në mbrojtje të trashëgimisë kulturore. Kështu që, mund të na e kishe kursyer këtë, se dihet qartësisht dhe botërisht. Ajo që kërkojmë ne si opozitë, dhe jua kemi kërkuar, është mundësia e tyre për t’u dëgjuar në kohë, që të reagojnë institucionet në kohë, sepse shtyrja në kohë nuk do të thotë që thjesht kemi një dasmë dhe e bëjmë nesër apo e bëjmë pas 3 javësh, por atje kemi një hall, atje kemi njerëz që përditë kanë frikë...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg29">Nuk e di, se nuk kam eksperiencë nga dasmat.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg30">Do të them vetëm kaq: atje janë njerëz që kanë hallin, sepse nga sot, nesër me shkresat në dorë mund t’u shkojë fadroma në shtëpi. Mos më thoni që nuk ka ndodhur në Shqipëri! Ka ndodhur që i keni nxjerrë qytetarët edhe me gaz lotsjellës nga shtëpitë në mes të Tiranës. Kështu që, ata kanë hall dhe në momentin që ata kanë hall koke, hall jetese, hall jete dhe unë e ju t’u themi: shikoni se do të kalojmë ligjet e X-it, Y-it dhe Z-ës për sponsorizimet e për ku e di unë për çfarë dhe nga data 3 dhjetor deri në datën 27 janar prisni, se inshallah do Zoti, nuk çmenden qeveritarët dhe t’ju vijnë me fadroma. Ky, për mua, është akt papërgjegjshmërie përpara tyre; është akt komplet jomoral, si përfaqësues i tyre, si njerëz që duhet t’u përgjigjemi halleve dhe nevojave të njerëzve në kohën që ndodhin, në momentin që ndodhin, kur mund t’u japim zgjidhje, se nuk mund t’i thuash: rri 2 muaj (i thonë fiks 2 muaj deri në fund të janarit) me stresin që po të shembet shtëpia dhe ndoshta, kur të vijmë për të bërë dëgjesën, disa nga ata nuk do ta kenë më shtëpinë e tyre, se nuk ka më kuptim. Gjërat kanë kuptim kur bëhen në kohë. Ideja dhe arsyeja pse e kërkojmë, besoj se këtu e bashkëndani me mua, është për të dhënë zgjidhje dhe për të gjetur që 3 faktorët të arrijnë të gjejnë një zgjidhje me njëri-tjetrin. Nuk është për t’i bërë gjyqin një institucioni, as për t’i bërë gjyqin një institucionit tjetër, sepse nuk fitojmë asgjë, por është duke i pasur të tria palët, edhe me ndërmjetësimin tonë si ndjekës të interesit publik, të arrijmë të gjejmë zgjidhjen më të mirë për banorët, për Durrësin, për qytetarët dhe në përgjithësi për shqiptarët.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg31">Kështu që uroj, zoti Malaj, patjetër, ju i keni votat, ne do ta hedhim në votim, ju do ta votoni që ta shtyni dhe nuk kam asnjë dyshim. Mirëpo uroj që reflektimi juaj edhe si prind, sepse janë shumë familjarë me fëmijë atje që do të dalin nëpër rrugë, edhe si qytetar të jetë një reflektim për t’i dëgjuar ata brenda datës 19 dhjetor.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg32">Si kryetare, edhe në emër të opozitës, shpreh gatishmërinë për të ardhur në Kuvend në çdo kohë, nga dita e hënë në ditën e diel, në 7 ditë e javës, 24 orë dhe, nëse ju keni disponibilitet, ne mund të vijmë ta bëjmë mbledhjen edhe ditën e shtunë, edhe të dielën. Nëse ju keni disponibilitet, ne mund të vijmë ta bëjmë mbledhjen edhe në orën 22:00, edhe në orën 1 të natës, sepse mbrojtja e interesit publik nuk ka orar zyrtar, mbrojtja e interesit publik nuk është nga e hëna në të premten, nga ora 08:00 deri në orën 16:00, mbrojtja e interesit publik është 24 orë në 7 ditë. Ne kemi gatishmërinë e plotë të vijmë këtu çdo ditë që doni ju, çdo orar që doni ju, brenda datës 19 dhjetor, që t’i përgjigjemi interesit publik. Nuk kemi asnjë arsye pse t’i trembemi dëgjesës, komunikimit, diskutimit me institucionet, me banorët, në mënyrë të tillë që pastaj, bashkërisht t’i japim një zgjidhje dhe të jetë një zgjidhje për të mirën e përbashkët.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg33">Ky është propozimi im, zoti Malaj, dhe do të desha një qëndrim nga ana juaj, nëse e pranoni propozimin tim që në një nga këto ditët që janë, nga data 3 deri në datën 19 dhjetor, të kemi mundësi, në një nga këto ditë, cilëndo ditë, të shtunën, të dielën, në çfarëdo orari që të doni, ne të kemi disponibilitetin për të bërë dëgjesën.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg34">Në emër të grupit, zoti Kurti, ose në emrin tuaj personal.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-03-6.u6" ana="#regular" who="#AL_PERS_XhelalMziu">
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg20">Unë e theksova edhe pak më parë që prisja të kishim një ligj koherent me atë se çfarë duhet, aq më tepër që ne kërkojmë të aderojmë në Bashkimin Evropian.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg21">Absolutisht, jo vetëm ne si opozitë, por edhe ju jeni të dyzuar se çfarë duhet të jetë realisht ligji. Duke qenë se ligji nuk është koherent me atë që u kërkua të jetë, duke e copëtuar në aspektin e dhënies së kompetencës sa bashkive, sa penaliteteve, aq edhe masës së dënimit, si duke parë dhënien e menaxhimit shoqatave apo njësive vendore, vota jonë është kundër. Ne kërkojmë që ky projektligj të mos kalojë me ngut, sepse kjo na bën të dyshojmë që nuk është një projektligj për t’i shërbyer gjuetisë apo biodiversitetit të vendit, por për t’i shërbyer një grupi të caktuar, njësoj si me Paketën e Maleve.</seg>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u6" ana="#regular" who="#AL_PERS_RamionKurti">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg35">Faleminderit, zonja kryetare!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg36">Në fakt, duke ju dëgjuar, më vjen shumë keq që në këtë komision, ju sërish përfituat nga rasti për të bërë videon e radhës në “Facebook” dhe për ta postuar, gjë që nuk ju shërben. Keni mbi 10 vjet që veproni në këtë lloj forme dhe po vazhdoni mbi 10 vjet, duke marrë rezultate historike nga më të dobëtat.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg37">Ne jemi çdo ditë me qytetarët dhe nuk është ashtu siç thoni; jemi çdo ditë në terren me ta; jemi çdo ditë duke i dëgjuar ata; jemi çdo ditë duke parë problemet dhe shqetësimet e tyre. Kështu që ajo që thoni, është as më shumë dhe as më pak një moment i vogël për të bërë një postim në rrjetin social. Shumë mirë që e bëni, por më besoni se qytetarët e Durrësit qoftë më 11 maj, por edhe më vonë e kanë bërë zgjedhjen e tyre.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg38">Shumë faleminderit!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-03-6.u7" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg22">A ka ndonjë opinion tjetër?</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg23">Dakord.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg24">Zoti Mziu shprehu qëndrimin kundër.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg25">Kalojmë në votimin nen për nen të projektligjit.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg26">Neni 1. Kush është pro? Kundër?</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg27">Miratohet.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg28">Neni 2. Pro? Kundër?</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg29">Miratohet.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg30">Neni 3. Pro?</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg31">Te përkufizimet unë kam një koment për sa i përket ministrisë. Megjithatë, ne do të duhet t’ia çojmë opinionin tonë komisionit përgjegjës, se cila është ministria përgjegjëse për gjuetinë. Është një fushë shumë specifike dhe besoj se do të jetë edhe më e gjerë. Unë gjykoj se përgjegjëse duhet të jetë ministria që merret me biodiversitetin, megjithatë është qëndrimi juaj.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg32">Neni 4. Pro? Kundër? Ka. Abstenim? Nuk ka.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg33">Miratohet.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg34">Neni 5. Pro? Kundër? Abstenim? Nuk ka.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg35">Miratohet.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg36">Neni 6. Pro? Kundër? Sa vota janë kundër që ta dimë? Pra, 4 vota kundër.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg37">Abstenim? Nuk ka.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg38">Miratohet.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg39">Neni 7. Pro? Kundër? 4 vota kundër.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg40">Miratohet.</seg>
-          <note type="comment">Nga neni 8 deri te neni 51 miratohen me të njëjtë procedurë votimi.</note>
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg41">Neni 52? Pro? Kundër? 4 vota kundër. Abstenim? 1 votë abstenim.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg42">Miratohet.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg43">Neni 53? Pro? Kundër? Abstenim? 1 votë abstenim.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg44">Miratohet.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg45">E votojmë në tërësi projektligjin.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg46">Kush është pro në tërësi? Kundër? Abstenim? Nuk ka.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg47">Miratohet.</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg48">Shumë faleminderit, kolegë deputetë!</seg>
-          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg49">Mendimet tona do t’ia kalojmë komisionit përgjegjës. Ju ftoj të gjithëve që të marrim pjesë aktive në debatin parlamentar për këtë projektligj!</seg>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u7" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg39">Shumë faleminderit, zoti Kurti!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg40">Sa për sqarim, nuk kam 10 vjet deputete, kam 4 vjet, por, në të gjitha këto vite kam bërë të njëjtën gjë, kam ndjekur interesin publik, i kam bërë ato publike dhe transparente, sepse ky është formati im, dhe nuk mund ta ndryshoj, se doni ju diçka të ndryshme.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg41">Për sa i përket transmetimit, duhet ta dini që transmetimi ofrohet nga Kuvendi; është për të gjithë; është për hir të transparencës. Mund të hyni në faqen e Kuvendit, të ndiqni edhe fjalën tuaj, ta prisni dhe ta ndani me ndjekësit tuaj në rrjetet sociale.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg42">Besoj se kjo i bën mirë transparencës.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg43">Për sa i përket asaj që unë thashë, nuk mora ndonjë përgjigje. Besoj se zoti Malaj do të japë një përgjigje, nëse është dakord, që ne të shfrytëzojmë edhe të shtunat, edhe të dielat, pra çdo ditë të javës, për ta bërë këtë dëgjesë, në emër të interesit publik.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg44">Fjalën e ka zoti Malaj.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u8" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg45">Zonja kryetare,</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg46">Unë ju dëgjova, por me sa duket nuk më ndoqët në vijën logjike që unë përdora për të arsyetuar shtyrjen. Edhe një herë po ju them: propozimi im vazhdon të jetë i njëjtë, të shtyhet, sepse në këtë moment është e pamundur, për shkak të gjithë ngarkesave që unë përmenda, që të bëhen dëgjesat në mënyrë cilësore dhe të saktë dhe të dalim në një përfundim, që u vlen të gjitha palëve, sidomos qytetarëve. Kjo është arsyeja pse unë po e kërkoj këtë shtyrje në emër të të gjithë grupit, nuk ka asnjë arsye nga ato që ju përmendët, sepse, ju siguroj, në fund të ditës jemi të gjithë këtu për qytetarët. Pra, të mos dezinformojmë, të mos japim mendimet që ne kemi si pjesë të politikëbërjes së përditshme, si anëtarë të njërit grup parlamentar apo tjetrit. Unë po them që dëgjesat duhen bërë, por nuk mund të bëhen në këtë moment.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg47">Ju lutem, propozimi im është që të vazhdojmë me kalendarin, por duke i çuar dëgjesat në janar.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg48">Pashë që te projektligjet kemi datat e saktësuara dhe orën, duke qenë se janë nisma deputetësh, të cilat janë në disa komisione, propozoj që të mos i saktësojmë sot oraret, por t’i lëmë pak fleksibël. Patjetër, t’i bëjmë në këtë periudhë, por jo me orare të sakta sot, sepse do të ketë përplasje dhe nuk do të arrijmë dot në kohë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg49">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u9" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg50">Zoti Malaj, për sa i përket kësaj që thatë në fund, që të jemi të saktë, ne jemi konsultuar edhe me zonjën Kushi, ndaj është lënë ora 13:00 në datën 10 dhjetor. Ligji i diasporës nuk është i një deputeti, është detyrim për të kaluar në seancën e 11 dhjetorit, por gjithmonë jemi të hapur për çështjen e orarit, nuk do të ketë ndonjëherë kundërshtim për këtë gjë. Kundërshtimet i keni vetëm ju për sa i përket pjesës së dëgjesës.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg51">Zoti Malaj, unë kam një shqetësim, duke qenë se Kuvendi do të jetë në një periudhë ndërprerje midis dy sesioneve, ndërkohë qeveria do të vazhdojë ta furnizojë Kuvendin me projektligje. Në momentin që ne nuk do të jemi funksionalë deri në javën e tretë të janarit, qeveria do të sjellë projektligje në Kuvend, gjë që do të bëjë që kur të kthehemi, të kemi shumë projektligje për të shqyrtuar. A do të jetë ky justifikimi juaj i radhës? Pra, kur të vini në janar do të thoni se, meqë kemi 35 apo 75 projektligje, që i ka sjellë qeveria, për hir të integrimit (e kemi mësuar tani këtë, për hir të integrimit do të djegim çdo rregullore), duhet t’i kalojmë shpejt, sepse janë afate dhe nuk kemi kohë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg52">Nëse kam mësuar një gjë në këta 4 vjet këtu, është që justifikimet e mazhorancës nuk mbarojnë kurrë; këtë e kam mësuar. Në 4 vjet nuk arrita dot të kërkoja dëgjesë me Akademinë e Shkencave, po jua tregoj si pjesë të eksperiencës time, sepse gjithmonë qëllonte që ose ishte sëmurë ndonjë, ose kishim shumë ligje, më pas ishte buxheti, pastaj nuk drejtonte dot grupin.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg53">Buqeta e justifikimeve është e pafundme. Nëse ju e keni ndër mend që ta çoni në këtë pikë, pra vetëm të justifikoheni, na e thoni, që ta dimë edhe ne, ta mbyllim edhe këtë, sepse harxhojmë kohën e qytetarëve, duke treguar papërgjegjshmëri për një veprim, i cili duhet të ishte kryer në kohë. Nuk shikoj që qasja të jetë qasje proaktive, nëse do të ishte qasje proaktive, zot Malaj, koha gjendet. Ne jo vetëm që do të kishim bërë dëgjesë, por do të kishim bërë edhe vizitë monitoruese.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg54">Pra, nëse do të ishte vullneti, jo vetëm dëgjesë që do të kishim bërë, por do t’u kishim nisur nja 30 shkresa institucioneve dhe do të kishim marrë përgjigje, do t’u kishim dhënë edhe zgjidhje. Unë shikoj që këtu nuk është problemi i një kalendari, i dhjetë projektligjeve, por është problemi i çengelit ku janë varur interesat e mazhorancës. Unë kaq kisha.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg55">Ne mund ta çojmë në votim, mund ta diskutojmë, si të doni ju e bëjmë, unë jam krejtësisht e hapur.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg56">Zoti Balla, doni të diskutoni, apo ta çojmë në votim?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u10" ana="#regular" who="#AL_PERS_ArkendBalla">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg57">Faleminderit, zonja kryetare!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg58">Që të jemi të qartë, sipas asaj që ju po thoni kjo krijon një perceptim të gabuar te qytetarët dhe banorët, sepse është një çështje shumë sensitive dhe interesi është shumë i lartë. Ne nuk jemi kundër dëgjesës, ne jemi pro dëgjesës me banorët, me bashkinë dhe ministrinë, por nuk e di, ju, si kryetare e komisionit, a jeni dakordësuar me ministrinë, bashkinë dhe banorët që të bëni dëgjesën?</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg59">Këtu nuk është çështja nëse ju apo ne jemi të gatshëm për të ardhur orar pa orar, ditën e shtunë apo të diel që të bëjmë dëgjesë më banorët, por banorët kanë kërkuar që të bëjnë një dëgjesë më bashkinë dhe ministrinë, si hartues të projektit TID-it.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg60">Ne, si deputetë, duhet të marrim kohën e nevojshme, por edhe dy institucionet të tjera, siç është Bashkia e Durrësit dhe Ministria e Turizmit, në mënyrë që ta realizojmë dëgjesën ashtu siç duhet dhe jo një dëgjesë siç po e kërkoni ju, për të kaluar radhën, për të dalë në medie për të thënë dy fjalë apo për të postuar nëpër faqe apo portale online.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg61">Unë e mbështes propozimin e zotit Malaj që ta shtyjmë në një moment tjetër, ndoshta në janar, pasi të marrim dakordësinë e banorëve, të bashkisë dhe të ministrisë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg62">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u11" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg63">Faleminderit, zoti Balla!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg64">Unë nuk kisha dyshim që do ta mbështesnit zotin Malaj, sepse ai është konsultuar me grupin që bëri atë propozim, ndryshe kush do ta votonte.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg65">Por dua t’ju them dy elemente të rëndësishme: e para, e shoh që e keni merak të gjithë pjesën e medies. Mos kini asnjë merak, sepse Partia Demokratike, unë si deputete, i kemi gjitha resurset për të bërë konferenca shtypi, takime me qytetarët, rrjetet sociale, nuk është se përdorim vetëm mediet këtu në komision. Jini të qetë për këtë gjë, mos e kini fare merakun tonë!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg66">Së dyti, për sa i përket pjesës së dakordësimit me institucionet, ju, zoti Balla, besoj se e dini që ne nuk flasim me institucionet përpara se të miratojmë kalendarin në komision. Pra, ne nuk mund t’u dërgojmë institucioneve ditën dhe orarin pa u dakordësuar në komision për kalendarin.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg67">Kjo nuk ndodh kurrë. Ne dakordësohemi një herë për kalendarin, më pas lidhemi me institucionet, siç do të lidhemi. Ministria e Kulturës do të jetë këtu në datat 10, 15 dhe 16, se ndenji edhe 2 orë...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u12" ana="#regular" who="#AL_PERS_ArkendBalla">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg68">A jeni dakordësuar?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u13" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg69">Patjetër, për Ministrinë e Kulturës, e ka shprehur vetë ministri dhe zonja zëvendësministre që do të jenë prezentë. E ka shprehur live me mikrofon.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u14" ana="#regular" who="#AL_PERS_ArkendBalla">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg70">Do të jetë prezent, por nuk e ka përcaktuar datën.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u15" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg71">Patjetër, sepse datën do t’ua caktojmë ne.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u16" ana="#regular" who="#AL_PERS_ArkendBalla">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg72">Do të jetë prezent, por pa përcaktuar kalendarin.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u17" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg73">Patjetër, sepse datën do t’ua përcaktojmë ne.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg74">Pra, ne miratojmë kalendarin, u shkruajmë për opsionet e dy apo tre datave që ata të zgjedhin. Ka diçka zoti Balla, nga data 3 ...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u18" ana="#regular" who="#AL_PERS_ArkendBalla">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg75">Zonja kryetare, këtë po të them, mirë është që të dakordësohemi për datën.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u19" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg76">Ne nuk dakordësohemi për t’u thënë në janar, ne dakordësohemi për t’u thënë nga data 3 deri në datën 19, kur të keni mundësi.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u20" ana="#regular" who="#AL_PERS_ArkendBalla">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg77">Pse nuk e keni bërë më përpara këtë gjë?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u21" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg78">Sepse nuk mund ta bëjmë pa u miratuar kalendari në komision.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u22" ana="#regular" who="#AL_PERS_ArkendBalla">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg79">Nëse ne e miratojmë kalendarin dhe përfaqësuesit e bashkisë, ministrisë mund të kenë agjendë tjetër, si do ta bëjmë dëgjesën publike?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u23" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg80">Nuk ka agjendë...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg81">Ta sqaroj, zoti Balla.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg82">Institucionet, Kuvendin nuk e kanë opsional. Kjo do të thotë se kur ne i ftojmë institucionet, nuk u themi a keni dëshirë, apo a keni mundësi të vini? Kur ne i ftojmë institucionet, ato e kanë detyrim që të vijnë. E vetmja gjë që ne u vendosim institucioneve, sidomos kur marrin pjesë titullarët, për të cilët nuk kam dijeni nëse do të jenë ata apo drejtorët, por në rastet kur marrin pjesë titullarët, për shkak të agjendës, ne japim tri opsione datash, të cila janë brenda kalendarit tonë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg83">Kjo do të thotë nga data 3 deri në datë 19, pasi jemi dakordësuar bashkë, u themi që brenda këtij 16-ditëshi mund të vendosni se cila është data më e përshtatshme, duke u vendosur disa opsione.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg84">Ne jemi të gatshëm që në çdo moment të mblidhemi, sipas atyre datave.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg85">Unë kam sugjeruar dy data, 16 dhe 17, por disponibilitetin tim e tregoj që tani. Nëse ju mendoni që ta bëjmë më 9 dhjetor, e bëjmë. E heqim këtë dhe rendin e ditës e bëjmë me dy pika. Pra, vendosim edhe projektligjin për diasporën, edhe seancën dëgjimore. Nuk ka asnjë problem që të bëjmë një rend dite me dy pika, apo me tre pika, siç e bën Komisioni i Ligjeve një rend dite me 10 pika. Nuk ka asnjë problem këtu.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg86">Nëse ju jeni ngurtësuar te ky kalendar, keni diponibilitetin tonë në çdo datë, në çdo orë nga data 3 deri në datën 19. Institucionet do të kenë kohën e duhur për t’u lajmëruar, për t’u përgatitur dhe për të ardhur. Sigurisht, nuk e kanë opsionale, sepse nuk do të kishte kuptim Kuvendi nëse institucionet do ta kishin opsionale, duan të vijnë apo jo.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg87">Ajo që unë them, dhe është interesi im më i madh, si përfaqësuese e qytetarëve, është që dy muaj kohë, sepse janë dy muaj nga fillimi i dhjetorit deri në fund të janarit, janë të rrezikshme për atë që pritet të ndodhë në Durrës, sepse ndërkohë ka një urdhër për shpronësimet dhe mund të shkojnë t’i nxjerrin ata njerëz, ata banorë atje prej leckash jashtë, ose me gaz lotsjellës. E thashë, kjo gjë ka ndodhur në Shqipëri, prandaj insistoj. Unë nuk insistoj ta bëjmë në këtë datë, sepse në atë datën tjetër kemi punë, por më intereson të bëjmë më të mirën për interesin publik, më intereson të bëjmë më të mirën për qytetarët.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg88">A keni diçka, apo kalojmë në votim?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg89">Zoti Pashaj, fjala për ju.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u24" ana="#regular" who="#AL_PERS_SkënderPashaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg90">Duke qenë se jam deputet i qarkut të Durrësit, nuk mund të mos jem sensibël kundrejt problemeve që ka qyteti i Durrësit, qendra e Durrësit. Këtë e shoh si mundësi dhe shans për qendrën e Durrësit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg91">Ajo që dua të bëj unë është që të vendos në mënyrë urdhërore apo kalendarike edhe gjërat që kanë ndodhur aty. Ka një VKM për atë gjë dhe duke qenë një e tillë kanë filluar edhe proceset gjyqësore. Dëgjesat, për mendimin tim, duhej të ishin bërë më parë, ndoshta jemi me “vonesë” për këto dëgjesa.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg92">Por, duke qenë i përgjegjshëm për atë që them dhe për qytetin tim, dua të theksoj që këto gjëra duhet t’i përgatitim për të bërë edhe një projektligj, pasi ky është shpëtimi që mund t’u bëjmë qytetarëve të Durrësit. Hajdeni ta bëjmë dëgjesën, nuk ka asnjë problem, prandaj po marrim kohë që të gjejmë një mënyrë se si t’i ndihmojmë këta qytetarë. Ne nuk jemi prej hekuri që të vijmë këtu dhe të shkatërrojmë jetën e qytetarëve tanë, po e them në mënyrë shumë cinike, ne jemi njerëz, që u kërkojmë votën, nuk jemi kaq të papërgjegjshëm; ne jemi njerëz që duam ta zhvillojmë qytetin.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg93">Për projektin TID nuk është ngritur dikush dhe do ta bëjë sepse ka qejf, por ne po mendojmë për përmirësimin e kushteve dhe të turizmit të qytetit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg94">Ju folët shumë mirë kur thatë se duhet të bëjmë dëgjesa, se janë këto rregulla apo këto gjëra, folët për fuqinë që ka komisioni, fuqinë që kanë deputetët, por rruga që ne mund të ndjekim është që të bashkohemi dhe të bëjmë një projektligj, që ta diskutojmë dhe t’i japim zgjidhje këtij problemi. Dëgjesa është shumë e rëndësishme, por duhet të gjemë një mënyrë si të gjejmë zgjidhje.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg95">Nuk them që kjo gjë nuk duhet të marrë kohën e vet.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg96">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u25" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg97">Zoti Pashaj, unë bashkohem me propozimin tuaj, madje mund ta bëjmë bashkë, nëse projektligji është për të mbrojtur qytetarët e Durrësit. Por kjo nuk do të thotë që të bëjmë një projektligj, i cili, nisur nga eksperienca që kam, mbetet në sirtarët e Kuvendit. Unë kam sjellë një projektligj në vitin 2022 për trashëgiminë kulturore dhe më ngeli në sirtarët e Kuvendit, u dogj afati dhe e kam rifutur prapë. Inshalla nuk më shkon deri më 2029-ën! Në këtë aspekt, të dyja mund të jenë në rrugë paralele, në korsi paralele, sepse nuk e përjashtojnë njëra-tjetrën. Madje, unë dhe ti mund të bëjmë një projektligj më të mirë, duke dëgjuar banorët dhe institucionet. Shpreh gatishmërinë time të sinqertë që të bashkëpunojmë për të bërë një projektligj, që, ndoshta, nuk është vetëm për banorët e Durrësit, por të rregullojmë edhe procesin e shpronësimeve; të rregullojmë se çfarë do të kuptohet me interes publik, që të përfshihen gjithmonë banorët dhe të bëjmë një ligj më të rreptë, ku të mos përfitohet nga fjala interes publik, për të fshehur interesa të tjerë. Nuk mund të jetë interes publik shembja e një shtëpie për një stol, por, nëse do të ndërtohet një hekurudhë apo autostradë, ai do të ishte një interes publik. Bashkohem me propozimin tuaj, por dua mbështetjen tuaj, zoti Pashaj, të votoni që dëgjesa të bëhet nga data 3 dhjetor deri më 19 dhjetor dhe të mos votoni që dëgjesa të bëhet pas 2 muajsh. Ne përsëri do të jemi në minorancë dy vota, në krahasim me të tjerët, por praktikisht ju do të jepni një shembull të bashkëpunimit për hir të interesit publik. Sfidë është gjithsesi...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg98">Si të dëshironi, unë jam shumë dakord.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg99">Unë u dakordësova me ju.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg100">Unë e di që t’i do ta respektosh vijën e partisë, por mua më takon të të them që të vihen qytetarët të parët.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg101">Unë respektoj qytetarët të parët, më pas partinë. Ky është ndryshimi mes nesh dhe jush.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg102">Jeni pa mikrofon.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg103">Jo, nuk jua kam hequr unë, thjesht nuk e keni shtypur butonin.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg104">Mund ta shtypni butonin.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg105">Si të dëshironi, zoti Pashaj. Mendoj se e kemi marrë kohën e duhur, sepse këtë çështje po e diskutojmë që në tetor. Kaq shumë kohë sa kemi marrë ne, në Tiranë ndërtohen kulla. Ne nuk mund të bëjmë një dëgjesë, e kuptoni që është pak paradoksale.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg106">Zoti nënkryetar, ne do të votojmë dy elemente, nëse ju jeni dakord.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg107">Së pari, do të votojmë projektkalendarin, për të cilin kemi dakordësi të gjithë bashkë, më pas, do të votojmë propozimin që seancën dëgjimore ta zhvillojmë brenda këtij kalendari dhe propozimin tuaj që ta bëjmë në kalendarin e janarit.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg108">Jo, në një moment tjetër.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg109">Filluat tani.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg110">Do ta votojmë në janar.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg111">Mos kini merak, sepse e zgjidh unë dakordësimin. Ti voto dhe respekto komisionin. Një herë thoni në janar, më pas thoni jo në janar, jo po e votojmë në shkurt...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg112">Nuk dakordësohem me ata zotëri, e dini gabim Rregulloren.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg113">Cilët janë ata që të dakordësohem unë?! Ne i kërkojmë të vijnë për dëgjesë. Ti e di se janë bashkitë përpara Kuvendit apo janë ministritë të emëruarit tanë?!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u26" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg114">Propozimi im është ky: ne ta votojmë këtë kalendar pa dëgjesën</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u27" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg115">Si pa dëgjesën? Të mos e kemi fare dëgjesën?!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u28" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg116">Në dhjetor nuk do të kemi dëgjesë, këtë propozova.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u29" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg117">Po, zotëri, por ne do të votojmë dëgjesën për në janar.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u30" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg118">Të lutem! Nuk e voton ti dëgjesën për në janar; kur të vish me kalendarin për në janar, do ta votojmë.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u31" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg119">E votoj dhe e fus në kalendarin e janarit, që të mos vij në janar dhe të më thuash ti: ma hiq pak këtë dëgjesë, se do ta bëjmë në mars.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u32" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg120">Nuk është ky qëllimi.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u33" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg121">Që është ky qëllimi, duket qartë. Nëse më parë e dyshoja, tani ma vërtetove ti.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u34" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg122">Jo, unë bëra një propozim: duhet ta hedhësh në votim.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u35" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg123">Propozimi yt është: dëgjesa të shtyhet për në janar. Ky është propozimi yt, është i zbardhur.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u36" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg124">Ta them unë propozimin...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u37" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg125">E the një herë.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u38" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg126">Jo, se nuk më ndalon dot.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg127">Unë thashë që nuk mund të bëhet...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u39" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg128">Jo, ta votojmë tani, nuk ka pse të shtyhet.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u40" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg129">Edhe njëherë, sepse nuk e dini ju se çfarë thashë unë, por po jua përsëris...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u41" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg130">Unë e di, se dëgjoj, e kam aftësinë e dëgjimit.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u42" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg131">Unë thashë që do t’i heqim dëgjesat nga kalendari i muajit dhjetor, sepse nuk mund t’i bëjmë për shkak të ngarkesës.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u43" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg132">Thatë që do t’i bëjmë në janar dhe do të jetë puna e parë.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u44" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg133">Po, e thashë që do t’i bëjmë në janar, por nuk votohet sot kalendari i janarit.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u45" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg134">Nuk do të votoj kalendarin e janarit, por do të votoj shtyrjen e dëgjesës për kalendarin e janarit.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u46" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg135">Unë e bëra propozimin tim, ndërkohë ti po bën propozim tjetër.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u47" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg136">Patjetër.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u48" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg137">Unë po them: hidhe në votim kalendarin, pa dëgjesat e muajit dhjetor.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u49" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg138">Jo, do ta hedh në votim kalendarin kështu siç është.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u50" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg139">Jo, nuk e hedh dot në votim kalendarin kështu siç është, sepse unë e bëra propozimin tim.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u51" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg140">Që unë të ndryshoj kalendarin, ti ke një propozim...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg141">Zoti Malaj, jam shumë e mirëkuptuese...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u52" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg142">Propozimin e bëra shumë të qartë: nuk do ta bëjmë dëgjesën në dhjetor.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u53" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg143">Që dëgjesa të shtyhet në janar!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u54" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg144">Po, por nuk e votojmë sot ne dëgjesën e janarit.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u55" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg145">Pse?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u56" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg146">E votojmë në kalendarin e janarit.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u57" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg147">Kalendarin e janarit do ta votojmë, por ne tani do të votojmë shtyrjen për atë kalendar, që unë ta kem të futur në atë kalendar.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg148">Atë po them. Ne të heqim datën e dhjetorit, pra jam dakord me propozimin e zotit Kadeli.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u58" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg149">Dëgjesat do t’i bëjmë.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u59" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg150">Është propozim shumë i arsyeshëm. Ne do ta heqim datat nga kalendari, që i kemi më 16, 17, dhe do ta vendosim në janar.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u60" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg151">Nuk po më kuptoni.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u61" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg152">Si është gabim, sepse nuk doni ju që ta bëni as në janar?! E kupton çfarë bëni? E kuptoni që brenda një orë ju e nxirrni kokën...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg153">Do ta bëjmë në janar, por mos e vendos në janar, se ndoshta nuk e bëmë në janar.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg154">Jo, do ta vendosim në janar këtu...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg155">Jo, nuk e kam gabim.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u62" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg156">Ne flasim për qytetarët, nuk flasim për njëri-tjetrin, ndaj po e përsëris: qëllimi ynë është që kjo dëgjesë të bëhet në janar dhe...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u63" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg157">Faleminderit! Hajdeni ta votojmë!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u64" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg158">Një moment, të mbaroj. Po e them publikisht: ne nuk mund ta votojmë tani kalendarin e janarit.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u65" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg159">Nuk po e votojmë tani kalendarin e janarit.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u66" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg160">Ju bini dakord, sepse ju shkoni në Konferencën e Kryetarëve, nuk shkoj unë. Ju lutem, le të votojmë propozimin tim që është: kalendarin e dhjetorit, pa dëgjesat në dhjetor.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg161">Për dëgjesat në janar do të votojmë në kalendarin e janarit, siç kemi bërë gjithmonë.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u67" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg162">Të votojmë datat?</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg163">Të lutem, zoti Malaj! Kam një propozim nga zoti Kadeli, i cili është edhe propozimi im.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg164">Nëse dëshironi, është edhe propozimi im. Propozimi është më se i arsyeshëm: në këtë kalendar që kemi, do të heqim datat 16 dhe 17 dhjetor për dëgjesat; nuk do të vendosim një datë të përcaktuar, sepse do ta vendosim në kalendarin e janarit dhe do të vendosim në janar dëgjesa për projektin “TID” në Durrës dhe do të zhvillohet në janar, pra datën do ta përcaktojmë me kalendarin e janarit. Besoj se kjo është gjëja më e arsyeshme brenda të arsyeshmes.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg165">Nëse ju, zoti Malaj, jeni duke u tallur me qytetarët dhe po thoni në janar, që në janar të thoni në shkurt dhe në shkurt të thoni në mars, në mars të thoni në prill, këtë nuk ta pranoj. Nuk tallesh ti në syrin tim me qytetarët. Thuaje publikisht që ne nuk e bëjmë dhe i ftoj unë qytetarët, e bëj te salla lart, nuk kam nevojë për ju.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg166">Unë dua që të jemi të gjithë bashkë për interesin e qytetarëve, sepse nuk dua ta përdor për politikë, nuk dua që ata të anatemohen sikur janë të PD-së, sepse ata nuk janë as të PD-së dhe as të PS-së, por janë qytetarë me dinjitet të Durrësit.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg167">Ashtu siç thua ti, janë të PS-së të zhgënjyer, se i keni tradhtuar në besë.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg168">Po, ua keni marrë votën dhe sot u shembni shtëpitë.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg169">Çdo qytetar i Shqipërisë më dhimbset kur abuzohet me të, siç po abuzoni ju, gjithashtu, më dhimbset dyfish edhe kur tallen, pasi i kanë abuzuar, sepse është e turpshme...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg170">Po, do të hedhim në votim atë që them unë. Unë jam kryetare këtu, kur të jeni ju kryetar do të bëni çfarë të doni.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u68" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg171">Zonja Kryetare, nuk funksionon ashtu, ju lutem!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u69" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg172">Është propozimi im.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg173">Votojeni kundër nëse doni, nuk është peng.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg174">Ti thua që do ta bëjmë në janar, por mos e vendos se do ta bëjmë në janar! Si ta kuptoj këtë? Kaq është pyetja, zoti Malaj.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u70" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg175">Kam bërë një propozim, po jua rithem për herë të fundit, të mos bëjmë lojë fjalësh. Qëllimi dhe dëshira e të gjithëve është që dëgjesa të bëhet sa më parë. Unë thashë që në janar, dhe e kam të gjithë dëshirën time që ta fusim në kalendarin e janarit, por po jua përsëris...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u71" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg176">Nuk kam mundësi, do të thuash, në janar?!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u72" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg177">Jo, nuk është ashtu. Ju jeni pjesë e Konferencës së Kryetarëve.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u73" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg178">Çfarë lidhjeje ka Konferenca e Kryetarëve këtu? Kalendarin e vendosim vetë ne. mirë...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u74" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg179">Të lutem, më dëgjo një sekondë! Je kot e axhetuar, sepse ti e di shumë</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u75" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg180">Jam, sepse po talleni me interesin e publikut, nuk kam ndonjë hall personal, nuk kam as shtëpi në Durrës dhe as nuk votohem në Durrës, më vjen shumë keq.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u76" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg181">As unë nuk kam shtëpi në Durrës dhe as nuk kam pas ndonjëherë. Më dëgjo me vëmendje, sepse të dëgjova.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u77" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg182">Nuk ndahem nga Saranda unë.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u78" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg183">Zonja Kryetare, po e përsëris edhe për shkak të procedurës.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg184">Unë bëra një propozim që të mos bëhet dëgjesa në dhjetor dhe ju thashë që ta bëjmë në janar, por ti nuk mund të hedhësh për votim çfarë do. Unë bëra një propozim, i cili ka të bëj me këtë kalendar, pra të votojmë këtë kalendar pa dëgjesat në dhjetor. Jam i pari që do të ulem me ju që nesër për të dakordësuar menjëherë se kur mund të bëhen dëgjesat.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg185">Për mua që në muajin janar ejani të ulemi bashkë...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg186">Si hë?! Po e them publikisht këtë gjë.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg187">Unë dhe ti do ta diskutojmë.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u79" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg188">Në qoftë se ti je për në janar dhe unë jam për në janar, cilin do të pyesim, Zotin? Jo, zotëri, ne të dy e vendosim.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u80" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg189">Po, ne të dy do ta vendosim, por sot ne do të vendosim kalendarin e dhjetorit, këtë po them.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u81" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg190">Do të vendosim që kjo do të jetë në janar.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u82" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg191">Pse dëshiron ta vendosësh sot se çfarë ke në janar?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u83" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg192">Sepse e kam në kalendarin e sotëm dhe që ta heq nga kalendari i sotëm...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg193">Ti ke një propozim...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg194">Të lutem, propozimi juaj ishte: zonja Zhupa, këtë dëgjesë do ta bëjmë në janar, gjithashtu, shtove që do të jetë e para dëgjesë që ne do të bëjmë. Unë hodha dyshimin tim që ndoshta do të kemi shumë punë dhe ti do të thuash kështu. Dyshimin tim po e konfirmon, zoti Malaj, sepse ti thua: mos e vendos në janar. Çfarë të kushton që kjo dëgjesë të jetë në janar, kur ne datën do ta caktojmë bashkë?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg195">Unë dua angazhimin tuaj për të votuar, që të mos rri të votoj përsëri...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u84" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg196">Zonja Zhupa, si kryetare ke detyrimin që propozimin tim për t’i hequr dëgjesat nga kalendari i dhjetorit ta hedhësh në votim. Pra, hidhe në votim propozimin tim, dhe unë po them që e kam të gjithë dëshirën, qëllimin dhe objektivin që t’i bëjmë këto dëgjesa në janar; duhet të ulemi ne të dy që t’i shikojmë datat dhe t’i caktojmë në kalendar. Propozimi im për kalendarin e dhjetorit është: të hiqen nga dhjetori dhe të dyja palët do të ulemi të vendosim datat, ku e gjithë dëshira ime e madhe është që mundësisht ta bëjmë menjëherë të parën në janar. Ky ishte propozimi im.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg197">Të lutem, sipas Rregullores, ke për detyrë të hedhësh në votim propozimin tim për t’i hequr dëgjesat nga kalendari i muajit dhjetor.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg198">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u85" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg199">Zoti Malaj, në cilësinë e kryetares, dua t’ju informoj që ne kemi një kalendar, i cili mund të kishte dalë edhe nga puna ime personale, siç ma jep të drejtën Rregullorja, por nuk ka dalë, por ka dalë nga angazhimi i marrë publik dhe i dakordësuar me të gjithë komisionin dhe institucionet. Çdo fjalë e shkruar këtu në këtë kalendar ka pasur një dakordësi, pra nuk kam futur propozime të tjera të kryetares. Po ta shikoni, nuk është as projektligji im, pra nuk e kam futur projektligjin tim që të kalojë nga data 3 deri më 19, duke u dhënë prioritet banorëve para projektligjit tim, sepse mund të thosha: do të futet edhe projektligji im si kryetare e komisionit, por nuk e kam futur fare në kalendar, sepse kam respektuar dakordësinë që ne thamë për kalendarin.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg200">Kur ju vini e thoni e zihemi këtu një orë, sepse unë nuk jam dakord fare për në janar dhe, kur arrijmë që të votojmë dhe unë them që unë do të vë janarin, sepse nuk kam shumicën, siç propozoni ju, ti përsëri nuk do. A e kuptoni, zoti Malaj, ku jemi?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg201">Përsëri unë të them: dakord, se nuk kam vota dhe unë nuk kam se çfarë të votoj, sepse një anëtare jam këtu dhe të them që do ta vendosim në janar, siç propozon ti, ti më thua: unë tërhiqem nga propozimi im; unë të them fshije fare, pastaj në janar hajde se flasim dhe, po patëm kohë, ulemi bashkë që të shikojmë datën.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u86" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg202">Nuk është e vërtetë dhe po e ripërsëris.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u87" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg203">Ejani ta votojmë janarin dhe e mbyllim.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u88" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg204">Zonja Kryetare, bëra një propozim dhe po e them për herë të fundit, sepse po bëhet lojë fjalësh. Propozimi im ishte: të hiqen dëgjesat për arsyet që ju dhashë, të ngarkesës që ka me disa seanca dhe mbi 50 projektligje...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u89" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg205">E morëm vesh, u dakordësuam, do ta çojmë në janar, e thamë. Pse po kundërshton?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u90" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg206">Nuk mund ta votojmë sot. Të vijë kalendari i janarit dhe unë jam i pari...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u91" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg207">Jo, zotëri, ne nuk do të votojmë një datë sot, ne do të votojmë parimin që do ta kemi në janar.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u92" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg208">Zonja Kryetare, të lutem!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u93" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg209">Çfarë problemi ke që të jetë në janar?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u94" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg210">Nuk kam asnjë problem, por nuk mund ta votojmë sot atë që do të kemi në kalendar në janar. Po jua përsëris: unë nuk kam...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u95" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg211">Pse nuk mund ta votojmë? Kush na ndalon?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u96" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg212">Nuk mund ta votojmë, sepse do ta votojmë kur të kemi kalendarin e janarit.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u97" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg213">Kush na ndalon? Më thuaj: cila pikë e Rregullores na ndalon? Apo na ndalon Taulanti? Kush na ndalon, more zotëri?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u98" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg214">Taulanti nuk është këtu fare.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u99" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg215">Nuk është këtu, por është në mendjen dhe në zemrën tënde.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u100" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg216">Dakord, si ta mendoni ju.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg217">Meqenëse përmendët kryetarin e grupit, unë po ju them se kryetari i grupit është ai, i cili është konsultuar me mua në lidhje me këtë gjë, se kur do të jetë momenti i parë i mundshëm, sepse është në interesin e të gjithëve dhe në parim kemi rënë dakord se do të bëhet në janar.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u101" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg218">E shikoj sa të interesuar jeni!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u102" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg219">Duke qenë se jua dhashë shpjegimin, gjë të cilën e kishit merak, po ju them: ju lutem hidheni si propozim heqjen nga kalendari i dhjetorit, dhe unë...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u103" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg220">Më thuaj çfarë të pengon që ne ta miratojmë këtë që thua ti?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u104" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg221">Nuk më pengon asgjë, por ti...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u105" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg222">Shumë bukur atëherë: nuk të pengon asgjë, hajdeni ta miratojmë!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u106" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg223">Jo pra, jo, ti nuk mund të miratosh kalendarin e janarit tani.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u107" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg224">Nuk do të miratoj kalendarin e janarit. Unë do të miratoj një çështje, që do ta kemi brenda kalendarit të janarit.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u108" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg225">Zonja Zhupa, kur të bëjmë kalendarin e janarit, unë do të jem i pari që do të ulem me ju për të gjetur datën për dëgjesa.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u109" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg226">Edhe me master, dhe të kesh...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u110" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg227">Me master je ti, unë jam me doktoraturë.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u111" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg228">Unë jam me doktoraturë, me thënë të drejtën, por nuk e dija se ishe edhe ti, nisur nga niveli i arsyetimit.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u112" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg229">Nuk ke si ta dish. E kam bërë doktoraturën jashtë unë. Por tani më lërë të të shpjegoj unë diçka: të lutem, duke qenë se datat janë këto, unë po ju them se nuk kemi fare qëllim......</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u113" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg230">Po mirë pra, ikni!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg231">Po ikni, pra! Pse, me zor ju mbaj unë? Pse, për mua rri ti këtu, apo për interesin publik?</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg232">Nëse rri për mua, vazhdo!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg233">Për interesin publik, në mënyrë të pastër.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg234">Unë mund t’ju lë juve pesë minuta kohë që të konsultoheni me njëri-tjetrin, pasi shikoj se nuk jeni dakord as midis jush.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u114" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg235">Zonja kryetare, jemi shumë dakord.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u115" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg236">Konsultohuni pesë minuta.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u116" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg237">Zonja kryetare, hidheni në propozim!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u117" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg238">Unë nuk hedh në propozim, unë hedh në votim.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u118" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg239">Hidheni në votim propozimin tim, sepse e kam bërë dhjetë herë!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u119" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg240">Dakord jam.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u120" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg241">Atëherë, propozimi im është që të hiqen nga kalendari dëgjesat...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u121" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg242">Dhe të bëhen në janar?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u122" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg243">Jo, ky është juaji. Ju mund të bëni propozim më vete. Unë po ju them...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u123" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg244">Po ti je fare, o zotëri!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u124" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg245">Po dëgjoni pra: ta bëjmë në janar, por s’mund ta votojmë sot.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u125" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg246">Pse?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u126" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg247">Po jua shpjegoj se pse.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u127" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg248">Se s’do ti?!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u128" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg249">Jo. Sepse ka nevojë për dakordësi, ka nevojë për koordinim.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u129" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg250">Për çfarë dakordësie?! E kemi dakordësinë.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u130" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg251">Unë e di se ju doni ta bëni sa për të thënë, por unë dua që ta bëjmë tamam.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u131" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg252">E kemi dakordësinë unë dhe ti.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u132" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg253">Edhe një herë po ju them... Patjetër që e kemi, por duhet ta bëjmë tamam.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u133" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg254">Po çfarë do të diskutojmë tamam pra, tamam?!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u134" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg255">Po nuk bëhet kështu, pra!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u135" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg256">Si bëhet?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u136" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg257">Kur të hartojmë kalendarin e janarit...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u137" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg258">Ta shtyjmë për në shkurt?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u138" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg259">Jo pra, jo. Për mua mund ta nisim që nesër këtë punë, unë dhe ju...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u139" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg260">Nuk e nisim ne, por e voton komisioni.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u140" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg261">Po pra, po, do ta votojë komisioni kalendarin e janarit, kur të votohet. Tani kemi të dhjetorit. Ju lutem, sipas Rregullores keni detyrimin ta hidhni për votim propozimin tim për të hequr nga dhjetori seancat dëgjimore për projektin. Ky është propozimi im, që e kam bërë që në fillim. Ju lutem, hidheni në votim.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u141" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg262">Zoti Malaj, më vjen shumë keq që ne flasim, por nuk merremi vesh, për më tepër që flasim një gjuhë të përbashkët, gjuhën e bukur e të shenjtë shqipe.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg263">Tani, zoti Malaj, tani ora është 12. 30, dhe kemi që nga ora 11. 20 që diskutojmë në lidhje me seancën dëgjimore. Unë kisha qëndrimin tim për ta bërë në këtë projektkalendar, ndërsa ju që keni votat kishit qëndrimin për ta bërë në janar. Unë që nuk i kam votat them që duhet të hedhim propozimin tuaj në votim në lidhje me dëgjesën, që ta heqim nga ky kalendar dhe ta caktojmë në janar. Në momentin kur të vijë kalendari i janarit, ne do të kemi brenda dëgjesën për t’u përcaktuar data, por do të kemi brenda edhe projektligje të tjera për të përcaktuar data.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg264">Tani, ku qëndron problemi këtu?</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg265">Po, zoti Kadeli!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u142" ana="#regular" who="#AL_PERS_AdmirKadeli">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg266">Zonja kryetare, që ta thjeshtojmë këtë, a mund ta hidhni në votim edhe propozimin tuaj, edhe propozimin e zotit Malaj, dhe të vendosë komisioni? Meqenëse problemi kryesor janë votat në komision, ju lutem hidhni propozimin tuaj në votim, e pastaj hedhim në votim edhe propozimin e zotit Malaj, nënkryetarit të komisionit.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg267">Atëherë hidheni njërin propozim. është shumë e thjeshtë. Rregullorja thotë se propozimi i anëtarit të komisionit hidhet për votim. Nuk mund të vazhdojmë kështu. Ju lutem!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg268">Faleminderit!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u143" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg269">Zoti Kadeli, propozimi ishte që ne të miratojmë projektkalendarin me konsensus. Që të arrijmë ta miratojmë me konsensus, unë shkova te propozimi i zotit Malaj, sepse e di që propozimi im do të votohej kundër. Nëse unë them ta bëjmë tani, në dhjetor, të shtatë ju që jeni këtu do të votonit kundër, apo jo? Absolutisht po, sepse kaq e kuptoj.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg270">Do të votoni kundër. Tani, meqenëse propozimi im do të votohej kundër, dhe nuk është në interesin tim të bëjmë votim për hir të votimit, unë do të hedh për votim propozimin e zotit Malaj, që dëgjesa të shtyhet për në janar.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg271">Po ky ishte propozimi i zotit Malaj. Nuk ka propozim tjetër. Ai thotë që thjesht të mos bëhet dëgjesa. Kësmet kur të bëhet pastaj.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg272">Ky është propozimi. Kur s’ka propozimi datë, do të thotë që thjesht të mos bëhet. Kaq e thjeshtë është, se ne jemi të gjithë të rritur, të vaksinuar, me aftësi për të kuptuar e për t’u shprehur.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg273">Zoti Pashai, unë po shkoj tek ajo që kërkuat ju. Ju s’doni as atë që kërkoni vetë. E kuptoni sa rëndë jeni? Pra, ju kërkoni një gjë, dhe kur them “ju” e kam për zotin Malaj. Zoti Malaj e hap komisionin dhe thotë: marr angazhim sublim, që do ta bëjmë në janar. Pastaj thotë: pavarësisht angazhimit tim sublim, të mos e vëmë për në janar, se unë s’do ta mbaj dot, kështu që le ta ruaj sadopak fytyrën.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg274">Sepse i kam dhënë besim në tetor, por nuk e bëri në nëntor. Se i kam dhënë në nëntor, por nuk e bëri në dhjetor.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u144" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg275">Asnjëherë nuk e kemi bërë.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u145" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg276">Dhe siç ka thënë populli i mençur shqiptar: hera e parë është faji i atij, por herën e dytë është faji im pastaj, që besoj zotin Malaj. Kështu që, unë nuk dua të jem fajtore.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u146" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg277">Zonja kryetare...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u147" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg278">Dua të jem e pafajshme.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u148" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg279">Edhe një herë, që të mos bëjmë lojë fjalësh...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u149" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg280">Po, zoti Malaj.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u150" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg281">Që të mos bëjmë lojë fjalësh...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u151" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg282">Jo, lojë fjalësh nuk po bëjmë ne, por po bën ti. Ti i shkreti je në ngërç, se thua ndryshe në fillim, ndryshe në 11. 20, ndryshe në 12. 20.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u152" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg283">Nuk jam fare as në ngërç, as i shkretë, as i shqetësuar, as i mërzitur. Jam këtu...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u153" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg284">Je në hall.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u154" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg285">Jam këtu për të gjetur zgjidhjen ideale për qytetarët. Nuk jam në hall, sepse jam vetë i shtatë apo i tetë këtu. Ju jeni vetëm dhe s’po më dëgjoni.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u155" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg286">Jo, se s’do të zihemi, nuk do të bëjmë grusht, që thua se je vetë i shtatë e i tetë. Ne me forcën e argumentit do të flasim.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u156" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg287">Ne këtu zihemi me argumente e me vota, zonjë, nuk zihemi me grushte.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u157" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg288">Mos thuaj se je vetë i shtati atëherë.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u158" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg289">Nuk jam zënë me grushte kur kam qenë në moshë tjetër, jo sot.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u159" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg290">Pikërisht!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u160" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg291">Të lutem, më dëgjo deri në fund. Propozimi im ishte shumë i thjeshtë, dhe po jua përsëris... Jo, dëgjesat do t’i bëjmë...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u161" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg292">Në janar.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u162" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg293">Propozimi im ishte... Tani, ti do të hysh te propozimi im. Imagjinoje.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u163" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg294">Po e bëre një herë propozimin. Në shtatë herë, keni bërë shtatë propozime të ndryshme.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u164" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg295">Propozimi im ishte: të hiqen nga kalendari i dhjetorit. Në kalendarin e janarit, për të cilin unë do të jem i pari që do të loboj, do të kërkoj...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u165" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg296">Do të lobosh ti, kur ta miratojnë, ë?!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u166" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg297">Patjetër, që ta miratojmë.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u167" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg298">Nuk do të të lërë Balla Junior, Balla Senior.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u168" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg299">Do t’i koordinojmë punët me institucionet, zonjë, me gjithë ju.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg300">Më lini të mbaroj.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u169" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg301">Ashtu thua ti, por nuk do të mbahet, këtu do të jemi.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u170" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg302">Dëgjoni, dëgjoni! Po nëse mbahem unë, ku do të veni ju?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg303">Po dëgjomëni mua, pra!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg304">Unë po ju them se nuk është fare çështje burrnie kjo, se e bënim edhe në dhjetor ne, por duam ta bëjmë tamam.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u171" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg305">E di, e di. Doni ta bëni tamam.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u172" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg306">Po pra, po.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u173" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg307">Po tamam, pra, do ta bëjmë.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u174" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg308">Do ta bëjmë dëgjesën ashtu siç duhet.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u175" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg309">Tamam do ta bëjmë.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u176" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg310">Ashtu siç duhet.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u177" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg311">Të japim garanci se do ta bëjmë mëse tamam.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u178" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg312">Zonja kryetare, ju lutem, hidheni në votimi propozimin tim për të hequr nga kalendari i dhjetorit dëgjesat për TID-in.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u179" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg313">T’i bëjmë në janar?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u180" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg314">Kaq është propozimi im.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u181" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg315">Që t’i bëjmë kur?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u182" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg316">Kaq është propozimi im. Hidheni në votim!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u183" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg317">Po kur t’i bëjmë?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u184" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg318">Hidhe në votim! Se unë ta thashë dhjetë herë se kur dua që ta bëjmë, por s’mund ta votojmë sot.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u185" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg319">Po në janar, pra. Pse të mos e votojmë sot?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u186" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg320">Nuk mund ta votojmë sot, sepse të bëra një propozim, të cilin je e detyruar ta hedhësh në votim. Nuk kam asnjë qëllim të keq në këtë mes.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u187" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg321">Unë do t’i hedh në votim të dy propozimet e tua, sepse ke bërë dy propozime, që nga fillimi.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u188" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg322">S’është e vërtetë. Unë kam vetëm një propozim.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u189" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg323">Po, zoti Kurti!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u190" ana="#regular" who="#AL_PERS_RamionKurti">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg324">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg325">Tani, askush nga ne këtu është kundër dëgjesës publike. Problemi është se qoftë nga ministria, qoftë nga bashkia, ne nuk kemi një bazë materiale. Ne duam të shohim dokumentacionin...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg326">Të lutem, mos më ndërprit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg327">Ne duam të shohim gjithë dokumentacionin, e pasi të shikojmë dokumentacionin, mund të ulemi e të diskutojmë se kur do të vendosim datën për të bërë seancë dëgjimore. E them me shumë sinqeritet se mënyra si po e trajtoni dhe mënyra si e keni drejtuar këtë komision sot lë shumë për të dëshiruar. Mua më vjen shumë keq, sepse është hera e parë për mua, si deputet i ri, në dy muaj e gjysmë, që ndodhem përballë këtij fakti, që në një komision të tillë diskutohet një orë rresht kalendari, duke mos u hedhur në votim propozimi i kolegut. Kësisoj, unë mendoj dhe besoj se ne duhet të marrim një bazë materiale, e pastaj të shikojmë procedurat e tjera.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg328">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u191" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg329">Faleminderit, zoti Kurti!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg330">Thjesht për çështje institucionale dua t’ju them se ka ndodhur që diskutimet për projektkalendarin të kenë zgjatur edhe katër orë e gjysmë. Kësisoj, merreni me qetësi, pa dashuri, ta diskutojmë dhe të kemi mundësi të gjejmë zgjidhjen më të mirë. Ajo që thoni ju...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u192" ana="#regular" who="#AL_PERS_ArkendBalla">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg331">Kryetare, neve na duhet një bazë materiale.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u193" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg332">Ja, se nuk jua dhashë fjalën. Po të doni jua jap fjalën.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg333">Ju e thatë propozimin tuaj dhe unë jam shumë dakord që ta marrim bazën materiale, por që ta marrim bazën materiale duhet t’i drejtohemi ministrisë dhe t’i themi se kemi këtë dëgjesë. E që t’i themi se kemi këtë dëgjesë, duhet t’i themi edhe se kur e kemi. Unë them se me miratimin tuaj koordinatorja t’i drejtohet ministrisë dhe bashkisë, e t’u thotë se në janar, meqenëse ju propozoni në janar, gjë për të cilën besoj se dakordësohemi, do të bëjmë një dëgjesë me ju, pa datë. A mundeni që brenda dhjetorit të na sillni materialet e duhura, që ju të keni përsëri tri javë kohë? Besoj se këtu dakordësohemi, që bashkia dhe ministria të sjellin materialet e duhura për këtë. Arrijmë në këtë dakordësi dhe e heqim këtë nga kalendari, ashtu siç propozon zoti Malaj.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg334">Pra, ideja ime dhe beteja jonë e përbashkët, zoti Kurti, është që ne ta nisim, të japim një shenjë se jemi seriozë në propozimin që bëjmë. Propozimi juaj është i mirë. Ne i drejtohemi me një kërkesë bashkisë Durrës dhe ministrisë, nëpërmjet koordinatores së komisionit, për t’i thënë që brenda gjithë muajit dhjetor të na sjellin materialet e duhura, në lidhje me dëgjesën që do të zhvillojmë në janar për projektin TID. Bashkia le të sjellë çfarë të dojë. Mua më kanë sjellë disa materiale, me thënë të drejtën, dhe bashkia ka qenë edhe brenda afatit. Ministria nuk ka qenë brenda afatit, por e ka sjellë. Pra, të sjellin materialet, që të jenë për gjithë komisionin. Jam shumë dakord me këtë; unë nuk ju kundërshtoj në lidhje me këtë aspekt. Atëherë, votojmë këtë propozim, dhe vazhdojmë. Në fund do të miratojmë kalendarin.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u194" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg335">Ka një rend propozimi, zonja kryetare! Unë kam bërë një propozim si nënkryetar i këtij komisioni.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u195" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg336">Po pra, atë do të votojmë, propozimin tënd.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u196" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg337">Hidh në votim propozimin, që ta heqim nga kalendari i dhjetorit. Kaq.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u197" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg338">Atë po themi, pra!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u198" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg339">Nuk kam asnjë dëshirë të shtyj punimet.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u199" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg340">Zoti Malaj, ju nuk keni monopolin e propozimeve. Mundësinë për të propozuar e kanë të gjithë deputetët. Zoti Balla tha diçka, të cilën e përforcoi edhe zoti Kurti, që bën sens në pikëpamjen e dokumentacionit. Duke qenë se unë vetë...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg341">Kush bën sens, zoti Balla? Bën sens që të marrim një informacion paraprak.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg342">Qëparë ju thatë se në çfarë date duan të vijnë ata. Ne nuk i pyesim ata se në çfarë date duan të vijnë.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg343">Nuk dakordësohem unë me ata, fare! Unë u them që do të vini këtu...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg344">Po e kanë detyrim, zoti Balla, e kanë detyrim për të ardhur.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg345">Prandaj them. Ata e kanë detyrim për të ardhur dhe ne do t’u japim datat. Kësisoj, para se të kalojmë kalendarin...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg346">Mirë pra, unë i thashë: mund të jemi të hapur për çdo datë.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg347">Atëherë, ne do të bëjmë këtë zgjidhje për të dalë nga ngërçi.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg348">Zgjidhja do të jetë kjo: ne dakordësohemi, pa pasur nevojë për votim, që koordinatorja e komisionit do të nisë një e-mail në bashkinë Durrës e në ministri.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg349">S’ka nevojë për votim, pra. Këtë po them.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg350">E thamë me mikrofon, dhe është e bërë, edhe Arjana është prezente këtu, për t’i kërkuar një informacion brenda dhjetorit, që ata të kenë një muaj kohë. Më pas do të shpërndahet tek ju, për t’u thënë atyre që ne do të zhvillojmë dëgjesën në janar, e më pas do të jetë objekt i kalendarit të janarit. Pra, ta heqim nga ky kalendar.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg351">Tani po hedhim në votim kalendarin pa dëgjesën.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u200" ana="#regular" who="#AL_PERS_RamionKurti">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg352">Kryetare, të lutem!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u201" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg353">Pa dëgjesën, e kaq.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u202" ana="#regular" who="#AL_PERS_RamionKurti">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg354">Logjikisht, ajo që unë kërkova, e që në fakt edhe ju e përsëritët. Ajo që unë kërkova, e që në fakt edhe ju e përsëritët, bën sens. Ajo që nuk bën sens është: si mund të vijë një kalendar, kur materialin e projektit e keni vetëm ju? E kuptoni për çfarë keni ardhur në këtë komision sot? E kuptoni për çfarë keni ardhur?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u203" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg355">Po.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u204" ana="#regular" who="#AL_PERS_RamionKurti">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg356">Pra, ju keni ardhur sot në këtë komision vetëm e vetëm për të trajtuar çështje politike, sepse sapo e rrëzuat veten tuaj me fjalinë e pakmëparshme, kur thatë se në fakt përbën sens propozimi i kolegut për të parë një bazë materiale, ndërkohë që na propozoni një kalendar, në lidhje me të cilin ne nuk kemi asnjë dokumentacion.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u205" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg357">Po, zoti Kurti! Faleminderit shumë që e ngritët çështjen!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg358">E para është problematikë e deputetëve të Durrësit, të cilët duhej të ishin të informuar...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg359">Më lërë ta përfundoj mendimin!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg360">Edhe të Fierit, edhe të Tiranës, edhe të Vlorës.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg361">Më lërë të përfundoj, se jam shumë racionale.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg362">Së pari, deputetët e Durrësit duhej të kishin gjithë informacionin, të cilin ta ndanin me grupin parlamentar ku bëjnë pjesë, siç e kanë bërë deputetët tanë, në fakt. Nuk duhet të presin ta marr unë informacionin për ata, por ta kenë informacionin të plotë dhe ta ndajnë me kolegët e komisionit. Megjithatë, për sa kohë që nuk e kanë bërë detyrën, kjo nuk është çështja ime.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg363">Së dyti, unë propozova...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg364">Po nuk e kemi, tha zoti Kurti. Në qoftë se e keni...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg365">Prandaj po them: ndajini materialet.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg366">Më lërë të mbaroj, e pastaj ta jap fjalën.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u206" ana="#regular" who="#AL_PERS_RamionKurti">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg367">Jo, nuk mund të mbarosh, sepse po dezinformon...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u207" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg368">Mund ta mbaroj, sepse nuk po dezinformoj fare, por po përsëris atë që sapo thatë ju.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg369">Atë që sapo tha zoti Kurti. Pra, kjo ishte e para. Nëse ju ma rrëzoni këtë, atëherë jeni në linjën time: që ju keni informacion, ndaj ne mund ta bëjmë shumë mirë dëgjesën. Pra, mendoj se nga të dyja linjat jam me të drejtën. Pse? Sepse edhe nëse do të ishim dakordësuar, zoti Kurti, për datat 16 e 17 dhjetor, do të ketë kohë të mjaftueshme të marrin informacion deputetët që s’janë të informuar. Se ju keni kaluar për dy ditë paketën fiskale, zoti Kurti. Nuk është më pak e rëndësishme. Kur opozita ju ka kundërshtuar duke ju thënë: si do t’u dalë koha deputetëve që të lexojnë 15 projektligje, ju thatë: ne jemi shumë të shkathët, i bëjmë. Kësisoj, me po atë shkathtësi që kaloni paketën fiskale për tri ditë, mund të lexoni edhe materialet e Durrësit për një javë.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg370">Pra, ju do t’i kishit, zoti Kurti, pasi të miratonim dëgjesën, në momentin kur ne të miratojmë dëgjesën. Sepse ne nuk marrim materiale pa i miratuar komisioni. Fakti që tani që do të marrim materiale, është me konsensusin e komisionit. Unë nuk marr materiale në emër të komisionit, pa marrë miratimin e komisionit. Unë marr materiale vetëm në emrin tim, pa marrë miratimin tuaj.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg371">Ky është rregulli bazë i parlamentit. Unë nuk shfrytëzoj karrigen time si deputete...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg372">Nuk e shfrytëzoj kurrë për të folur në emrin tuaj. Unë flas në emrin tim. Në emrin tuaj flas vetëm atëherë kur jam e autorizuar nga Rregullorja ose nga ju. Kjo, që të jemi të qartë. Prandaj, atë që thatë ju nuk jua lejova, sepse është alibi. Nëse ne do të vendosnim bashkërisht datën 16 apo 17, që sot sekretaria do të lidhej, për t’i dhënë afat datën 9 dhjetor, e për të marrë materialet, me qëllim që nga data 9 dhjetor deri në datën 16 të kishit materialet nga bashkia. Sepse kështu, në këtë afat kohe kemi marrë çdo material, të buxhetit, të paketës fiskale e çdo material tjetër. Vetëm për Durrësin e doni dy muaj para. Kjo tregon qartësisht se është një alibi.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg373">Kalojmë në procesin e votimit, pasi u dakordësuam në lidhje me pjesën e materialeve. Për mua ishte e rëndësishme, sepse edhe në komunikimin shkresor që do të bëhet, tregon vullnetin për ta bërë dëgjesën.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg374">Atëherë do të miratojmë projektkalendarin me të gjitha pikat, duke hequr seancën dëgjimore me projektin TID, duke e zhvendosur këtë në janar, por pa e votuar, pasi do ta votojmë në janar.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u208" ana="#regular" who="#AL_PERS_RamionKurti">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg375">Më fal, vetëm një sqarim: këto datat e projektligjeve dhe oraret a mund të mos i specifikojmë?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u209" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg376">Një sekondë!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg377">Në lidhje me datat kemi disa detyrime, që nuk mund t’i zhbëjmë, sepse kur të futet në seancë më datë 11 dhjetor, ka një detyrim, sipas të cilit vetëm të martën mund ta miratosh. Dita e hënë, data 8 dhjetor është pushim zyrtar. Më datë 10 nuk e miratojmë dot, sepse nuk e fusim dot në seancë. Kësisoj ngelet vetëm data 9, nuk kemi opsion tjetër.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u210" ana="#regular" who="#AL_PERS_RamionKurti">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg378">A s’mund ta lëmë pa e specifikuar datën?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u211" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg379">Nuk mund ta lëmë pa specifikuar datën për ligjin e diasporës.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u212" ana="#regular" who="#AL_PERS_RamionKurti">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg380">Jo ligjin e diasporës, e kam fjalën për ligjin e propozuar nga zonja Kushi.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-12-03-6.u213" ana="#chair" who="#AL_PERS_InaZhupa">
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg381">Me zonjën Kushi jemi dakordësuar.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg382">Më lejoni t’jua sqaroj. Data 9 është e detyrueshme, dhe nuk e ndryshojmë dot, sepse s’na e lë kalendari. Në lidhje me datë 10 është dakordësuar edhe orari, me zonjën Kushi. Është caktuar ora 1, sepse para kësaj ore kishte aktivitet.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg383">Sa i përket datës 15, është seancë dëgjimore dhe nuk na prish punë. Datën 16 mund ta lëmë opsionale, sepse varet nga komisionet e tjera.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg384">Ne në dorë e kemi. Vetëm në rastet kur kemi detyrime nuk i lëvizim dot.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg385">Tani, të nderuar kolegë, e hedhim në votim projektkalendarin.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg386">Kush është dakord?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg387">Po, pra, pa seancën dëgjimore në dhjetor, por me detyrimin për ta zhvilluar në janar.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg388">Jo, pra, se nuk e votojmë.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg389">Jo me detyrimin, por me objektivin dhe dëshirën për ta bërë në janar. Gjithashtu, edhe me besën e Erionit, që do ta mbajë fjalën.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg390">Në rregull, e votojmë!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg391">Në rregull. Miratohet!</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg392">Shumë faleminderit, të nderuar kolegë!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg393">Unë u bashkova me mendimin që të çojmë materialet, do të kërkojmë materiale deri në janar, dhe do të bëjmë seancën e radhës. Unë nuk kam vota, zoti Balla, por unë votova që ta bëjmë seancën në janar.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg394">Tani mund ta mbyllim mbledhjen.</seg>
+          <seg xml:id="ParlaMint-AL_2025-12-03-6.seg395">Faleminderit!</seg>
           <note type="comment">MBYLLET MBLEDHJA</note>
         </u>
       </div>

@@ -18,6 +18,7 @@ from typing import Dict, List, Optional, Set
 import requests
 
 from .config import DEFAULT_CRAWL_FROM_DATE
+from .error_logger import DEFAULT_ERROR_LOG, ProcessingErrorLogger
 from .utils import guess_date_from_url
 
 OUTPUT_FILE = Path("pdf_urls.json")
@@ -132,6 +133,13 @@ def crawl_pdf_urls_api(
 
         if docs is None:
             print(f"[WARN] Direct API query failed at $skip={skip}: {last_err}", file=sys.stderr)
+            ProcessingErrorLogger(DEFAULT_ERROR_LOG).log(
+                stage="crawl_api",
+                error_type=type(last_err).__name__ if last_err else "APIError",
+                url=f"{API_URL}?$skip={skip}&$top={batch_size}",
+                filename="",
+                detail=f"Kuvendi REST API query failed at $skip={skip}: {last_err}",
+            )
             break
 
         if not docs:

@@ -1,0 +1,940 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2026-04-07-4" xml:lang="sq" ana="#parla.sitting #reference">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2026-04-07</title>
+        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2026-04-07</title>
+        <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
+        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <respStmt>
+          <resp xml:lang="sq">Përgatitur nga</resp>
+          <resp xml:lang="en">Prepared by</resp>
+          <name>ParlaMint-AL</name>
+        </respStmt>
+        <funder>
+          <orgName xml:lang="sq">CLARIN ERIC</orgName>
+          <orgName xml:lang="en">CLARIN ERIC</orgName>
+        </funder>
+      </titleStmt>
+      <editionStmt>
+        <edition>5.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="104" xml:lang="sq">104 fjalime</measure>
+        <measure unit="speeches" quantity="104" xml:lang="en">104 speeches</measure>
+        <measure unit="words" quantity="14987" xml:lang="sq">14987 fjalë</measure>
+        <measure unit="words" quantity="14987" xml:lang="en">14987 words</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>Kuvendi i Shqipërisë; CLARIN ERIC</publisher>
+        <idno type="URI" subtype="handle">http://hdl.handle.net/11356/2004</idno>
+        <availability status="free">
+          <licence>https://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="sq">Ky punim publikohet nën licencën Creative Commons Attribution 4.0 International License (CC BY 4.0).</p>
+          <p xml:lang="en">This work is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).</p>
+        </availability>
+        <date when="2026-08-28">2026-08-28</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title type="main" xml:lang="sq">Procesverbal i Kuvendit të Shqipërisë</title>
+          <idno type="URI">https://kuvendiwebfiles.blob.core.windows.net/webfiles/202605051115110101Procesverbal%2C datë 7.4.2026.pdf</idno>
+          <date when="2026-04-07">2026-04-07</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="sq">ParlaMint-AL: korpus i krahasueshëm i seancave parlamentare, i përputhshëm me ParlaMint v5.</p>
+        <p xml:lang="en">ParlaMint-AL: comparable parliamentary corpus of Albania, conforming to ParlaMint v5.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="text" occurs="1" />
+          <tagUsage gi="body" occurs="1" />
+          <tagUsage gi="div" occurs="1" />
+          <tagUsage gi="note" occurs="1" />
+          <tagUsage gi="u" occurs="104" />
+          <tagUsage gi="seg" occurs="394" />
+          <tagUsage gi="vocal" occurs="83" />
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="address">Kuvendi i Shqipërisë</name>
+          <name type="city">Tiranë</name>
+          <name type="country" key="AL">Albania</name>
+          <date when="2026-04-07">2026-04-07</date>
+        </setting>
+      </settingDesc>
+      <langUsage>
+        <language ident="sq" xml:lang="sq">shqip</language>
+        <language ident="en" xml:lang="en">English</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-08-28">: Initial conversion to ParlaMint 5.0 TEI XML.<name>ParlaMint-AL</name></change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#reference">
+    <body>
+      <div type="debateSection">
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u1" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg1">Mirëdita, të nderuar kolegë!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg2">Meqenëse plotësohet kuorumi, sipas përcaktimeve në Rregullore, e deklaroj të hapur mbledhjen e Konferencës së Kryetarëve.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg3">Në bazë të urdhrit nr. 22, datë 3.4.2026, në mbështetje të nenit 7, pika 6, neneve 12, 25, 27 të Rregullores së Kuvendit, kam thirrur Konferencën e Kryetarëve me këtë rend dite: shqyrtimin e projektkalendarit të punimeve të Kuvendit për periudhën 13 prill - 30 prill 2026; shqyrtimin e kërkesës së paraqitur nga 39 deputetë të Grupit Parlamentar të Partisë së Lirisë dhe Grupit Parlamentar të Partisë Demokratike “Për krijimin e komisionit hetimor të Kuvendit “Për kontrollin e ligjshmërisë së veprimeve të Autoritetit Rrugor Shqiptar për realizimin e investimeve në infrastrukturën rrugore””; shqyrtimin e kërkesës së paraqitur nga Grupi Parlamentar i Partisë Demokratike “Për krijimin e komisionit hetimor të Kuvendit “Për kontrollin e ligjshmërisë në funksionimin e Agjencisë Kombëtare të Shoqërisë së Informacionit, AKSHI-t, për vlerësimin e sigurisë kibernetike dhe mbrojtjes së të dhënave të qytetarëve, si dhe për analizimin e rreziqeve për sigurinë kombëtare dhe detyrimet e Shqipërisë, si vend anëtar i NATO-s””.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg4">Shërbimi i Seancës Plenare ju ka nisur elektronikisht urdhrin dhe dokumentacionin për mbledhjen e kësaj Konference.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg5">Fillojmë me diskutimin e çështjes së parë të rendit të ditës: shqyrtimin e projektkalendarit të punimeve të Kuvendit për periudhën 13 prill -30 prill 2026.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg6">Draftkalendari përfshin një pjesë të programit të punës, kryesisht nisma që janë depozituar më parë, duke përfshirë nismat e deputetëve, por edhe nismat që, në bazë të nenit 69, pika 3, të Rregullores së Kuvendit, kanë kaluar 2 javë nga paraqitja e tyre.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg7">Në hartimin e këtyre dokumenteve janë marrë parasysh edhe kërkesat e bëra nga Këshilli i Ministrave. Gjithsesi, kjo nuk i pengon komisionet që të shqyrtojnë çështjet e papërfshira në kalendar.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg8">Draftkalendari përmban pjesën e projektligjeve të përfshira në program, konkretisht janë përfshirë: 13 nisma nga Këshilli i Ministrave, 25 nisma deputetësh, 3 nisma nga zgjedhësit, 3 projektvendime për kandidatura për institucionet kushtetuese dhe të krijuara me ligj, 1 kërkesë për miratim strukture nga institucionet kushtetuese dhe të krijuara me ligj, 9 raporte nga institucionet kushtetuese dhe të krijuara me ligj, 11 interpelanca, 3 seanca pyetje-përgjigje, si dhe janë planifikuar 3 seanca plenare në datat 16, 27 dhe 30 prill.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg9">Në bazë të nenit 40/1 të Rregullores së Kuvendit, data 23 prill është planifikuar të jetë në dispozicion të deputetëve dhe grupeve parlamentare dedikuar problematikave që kanë zgjedhësit në qarqe ose zona zgjedhore, pra është Javë e Gjelbër.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg10">Kërkoj mendimin tuaj për këtë çështje të rendit të ditës.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg11">Kush dëshiron të shprehet nga anëtarët e Konferencës për projektkalendarin?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg12">Po, zoti Balla.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u2" ana="#regular" who="#AL_PERS_TaulantBalla">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg13">Nuk do të flas për përmbajtjen, por për kalendarin, si këndvështrim datash.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg14">Duke qenë se koncepti i Javës së Gjelbër ka qenë një koncept i ndërlidhur me fundin e muajit, dhe praktikisht, sipas asaj që është paraqitur, kemi një ndërprerje të punës gjatë muajit prill për të bërë Javë të Gjelbër, gjë që do të ishte joefikase për punën e Kuvendit. Ndaj, unë propozoj që edhe data 23 të jetë javë pune për Kuvendin, ndërsa java që mban datën 30 të jetë Javë e Gjelbër. Kështu që, kemi 3 javë intensive pune parlamentare, po të kemi parasysh edhe shumë çështje që kemi në dispozicion, dhe në datën 30 të bëhet Java e Gjelbër. Pastaj në maj hyjmë në normalitet, me datat 7, 14 dhe 21, si data të punës kuvendore.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg15">Kur të diskutojmë për çështjen që patëm në seancë plenare, për mbajtjen e debatit për integrimin...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u3" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg16">Përpara se të shkojmë aty, të mbyllim çështjen e kalendarit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg17">A ka mendime të tjera për kalendarin, propozime?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u4" ana="#regular" who="#AL_PERS_GazmentBardhi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg18">Zoti Kryetar,</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg19">Rregulli i përcaktuar në Rregullore është që ka tri seanca plenare dhe seanca e katërt është Javë e Gjelbër. Ne për muajin përkatës, pra për prillin, kemi planifikuar tri seanca, që do t’i kryejmë, pra seancën e datës 2, që e kemi bërë, seancën e datës 9 dhe seancën e datës 16.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg20">Kështu që, Java e Gjelbër i bie në javën e seancës së katërt, që i bie data 23. Ndaj nuk mund të akumulojmë, sepse edhe rregulli i seancës për zgjedhësit është prishur, nuk e di arsyen pse.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg21">Pra, që nga nisja e kësaj legjislature janë zhvilluar vetëm tri seanca për çështjet që lidhen me zgjedhësit, ndërkohë kemi kryer veprimtari 6 muaj në Kuvend. Kështu që, prishja e rregullit...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg22">Shikoni procesverbalet dhe do të vini re që janë realizuar vetëm 3 seanca për çështje të zgjedhësve.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg23">Dy muajt e parë i kemi prishur për shkak të raportimeve të institucioneve të pavarura, 1 javë e kemi anuluar për arsye objektive, do të thosha, dhe në këtë legjislaturë gjithsej kemi realizuar vetëm 3 seanca dedikuar zgjedhësve.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg24">Unë mendoj se rregullin: 3 seanca pune dhe 1 javë dedikuar për zgjedhësit nuk duhet ta prishim, sepse ky është rregulli që na dikton Rregullorja e Kuvendit.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u5" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg25">I gjithë diskutimi është: a do të jetë java e datës 23 apo java e datës 30, pra nuk është se po shmanget ndonjë javë.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg26">A ka diskutime të tjera për kalendarin?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u6" ana="#regular" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg27">Unë kam dy çështje për kalendarin.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg28">Në pikën e dytë ne kemi vënë projektligjin “Për disa ndryshime dhe shtesa në ligjin nr.52/2014 “Për veprimtarinë e sigurimit dhe të risigurimit”. Herën e kaluar ramë dakord ta linim pa afat, ju keni vënë datën 30 prill, por neve na duhet ta shohim nëse ligji është bërë gati.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg29">Ndaj, unë do të propozoja ta lëmë prapë pa afat, siç morëm vendimin në mbledhjen e kaluar të Konferencës së Kryetarëve.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg30">Për pikën 7, që është projektligji “Për ratifikimin e protokollit shtesë 7 për zgjidhjen e mosmarrëveshjeve të marrëveshjes për amendimin dhe aderimin në Marrëveshjen e Tregtisë së Lirë të Europës Qendrore, ratifikuar me ligjin nr.9696, datë 21.3.2007”, propozoj që Komisioni i Ekonomisë të jetë komision përgjegjës.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg31">Është pika 7 e kalendarit, e cila ka një ratifikim protokolli shtesë për tregtinë e lirë...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg32">Është pika 2, ku thuhet që të jetë pa afat sa të bëhet gati, ndërsa te pika 7 të thuhet që Komisioni i Ekonomisë të jetë përgjegjës, meqë ndjek të gjitha protokollet e tregtisë.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u7" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg33">A keni propozime të tjera për kalendarin?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg34">Urdhëroni!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u8" ana="#regular" who="#AL_PERS_JoridaTabaku">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg35">Zoti Kryetar, disa projektligje, propozime të deputetëve, janë pa datë. Kanë kaluar nga programi te kalendari. Këtu u referohem kryesisht projektligjit për Kodin e Procedurës Penale, ndryshimeve në nenin 242, propozuar nga deputetët Balla, Manja dhe Rama.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg36">A ka një datë për seancën?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u9" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg37">Ndërkohë, komisioni mund të vijojë me shqyrtimin.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u10" ana="#regular" who="#AL_PERS_JoridaTabaku">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg38">Do të doja të dija: a vazhdon qëllimi për këtë? Për këtë doja të sigurohesha.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u11" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg39">Zonja Tabaku, nuk ju flas dot në emër të qeverisë, por po flas në emër të procedurave të Kuvendit. Komisioni mund të vazhdojë shqyrtimin.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg40">Nëse nuk ka propozime të tjera...</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg41">Kemi tri propozime: propozimin e zotit Balla për Javën e Gjelbër, për të cilën, praktikisht, seanca është parashikuar në datën 30 prill, që i bie ditë e enjte, dhe në datën 23 prill të jetë seanca plenare; propozimi i zonjës Ekonomi për pikën 2, që në kalendar të jetë pa afat, si dhe për pikën 7, që Komisioni për Ekonominë dhe Financat të jetë komision përgjegjës.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg42">A jeni dakord me projektkalendarin, me këto tri propozime?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg43">Jeni kundër?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg44">Jo, nuk ka ndodhur ndonjëherë, për shkak të agjendës së kryetarëve të grupeve parlamentare.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg45">Kjo është demokracia; është numër.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u12" ana="#regular" who="#AL_PERS_GazmentBardhi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg46">Jo, demokracia është numër sipas rregullave. Kjo që sapo thatë, është një provokim shumë i rëndë, zoti Kryetar.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u13" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg47">Nuk është fare provokim.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u14" ana="#regular" who="#AL_PERS_GazmentBardhi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg48">Një provokim shumë i rëndë.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u15" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg49">Ju po thoni: pse ato që unë propozoj nuk miratohen?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u16" ana="#regular" who="#AL_PERS_GazmentBardhi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg50">Demokraci do të thotë: numër sipas rregullave.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u17" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg51">Kjo nuk ju pengon të flisni.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u18" ana="#regular" who="#AL_PERS_GazmentBardhi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg52">Prandaj Kuvendi ka një Rregullore, që ju të mos abuzoni me numrat, që t’ju mbajë ju, me numrat që keni, brenda rregullave që janë shkruar në ligj.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u19" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg53">Dakord. Keni të drejtë!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u20" ana="#regular" who="#AL_PERS_GazmentBardhi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg54">Ju nuk pyesni as për ligj dhe as për Kushtetutë. Unë po ju citoj se çfarë thotë Rregullorja. Na jepni një shpjegim: pse duhet të shkelet Rregullorja? Për estetikë?!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u21" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg55">Absolutisht, nuk është shkelur dhe nuk do të shkelet asnjëherë!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u22" ana="#regular" who="#AL_PERS_GazmentBardhi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg56">Po e shkelni, pra, Rregulloren!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u23" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg57">Fjala për zotin Balla.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u24" ana="#regular" who="#AL_PERS_TaulantBalla">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg58">Kurrsesi nuk po e shkelim Rregulloren. Ka një nen në Rregullore, neni 40/1 “Programimi i veprimtarisë parlamentare”, në të cilin thuhet se programimi i veprimtarisë parlamentare zbatohet për tri javë të njëpasnjëshme kalendarike; është e vërtetë. Ndërkohë, po në këtë nen, kur e kemi shkruar, kemi thënë se, kur bëhet fjalë për çështje të rëndësishme, për kërkesa, për projektakte, pika 3, pra pika e ndarjes, java kalendarike në dispozicion të deputetëve, nuk zbatohet. Nuk po themi asgjë më të madhe sesa nevoja për të shfrytëzuar pak më shumë kohë në dispozicion të punës parlamentare, sepse ka pasur ndërprerje. Ndërkohë, kemi një numër të madh çështjesh që duhet t’i shqyrtojmë, përfshirë këtu edhe një çështje që është urgjente dhe bie tërësisht në linjë me pikën 5 të nenit 40/1. Do të duhet që, sapo të dalë vendimi i Gjykatës Kushtetuese për Rregulloren e Kuvendit, të jemi në punë për ta adresuar, në mënyrë që të mos fusim në kolaps punën e Kuvendit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg59">Për këto arsye dhe bazuar tërësisht në Rregullore (nuk e citova të detajuar, sepse nuk është hera e parë që e bëjmë një diskutim të tillë, por meqë u kërkua që t’i referohem Rregullores), respektivisht në nenin 40/1, pikat 1, 2, 3 dhe 5, kërkesa është plotësisht në zbatim të Rregullores dhe, për pasojë, i qëndroj propozimit tim.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg60">Ndërkohë, sa i përket diskutimit nuk ka konsensus. I takon vendimit të seancës për t’u shprehur për këtë çështje.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg61">Faleminderit, zoti Kryetar!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u25" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg62">Fjala për zotin Boçi.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u26" ana="#regular" who="#AL_PERS_LuçianoBoçi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg63">Faleminderit, Kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg64">Për të mbledhur Parlamentin në seancë urgjente ka modalitete të tjera dhe në çdo rast ai ka gatishmërinë për t’u thirrur. Ne nuk mund të parashikojmë emergjencë 3-javore. Për më tepër</seg>
+          <vocal type="interruption">
+            <desc>po i referohem pikërisht debatit që po bënit pa mikrofon</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg65">, nuk ka datë të daljes së vendimit të Gjykatës Kushtetuese dhe ne nuk mund të vendosemi në situatë emergjente, kur nuk ka një përcaktim date.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg66">Për ekonominë e Parlamentit apo eficiencën, nuk shoh ndonjë lloj përftimi nëse do të bëhet Java e Gjelbër në datën 23 dhe nuk do të jetë Javë e Gjelbër data 30, apo anasjelltas.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg67">Atëherë, pse të detyrohemi të shkelim Rregulloren, edhe sipas përcaktimeve që dha zoti Bardhi, për një gjë që nuk ka argument?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg68">Të dalë vendimi i Gjykatës Kushtetuese dhe, me urgjencë, ne jemi dakord ta mbledhim Parlamentin dhe të zbatojmë vendimin e Gjykatës Kushtetuese. Nuk mund të rrimë në pritje: jemi në emergjencë ne! Sa do të rrimë në emergjencë? Jemi gati, edhe të veshur dhe, o burra, në Parlament! Të dalë vendimi dhe ta bëjmë. Ka modalitete të përcaktuara në Rregullore, nuk është kjo që e përcakton.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg69">Unë mendoj se ky është debat bosh, pra nuk ka brumë. Edhe emergjenca 1 javë... projektligjet që do të vijnë do të vonohen nga data 23 në 30 dhe nuk është se po përfiton opozita se po shtyhen, por thjesht po kërkon zbatimin e Rregullores në mënyrë rigoroze. Kaq po kërkon.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u27" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg70">Kjo është çështja, që këtu nuk ka ndonjë përfitues ose humbës, por është një çështje shumë teknike për të cilën...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg71">Më lër ta mbaroj fjalën, të lutem! Do ta marrësh fjalën sapo të mbaroj unë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg72">Mirë është që për këto çështje të arrijmë mirëkuptim, sepse nuk janë çështje thelbësore.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg73">Mund të jenë edhe thelbësore, nëse vendosemi në situatën ku kemi një zbardhje të vendimit të Gjykatës Kushtetuese, do të na duhet të punojmë intensivisht dhe, duke futur një Javë të Gjelbër në mes, na pengohet puna.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg74">Nuk është për të qeshur, zoti Bardhi. Nëse do t’ju kërkoja, për shembull, mbledhje të Këshillit të Mandateve në ditët e Javës së Gjelbër, mund të thoshit se po shkel Rregulloren, sepse ne duhet të jemi në komunitet. E njëjta gjë është.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg75">Fjalën e ka zoti Bardhi.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u28" ana="#regular" who="#AL_PERS_GazmentBardhi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg76">Së pari, zoti Kryetar, ne nuk e dimë se kur e shpall vendimin Gjykata Kushtetuese. Sa u takon afateve, po ta ripërsëris atë që thashë pa mikrofon, që afatet janë tejkaluar.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg77">A mund të mbaroj, të lutem?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg78">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg79">Unë po them se shkaku që ju po jepni ne nuk e dimë. Mund të ndodhë pas dy muajsh, ne nuk mund të themi se do ta shkelim Rregulloren për Javën e Gjelbër, se do ta presim dy muaj vendimin e Gjykatës Kushtetuese.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg80">Së dyti, nuk ka asnjë urgjencë në rastin e vendimit të cilit ju i referoheni, sepse, sipas njoftimit publik të Gjykatës Kushtetuese, hyrja në fuqi e vendimit është bërë me afat. Kjo do të thotë se nga publikimi i vendimit në Fletoren Zyrtare Kuvendit i janë dhënë 30 ditë kohë për të marrë masat për të zbatuar vendimin e Gjykatës Kushtetuese.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg81">Së treti, në asnjë moment nuk pengohet nga Rregullorja e Kuvendit mbledhja e organeve të Kuvendit për një çështje të natyrës së ngutshme. Ajo që pengohet nga Rregullorja e Kuvendit është që programimi i punës (thuhet në pikën 2 të nenit 40/1) duhet të jetë për 3 javë të njëpasnjëshme kalendarike dhe këtë ne nuk mund ta bëjmë 4 javë të njëpasnjëshme kalendarike, sepse jemi duke vepruar në kundërshtim me atë që thuhet në Rregulloren e Kuvendit. Ju thatë që kjo është një gjë e vogël dhe duhet të gjeni konsensus. Zoti Kryetar, konsensusin e kemi teknik, e kemi të shkruar në Rregullore. Konsensus mbi Rregullore nuk mund të ketë. Mund ta fusim këtë ligj javën e parë, të dytë apo të tretë, por nuk mund të ketë konsensus duke shkelur ligjin, sepse kështu nuk funksionon asnjë institucion demokratik. Ne po bëjmë programimin, kalendarin 3-javor të punimeve të Kuvendit, aq më tepër, ajo që thotë kolegu, del jashtë kalendarit që kemi përpara. Pra, ju thoni ta bëjmë Javën e Gjelbër deri në datën 4 maj. Ne kalendarin e kemi deri më 30 prill. Si do të caktojmë ne jashtë kalendarit 3-javor të punimeve të Kuvendit një gjë që hyn te kalendari tjetër?!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg82">Jo, pra, nuk i bie, sepse do të planifikosh javën nga data 30 prill, që është ditë e enjte, ndërkohë Java e Gjelbër është ditën e hënë.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg83">Si jo? Po, pra, del jashtë kalendarit që ne kemi përpara, pra kalendarit 3-javor të punimeve të Kuvendit dhe në çdo kalendar...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg84">Po, pra, del jashtë. Zoti Kryetar, një seancë nga kalendari...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg85">Po, pra, nuk është 3 javë, këtë po them.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg86">Po, e ka datën 30 brenda, por nuk ka periudhën 3-javore brenda, zoti Kryetar, dhe këtë po përpiqem të shpjegoj. Kemi bërë një seancë nga kalendari i shkuar, do të bëjmë seancën e dytë nga kalendari i shkuar (këtë po shpjegoj) dhe një seancë e tretë e njëpasnjëshme hyn në këtë kalendar. Më pas, sipas Rregullores, vjen Java e Gjelbër. Kjo thuhet në Rregullore dhe ju nuk mund të hidhni për votim e të na ftoni ne të votojmë një gjë që bie ndesh me Rregulloren.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg87">Keni për detyrë, zoti Kryetar, të siguroni respektimin e Rregullores, nëse nuk e keni dyqan personal. Nëse e keni dyqan personal, jua kam thënë edhe herë tjetër të na njoftoni, që të mos marrim pjesë ne. Nëse nuk e doni opozitën në Kuvend, na njoftoni!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg88">Jo, pra, nuk e doni, për sa kohë shkelni në mënyrë permanente Rregulloren. Pra, bëhet një propozim në kundërshtim me Rregulloren dhe nuk thua që është në kundërshtim me Rregulloren, por thua: çfarë të keqe ka, se është një gjë teknike? Ndërkohë, aty nuk jeni për të bërë komente të kësaj natyre, por jeni si garant i bashkëjetesës mes palëve në Kuvend, për të garantuar respektimin e Rregullores. Tani ju na ftoni ne, si opozitë, për të shkelur Rregulloren.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u29" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg89">Dakord.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg90">Keni të drejtë të diskutoni dhe të thoni mendimet tuaja, vetëm, ju lutem, mos i përdorni fjalët e mia dhe mos i keqinterpretoni! Nuk është e vërtetë, unë nuk ju thashë të shkelim Rregulloren për një gjë teknike, përkundrazi unë thashë që kjo absolutisht nuk është në shkelje të Rregullores, sepse neni 40/1 i Rregullores, në pikën 3, është e vërtetë që e përcakton javën e katërt kalendarike në dispozicion të deputetëve, por pika 5 e të njëjtit nen parashikon që rregullat e pikave nga 1 deri në 3 të këtij neni, pra pika 3 është pika së cilës ju i referoheni, nuk zbatohen kur Kuvendi ka një çështje urgjente apo kërkesë për një projektakt me procedurë të përshpejtuar për shqyrtim. Kërkesa është e Gjykatës Kushtetuese, e cila ...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg91">Një minutë, të lutem!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg92">Interpretimi i ndryshëm që ju apo ne...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg93">Të lutem, mos fol në të njëjtën kohë! Edhe kërkon...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg94">Të lutem, pse mbivendosesh, ndërkohë, kur flet vetë, me shumë të drejtë kërkon të të mos ndërhyjë njeri!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg95">Nuk ka ardhur, pra, nuk është e vërtetë. Pse luan kështu me fjalët?!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg96">Çfarë ka për të qeshur në faktin që ne po presim zbardhjen e vendimit të Gjykatës Kushtetuese, i cili në dispozitiv na thotë që, kur të zbardhet vendimi i Gjykatës Kushtetuese, të publikohet në Fletoren Zyrtare, brenda 30 ditëve Parlamenti është i detyruar të reflektojë për atë vendim.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg97">Të lutem, se nuk e kemi bisedë kafeneje këtu! Ti më flet për dyqan privat, por nuk është as dyqan privat, as kafene. Të lutem! Është Konferenca e Kryetarëve të Kuvendit të Republikës së Shqipërisë. Ju lutem, respektoni institucionin! Të mos e bëjmë pyetje-përgjigje, merreni fjalën përsëri, nuk jua kam mohuar kurrë, dhe sqaroheni! Nuk ka pse t’i mbivendoseni fjalës së kolegëve. Ky është interpretimi që unë apo kolegë të tjerë, siç e dëgjuat, i bëjmë Rregullores.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg98">Ka një nen i cili parashikon edhe përjashtime nga rregulli për 3 javë seancë dhe 1 Javë e Gjelbër.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg99">Diskutimi është nëse kjo duhet të quhet një urgjencë për Parlamentin, pra në reflektim të një vendimi të pritshëm të Gjykatës Kushtetuese, i cili duhet të kishte dalë, është e vërtetë, sepse ligjet veprojnë njësoj për të gjitha institucionet, apo nuk duhet të quhet urgjencë. Ky është interpretimi. Pra, nuk po flitet nëse duhet ta shkelim apo të mos e shkelim Rregulloren për një çështje teknike. Jo, në asnjë rast Rregullorja nuk duhet shkelur. Interpretimi është përtej shkeljes së Rregullores, është nëse e quani apo nuk e quani urgjencë. Unë, si Kryetar i Kuvendit, e quaj pa dyshim presion kohor faktin që brenda 30 ditëve ne duhet të reflektojmë një vendim të Gjykatës Kushtetuese. Ju mund të thoni: kjo është puna juaj, ndërsa unë e kam detyrë shtetërore të kujdesem që në planifikimin e veprimtarisë së Kuvendit të Shqipërisë të respektohet edhe ky afat dhe Kuvendi të mos ngelet asnjë ditë pa Rregullore.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg100">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg101">Fjala është për ju.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u30" ana="#regular" who="#AL_PERS_GazmentBardhi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg102">Zoti Kryetar, së pari, ju keni detyrë shtetërore të mos shkelni Kushtetutën. Kjo është detyra juaj themelore shtetërore. Ndërkohë, me ndërgjegje të plotë ju, i paralajmëruar nga opozita, vendosët ta shkelnit Kushtetutën. E ka konstatuar tetë me zero Gjykata Kushtetuese se, për shkak të procedurës që ju, zoti Kryetar, keni lejuar të zhvillohet në këtë Kuvend, i paralajmëruar nga opozita se po e shkel Kushtetutën, me vetëdije e shkelët Kushtetutën, lejuat ta shkelnit Kushtetutën. Kur ka konkluzione për përmbajtjen, është përgjegjësi e deputetëve që e votojnë, kur ka shkelje të procedurës (për këtë është kërkuar shkarkimi juaj nga detyra dhe është rrëzuar me votë politike), na ka dhënë të drejtë Gjykata Kushtetuese dhe jo në një vendim të diskutueshëm, por tetë me zero, që Kryetari i Kuvendit “ka hedhur në erë” Kushtetutën e vendit, në miratimin e një akti në Kuvend dhe e keni bërë me ndërgjegje. Kjo është detyra juaj e parë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg103">E dyta, që të ekzistojë urgjenca, zoti Kryetar, urgjenca nuk është në ajër; që të ekzistojë urgjenca duhet të ekzistojë çështja.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg104">Për sa kohë çështja nuk është në Kuvend, sepse nuk është zbardhur dhe nuk ka ardhur vendimi i Gjykatës Kushtetuese, ne nuk mund të shpikim urgjencë për një çështje që nuk ekziston. Kur të ekzistojë, prandaj janë organet e Kuvendit, të mblidhemi dhe ta trajtojmë urgjencën e kësaj çështjeje, por për momentin nuk ka një çështje. Si mund të marrim ne një vendim bazuar në një çështje që nuk ekziston?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg105">Ju thoni: ju ftoj të merrni një vendim, sepse unë e çmoj që kjo çështje është urgjente, por çështja nuk ekziston akoma. Ndërkohë, do të mblidhemi pas tre javësh prapë, sepse ndoshta nuk është zbardhur akoma vendimi, dhe do të themi: ta ndryshojmë edhe një herë tjetër, sepse ata nuk e zbardhën vendimin, por ne kemi një urgjencë për ta trajtuar këtë çështje. Kur të vijë çështja, zoti Kryetar, të mblidhemi këtu dhe ta trajtojmë, por ne nuk mund të shpikim çështje.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg106">Prandaj, ju kërkoj me shumë mirësjellje: ju lutem, bëhuni garant i Kushtetutës, sepse jeni betuar mbi Kushtetutë; bëhuni garant i Rregullores, sepse ky është roli juaj institucional!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg107">Pastaj këto: na shkëputet kjo; nuk na pëlqen data 23 dhe e duam datën 27, janë çështje tekash, ku secili prej nesh mund të ketë preferencat e tij. Taulanti mund të ketë ndonjë punë Javën e Gjelbër me shumë gjasa, dhe thotë që ta bëjmë pushim atë javë dhe punë këtë javë. Ka ndodhur edhe më parë, por nuk duhet lejuar që të ndodhë.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u31" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg108">Ka ndodhur, për shembull, kur keni shkuar ju në delegacione në Shtetet e Bashkuara të Amerikës.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u32" ana="#regular" who="#AL_PERS_GazmentBardhi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg109">Jo, nuk ka ndodhur atëherë, sepse atëherë e ka drejtuar zonja Spahiu seancën; ka ndodhur kur keni vizituar ju Parisin, nuk e kemi bërë të enjten, e kemi bërë të martën; ka ndodhur kur keni shkuar ju në Austri. Pra, sa herë që keni një rrugë jashtë shtetit, ne e bëjmë ose të hënën, ose të martën.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u33" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg110">Nuk është absolutisht e vërtetë.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u34" ana="#regular" who="#AL_PERS_GazmentBardhi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg111">Është shumë e vërtetë.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u35" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg112">Fjalën e ka zoti Balla, më pas zonja Tabaku.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u36" ana="#regular" who="#AL_PERS_TaulantBalla">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg113">Zoti Bardhi, unë iu referova Rregullores, neni që ju citoni, 40/1, pika 2, duhet lexuar i plotë me pikën 5: “Rregullat e pikave 1, 2 dhe 3 të këtij neni nuk zbatohen kur Kuvendi ka një çështje urgjente apo kërkesë për një projektakt, procedurë të përshpejtuar për shqyrtimin dhe miratimin”.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg114">Për arsyetimin që bëra pak më lart, unë mendoj se meriton të diskutohet: a është çështje urgjente mbledhja e Këshillit të Legjislacionit për vendimin e Gjykatës Kushtetuese? Unë gjithmonë hezitoj t’i komentoj vendimet e Gjykatës Kushtetuese, edhe pse në rastin në fjalë mezi pres që në Këshillin e Legjislacionit të bëhet diskutimi jo për sa i përket thelbit, sepse Gjykata Kushtetuese, të paktën në atë që është bërë publike, nuk ka hyrë në thelbin e çështjes për ndryshim, e ka identifikuar, në vlerësimin e vet, si shkelje të procedurës, por jo të natyrës procedurale të Kuvendit, por të natyrës së lirisë së shprehjes, që është një lëm i paeksploruar, që do të duhet, pa dyshim, ta respektojmë, sepse është vendim i Gjykatës Kushtetuese.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg115">Pyetja që shtrohet për të gjithë anëtarët e Konferencës së Kryetarëve të Kuvendit të Shqipërisë është: a është çështje urgjente, që sapo të zbardhet vendimi i Gjykatës Kushtetuese, dhe bashkohem me shqetësimin e drejtë të zotit Bardhi, që Gjykata Kushtetuese ka shkelur ligjin e vet, pra ka tejkaluar afatin...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg116">Kur një qytetar ecën me shpejtësi, përtej një norme shpejtësie, është shkelje. Gjykata Kushtetuese, pa cituar zotin Bardhi, ka shkelur ligjin e vet. Pra, jemi në kushtet kur Gjykata Kushtetuese nuk e ka zbardhur vendimin brenda afatit 30-ditor, që ia ka vendosur ligji. Të them të drejtën, nuk i kam mbajtur shënim datat, por e besoj zotin Bardhi për këtë pjesë, sepse e njeh shumë mirë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg117">Këtu shqetësimi i parë i Kuvendit të Shqipërisë duhet të jetë i menjëhershëm. Pra, në fund të kësaj mbledhjeje, Kuvendi, përmes sekretarit të Përgjithshëm, duhet t’i drejtohet urgjentisht Gjykatës Kushtetuese dhe t’i thotë: zonja e zotërinj, ju nuk mund të pengoni veprimtarinë normale të Kuvendit, sepse jemi në një fazë tepër intensive. Prandaj, i rikthehem diskutimit. Në vlerësimin tim dhe të kolegëve të shumicës të pranishëm këtu, është çështje urgjente që Kuvendi ta shqyrtojë, sapo të vijë vendimi i Gjykatës Kushtetuese, dhe ta transpozojë, nëse do të ketë nevojë për transpozim, menjëherë, në mënyrë që të mos pengojë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg118">Këtu falënderoj Gjykatën Kushtetuese që, në njoftimin që ka bërë, ka lënë pak kohë në dispozicion për të ruajtur vazhdimësinë e punës.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg119">Unë insistoj që çështja e shqyrtimit të vendimit të Gjykatës Kushtetuese është urgjente dhe nuk kam asnjë arsye tjetër, përveç nevojës, që e mendoj me vend.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg120">Për pretendimin se kërkesa ime është e pabazuar në Rregullore, edhe një herë, nënvijëzoj se pika 5 e nenit 40/1 ma jep këtë të drejtë. Pastaj, diskutimi nëse është çështje urgjente ose jo, kini parasysh që është një diskutim shumë i hapur se çfarë konsiderohet çështje urgjente...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg121">Unë propozoj një zgjidhje, zoti Bardhi: në rast se deri në fund të javës, që mbyll datën 16, nuk ka ardhur vendimi i Gjykatës Kushtetuese, atëherë le të bëhet Java e Gjelbër; në rast se do të vijë vendimi i Gjykatës Kushtetuese të ecim me propozimin tim. Pra, ose me propozimin e zotit Bardhi, nëse nuk vjen vendimi, ose me propozimin tim, nëse vjen vendimi.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg122">A jeni dakord kështu?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u37" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg123">Dakord.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg124">Lidhur me këtë propozim, a jemi dakord që në varësi të zbardhjes së vendimit të Gjykatës Kushtetuese Java e Gjelbër të jetë ose në datën 23, ose në datën 30?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg125">Jemi dakord.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg126">Për projektkalendarin në tërësi, a ka mirëkuptim?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg127">Po, zoti Blushi.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u38" ana="#regular" who="#AL_PERS_TediBlushi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg128">Faleminderit, zoti Kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg129">Thjesht dua t’ju rikujtoj se që prej datës 16 dhjetor 2025 kam paraqitur kërkesën për interpelancë me ministrin e Bujqësisë dhe, meqë po flasim për Rregulloren, kanë kaluar 4 muaj dhe nuk është caktuar ende një datë se kur do të vijë ministri për interpelancë në Kuvend. Nuk më duket normale kjo, dhe këtu jemi në shkelje të Rregullores.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg130">Gjithashtu, në datën 26 shkurt të këtij viti kam paraqitur kërkesën për një seancë pyetje-përgjigje me ministren e Shëndetësisë dhe Mirëqenies Sociale, por ende nuk ka një datë se kur do të zhvillohet. Meqë po flasim për Rregulloren, a mund të kemi një datë, sepse kjo nuk ka asnjë lloj justifikimi? Nëse ministrat nuk duan të vijnë, të paktën të na e thonë këtë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg131">Ju, si drejtues i Kuvendit, duhet t’u imponoheni ministrave të respektojnë Kushtetutën dhe Rregulloren e Kuvendit për t’iu përgjigjur kërkesave për interpelancë. Kanë kaluar më shumë se 3 javë, kanë kaluar 4 muaj, ndoshta është edhe përgjegjësi e ministres së re të Shtetit për Marrëdhëniet me Parlamentin, por nuk është normale që ministri i Bujqësisë të mos vijë për interpelancë, sikundër nuk është normale që ministrja e Shëndetësisë të mos vijë për interpelancë për çështje urgjente.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg132">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u39" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg133">E para, për pyetje-përgjigjet.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u40" ana="#regular" who="#AL_PERS_MeritaQato">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg134">Për pyetje-përgjigje ne ia kemi kaluar ministres, kemi diskutuar për të gjitha interpelancat dhe pyetje-përgjigjet me ministren e Shtetit për Marrëdhëniet me Parlamentin dhe do t’i planifikojnë të gjitha brenda kalendarit. Por, për shkak të agjendës që ka ministrja e Shëndetësisë, ato do të planifikohen në fund të këtij muaji dhe në fillim të muajit maj do të mbyllen të gjitha interpelancat dhe pyetje-përgjigjet me ministren e Shëndetësisë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg135">Pra, do të planifikohen dhe do të kthehet përgjigje për të gjitha interpelancat.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg136">Do t’ju kthehet përgjigje edhe për interpelancat tuaja, brenda javës.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u41" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg137">Tani, pavarësisht agjendës, Kuvendi i Shqipërisë nuk mund ta adoptojë agjendën e tij sipas agjendës së ministrave, ministrat duhet t’i adoptojnë ato me agjendën e Kuvendit të Shqipërisë. Ndaj, ju lutem, duhet të jeni shumë të qartë!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u42" ana="#regular" who="#AL_PERS_MeritaQato">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg138">Ne jemi munduar me ministren për t’i planifikuar dhe për t’i kanalizuar të gjitha interpelancat, sepse janë shumë, rreth 11...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u43" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg139">Nëse jemi në tejkalim të afateve, nuk ka justifikim, Merita.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u44" ana="#regular" who="#AL_PERS_MeritaQato">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg140">Dakord.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u45" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg141">Dakord.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg142">Fjala për zotin Bardhi.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u46" ana="#regular" who="#AL_PERS_GazmentBardhi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg143">Së pari, zoti Kryetar, e refuzoj arsyetimin: jemi duke u koordinuar me ministrat. Kuvendi nuk koordinon me ministrat. Ministrat kanë përgjegjësinë kushtetuese të vijnë, kur thirren në interpelancë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg144">Unë e dëgjova me shumë vëmendje zotin Balla, kryetarin e Grupit Parlamentar të Partisë Socialiste, i cili kritikoi Gjykatën Kushtetuese për shkeljen e afatit ligjor. Ndërkohë, në rastin e interpelancave dhe pyetjeve, ka afat kushtetues, pra nuk është afat ligjor, por është kushtetues. Dhe ne themi: po koordinojmë me ministrat, e kemi shkelur afatin kushtetues, por jemi duke u koordinuar, dhe të shohim nëse ministrja e Shëndetësisë do të gjejë kohë, në muajin maj, për të dhënë llogari në Parlament! Jo, nuk funksionon kështu Parlamenti, sepse kjo qasje e bën ministren e Shëndetësisë të thotë: për 4 muaj nuk kam kohë të vij; të shoh se kur do të vij!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg145">Kërkesa futet në rendin e ditës dhe ministrja është e detyruar t’i përgjigjet rendit të ditës që përcakton Kryetari i Kuvendit. Nuk merret leje nga ministrat, as nga Kryeministri, kur ata thirren në interpelancë, sipas afateve që përcakton Kushtetuta, dhe është detyrim i Kryetarit të Kuvendit ta respektojë Kushtetutën dhe jo ta shkelë atë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg146">Në rastin konkret janë 11 interpelanca, për të cilat ka kaluar afati kushtetues, si dhe seanca pyetje-përgjigje, dhe Kryetari i Kuvendit nuk i ka përfshirë në rendin e ditës, në shkelje flagrante të Kushtetutës së Republikës së Shqipërisë, të nenit 80, pika 1, në të cilën thuhet se ministrat dhe Kryeministri janë të detyruar t’u përgjigjen interpelancave dhe seancave të pyetjeve të kërkuara nga deputetët, brenda 3 javëve. Ky është afat kushtetues dhe nuk mund të shkelet.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u47" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg147">Dakord, atëherë të përfshihen brenda afateve...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u48" ana="#regular" who="#AL_PERS_GazmentBardhi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg148">Afati ka 2 muaj që ka kaluar.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u49" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg149">Dakord, por kjo vlen edhe për të ardhmen.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg150">Ju lutem, Merita, mos e merrni fjalën kështu!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg151">A e kërkuat fjalën apo jo, zonja Tabaku?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg152">Çfarë të them unë tani?!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg153">Ndodh.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg154">Po, zoti Balla.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u50" ana="#regular" who="#AL_PERS_TaulantBalla">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg155">Edhe këtu kemi një rast që duhet rregulluar kur të bëjmë ndryshimet në Rregulloren e Kuvendit, pasi kemi një mospërputhshmëri mes parashikimit që bëjnë Rregullorja dhe Kushtetuta. Është një rast për të cilin, të them të drejtën, jam kujtuar disa herë, kur kemi bërë ndryshime në Rregullore.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg156">Është e drejtë ajo që thotë zoti Bardhi, që në Kushtetutë, në nenin 80, pika 1, thuhet “brenda tri javëve”, ndërkohë që në Rregullore thuhet “brenda tri javëve si rregull”, pra kjo është ajo çka ka sjellë këtë situatë. Por duhet të prevalojë Kushtetuta, jo Rregullorja e Kuvendit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg157">Pra, duhet hequr fjala “si rregull”, te neni 96 i interpelancave, që bie në kundërshtim me parashikimin e Kushtetutës.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg158">U bashkohem Kryetarit të Kuvendit dhe kryetarit të Grupit Parlamentar të Partisë Demokratike, që për këtë pjesë nuk duhet të kemi... mund të kemi ndonjë mirëkuptim për ndonjë delegacion të rëndësishëm, si Banka Botërore apo për negociatat, ku nuk mund të mos jesh dy të enjte, por në të enjten e tretë duhet gjetur mënyra që të jesh, patjetër, sepse përndryshe i vëmë shkelmin nenit 80, pika 1. Dakord.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u51" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg159">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg160">Kalojmë te pika tjetër e rendit të ditës: shqyrtimi i kërkesës së paraqitur nga 39 deputetë të Grupit Parlamentar të Partisë së Lirisë dhe Grupit Parlamentar të Partisë Demokratike, “Për krijimin e komisionit hetimor të Kuvendit “Për kontrollin e ligjshmërisë së veprimeve të Autoritetit Rrugor Shqiptare, për realizimin e investimeve në infrastrukturën rrugore””.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg161">Kërkesa është paraqitur në bazë të nenit 77, pika 2, të Kushtetutës së Shqipërisë, nenit 25 të Rregullores së Kuvendit dhe ligjit nr. 8891, datë 2.5.2002, “Për organizimin dhe funksionimin e komisioneve hetimore”, të ndryshuar.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg162">Ju lutem, zoti Bardhi, se e bëtë kafene; jo dyqan, por kafene!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg163">Konferenca e Kryetarëve është mbledhur brenda afatit kohor të përcaktuar në nenin 7 të ligjit “Për organizimin dhe funksionimin e...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg164">Zoti Balla dhe zoti Çuçi, ju lutem!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg165">Të lutem, ta mbarojmë këtë dhe pastaj bëjmë gallatë, po të duash!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg166">Dakord, por të mbarojmë punën njëherë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg167">...e komisioneve hetimore të Kuvendit”, të ndryshuar, i cili thekson: “Kryetari i Kuvendit, jo më pak se 5 ditë nga data e marrjes së kërkesës, mbledh Konferencën e Kryetarëve për të diskutuar mbi kërkesën e nismëtarëve, përbërjen e komisionit dhe caktimin e datës së miratimit në Kuvend. Kur Konferenca e Kryetarëve nuk arrin të përcaktojë elementet e mësipërme, atëherë kjo çështje i adresohet seancës plenare, e cila vendos me shumicën e anëtarëve të pranishëm.” Gjithsesi, kush kërkon të shprehet nga anëtarët e Konferencës, para se të marrim vendimin?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg168">Kontrolli i ligjshmërisë, veprimeve dhe mosveprimeve të institucioneve përgjegjëse për realizimin me standard, me efikasitet dhe qëndrueshmëri të investimeve publike në infrastrukturën rrugore. Ky është qëllimi i komisionit hetimor të propozuar.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg169">Fjala për zotin Balla.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u52" ana="#regular" who="#AL_PERS_TaulantBalla">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg170">Mos e thuaj këtë, sepse kemi pasur raste kur është prezantuar dhe kur nuk është prezantuar.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg171">Dakord, nuk prish ndonjë punë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg172">Për sa i përket kërkesës së 39 deputetëve të Kuvendit të Shqipërisë, anëtarë të grupeve parlamentare të Partisë së Lirisë dhe Partisë Demokratike, lidhur me ngritjen e komisionit hetimor të Kuvendit “Për kontrollin e ligjshmërisë së veprimeve dhe mosveprimeve të Autoritetit Rrugor, për realizimin e investimeve në infrastrukturën rrugore”, nga ana e kërkuesve vendosen si bazë ligjore nenet 7, 77 dhe 78 të Kushtetutës, neni 25 i Rregullores dhe ligji “Për organizimin dhe funksionimin e komisioneve hetimore në Kuvendin e Shqipërisë”.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg173">I nderuar, zoti Kryetar,</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg174">Të nderuara zonja dhe zotërinj deputetë,</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg175">Kërkesa të kësaj natyre, për ngritjen e komisioneve hetimore, përveç kësaj baze ligjore që sipërcitova, duhen parë dhe në prizmin dhe këndvështrim e vendimeve të Gjykatës Kushtetuese, të cilat kanë pasuruar kuadrin kushtetues dhe ligjor të shqyrtimit të tyre, të cilat duhen parë në 5 parime themelore.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg176">Jam tërësisht dakord me faktin që kërkesa për ngritjen e një komisioni hetimor është një e drejtë e pakicës parlamentare dhe, në këtë këndvështrim, kjo e drejtë e kësaj pakice nuk është e pakufizuar. Është e vërtetë që Gjykata Kushtetuese ka thënë se komisionet hetimore janë instrument kontrolli i Kuvendit dhe veçanërisht - citon Gjykata Kushtetuese në disa vendime të veta - i pakicës parlamentare. Në aspektin e këtij parimi, kërkesa i plotëson kushtet ligjore, pra, numrin e firmave, ndërkohë që detyrimi i Kuvendit, parimi i dytë mbi të cilin dua ta ndërtoj argumentim tim, është ta shikojë këtë kërkesë jo vetëm në përputhje me Kushtetutën dhe me ligjin, por edhe me vendimet e Gjykatës Kushtetuese, e cila, në këndvështrimin tim, ose në parimin tim të tretë, ka përcaktuar edhe kufizimet kushtetuese të hetimit. Gjykata ka vendosur se komisionet e kërkuara hetimore nuk mund të hetojnë çështje që janë në shqyrtim nga gjykatat, po ashtu nuk mund të cenojnë të drejtat themelore të individëve dhe nuk mund të ushtrojnë funksione gjyqësore.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg177">Parimi i katërt është qëllimi i këtyre komisioneve, që duhet të jetë mbledhja e fakteve dhe kontrolli politik, jo dhënia e vendimeve penale apo civile, që nuk është në kompetencën e tyre.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg178">Parimi i pestë, tek i cili dua të ndalem me këtë kërkesë, është parimi themelor i proporcionalitetit. Gjykata Kushtetuese në disa raste, dhe nuk është rasti t’i citoj të gjitha vendimet e Gjykatës Kushtetuese, e thotë shumë qartazi: objekti i hetimit duhet të jetë i qartë dhe i kufizuar. Nuk mund të ketë fishing expedition, pra të ketë një proces pa objekt konkret, por domosdoshmërisht duhet të vish me një objekt konkret.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg179">Zonja dhe zotërinj deputetë, anëtarë të Konferencës së Kryetarëve, në vlerësimin tonë kërkesa “Për ngritjen e komisionit hetimor për kontrollin e ligjshmërisë së veprimeve dhe mosveprimeve të Autoritetit Rrugor Shqiptar për realizimin e investimeve në infrastrukturën rrugore”, në tërësinë e saj, e cila ka më shumë faqe me firma sesa thelbin e kërkesës, ku bëhet fjalë që gjatë periudhës 2014-2025 të hetohen të gjitha procedurat e ndjekura nga Autoriteti Rrugor Shqiptar, nuk ka paraqitur asnjë çështje me objekt konkret, por është thjesht dhe vetëm një kërkesë, e cila mund të ezaurohej ndoshta me një interpelancë apo me një instrument tjetër të kontrollit parlamentar, pa qenë e nevojshme për të shkuar në një komision hetimor parlamentar. Kjo për shkak se në kërkesë, sipas këndvështrimit të Gjykatës Kushtetuese, nuk ka një rast konkret për një çështje konkrete, e cila ta përfshijë Kuvendin, edhe për natyrën që ka Kuvendi, jo të zëvendësojë prokurorinë dhe gjykatën, por t’i shikojë ato në këndvështrimin politik për sa i përket hartimit të legjislacionit, përmirësimit të legjislacionit e të tjera me radhë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg180">Kështu që, zoti Kryetar, bazuar në normën që parashikon ligji i posaçëm për komisionet hetimore, ne nuk shprehim dakordësinë tonë për ngritjen e këtij komisioni dhe, për pasojë, çuarjen e tij për vendimmarrje në seancë plenare.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg181">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u53" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg182">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg183">A ka mendime të tjera?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg184">Po, zonja Tabaku.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u54" ana="#regular" who="#AL_PERS_JoridaTabaku">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg185">Zoti Kryetar, mua më vjen mirë që brenda ditës mazhoranca është kthyer në një zbatuese të rreptë të vendimeve të Gjykatës Kushtetuese. Ne kemi pasur këtu mandatin e një deputeti të mazhorancës, ku me muaj të tërë Parlamenti është djegur dhe nuk është zbatuar vendimi i Gjykatës Kushtetuese; kemi pasur vendimin e Gjykatës Kushtetuese për ligjin e komisioneve hetimore, i cili duhej të ndryshonte patjetër, që të respektonte hapësirën që ka minoranca për të ngritur komisione, dhe, siç e lexoi edhe kryetari i grupit të Partisë Socialiste, ndryshimi i ligjit përsëri e pengon minorancën. Kjo, siç e dini të gjithë, është edhe një nga pyetjet që vendet anëtare kanë bërë në IBAR-in për Shqipërinë. “A lejohet hapja e komisioneve hetimore në Parlamentin e Shqipërisë?” -ka pyetur një nga vendet anëtare.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg186">“A respektohen dëshira dhe vullneti i minorancës për të ngritur një komision hetimor për çështje të ndryshme?”, dhe i referohen rastit të IPARD-it.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg187">Siç shihet, edhe nga praktika që po kalojmë sot, ende minoranca në Parlament nuk e ka hapësirën për të ngritur një komision hetimor. Ky Parlament ka penguar një kërkesë të SPAK-ut për imunitetin e një deputeti, ka dalë në progresraporte për pengesa në procese të ndryshme, qoftë për zbatimin e vendimeve të Gjykatës Kushtetuese, qoftë edhe në kërkesat e institucioneve të drejtësisë. Ndërkohë, sot papritur, për dy pika të rendit të ditës, citohet vendimi i Gjykatës Kushtetuese, keqcitohet, në fakt, sepse nuk citohet mirë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg188">Së pari, për kërkesën që është bërë për këtë komision hetimor, nuk ka asnjë hetim.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg189">Kërkesa për këtë komision hetimor ka të bëjë me dëmtimet serioze në disa akse rrugore, këtu përmenden: Librazhdi, Përrenjasi, Qukësi, Qafa Plloça, Korça, Erseka, Unaza e Burrelit. Pra, kërkesa ka lidhje me motin që ka dëmtuar disa akse rrugore kryesore. Unë nuk e di nëse ka një hetim nga Prokuroria Speciale për dëmet që ka shkaktuar moti në këto akse rrugore. dhe Së dyti, kërkesa vjen edhe në bazë të diskutimit që ne patëm në Parlament pak javë më parë, ku vetë Kryetari i Kuvendit tha se do të merren masa, dhe Parlamenti ka nevojë që të shohë besoj pikëpamja se asnjë komisioni hetimor nuk ka për qëllim që të kryejë një hetim paralel me hetimin që po rast për kryejnë sot organet e drejtësisë për korrupsion. Është çështje krejt tjetër, nuk kanë asnjë mbivendosje. ish-zëvendëskryeministren, në këtë administrative. hetojë Unë nga të Pastaj, nëse ju gjykoni se edhe këto akse rrugore duhet t'i shtohen çështjes së ish-zëvendëskryeministres në lidhje me hetimin e saj, kjo është një çështje tjetër, zoti Balla. Këtu po bëhet fjalë për një procedurë të hetimit administrativ, çfarë ka ndodhur me motin e rënduar, që ka prishur disa akse rrugore. A kanë qenë akset rrugore sipas kritereve dhe standardeve? Si janë shpenzuar paratë? A ka pasur studim fizibiliteti? Unë besoj se kjo është detyra e Parlamentit. Ndërkohë që sot drejtësia është duke kryer një proces hetimi për një aferë të supozuar korrupsioni për disa akse të tjera rrugore, që nuk janë të përmendura këtu.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg190">Së treti, ky Parlament, edhe në momentin kur ka pasur një hetim nga organet e drejtësisë për i administrativ, këtu çështje, ka bërë një hetim referohem, sigurisht, çështjes së inceneratorëve, që nuk e ka prekur, nuk e ka penguar, nuk është mbivendosur, nuk e ka cenuar punën e organeve të drejtësisë. të njëjtat Kërkesa për komisione hetimore nuk ka lidhje me përmbajtjen, por ju keni një mungesë vullneti politik për çdo komision hetimor që propozohet nga opozita. Opozita nuk ka instrumente të tjera: ka komisionin hetimor, ka interpelancat, që votohen pas 4 muajsh, ka pyetje-përgjigjet me ministrat, ka kohën e debatit, ka, njëkohësisht, edhe kohën në komisionet parlamentare. Për asnjë prej këtyre instrumenteve, është e pamundur që opozita të ketë një kërkesë që të miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg191">Këtu ka edhe një kërkesë tjetër, për një komision tjetër hetimor, që jam e sigurt se do të ketë të njëjtin fat si kjo kërkesë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg192">Unë besoj se ne sot kemi nevojë që ato përrallat për integrimin, që i themi gjithë ditën, dhe ato diskutimet për integrimin, t’i kthejmë në realitet. Ky është integrimi: hapësira e opozitës në Parlament, standarde europiane për kontrollin, edhe kur bëhet fjalë për qeverinë, për propozime që, ju pëlqejnë apo nuk ju pëlqejnë, ne kemi për detyrë t’i diskutojmë në Parlament. Në qoftë se refuzohen të gjitha kërkesat e opozitës, në qoftë se mbyllen seancat pa debat, në qoftë se për asgjë nuk bihet dakord këtu, në këtë platformë, atëherë, është e kotë të marrim pjesë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg193">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u55" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg194">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg195">Po, zoti Bardhi.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg196">Më pas fjala për zonjën Spahiu.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u56" ana="#regular" who="#AL_PERS_GazmentBardhi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg197">Faleminderit, zoti Kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg198">Së pari, do të ishte mirë që, kur citojmë vendimet e Gjykatës Kushtetuese, t’i citojmë ashtu siç janë. Nuk ekziston asnjë vendim i Gjykatës Kushtetuese, që e pengon Kuvendin të kryejë hetim parlamentar për çështje që organet e tjera kushtetuese brenda fushës së tyre të kompetencave, në rastin konkret prokuroria apo gjykata, janë duke hetuar apo duke gjykuar. E kundërta e kësaj është e vërtetë. Gjykata Kushtetuese në rastin e vendimit nr. 30 të vitit 2014, ku kërkohej hetim për skandalin e vjedhjes së të dhënave të Drejtorisë së Përgjithshme të Tatimeve... Mazhoranca, që përkon me mazhorancën aktuale, e refuzoi ngritjen e komisionit hetimor me pretendimin që çështja po gjykohej dhe po hetohej nga prokuroria. Ka një vendim të Gjykatës Kushtetuese, i cili ka thënë të kundërtën e asaj që tha zoti Balla. Fakti që organet e tjera kushtetuese kryejnë apo përmbushin përgjegjësitë e tyre kushtetuese, në rastin konkret të hetimit penal, nuk mund të shërbejë kurrë si argument për të refuzuar ushtrimin e përgjegjësisë kushtetuese nga ana e Kuvendit për të kryer hetim parlamentar.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg199">Së dyti, në dijeninë time, por besoj se ka edhe deklarata publike të zotit Balla, ju keni ndërhyrë dy herë në ligjin për komisionet hetimore, gjoja për të reflektuar vendimet e Gjykatës Kushtetuese. Pra, pretendimi juaj është që çdo vendim i Gjykatës Kushtetuese, që ka dalë deri më tani, gjen pasqyrim në ligjin e ndryshuar të komisioneve hetimore. Kështu që, në rastin konkret ne do të duhet t'i referohemi ligjit, i cili thotë që ngritja e komisionit hetimor është e detyrueshme, duke verifikuar tri rrethana.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg200">Çështja do të duhet të ketë të bëjë me funksionin ligjvënës apo funksione të tjera, pra të kontrollit parlamentar nga ana e Kuvendit. Nëse shikohet objekti i punës së komisionit, cituar në kërkesë, por edhe në projektvendimin që citohet, ne kemi kërkuar të verifikohet ligjshmëria e veprimeve të Autoritetit Rrugor Shqiptar lidhur me projektet që përmenden në kërkesë dhe që e bëjnë çështjen më shumë sesa konkrete. Bëhet fjalë për dëmtimet në segmentet: Librazhd – Përrenjas, Qukës – Qafë Plloçë, Korçë – Ersekë; unaza e Burrelit, automotoparku në Elbasan, Dardhë – Boboshticë, Vllahinë – Poçem, Lurë– Peshkopi, Kuç – Qeparo, Memaliaj – Tepelenë, Shëngjin – Velipojë, tuneli i Llogarasë, tuneli i Murrizit. Këto janë veprat që përmenden në kërkesë dhe ne kërkojmë që të verifikohet ligjshmëria e veprimeve të Autoritetit Rrugor Shqiptar, duke kryer të gjitha testimet e nevojshme, pra kontrollet e nevojshme nëse janë respektuar apo jo standardet e ndërtimit të rrugëve nga kompanitë përkatëse, që do të duhet të jenë marrë në dorëzim dhe që janë pranuar edhe nga Autoriteti Rrugor Shqiptar; të kryejmë një verifikim dhe kontroll të kapaciteteve institucionale, në funksion të garantimit të standardeve më të larta të projektimit dhe të zbatimit të veprave penale, pra për të verifikuar nevojat që ka ARRSH-ja, nëse burimet e saj njerëzore janë të mjaftueshme apo jo dhe, sigurisht, në përmbushje të funksionit tonë kushtetues, pra jo si organ hetimi penal, por si organ që rekomandon apo konstaton çështje që lidhen me organet e pushtetit ekzekutiv, të bëjmë rekomandime edhe për përmirësime qoftë të legjislacionit, qoftë të punës organizative të ARRSH-së.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg201">Kushti i tretë i vendosur nga ligji është që do të duhet të ekzistojnë të dhëna dhe indicie të mjaftueshme për objektin e kërkimit. Në rastin konkret, besoj se biem të gjithë dakord që të dhënat dhe indiciet i kemi parë të gjithë, pra dëmtimi i këtyre rrugëve është një fakt i njohur botërisht, që nuk ka nevojë as të provohet, sepse ne kemi qenë të gjithë dëshmitarë, të paktën në një nga segmentet, ku për 10 ditë në të gjithë Juglindjen e vendit u pezullua apo u pengua qarkullimi i lirë i qytetarëve. Pra, të gjitha kërkesat që përcakton neni 5 i ligjit, janë tërësisht të përmbushura nga kërkesa që ne kemi përpara. E drejta e 1/5-ës, pra e 35 deputetëve është e pakushtëzuar nga vullneti i mazhorancës, këtë e thotë Gjykata Kushtetuese dhe, po, është e kufizuar vetëm në një rast: në qoftë se ju keni pretendime për objektin. Në atë rast Gjykata Kushtetuese ka vendosur një kusht: do të duhet të bëni formulim alternativ.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg202">Kështu, edhe në emër të të gjithë deputetëve nënshkrues, ju ftojmë të na bëni një propozim apo formulim alternativ për objektin, nëse e keni një të tillë, sepse ky është i vetmi detyrim që kemi për t'ju dëgjuar: në qoftë se keni një pretendim për objektin dhe doni të bëni formulime alternative. Ne jemi të hapur t'ju dëgjojmë, ta marrim në shqyrtim propozimin apo formulimin tuaj alternativ, pa asnjë paragjykim. Edhe në këtë rast ka një kusht të tretë, që jua vendos Gjykata Kushtetuese: riformulimi i objektit që do të bëni, nuk do të duhet që të jetë i tillë, sa të pengojë punën e komisionit hetimor të kërkuar nga opozita.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg203">Unë nuk dëgjova që ju të kishit pretendime për objektin, nuk dëgjova që të kishit një formulim alternativ. Meqenëse fjala do t'i kalojë një deputeti të mazhorancës në këtë moment, mirëpresim formulimin tuaj alternativ në raport me objektin, si kusht i vendosur nga Gjykata Kushtetuese.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg204">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u57" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg205">Fjala për zotin Balla, me mirëkuptimin e zonjës Spahiu.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u58" ana="#regular" who="#AL_PERS_TaulantBalla">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg206">Meqenëse fjala ime u keqinterpretua...</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg207">E para, shoh që ka një moskonkordancë të qëndrimeve, që vijnë nga kolegët parlamentarë të opozitës, sepse zonja Tabaku la të kuptohej që ne po ngremë një komision hetimor për të hetuar aktivitetin e paligjshëm të Perëndisë, e cila është e vetmja që kontrollon motin dhe ne do të kontrollojmë Perëndinë në gabimet e veta, ndërkohë që zoti Bardhi erdhi në shtratin e jurisprudencës, në fushën e komisioneve hetimore. Unë, zoti Bardhi, historikisht në këtë Kuvend u referohem vendimeve të Gjykatës Kushtetuese 20-21; them 20-21, sepse janë dy vendime pasuese të vitit 2003, të cilat në thelbin e tyre kanë shtruar më pas të gjithë jurisprudencën kushtetuese të komisioneve hetimore. Zoti Bardhi, është fakt që janë transpozuar vendimet 20-21, u referohem gjithmonë 20-21-shit, për shkak se kanë qenë të dyja të ndërlidhura me njëra tjetrën. Çfarë kanë thënë këto dy vendime në mënyrë të përmbledhur?!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg208">Objekti duhet të jetë i qartë dhe konkret për një çështje të veçantë. Në vijim të këtij vendimi është ndryshuar ligji, ku në nenin 2 është shtuar pika 1/1 se çfarë është çështje e veçantë. Pra, është transpozuar vendimi Gjykatës Kushtetuese.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg209">Komisioni hetimor nuk mund të ngrihet për çështje të përgjithshme apo të paqarta, por duhet të ketë një çështje specifike për t'u hetuar. Ndalohet fishing expedition, thotë në vendimin e vet, pra nuk lejohet hetimi i hapur për të parë çfarë del, por duhet të kesh një çështje konkrete.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg210">Hetimi duhet të ketë kufij të përcaktuar që në fillim. Respektimi i ndarjes së pushteteve: komisioni nuk mund të ndërhyjë në çështje që janë në shqyrtim nga gjykata apo prokuroria.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg211">Është fakt publik që ka një hetim nga prokuroria për arsyet e rrëshqitjes në segmentin Librazhd – Përrenjas, është fakt publik, është njoftuar...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg212">Një sekondë, po lexoj vendimin e Gjykatës Kushtetuese.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg213">Po, është këndvështrimi im, unë e kam gabim...</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg214">Unë ju ftoj që ta lexoni, sepse ky ka qenë një diskutim i kahershëm, edhe kur unë kam qenë në vendin tuaj, edhe kur kolegët tuaj kanë qenë në vendin tim. Pra, ne kurrsesi nuk mund të marrim autoritetin që ka prokuroria apo gjykata...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg215">Zoti Kryetar, në këtë këndvështrim, unë e sqarova pozicionin tim. Pra, për rastin në fjalë, në kushtet kur na është prezantuar një kërkesë, nuk jemi në nevojën për të ngritur komision hetimor.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg216">Me të drejtë zoti Bardhi thotë: “Hajde ta riformulojmë objektin”, por mund të riformulosh diçka që është në përputhje me vendimet e Gjykatës Kushtetuese, këtu nuk kam një formulim për një çështje. Kërkesa duhet rrëzuar dhe duhet të vijë në një formë, sipas normës që kanë përcaktuar Kushtetuta, vendimet e Gjykatës Kushtetuese, që kanë pasuruar kuadrin, ligji, dhe është fakt, sepse m’u tërhoq vëmendja që unë gjithmonë them po, që janë transpozuar edhe vendimet 20-21, sikurse janë transpozuar edhe vendimet e mëvonshme të Gjykatës Kushtetuese.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg217">Faleminderit, zoti Kryetar!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u59" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg218">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg219">Zonja Spahiu.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u60" ana="#regular" who="#AL_PERS_KlodianaSpahiu">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg220">Në fakt, zoti Kryetar, e kërkova fjalën nisur nga ato që dëgjova nga zonja Tabaku, megjithëse në këtë moment nuk është këtu. Fatkeqësisht, ne nuk arrijmë dot t’i ndajmë dy procese, të cilat duhet të shkojnë paralelisht me njëri-tjetrin.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg221">Procesin e integrimit dhe besoj e shpresoj që të jemi të gjithë bashkë te ky proces dhe te ky rrugëtim, të cilin nuk e kemi për formalitet, por e kemi një vendimmarrje për të cilën duhet të punojmë të gjithë, pa dyshim, edhe punën parlamentare. Por gjëja që është vënë re dhe që është faktuar, sepse na e kanë thënë ballë për ballë kolegët tanë jashtë Shqipërisë në çdo Parlament, është që opozita po bën një punë të përditshme për ta frenuar këtë proces. Është e vërtetë që janë të drejta të opozitës: komisionet hetimore, interpelancat, pyetjet që ka në Parlament, por po aq e drejtë është që të paktën dy prej kolegëve të opozitës kanë drejtuar dy komisione hetimore, njëri prej të cilave është drejtuar nga zonja Tabaku. Konsensusin për komisionet hetimore, për interpelancat, për Rregulloren, patjetër që do ta gjejmë, por thirrja që dua të bëj është: a ka mundësi ta frenojmë pak atë vrull kaq të madh për ta frenuar procesin e integrimit me duart tona?! Ne po punojmë të gjithë bashkë për këtë proces. Ajo që po bëhet nga ana e kolegëve të opozitës, është vërtet për të ardhur keq, sepse nuk mund të përtypet më nga asnjë deputet i mazhorancës ose nga asnjë deputet i Parlamentit shqiptar që kudo që shkon, ta thonë ballë për ballë: ore, si ka mundësi që ju tentoni, po shtyni dhe po sforcoheni për këtë proces, ndërkohë që keni përballë kolegë që po punojnë për të kundërtën?! Ka ardhur momenti që gjërat të thuhen troç dhe, në fakt, të tërhiqeni nga kjo mënyrë e të punuarit kundër Shqipërisë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg222">Nuk besoj se ne nuk do të kemi arsye ose ju nuk do të gjeni arsye për të ngritur komisione hetimore dhe për t’i drejtuar ju, por, për hir të vërtetës, nëse ky komision hetimor do të votohej këtu pro sot, i bie që në çdo Parlament të Europës, ku ndodhën përmbytjet, për shkak të ndryshimeve atmosferike, për shembull, në Itali apo në të gjithë botën, do të ngriheshin komisionet hetimore për këtë arsye.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg223">Dua vetëm t’ju theksoj një fakt: vetëm në infrastrukturë në 11 vjet janë investuar miliarda lekë për këtë arsye, për të ndryshuar qasjen e investimeve në infrastrukturë dhe për të pasur ato rezultate që kemi sot. Ama vjen një moment që natyra hakmerret në të gjithë botën për ato që ne i kemi shkaktuar natyrës, dhe kjo nuk do të thotë se është vetëm fenomen shqiptar.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg224">Dua t’ju përmend edhe gatishmërinë, pa dyshim, të Autoritetit Rrugor Shqiptar, por edhe të Institutit Gjeologjik që pati një përgjigje të menjëhershme në datat 5, 6 dhe 7 janar. Pra, ka qenë një reagim i menjëhershëm dhe nuk mund të quhen fajtore investimet që janë bërë ndër vite. Megjithatë, ju keni të drejtën tuaj, por, edhe në bazë të ndryshimeve që janë bërë në ligjin për komisionet hetimore, edhe në ato ndryshime që janë miratuar nga Gjykata Kushtetuese, ashtu siç u përmend edhe nga kolegët e mazhorancës, do të ishte mirë që të vinte një kërkesë e hartuar sipas rregullave, që të mos gjejmë arsye pa arsye për të sulmuar vendin dhe të mos gjejmë arsye pa arsye për të shembur një proces, të cilin duhet ta ndërtojmë bashkë. Pra, t’i ndajmë këto dy gjëra: punën që duhet të bëjë opozita, pa dyshim që duhet ta pranojmë, dhe punën që është e përbashkët, përtej kufijve të Shqipërisë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg225">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u61" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg226">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg227">Zoti Bardhi.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u62" ana="#regular" who="#AL_PERS_GazmentBardhi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg228">Faleminderit, zoti Kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg229">Së pari, zonja zëvendëskryetare e Kuvendit, është shumë e rëndë që ju të vini në mbledhjen e Konferencës së Kryetarëve dhe të shpifni ndaj opozitës.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg230">Po, po, të shpifni!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg231">Nuk ka asnjë rast të asnjë deputeti të opozitës që të ketë kërkuar frenimin e procesit të integrimit. Nuk ka asnjë rast të asnjë deputeti të opozitës që të ketë bërë ndonjë veprim kundër procesit të integrimit. Por, ndryshe nga ju, ne nuk bëhemi dot mburojë e korrupsionit qeveritar dhe, nëse ne pyetemi a duhet apo jo t’i hiqet imuniteti, siç e kërkon Kushtetuta, zëvendëskryeministres suaj, ne themi po, sepse e ka kërkuar Prokuroria e Posaçme dhe e akuzon për 1,1 miliardë euro, kurse ju thoni jo. Çfarë ka shkaktuar kjo, zonja zëvendëskryetare e Kuvendit?! Ka shkaktuar që disa nga vendet anëtare mbledhje pas mbledhjeje të kenë një sërë pyetjesh për këtë çështje dhe, në vend që ju ta shmangni këtë vonesë, çfarë bëni?! Merrni një urdhër politik dhe votoni kundër heqjes së imunitetit. Atëherë, kush po e pengon dhe kush po punon në këtë rast kundër procesit të integrimit?! Opozita që thotë se duhet t’i hiqet imuniteti zëvendëskryeministres, apo ju, zonja zëvendëskryetare e Kuvendit, që ngrini kartonin e kuq ndaj prokurorisë?!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg232">Çfarë thotë progresraporti i vitit 2025 për Republikën e Shqipërisë?! “Parlamenti pengohet nga mbikëqyrja e kufizuar ndaj ekzekutivit”. Atëherë, kush po e pengon, zonja zëvendëskryetare e Kuvendit, procesin e integrimit? Ne që deri tani kemi bërë 20 apo 30 kërkesa (po të duash, t’i listoj këtu) për kontroll parlamentar efektiv ndaj ekzekutivit, apo ju që votoni kundër çdo mekanizmi të kontrollit parlamentar që kërkohet në këtë Kuvend? Kush po e pengon? A mund të ketë integrim në Bashkimin Europian, pa respektuar autoritetin dhe vendimet e Gjykatës Kushtetuese?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg233">Zonja zëvendëskryetare e Kuvendit, kemi votuar ne për të mos i zbatuar dy vendime të Gjykatës Kushtetuese, apo keni qenë ju që keni ngritur kartonin e kuq kundër Gjykatës Kushtetuese?! Jo, një herë, por dy herë, për të mbrojtur një aferë korruptive të një prej ish-ministrave tuaj. Kështu që, në vend që të flisni me baltë ndaj opozitës... Pastaj çudi e madhe, sepse kam dëgjuar edhe Kryeministrin këto ditë! Po ju thoni që opozitën nuk e dëgjon kush nga faktori ndërkombëtar. Tani s’po ju dëgjuakan ju, por na dëgjuakan ne! Se paskeni takuar ju nja dy kolegë atje jashtë (mirë do të ishte të na i thoshe me emër, sepse dhe ata kanë konsumuar shpifje njëlloj si ju, në këtë mbledhje, se kush qenkan këta kolegë ndërkombëtarë që paskeni takuar ju, zonja zëvendëskryetare e Kuvendit), që ju paskan thënë (dhe na e thoni dhe kush e ka bërë) se opozita paska shkuar diku jashtë apo brenda dhe kërkuaka pengimin e procesit të integrimit! Akoma më rëndë, përdoret një term, që, të paktën juve, nuk ju shkon fare ta përdorni, edhe për natyrën që ju karakterizon si deputete e këtij Kuvendi, që ne po punuakemi kundër Shqipërisë! Pra, ju që vidhni, po punoni pro Shqipërisë! Ne që po luftojmë korrupsionin, po punojmë kundër Shqipërisë!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u63" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg234">Ju lutem, zoti Bardhi!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u64" ana="#regular" who="#AL_PERS_GazmentBardhi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg235">Si “ju lutem, zoti Bardhi”?! A tha: po punoni kundër Shqipërisë?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u65" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg236">Dakord, por...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u66" ana="#regular" who="#AL_PERS_GazmentBardhi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg237">Është shpifje shumë e rëndë.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u67" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg238">Kujdes me akuzat, ju lutem!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u68" ana="#regular" who="#AL_PERS_GazmentBardhi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg239">Po pse, kjo nuk është akuzë, apo nuk ju bën përshtypje juve kjo?!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u69" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg240">U përgjigje për akuzën, por s’mund të ndërhysh dhe të thuash...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u70" ana="#regular" who="#AL_PERS_GazmentBardhi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg241">Por pse nuk i ndërhytë zonjës kur e tha këtë, por më ndërhyni mua?!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u71" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg242">Po s’mund të thuash: ju që vidhni! Të lutem!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u72" ana="#regular" who="#AL_PERS_GazmentBardhi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg243">Po, ju që vidhni, pra!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u73" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg244">Se njëra është penale, tjetra është politike.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u74" ana="#regular" who="#AL_PERS_GazmentBardhi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg245">Jo. Edhe kjo penale është. Puna kundër interesit të... është vepër penale shumë e rëndë madje, është atentat ndaj shtetit.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u75" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg246">Dakord.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg247">Ju lutem, përfundojeni!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u76" ana="#regular" who="#AL_PERS_GazmentBardhi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg248">Ta shpjegon Ulsi veprën penale. Edhe kjo është vepër penale: të punosh kundër interesit të vendit. Ndërkohë, është krejt e kundërta, po bëjmë gjithçka... kemi bërë 5 kërkesa për komision hetimor dhe të pesta i keni rrëzuar; kemi depozituar 7 mocione me debat dhe të shtata i keni rrëzuar; kemi kërkuar 7 interpelanca me Kryeministrin dhe të shtata i keni refuzuar; kemi kërkuar 2 interpelanca me zëvendëskryeministrin dhe të dyja i keni refuzuar; kërkojmë seanca dëgjimore në komisione dhe i rrëzoni të gjitha. Këta, pra, janë mekanizmat e kontrollit! Këtë na kërkon Bashkimi Europian: ta bëjmë Parlamentin jo njëpartiak, por ta bëjmë të funksionojë sipas standardeve demokratike. Kush ngre kartonin e kuq kundër këtyre, punon kundër integrimit, punon edhe kundër Shqipërisë. Se kush e ka bërë këtë deri më sot, e nderuar zonja zëvendëskryetare e Kuvendit, e di çdo shqiptar dhe besoj se e mbani mend edhe ju, sepse nuk besoj t’jua kenë ngritur dorën me zor dhe t’jua kenë çuar te kartoni i kuq!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg249">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u77" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg250">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg251">Zoti Blushi.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg252">Ndjesë! Ka një replikë zonja Spahiu dhe më pas zoti Blushi.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u78" ana="#regular" who="#AL_PERS_KlodianaSpahiu">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg253">Zoti kryetar i Grupit Parlamentar të Partisë Demokratike, meqenëse m’u drejtuat me “zonja zëvendëskryetare”, po ju them që unë as nuk shpif, as nuk vjedh.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg254">Të dy termat i përdorët ju.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg255">Megjithatë, unë po ju garantoj që jo vetëm kolegët tanë ndërkombëtarë, por i ke prezentë kolegët tanë këtu...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg256">Të lutem, zoti Bardhi! Ta mbaroj fjalën.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u79" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg257">Po mirë, edhe ju mund të konsumoni shpifje, por nuk ju ndërpret njeri.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u80" ana="#regular" who="#AL_PERS_KlodianaSpahiu">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg258">Dakord. S’ka gjë, unë po shpif...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u81" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg259">Po pse je ti?! Ju nuk jeni kriteri i së vërtetës! Ju lutem, lëreni të përfundojë!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg260">Kur ta marrësh fjalën, pra!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg261">Por jo për ne të tjerët, sepse për mua, për shembull, s’je kriteri i së vërtetës.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg262">Pikërisht! Në rregull!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg263">Shumë mirë! Bravo!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u82" ana="#regular" who="#AL_PERS_KlodianaSpahiu">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg264">Ju lutem, zoti Bardhi!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u83" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg265">Shumë mirë! Vazhdoni batarenë e sulmeve personale, fyerjeve dhe ofendimeve!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u84" ana="#regular" who="#AL_PERS_KlodianaSpahiu">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg266">Unë dua vetëm një mirëkuptim nga ana juaj, që, nëse deri tani...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u85" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg267">Kënaqu me këtë që thua! Nëse kënaqesh me kaq pak, në rregull!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg268">A ka mundësi të respektoni kolegët?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg269">A ka mundësi?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg270">Po mirë, dakord. Ju jeni vetvetja dhe nuk pyesni as për liderin tuaj historik, as për...</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg271">S’janë të gjithë si ju!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg272">Ti je vetvetja, pra! Në rregull. Ti je vetvetja.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u86" ana="#regular" who="#AL_PERS_KlodianaSpahiu">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg273">Ju lutem! A ta mbaroj?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u87" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg274">Ju jeni vetvetja. Jeni model. Jeni një deputet që jeni vetvetja dhe nuk pyesni fare as për vendimet e partisë, as për...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg275">Dhe këtë e dinë të gjithë. Kështu që, ju lutem, na lini ne të tjerëve që të...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg276">Po, pra, por do të të dëgjoj me vëmendje, sepse kur mbivendosesh nuk të dëgjoj dot.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg277">Dua që, kur flet ti, kur flisni ju, askush tjetër të mos flasë dhe ne të mbajmë shënim, sepse ju jeni vërtet një deputet me shumë integritet dhe që gjithmonë keni qenë vetvetja! Të mësojmë dhe ne të tjerët, por t’ju dëgjojmë me radhë!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg278">Fjala për zonjën Spahiu.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u88" ana="#regular" who="#AL_PERS_KlodianaSpahiu">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg279">Tani, nëse ju mendoni se puna që keni bërë deri tani, duke pasur prezentë dhe kolegët tanë, por, jua thashë edhe një herë, edhe me ndërkombëtarët, është ajo e duhura, vazhdoni, jeni në të drejtën tuaj. Unë di të them që jeni gabim dhe po e bëni këtë gjë gabim, sepse, nëse...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg280">Shiko, e kuptoj shumë mirë që...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg281">Vazhdoni! Nëse mendoni se kjo është rruga e drejtë, vazhdojeni!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg282">Për mendimin tim, është gabim. Korrupsionin do ta luftojmë të gjithë bashkë. Për ta luftuar korrupsionin të gjithë bashkë, nuk është kjo mënyra, siç po bëni ju. E keni gabim. Këtë përgjigje e keni marrë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg283">Faleminderit, Kryetar!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u89" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg284">Zoti Blushi.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u90" ana="#regular" who="#AL_PERS_TediBlushi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg285">Faleminderit, Kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg286">Unë po e nis nga fundi. Besoj se është e papranueshme që në këtë mbledhje të nderuar, në këtë tryezë, të sillen retorikat apo banalitetet e retorikës politike. Se ç’lidhje kanë qëndrimet e opozitës kundër integrimit, me kërkesën e 39 deputetëve për krijimin e një komisioni hetimor të Kuvendit, e kam të vështirë të bëj një analogji! Se kush mund ta pengojë integrimin e vendit, edhe këtë e kam të vështirë ta them, në kushtet kur tanimë është e qartë se njëra palë, opozita në këtë rast, kërkon respektimin e Kushtetutës dhe, në anën tjetër, mazhoranca, ju, refuzoni të zbatoni apo të respektoni Kushtetutën. Tani, në këtë rast, kush është kundër integrimit? Kush punon, kush lufton, kush mbron shtetin e së drejtës apo kush pozicionohet qartësisht kundër Kushtetutës? Këto janë pyetje elementare, që nuk duhet të ishim bërë fare në këtë mbledhje të nderuar, por, më vjen keq, edhe për atë qytetarin që ka një njohuri minimale nga jurisprudenca!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg287">Nuk ishte fare nevoja të bëhej ky diskutim, të sillej kjo retorikë e bllokimit të integrimit dhe të akuzohet ai grup parlamentar (në këtë rast e gjithë opozita) pse po kërkon të zbatohet një detyrim kushtetues, pra ngritja e një komisioni hetimor parlamentar.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg288">Shteti i së drejtës, zonjë, nuk negociohet me Bashkimin Europian dhe nuk është çështje retorike. Pavarësisht se çfarë thotë zoti Bardhi, unë apo kushdo prej nesh këtu, në takimet me diplomatë apo me përfaqësues të vendeve partnere mike, nuk ndikon absolutisht në procesin e integrimit. Kriteret janë ato që ndikojnë, pra se sa i plotëson kriteret e anëtarësimit Republika e Shqipërisë. Nuk janë opinionet ato që na anëtarësojnë në Bashkimin Europian, edhe sikur (në rastin hipotetik dhe absolutisht të pavërtetë) ne të ishim duke folur kundër integrimit; askush nuk do të na pyeste për këtë çështje. Edhe pse, në këtë rast, besoj se qëndrimi i opozitës, edhe ai publik, ka qenë shumë i qartë. Besoj se kemi folur edhe në të kaluarën sa i përket çështjes së integrimit në Bashkimin Europian, çështjes së vizave, ashtu edhe sa i përket kontributit të dhënë nga të dyja forcat kryesore aktuale të opozitës për heqjen e vizave.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg289">T’i rikthehemi diskutimit për kërkesën e 39 deputetëve të Kuvendit të Shqipërisë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg290">Shkurtimisht, kërkesa është e mbështetur, fund e krye, mbi Kushtetutë. Për sa kohë është e mbështetur mbi Kushtetutë, nuk besoj se ka argument kushtetues për ta rrëzuar si kërkesë. Por objekti: “Kontrolli i ligjshmërisë së veprimeve dhe mosveprimeve të Autoritetit Rregullator Shqiptar për realizimin e investimeve në infrastrukturën rrugore”, është një objekt i cili aktualisht nuk është subjekt i hetimit penal nga ana e SPAK-ut apo e ndonjë lloj prokurorie tjetër. Pra, nuk bie ndesh me asnjëlloj hetimi.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg291">Së dyti, ju e lidhët këtë çështje me atë të zëvendëskryeministres apo ish-zëvendëskryeministres Balluku. Tani, në qoftë se juve ju shkon gjuha aty ku ju dhemb dhëmbi, ky nuk është faji ynë, por, në qoftë se e keni lexuar me kujdes këtë kërkesë, Belinda nuk përmendet fare, as në fillim e as në fund.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg292">Së treti, u munduat të jepnit si alibi një deklaratë të koleges Tabaku për çështjen e kushteve atmosferike. Besoj se është një çështje e cila e merr përgjigjen në qoftë se ju lexoni objektin apo e lexoni edhe kërkesën nga fillimi në fund.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg293">Së katërti, janë investuar rreth 4 miliardë euro në infrastrukturën rrugore dhe nuk besoj se kemi, si Republikë e Shqipërisë, luksin që 4 miliardë euro të mos i verifikojmë si Kuvend, pra si institucion, se si janë shpenzuar.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg294">Së pesti, unë shpresoja që Kryetari i Kuvendit dhe kryetari i Grupit Parlamentar të Partisë Socialiste të ishin të parët që do ta votonin me të dyja duart këtë kërkesë, sepse Kryetari i Kuvendit është deputet i qarkut të Korçës, ku infrastruktura është e shpartalluar dhe ai duhej të kishte interes kryesor për hetimin e kësaj çështjeje, dhe zoti Balla është deputet i qarkut të Elbasanit, ku janë shkërmoqur...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg295">Mirë, por tani deputet i qarkut të Elbasanit quhet. Të dy janë drejtues politikë në qarqet respektive, ku infrastruktura rrugore është shkërmoqur në të katër anët e secilit qark, duke përmendur Librazhd-Përrenjas, Qukës-Qafë Plloçë, Korçë-Ersekë, për më tepër është edhe banor i zonës.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg296">Tani, do të ishte më e ndershme, për të mos u zgjatur e për të mos ju lodhur edhe ju, sepse është e kotë të përpiqemi t’ju mbushim mendjen për diçka që ju e keni të mbushur, pra ju jeni të vendosur të shkelni Kushtetutën dhe, mbi të gjitha, të mos pranoni asnjë kërkesë të opozitës për ngritjen e komisioneve hetimore parlamentare. Ju nuk e keni me thelbin, nuk e keni me objektin, pra ky është qëndrimi juaj politik: të mos pranoni asnjë kërkesë të opozitës për ngritjen e një komisioni hetimor parlamentar, që, në vetvete, nuk është asgjë tjetër veçse garantim i llogaridhënies dhe transparencës në Kuvend. Dhe, për t’u kthyer edhe një herë në fillim të fjalës sime, është pikërisht kjo ajo çfarë e pengon integrimin europian, pra vullneti për të mos respektuar shtetin e së drejtës, për të mos respektuar Kushtetutën.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg297">Dhe, së fundmi, pa u zgjatur, sepse e di se shumë prej jush janë lodhur, përmendët shpesh vendimet e Gjykatës Kushtetuese, madje ju falënderoj që i përmendni, dhe respektin tuaj për Gjykatën Kushtetuese të gjithë e dimë, por do të kisha shumë të vështirë ta përdorja si argument në qoftë se do të isha deputet i Partisë Socialiste dhe do të kujtoja se pikërisht ju, si grup parlamentar, keni vendosur të mos i respektoni, me vendim, me votë në Kuvend, vendimet e Gjykatës Kushtetuese, dhe i referohem rastit të koleges Olta Xhaçka.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg298">Nuk e di, ku do ta gjeja forcën unë, që, pasi të kenë ngritur kartonin për të mos respektuar një vendim të Gjykatës Kushtetuese, të citoja, nga mëngjesi deri në darkë, Gjykatën Kushtetuese!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg299">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u91" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg300">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg301">Atëherë, kush është dakord me kërkesën për krijimin e komisionit hetimor?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg302">Tre deputetë shprehen dakord. Kush është kundër?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg303">Atëherë, në bazë të nenit 7 të ligjit “Për organizimin dhe funksionimin e komisioneve hetimore të Kuvendit”, të ndryshuar, çështja i adresohet seancës plenare, e cila vendos me shumicën e anëtarëve të pranishëm pasi nuk është miratuar në Konferencën e Kryetarëve.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg304">Jo, do të vazhdojmë me pikën tjetër.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg305">Vazhdojmë me pikën tjetër të rendit të ditës: shqyrtimi i kërkesës së paraqitur nga Grupi Parlamentar i Partisë Demokratike, “Për krijimin e komisionit hetimor të Kuvendit “Për kontrollin e ligjshmërisë në funksionimin e Agjencisë Kombëtare të Shoqërisë së Informacionit (AKSHI), për vlerësimin e sigurisë kibernetike dhe mbrojtjes së të dhënave të qytetarëve, si dhe për analizimin e rreziqeve për sigurinë kombëtare dhe detyrimet e Shqipërisë si vend anëtar i NATO-s””, gjithashtu e paraqitur në bazë të nenit 77, pika 2, të Kushtetutës së Republikës së Shqipërisë, nenit 25 të Rregullores së Kuvendit të Shqipërisë, dhe ligjit nr. 8891, datë 2.5.2002, “Për organizimin dhe funksionimin e komisioneve hetimore të Kuvendit”, të ndryshuar”.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg306">Konferenca e Kryetarëve është mbledhur brenda afatit kohor të përcaktuar në nenin 7 të ligjit “Për organizimin e funksionimin e komisioneve hetimore të Kuvendit”, të ndryshuar.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg307">Qëllimi i komisionit hetimor që propozohet, është të kontrollohet ligjshmëria e funksionimit të Agjencisë Kombëtare të Shoqërisë së Informacionit, për vlerësimin e sigurisë kibernetike dhe mbrojtjen e të dhënave të qytetarëve, si dhe për analizimin e rreziqeve për sigurinë kombëtare dhe detyrimet e Shqipërisë si vend anëtar i NATO-s. Kush dëshiron të shprehet nga anëtarët e Konferencës?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg308">Po, zoti Balla.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u92" ana="#regular" who="#AL_PERS_TaulantBalla">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg309">Zoti Kryetar i Kuvendit, do të flas shkurt, sepse pak a shumë diskutimi që parapriu diskutimin për këtë çështje në kërkesën pararendëse ishte shterues, në këndvështrimin tonë, sa i përket kuadrit kushtetues ligjor që duhet të përmbushë një kërkesë për një komision hetimor. Shqyrtimi, që e ka për detyrë Kuvendi, duhet bërë pikërisht mbi kufizimet kushtetuese të hetimit. Është e qartë se Kuvendi nuk mund të hetojë çështje që janë në shqyrtim nga pushteti tjetër, ai gjyqësor, bazuar ky në vendimin e Gjykatës Kushtetuese dhe në parimin e përgjithshëm të ndarjes së pushteteve. Ne nuk mund të ushtrojmë funksione gjyqësore, siç thotë Gjykata Kushtetuese në vendimet që citova më sipër, e cila, në mënyrë të vazhdueshme, e ka forcuar këtë parim. Edhe pse e drejta e pakicës parlamentare në parim duket e pakufizuar, duhet ta përmbushim këtë detyrim, sikurse edhe parimin e proporcionalitetit. Pra, nuk jemi përpara një kërkese që ka një objekt të qartë, të kufizuar për një çështje të veçantë, por kemi një parashtrim evaziv të një kërkese, e cila është në hetim nga drejtësia, dhe drejtësia ka të gjithë mbështetjen për ta kryer këtë proces të plotë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg310">Në këtë këndvështrim, ftoj Konferencën e Kryetarëve ta rrëzojë këtë kërkesë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg311">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u93" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg312">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg313">Po, zoti Bardhi.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u94" ana="#regular" who="#AL_PERS_GazmentBardhi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg314">Faleminderit, zoti Kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg315">Së pari, më duhet të nënvizoj, edhe për efekt procesverbali, se nuk dëgjova asnjë konstatim nga kolegët sa i takon formulimit të objektit të kërkesës për ngritjen e komisionit hetimor, pra objektit të punës së komisionit hetimor, dhe asnjë propozim alternativ nga ana e tyre.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg316">Së dyti, dua të sjell në vëmendjen tuaj se kontrolli parlamentar nuk është funksion gjyqësor. Kontrolli parlamentar është përgjegjësi dhe funksion kushtetues i Kuvendit të Shqipërisë. Në asnjë rast dhe në asnjë rrethanë, objekti i punës së komisionit... unë nuk di që Gjykata të jetë duke u marrë me sigurinë kibernetike apo me të dhënat personale të qytetarëve, pra me mënyrën se si ato ruhen dhe administrohen nga Agjencia. Kjo është detyrë e Kuvendit, pra të kontrollojë një institucion të ekzekutivit, për të parë nëse po garanton, po respekton zbatimin korrekt të ligjit dhe standardeve për garantimin e sigurisë kibernetike apo të të dhënave personale të shtetasve.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg317">Së treti, është detyrë e Kuvendit të Shqipërisë të kontrollojë zbatimin e legjislacionit përkatës për prokurimet publike, të kryera në institucionin e Agjencisë Kombëtare të Shoqërisë së Informacionit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg318">Nga ana tjetër, të gjitha shqetësimet (që nuk janë shqetësime, por janë justifikime që i ngriti zoti Balla) gjejnë përgjigje në pikën 3 të projektvendimit që ne kemi propozuar, të cilin po e citoj: “Komisioni ka të drejtë të hetojë dhe të bëjë transparencë të plotë për çdo çështje që përfshihet në objektin e punës së tij, në përputhje me parimet kushtetuese të ndarjes së pushteteve, prezumimit të pafajësisë, paanësisë dhe respektimit të jetës private të individit”.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg319">Pra, komisioni, sipas asaj që ne kemi propozuar, ka detyrimin, së pari, të mos kryejë asnjë funksion gjyqësor, por të qëndrojë në punën e tij brenda kësaj që ne kemi kërkuar dhe që është funksion kushtetues i Kuvendit të Shqipërisë, pra të ushtrojë kontroll parlamentar dhe, së dyti, të respektojë parimin e prezumimit të pafajësisë, atë të paanësisë dhe të respektimit të jetës private.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg320">Zoti Kryetar, është fakt i njohur publik, dhe të dhënat janë publike, që mënyra se si është administruar Agjencia Kombëtare e Shoqërisë së Informacionit ka sjellë ngritjen nga prokuroria të një akuze që jemi përpara një grupi të strukturuar kriminal. Unë, si parlamentar, nuk mund të pranoj që të mos ushtroj përgjegjësinë time për të kontrolluar një organ të pushtetit ekzekutiv, që nga prokuroria është cilësuar si grup i strukturuar kriminal. Nëse Kuvendi i Shqipërisë nuk vepron në këtë rast, do të thotë që ne po legjitimojmë shndërrimin e institucioneve publike, organeve publike, në struktura të kriminalizuara, në grupe të strukturuara kriminale, dhe kjo do të duhet të jetë alarmante për Kuvendin e Shqipërisë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg321">Ne nuk çojmë njerëz në burg, në burg i çon gjykata dhe prokuroria, por ne, edhe si mesazh ndaj çdo institucioni tjetër, nuk mund të lejojmë kurrë që një organ publik, dhe jo një organ dosido, por organi që menaxhon të gjitha sistemet e sigurisë në këtë Republikë, organi që menaxhon dhe administron të dhënat personale të të gjithë qytetarëve të Republikës së Shqipërisë në këtë Republikë, të sillet si grup i strukturuar kriminal dhe Kuvendi nuk paska të drejtë të ushtrojë kontroll parlamentar për të verifikuar zbatimin e ligjit nga këta nëpunës publikë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg322">Kërkesa ka të dhëna të plota apo indicie, fakte dhe grupfakte, që janë të mjaftueshme për të kërkuar ngritjen e komisionit hetimor. Sigurisht, kërkesa nuk del në përfundime dhe nuk mund të ketë setin e plotë të fakteve, provave dhe rrethanave, sepse për këtë arsye kërkohet ngritja e një komisioni hetimor, por kërkesa përmban indicie të mjaftueshme, fakte dhe grupfakte, mbi të cilat Kuvendi do të duhet dhe ka detyrimin të lejojë ngritjen e një komisioni hetimor.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg323">Zoti Kryetar, po jua ripërsëris edhe një herë: nëse opozita në këtë Kuvend nuk ka asnjë mekanizëm, pra nuk lejohet të ushtrojë funksionin e vet kushtetues, në kundërshtim me Kushtetutën dhe Rregulloren, që është ai i kontrollit parlamentar; nëse opozitës nuk i përgjigjen në raport me të drejtën që ajo ka as Kryeministri dhe as ministrat për të ardhur dhe për të dhënë llogari; nëse opozita nuk dikton dot debat apo diskutim për asnjë çështje në agjendën e Kuvendit; nëse iniciativat e deputetëve të opozitës, edhe pse janë punë tërësisht profesionale, rrëzohen thjesht nga urrejtja që ju keni ndaj kundërshtarëve politikë, pra thjesht me argumentin që ne nuk votojmë pro një ligji të sjellë nga një deputet i opozitës, madje e marrim, e kopjojmë dhe pasi e kemi rrëzuar në seancë e risjellim si propozim të Këshillit të Ministrave apo deputetëve të mazhorancës dhe e votojmë, cili është roli i deputetëve të opozitës në Kuvend, ku ju keni vendosur t’u zeroni çdo rol deputetëve? Çfarë kuptimi merr prezenca jonë në Kuvend, zoti Kryetar, kur ju nuk lejoni as mocione me debat, as interpelanca, as seanca dëgjimore, as komisione hetimore, as amendamente të opozitës? Deputetët e opozitës kanë dorëzuar 52 amendamente në 6 muaj, por nuk keni pranuar të diskutoni dhe të miratoni një të vetëm. Deputetët e opozitës kanë propozuar 18 projektligje në 6 muaj, por keni marrë në shqyrtim 10 prej tyre dhe i keni rrëzuar të 10, pa asnjë argument.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg324">Atëherë, mund të na thoni se cili është roli ynë, të vijmë dhe t’ju bëjmë fresk ju që të mos ndjeni vapën që po afrohet? Unë e di që përgjegjësia e çdo deputeti është të ushtrojë ato kompetenca dhe funksione që i njeh Kushtetuta, por ju me vendimmarrje politike na i mohoni këto të drejta tonat. Na thoni çfarë roli duhet të luajmë ne në Kuvend, se nga njëra anë bëni thirrje për rol konstruktiv të opozitës në Kuvend, dhe kur ne jemi konstruktivë, propozojmë ligje, sjellim mekanizmat apo kërkojmë aplikimin e mekanizmave të kontrollit, ju ngrini kartonin? Dhe pastaj thoni: ne do ta shembim Kushtetutën dhe mënyrën se si është ndërtuar Republika Parlamentare, por integrimin po na e bllokoni ju, se keni shkuar diku atje në një takim, ku ka qenë edhe një kolegia ime, e cila ju ka dëgjuar që keni thënë se Belinda Balluku duhet të shkojë në burg, ndërkohë që vendimi i liderit suprem të partisë sonë është që Belinda Balluku nuk duhet të shkojë në burg, dhe po thatë ju të kundërtën, ju po punoni kundër Shqipërisë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg325">Kështu, zoti Kryetar, këtë përgjigje e dua nga ju, sepse ju jeni garant. Mbaj mend fjalimin tuaj të parë, keni lexuar një fjalim shumë emocionues, nga i cili jam emocionuar shumë personalisht, ku thatë: do të jem garant i të drejtave të pakicës në Kuvend. Deri më sot, në gjashtë muaj, unë nuk di që t’i keni dalë për zot një të drejte të opozitës, një të vetme. Madje, edhe në ato që janë vendimmarrjet tuaja personale e keni shkelur me këmbë opozitën; edhe në gjëra nga më banalet, që tregon mungesë të theksuar ...</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg326">Meqenëse po shtrembërojnë turinjtë disa nga kolegët, edhe për grupet e miqësisë nuk pyeti për rolin që do të duhet të ketë opozita. Pra, nga 43 grupe, 36 duhet t’i caktojë Taulanti, duke nisur nga SHBA-të e duke përfunduar me Gjermaninë, dhe 7 grupe duhet t’i drejtojë opozita. E dini cilat grupe? Kryetari i Kuvendit i ka lënë opozitës Indinë, Bahreinin dhe Afrikën.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg327">Pra, kur ju nuk keni minimumin e respektit për opozitën as për gjërat që i keni ju në dorë, ju lutem, na thoni çfarë bëjmë ne në Kuvend, çfarë roli duhet të bëjmë ne në Kuvend? Të vijmë t’ju bëjmë fresk? E duam këtë përgjigje, zoti Kryetar, sepse përgjegjësinë për funksionimin sipas standardeve demokratike të Kuvendit e ka Kryetari i Kuvendit.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u95" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg328">Mendova se po i drejtoheshit mazhorancës, por e paskeni pasur personalisht me Kryetarin e Kuvendit, me mua me një fjalë.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg329">Dakord, në rregull.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg330">Së pari, fjalimit tim apo çdo fjale në Parlament dhe jashtë Parlamentit i qëndroj dhe nuk i heq asnjë presje.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg331">Së dyti, mos e vini fare në dyshim të gjithë predispozicionin tim për të garantuar çdo hapësirë që ka opozita.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg332">Së treti, kjo nuk do të thotë se unë duhet të marr edhe funksione apo kompetenca që nuk i kam. Konkretisht, këtu bëhet fjalë për një kërkesë për ngritjen e një komisioni hetimor, të cilin nuk e ka Kryetari i Kuvendit në dorë. Kryetari i Kuvendit, si të gjithë deputetët, ka të drejtën të votojë pro ose kundër, këtu dhe në seancë.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg333">Një sekondë, të lutem! Po flas si Kryetar Kuvendi. Natyrisht, çdo deputet ka përkatësinë e vet në një grup ose jashtë grupit, në një parti apo i pavarur, është tjetër gjë, por si Kryetar Kuvendi unë kam detyrimin të ndjek këtë procedurë, siç e ka Rregullorja: ta shqyrtojmë kërkesën në Konferencën e Kryetarëve dhe nëse këtu nuk ka mirëkuptim, nuk miratohet. Më pas ta kalojmë në seancë dhe të shprehet seanca me votë. Sado që unë të kem dëshirë ...</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg334">Edhe ju po të ishit në vendin tim, nuk do të mundnit dot ta merrnit vendimin vetë në mendjen tuaj, pa iu drejtuar seancës apo siç e ka Rregullorja. Këtu nuk besoj se e keni fjalën që unë duhet të jap shpjegime për votën time si deputet, por e keni fjalën për rolin tim si Kryetar i Kuvendit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg335">Së katërti, nëse u referoheni jo fjalëve, jo ankesave, por fakteve, fakt është që hapësira për opozitën është goxha më e madhe sesa për mazhorancën. E kam fjalën për ato që janë të matshme, sepse fjalët nuk janë të matshme, por minutat e diskutimit në Parlament janë të matshme dhe monitorohen vazhdimisht. Edhe sot që flasim, opozita është në avantazh. Për mendimin tim personal, duhet të jetë në avantazh, se opozita fjalën ka dhe foltoren e Parlamentit e ka si forumin kryesor, ku mund t’i artikulojë tezat e veta. Madje, këtë e kam bërë edhe me shumë durim, edhe kur kam parë që fjala për procedurë, për shembull, na merr 2 orët e para pothuajse në çdo seancë, edhe kur ju e dini shumë mirë, dhe këtu nuk besoj se ka debat, që fjala për procedurë shumë rrallë është për procedurë, por është një hapësirë që shfrytëzohet kryesisht për fjalimet politike të opozitës, se 90% të minutazhit për procedurë e merr opozita, me rezervë kjo përqindje, por, po të doni, jua jap edhe të saktë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg336">Këta janë mekanizmat e mi, zoti Bardhi.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg337">Ju lutem!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg338">Përsëri po e mbyll atje ku e fillova: nuk i heq asnjë presje fjalimit tim të parë, fjalës sime dhe asaj që unë mendoj. Unë nuk jam këtu për të thënë atë që mendoj, se, me thënë të vërtetën, ashtu si edhe ju, për çdo çështje kam mendimet e mia, por flas shumë pak, se nuk dua ta përdor mikrofonin, dhe këtë gjë jua kam premtuar.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg339">E fundit, nëse ju nuk vini në konsultimet që unë kërkoj dhe planifikoj me kryetarët e grupeve parlamentare për të diskutuar konkretisht për grupet e miqësisë...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg340">Të lutem! Nuk ka rëndësi! Ta mbaroj fjalën! Ju kam kërkuar në konsultim për dy çështje.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg341">Çështja e parë ka qenë diskutimi për ndryshime të mundshme apo të nevojshme të Rregullores, që mund t’u lindin grupeve parlamentare, çdo deputeti apo kryetarëve të komisioneve parlamentare; ju jam drejtuar edhe me shkresë, kam thirrur edhe një takim, por nuk keni marrë pjesë në atë takim.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg342">Çështja e dytë e diskutimit ka qenë për grupet e miqësisë. Patjetër që duhet të diskutohet ndërmjet të gjithë kryetarëve të grupeve për një ndarje sa më të drejtë, dhe nuk shikoj, as nuk kam parë ndonjë lloj rezistence nga ndonjë kryetar grupi, por, kur polarizohen, tensionohen dhe kthehen në debat edhe çështje teknike, si ajo e fillimit, pastaj e kemi të pamundur t’i bëjmë gjërat siç duhet, në kuptimin për të bërë një shpërndarje sa më të drejtë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg343">Ju lutem, bashkëpunoni ose më dërgoni interlokutorë, sepse këto janë çështje, që jam i bindur se do të ishin tejkaluar, do të ishte bërë një shpërndarje më përfaqësuese, më e kënaqshme për të gjitha palët, nëse do të kisha një inerlokutor!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg344">Nëse ju për arsye politike, të kursit politik e të tjera zgjidhni të mos keni asnjë kontakt me përfaqësuesit e mazhorancës nëpër institucione...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg345">Patjetër!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg346">Ti mos mendo tani që je, po e them edhe një herë, e vërteta e gjallë dhe nuk je absolut; mund të kesh të drejtë në shumë çështje, por nuk je absolut. Kështu që, të lutem, na jep edhe ne të drejtën të bëjmë ndonjë kritikë konstruktive!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg347">Të lutem, se nuk po flisja për këtë, po flisja për tjetër gjë!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg348">Kështu që, ju lutem, nëse refuzoni për arsyet tuaja politike, nuk e di se për çfarë arsye, të kontaktoni çdo përfaqësues të mazhorancës në institucione, më dërgoni një interlokutor, që t’i mbyllim disa çështje, që nuk janë kaq politike!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u96" ana="#regular" who="#AL_PERS_GazmentBardhi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg349">Së pari, sepse ju gjithmonë i devijoni me të pavërteta çështjet që ngrita, nuk ka asnjë rast që Kryetari i Kuvendit (dhe ja ku është edhe zotëria aty, edhe zotëria tjetër, 3 kryetarë të grupeve) të ketë thirrur për konsultim kryetarët e grupeve dhe ne të mos kemi marrë pjesë. Po, na ke thirrur në një takim të fundit për konsultim, ku grupi, unë, në dijeninë time, edhe 2 kolegët e tjerë të grupeve të opozitës nuk kemi marrë pjesë për dy çështje, për të cilat ju i kishit marrë vendimet. Në kundërshtim me nenin 7 të Rregullores së Kuvendit, që të detyron t’i thërrasësh në fillim të legjislaturës për t’u konsultuar me kryetarët e grupeve, e kishit marrë vendimin dhe, pasi kishit marrë vendimin dhe na kërkuat të plotësonim 7 vendet vakante për në Bahrejn, në Indi dhe në Afrikë, kemi zgjedhur...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg350">Kush ka punë, Klosi, mund të ikë. Dakord!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg351">Sigurisht që kemi zgjedhur të mos vijmë ta harxhojmë kohën kot, sepse, kur e harxhon kohën me Kryetarin e Kuvendit, do të duhet që Kryetari i Kuvendi t’i qëndrojë diskutimit që bëhet me të. Kryetari i Kuvendit në çdo takim konsultativ është gjithmonë “pjo”, duke parë në sy Taulantin se çfarë do të mendojë, kështu që ne nuk kemi se çfarë bëjnë në takim me Kryetarin e Kuvendit. Nuk po hyj në raste konkrete, pra që ne biem dakord në takime konsultative me Kryetarin e Kuvendit, tund këmbët Taulanti, pas 2 javësh Kryetari i Kuvendit ndryshon qëndrim. Unë kam respekt për kohën time.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u97" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg352">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg353">Atëherë, kush është dakord me kërkesën për ngritjen e komisionit hetimor?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg354">3 vota pro.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg355">Kush është kundër?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg356">8 vota kundër.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg357">Në bazë të nenit 7 të ligjit “Për organizimin dhe funksionimin e komisioneve hetimore të Kuvendit”, të ndryshuar”, çështja i adresohet seancës plenare, e cila vendos me shumicën e anëtarëve të pranishëm.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg358">Ndërkohë, në mbledhjen e Konferencës së Kryetarëve të datës 5 nëntor 2025 është vendosur që zhvillimi i mocionit me debat “Për problematikat e konstatuara nga raporti vjetor i Departamentit të Shtetit mbi klimën e investimeve në Shqipëri” do të zhvillohet në sesionin e dytë të legjislaturës. Në zbatim të pikës 2 të nenit 99, Konferenca duhet të përcaktojë datën dhe kohën e debatit, në përputhje me pikën 3 të nenit 48 të Rregullores.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg359">Mendimi juaj?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg360">Zoti Balla?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u98" ana="#regular" who="#AL_PERS_TaulantBalla">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg361">E vërteta është se kjo është një çështje që e kemi dakordësuar, pra ishin dy debate për t’u bashkuar në një. Edhe ky është një nga ato rastet e përhershme të një moskoordinimi mes ligjit për rolin e Kuvendit dhe Rregullores së Kuvendit. Neni 103/1 thotë në fillim të vitit, por nuk ka vënë afat, ndërkohë që ligji ka vënë afat. Edhe ky është rasti që në këto ndryshime të Rregullores të transpozojmë ligjin te Rregullorja, nuk shkon. Jo, se po i marr në mbrojtje shërbimet e Kuvendit, por e vërteta është që në Rregullore nuk është afati, siç është në ligj.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg362">Zoti Bardhi kishte të drejtë kur e ngriti në seancë, por të mos harrojmë që në fillim të muajit shkurt nuk e diskutuam, as në fillim të sesionit, ta marrim si një harresë tonën këtu njëherë, timen dhe të kolegut, jo si harresë të Kryetarit apo të shërbimeve.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg363">Zoti Bardhi, kam një propozim, t’ju them të drejtën, jam marrë intensivisht me ministren për Marrëdhëniet me Parlamentin që të na vijë sa më shpejt një raport i plotë, dhe po punojnë intensivisht për ta bërë gati.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg364">Të lutem, është gjë tjetër! Unë e kam bërë gjënë tënde këtu para shumë vjetësh, dhe këtu ke të drejtë, nuk të heqim asnjë pikë dhe asnjë presje. Kërkojmë mirëkuptimin tuaj që debatin ta bëjmë ose të enjten e parë, ose të enjten e dytë të muajit maj, sepse kemi rënë dakord që të kemi një raport shumë të detajuar dhe të përditësuar me zhvillimet konkrete. Mendoj se edhe ju jeni dakord që të kemi një raport sa më të plotë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg365">Mos harroni, ka një element tjetër, sepse, pasi të vijë raporti, duhet të shkojë menjëherë te komisioni i zotit Hasani dhe më pas të bëhemi gati për seancë. Pse jo, në këtë frymën e përgjegjësisë së përbashkët për procesin e integrimit, të jepnim një mesazh të përbashkët, me një rezolutë të përbashkët, sepse Rregullorja thotë: mund të dilet edhe me një rezolutë të përbashkët. Pra, t’i japim pak kohë vetes, duke mos harruar se mund ta kemi atë ndërprerje nëse del fjala juaj, ose mund të mos e kemi, nëse del fjala ime, për sa i përket asaj: në mes.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg366">Ndërkohë, të mos harrojmë se 3 të enjtet në vijim i kemi të mbushura me interpelanca. Pra, kemi një seri interpelancash, që duhet t’i ezaurojmë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg367">Ne, për shkak të përfshirjes së komisionit, për shkak të nevojës për të pasur një rezolutë të përbashkët, të cilën mund ta tentojmë, ta marrim këtë kohë. Është e drejtë që e shkelëm deri tani, por tani e tutje ta bëjmë gjënë të pjekur dhe të vlefshme.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg368">Faleminderit, Kryetar!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u99" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg369">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg370">Zoti Bardhi, fjala për ju.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u100" ana="#regular" who="#AL_PERS_GazmentBardhi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg371">Zoti Kryetar, sigurisht, nuk jam dakord me propozimin e kolegut Balla për një shkak të vetëm, sepse është po kjo Konferencë Kryetarësh që në nëntor diskutoi, ne dhamë dakordësinë tonë, për ta tejkaluar afatin 30-ditor të mocionit që të kishim mundësi, siç na u propozua, që diskutimi të bëhej në nisje të sesionit të ri.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg372">Së dyti, mocioni që ka depozituar Grupi Parlamentar i Partisë Demokratike, që nuk është përfshirë në rendin e ditës, në shkelje të afatit që cakton Rregullorja, pra 30 ditë, ka të bëjë me raportin e Departamentit Amerikan të Shtetit për klimën e investimeve.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg373">Ndërkohë, diskutimi për çështjet që lidhen me procesin e integrimit europian do të varet dhe do të diktohet nga koha kur qeveria do të vendosë të zbatojë ligjin. Pra, deri tani jemi 2 muaj e pak në shkelje të ligjit nga ana e qeverisë, për shkak se nuk e ka sjellë raportin, ashtu siç thotë Rregullorja e Kuvendit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg374">Dua t’i kujtoj kolegut Balla që, edhe për raportimet e institucioneve të tjera, Rregullorja e Kuvendit cakton vetëm faktin se si ndiqet procedura e raportimit, por nuk ka afat, janë ligjet e posaçme ato që kanë caktuar afat. Për shembull, brenda çfarë date e sjellin organet e drejtësisë raportin e tyre, brenda çfarë date e sjell raportin e tij autoriteti i ...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg375">Thatë që nuk ka afat në Rregullore.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg376">Si rregull, nuk ndodh...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg377">E di, por nuk ndodh që të ricitohet për sa kohë e ka ligji, sepse edhe për institucionet e tjera afatet janë të ndryshme, secili institucion afatet i ka të parashikuara në ligjin e posaçëm dhe zbatohet afati që ka ligji.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg378">Diskutimi që ne do të bëjmë për procesin e integrimit dhe raportin që do të na vijë nga Këshilli i Ministrave, do të varet nga momenti kur do të sjellë raportin Këshilli i Ministrave.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg379">Pra, po them se nuk ka asnjë arsye që t’i ndërlidhim të dyja diskutimet...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg380">Ai vendim tashmë ka rënë, Taulant, sepse kemi rënë...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg381">Si?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg382">Jo, nuk ka rënë kërkesa, ajo është aty.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg383">Kryetari i Kuvendit e ka pasur për detyrë ta përfshinte në rendin e ditës, sepse ky është vendimi që ka marrë Konferenca e Kryetarëve, në një nga seancat e para të sesionit të ri parlamentar. Këtë shtyrje e bëmë për shkak se Kuvendi gjatë muajit nëntor dhe dhjetor kishte një ngarkesë përtej normales me diskutimin për ligjin për buxhetin. Pra, i dhamë autorizim Kryetarit, që, meqenëse tejkalonte afatin 30-ditor, ta përfshinte në një nga seancat e para të sesionit të ri parlamentar.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg384">Zoti Kryetar, kërkesa jonë është: zbato ligjin, zbato Rregulloren dhe mocioni që kemi dorëzuar të përfshihet në rendin e ditës, i pandërlidhur me asnjë çështje tjetër.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u101" ana="#regular" who="#AL_PERS_TaulantBalla">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg385">Zoti Bardhi, mund të marrim procesverbalin e asaj mbledhjeje, ku duket qartë që kemi pasur dakordësi për zhvillimin e përbashkët të një mocioni me debat për këtë çështje dhe për raportin, që është marrë me konsensus, dhe nëse zhbëhet, duhet të zhbëhet me konsensus.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg386">Kjo është thjesht për mungesë dëshire, sepse, edhe sikur të donim, dy të enjte i kemi të zëna, ndërkohë po propozoj të enjten e parë ose të dytë të muajit maj. Pra, bëhet fjalë për 3 javë. Nëse realisht doni që ta zhvillojmë, konsensusi i asaj seance të vazhdojë dhe realisht të bëjmë një debat, sepse na duhet, të mirë për atë çështje.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg387">Kështu që, zoti Kryetar, mendoj se, në kushtet që ende nuk e kemi raportin, në kushtet që nga ministrja për Marrëdhëniet me Parlamentin kemi marrë garancitë e mbërritjes së raportit brenda afatit që sipërcitova, t’i qëndrojmë asaj dakordësie të përmendur edhe nga zoti Bardhi.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg388">Sot duhet të diskutojmë kohëzgjatjen e debatit, sepse Rregullorja na kërkon që në Konferencën e Kryetarëve të përcaktojmë kohëzgjatjen e debatit, sipas traditës parlamentare.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u102" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg389">A ka dakordësi, apo jo?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u103" ana="#regular" who="#AL_PERS_GazmentBardhi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg390">Jo, nuk ka dakordësi.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg391">Së pari, konsensusin e kemi dhënë ne për afatin 30-ditor të mocionit, zoti Kryetar. Pra, ne ramë dakord që mocioni që kemi dorëzuar të bashkohej me një mocion që do të dorëzonte Grupi Parlamentar i Partisë Socialiste, e kam procesverbalin këtu. Ju nuk keni dorëzuar mocion në nisje të këtij sesioni për çështjen e integrimit dhe, për sa kohë nuk keni dorëzuar mocion, do të duhet të vijohet me shqyrtimin e mocionit që ka dorëzuar Grupi Parlamentar i Partisë Demokratike. Pra, ne i kemi qëndruar konsensusit në atë mbledhje të Konferencës së Kryetarëve. Po ashtu, ju kemi pritur edhe 4 muaj që të bënit pjesën tjetër të atij konsensusi, të cilën nuk e keni bërë, dhe do të duhet të vijojmë me çuarjen përpara të mocionit që është depozituar këtu e 5 muaj përpara, zoti Kryetar.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-07-4.u104" ana="#chair" who="#AL_PERS_NikoPeleshi">
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg392">Meqenëse nuk ka dakordësi, sipas përcaktimeve të Rregullores, i kalon seancës plenare për miratim.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg393">Këtu mbyllet mbledhja.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-07-4.seg394">Ju falënderoj për kontributin!</seg>
+          <note type="comment">MBYLLET MBLEDHJA</note>
+        </u>
+      </div>
+    </body>
+  </text>
+</TEI>
