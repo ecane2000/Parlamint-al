@@ -318,20 +318,33 @@ def run_pipeline(
     annotator: str = "stanza",
     with_ana: bool = False,
     limit: Optional[int] = 100,
+    before_date: Optional[str] = None,
+    after_date: Optional[str] = None,
 ) -> None:
     """Run the pipeline end-to-end or execute a single stage."""
     inbox_p = Path(inbox_dir)
     out_p = Path(out_dir)
     meta_p = Path(metadata_dir)
 
-    if crawl_first:
-        print(f"[*] Stage: Refreshing Parliamentary Group rosters and deputy CV PDFs into {meta_p}...")
-        from .deputy_cv_parser import crawl_and_cache_deputy_cvs
-        crawl_and_cache_deputy_cvs(meta_p)
-        print(f"[*] Stage: Crawling and downloading fresh PDFs (limit={limit or 100}) to {RAW_DIR}...")
-        crawl_to_txt(limit=limit or 100)
-        print(f"[*] Stage: Cleaning raw text files from {PATH_INBOX_RAW} -> {inbox_p}...")
-        clean_folder(PATH_INBOX_RAW, inbox_p)
+    if crawl_first or stage == "crawl":
+        if stage != "crawl":
+            print(f"[*] Stage: Refreshing Parliamentary Group rosters and deputy CV PDFs into {meta_p}...")
+            from .deputy_cv_parser import crawl_and_cache_deputy_cvs
+            crawl_and_cache_deputy_cvs(meta_p)
+        cap_desc = "ALL" if (limit is None or limit <= 0) else str(limit)
+        date_desc = f" before {before_date}" if before_date else ""
+        if after_date:
+            date_desc += f" from {after_date}"
+        print(f"[*] Stage: Crawling and downloading PDFs (limit={cap_desc}{date_desc}) -> pdfs/ & {RAW_DIR}...")
+        crawl_to_txt(
+            limit=limit,
+            before_date=before_date,
+            after_date=after_date,
+            do_clean=True,
+        )
+        if stage == "crawl":
+            print("\n[SUCCESS] Crawl, extraction, cleaning, normalization, and curation completed.")
+            return
 
     elif clean_first or (stage in ("tei", "all") and PATH_INBOX_RAW.exists() and any(PATH_INBOX_RAW.glob("*.txt"))):
         print(f"[*] Stage: Cleaning raw text files from {PATH_INBOX_RAW} -> {inbox_p}...")
@@ -370,12 +383,14 @@ def main(argv: Optional[List[str]] = None):
     )
     parser.add_argument(
         "--stage",
-        choices=["tei", "lists", "root", "ana", "all"],
+        choices=["crawl", "tei", "lists", "root", "ana", "all"],
         default="all",
         help="Pipeline stage to execute",
     )
     parser.add_argument("--crawl", action="store_true", help="Crawl PDFs before running stages")
-    parser.add_argument("--limit", type=int, default=100, help="Maximum number of fresh PDFs to crawl")
+    parser.add_argument("--before", type=str, default=None, help="Crawl only PDFs strictly earlier than YYYY-MM-DD (e.g. 2025-01-01)")
+    parser.add_argument("--after", type=str, default=None, help="Crawl only PDFs on or after YYYY-MM-DD (e.g. 2021-09-01)")
+    parser.add_argument("--limit", type=int, default=100, help="Maximum number of PDFs to crawl (0 = ALL matching PDFs)")
     parser.add_argument("--clean", action="store_true", help="Clean raw transcripts before running stages")
     parser.add_argument("--inbox", type=str, default=CLEANED_DIR, help="Directory containing cleaned transcripts")
     parser.add_argument("--out", type=str, default=OUT_TEI_DIR, help="Output directory for TEI XML files")
@@ -395,6 +410,8 @@ def main(argv: Optional[List[str]] = None):
         annotator=args.annotator,
         with_ana=args.with_ana,
         limit=args.limit,
+        before_date=args.before,
+        after_date=args.after,
     )
 
 

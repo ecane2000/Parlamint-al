@@ -6,11 +6,14 @@ Text extraction & cleaning layer for ParlaMint-AL:
 - Extracts sitting metadata headers (date, time, eventType, chair, agenda).
 """
 from __future__ import annotations
+import argparse
 import re
+import unicodedata
 from pathlib import Path
 from pdfminer.high_level import extract_text as pdfminer_extract
 from pdfminer.layout import LAParams
 
+from .config import RAW_DIR, CLEANED_DIR
 from .utils import (
     read_text,
     write_text,
@@ -100,8 +103,20 @@ def extract_text_from_file(path: Path | str) -> str:
 
 def curate_ocr_and_punctuation(txt: str) -> str:
     """
-    Apply OCR character, word, and punctuation normalization for Albanian parliamentary texts.
+    Apply Unicode, OCR character, word, and punctuation normalization for Albanian parliamentary texts.
     """
+    # 0. Unicode NFC normalization, ligatures, and invisible control/soft-hyphen cleanup
+    txt = unicodedata.normalize("NFC", txt)
+    txt = (
+        txt.replace("\ufb01", "fi")
+        .replace("\ufb02", "fl")
+        .replace("\u00ad", "")
+        .replace("\u200b", "")
+        .replace("\u200c", "")
+        .replace("\u200d", "")
+        .replace("\ufeff", "")
+    )
+
     # 1. Character-level OCR fixes
     txt = txt.replace("\x0c", "\n").replace("\u00a0", " ")
     txt = txt.replace(" é", " ë").replace("É", "Ë")
@@ -312,18 +327,72 @@ def extract_header_block(txt: str) -> dict:
     }
 
 
-def clean_folder(raw_dir: Path | str, cleaned_dir: Path | str) -> list[Path]:
-    """Clean every *.txt in raw_dir into cleaned_dir."""
+def extract_pdfs_folder(
+    pdf_dir: Path | str,
+    raw_dir: Path | str,
+    skip_existing: bool = True,
+) -> list[Path]:
+    """Extract raw text from every *.pdf in pdf_dir into raw_dir/*.txt."""
+    p_dir = Path(pdf_dir)
+    r_dir = Path(raw_dir)
+    r_dir.mkdir(parents=True, exist_ok=True)
+    out_files: list[Path] = []
+
+    for pdf_path in sorted(p_dir.glob("*.pdf")):
+        txt_path = r_dir / f"{pdf_path.stem}.txt"
+        if skip_existing and txt_path.exists() and txt_path.stat().st_size > 0:
+            out_files.append(txt_path)
+            continue
+        text = pdf_to_text(pdf_path)
+        write_text(txt_path, text)
+        if not text.strip():
+            print(f"[WARN] Empty/near-empty text for {pdf_path.name} (possible scan; check OCR).")
+        else:
+            print(f"[OK]   Extracted {pdf_path.name} -> {txt_path.name}")
+        out_files.append(txt_path)
+
+    return out_files
+
+
+def clean_folder(
+    raw_dir: Path | str,
+    cleaned_dir: Path | str,
+    skip_existing: bool = False,
+) -> list[Path]:
+    """Clean, normalize, and curate every *.txt in raw_dir into cleaned_dir."""
     raw_path = Path(raw_dir)
     cleaned_path = Path(cleaned_dir)
     cleaned_path.mkdir(parents=True, exist_ok=True)
     out_files: list[Path] = []
 
     for p in sorted(raw_path.glob("*.txt")):
+        target = cleaned_path / p.name
+        if skip_existing and target.exists() and target.stat().st_size > 0:
+            out_files.append(target)
+            continue
         raw = read_text(p)
         out = clean_text(raw)
-        target = cleaned_path / p.name
         write_text(target, out)
         out_files.append(target)
 
+    print(f"[OK] Cleaned, normalized, and curated {len(out_files)} text files -> {cleaned_path}")
     return out_files
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser(
+        description="Extract text from PDFs into inbox/raw and clean, normalize, and curate into inbox/cleaned"
+    )
+    ap.add_argument("--pdf_in", default=None, help="Optional PDF directory (e.g. pdfs) to extract into --raw_dir first")
+    ap.add_argument("--raw_dir", default=RAW_DIR, help="Directory for raw extracted .txt files (default: inbox/raw)")
+    ap.add_argument("--cleaned_dir", default=CLEANED_DIR, help="Directory for cleaned/curated .txt files (default: inbox/cleaned)")
+    ap.add_argument("--force", action="store_true", help="Re-extract existing .txt files from PDFs")
+    args = ap.parse_args()
+
+    if args.pdf_in:
+        extract_pdfs_folder(args.pdf_in, args.raw_dir, skip_existing=not args.force)
+    clean_folder(args.raw_dir, args.cleaned_dir)
+
+
+if __name__ == "__main__":
+    main()
