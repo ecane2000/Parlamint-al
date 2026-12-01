@@ -11,11 +11,13 @@ import json
 import re
 import sys
 import time
+from datetime import date
 from pathlib import Path
 from typing import Dict, List, Optional, Set
 
 import requests
 
+from .config import DEFAULT_CRAWL_FROM_DATE
 from .utils import guess_date_from_url
 
 OUTPUT_FILE = Path("pdf_urls.json")
@@ -68,7 +70,8 @@ def crawl_pdf_urls_api(
     limit: Optional[int] = None,
     structure: Optional[str] = None,
     before_date: Optional[str] = None,
-    after_date: Optional[str] = None,
+    after_date: Optional[str] = DEFAULT_CRAWL_FROM_DATE,
+    until_date: Optional[str] = None,
     page_size: int = 200,
 ) -> List[str]:
     """
@@ -77,13 +80,19 @@ def crawl_pdf_urls_api(
     Args:
         limit: Maximum number of PDFs to collect (None or <= 0 means ALL matching PDFs)
         structure: Optional structural filter (e.g. 'Seancë plenare')
-        before_date: Optional upper date bound YYYY-MM-DD (strictly earlier: doc_date < before_date)
-        after_date: Optional lower date bound YYYY-MM-DD (inclusive: doc_date >= after_date)
+        before_date: Optional exclusive upper date bound YYYY-MM-DD (doc_date < before_date)
+        after_date: Optional inclusive lower date bound YYYY-MM-DD (doc_date >= after_date;
+                    defaults to '2025-01-01' when before_date is not set)
+        until_date: Optional inclusive upper date bound YYYY-MM-DD (doc_date <= until_date;
+                    defaults to today's date when before_date is not set)
         page_size: Number of records requested per API page
 
     Returns:
         Deduplicated list of matching PDF URLs
     """
+    if before_date is None and until_date is None:
+        until_date = date.today().isoformat()
+
     headers = {
         "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36",
         "Accept": "application/json",
@@ -129,7 +138,13 @@ def crawl_pdf_urls_api(
             break
 
         total_scanned += len(docs)
+        page_upload_dates: List[str] = []
+
         for d in docs:
+            dk = _extract_iso_date_prefix(d.get("DateKrijimi") or d.get("dateKrijimi"))
+            if dk:
+                page_upload_dates.append(dk)
+
             u = (d.get("Url") or d.get("url") or "").strip()
             fn = (d.get("FileName") or d.get("fileName") or "Document").strip()
             if not u or "blob.core.windows.net" not in u:
@@ -143,6 +158,9 @@ def crawl_pdf_urls_api(
             if before_date:
                 if not doc_date or doc_date >= before_date:
                     continue
+            if until_date:
+                if not doc_date or doc_date > until_date:
+                    continue
             if after_date:
                 if not doc_date or doc_date < after_date:
                     continue
@@ -155,14 +173,19 @@ def crawl_pdf_urls_api(
             if not unlimited and len(urls) >= limit:
                 return urls
 
+        # Early stop when ordered by datekrijimi desc and every item on the page was uploaded before after_date
+        if after_date and page_upload_dates and all(dk < after_date for dk in page_upload_dates):
+            break
+
         if len(docs) < batch_size:
             break
         skip += len(docs)
 
     print(
         f"[*] API scan complete: scanned {total_scanned} Procesverbale records, matched {len(urls)} PDFs"
-        + (f" (before {before_date})" if before_date else "")
-        + (f" (after {after_date})" if after_date else ""),
+        + (f" (from {after_date})" if after_date else "")
+        + (f" (until {until_date})" if until_date else "")
+        + (f" (before {before_date})" if before_date else ""),
         file=sys.stderr,
     )
     return urls
@@ -222,35 +245,43 @@ def crawl_pdf_urls_playwright(limit: int = 100, headless: bool = True, timeout: 
 
 
 def crawl_pdf_urls(
-    limit: Optional[int] = 100,
+    limit: Optional[int] = None,
     headless: bool = True,
     timeout: int = 30000,
     structure: Optional[str] = None,
     before_date: Optional[str] = None,
-    after_date: Optional[str] = None,
+    after_date: Optional[str] = DEFAULT_CRAWL_FROM_DATE,
+    until_date: Optional[str] = None,
     page_size: int = 200,
 ) -> List[str]:
     """
     Crawl the parliament website/API to collect PDF URLs.
+    Defaults to collecting ALL PDFs from 2025-01-01 through today.
 
     Args:
         limit: Maximum number of PDFs to collect (None or 0 = ALL matching PDFs)
         headless: Run browser in headless mode (if fallback used)
         timeout: Timeout in milliseconds
         structure: Optional structural filter
-        before_date: Optional upper date bound YYYY-MM-DD (strictly earlier: doc_date < before_date)
-        after_date: Optional lower date bound YYYY-MM-DD (inclusive: doc_date >= after_date)
+        before_date: Optional exclusive upper date bound YYYY-MM-DD (doc_date < before_date)
+        after_date: Optional inclusive lower date bound YYYY-MM-DD (defaults to '2025-01-01')
+        until_date: Optional inclusive upper date bound YYYY-MM-DD (defaults to today when before_date is None)
         page_size: API pagination page size
 
     Returns:
         List of PDF URLs
     """
+    if before_date is None and until_date is None:
+        until_date = date.today().isoformat()
+
     cap_label = "ALL" if (limit is None or limit <= 0) else str(limit)
     date_desc = ""
-    if before_date:
-        date_desc += f" before {before_date}"
     if after_date:
         date_desc += f" from {after_date}"
+    if until_date:
+        date_desc += f" until {until_date}"
+    if before_date:
+        date_desc += f" before {before_date}"
     print(f"[*] Crawling {cap_label} PDF URLs{date_desc} from {BASE_URL}...", file=sys.stderr)
 
     urls = crawl_pdf_urls_api(
@@ -258,9 +289,10 @@ def crawl_pdf_urls(
         structure=structure,
         before_date=before_date,
         after_date=after_date,
+        until_date=until_date,
         page_size=page_size,
     )
-    if urls or before_date or after_date:
+    if urls or before_date or after_date or until_date:
         return urls
 
     print("[*] Direct API unavailable, falling back to browser crawler...", file=sys.stderr)
@@ -294,24 +326,30 @@ def save_urls(urls: List[str], output_file: Path = OUTPUT_FILE, merge: bool = Fa
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Crawl parliament PDFs and save URLs")
+    parser = argparse.ArgumentParser(description="Crawl parliament PDFs and save URLs (default: 2025-01-01 until today)")
     parser.add_argument(
         "--limit",
         type=int,
-        default=100,
-        help="Maximum number of PDFs to collect (use 0 for ALL matching PDFs)",
+        default=0,
+        help="Maximum number of PDFs to collect (0 = ALL matching PDFs; default: 0)",
+    )
+    parser.add_argument(
+        "--after",
+        type=str,
+        default=None,
+        help=f"Collect PDFs on or after YYYY-MM-DD (default: {DEFAULT_CRAWL_FROM_DATE} when --before is not set)",
+    )
+    parser.add_argument(
+        "--until",
+        type=str,
+        default=None,
+        help="Collect PDFs on or before YYYY-MM-DD (default: today when --before is not set)",
     )
     parser.add_argument(
         "--before",
         type=str,
         default=None,
         help="Collect only PDFs strictly earlier than YYYY-MM-DD (e.g. 2025-01-01)",
-    )
-    parser.add_argument(
-        "--after",
-        type=str,
-        default=None,
-        help="Collect only PDFs on or after YYYY-MM-DD (e.g. 2021-09-01)",
     )
     parser.add_argument("--page-size", type=int, default=200, help="REST API pagination page size")
     parser.add_argument("--headless", action="store_true", default=True, help="Run in headless mode")
@@ -323,6 +361,8 @@ def main():
 
     args = parser.parse_args()
     effective_limit = None if args.limit <= 0 else args.limit
+    effective_after = args.after if args.after is not None else (None if args.before else DEFAULT_CRAWL_FROM_DATE)
+    effective_until = args.until if args.until is not None else (None if args.before else date.today().isoformat())
 
     urls = crawl_pdf_urls(
         limit=effective_limit,
@@ -330,7 +370,8 @@ def main():
         timeout=args.timeout,
         structure=args.structure,
         before_date=args.before,
-        after_date=args.after,
+        after_date=effective_after,
+        until_date=effective_until,
         page_size=args.page_size,
     )
 

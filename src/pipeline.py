@@ -17,6 +17,7 @@ from __future__ import annotations
 import argparse
 import shutil
 import sys
+from datetime import date
 from pathlib import Path
 from typing import Dict, List, Optional
 
@@ -35,6 +36,7 @@ from .config import (
     PATH_INBOX_RAW,
     PATH_INBOX_CLEANED,
     PDF_URLS,
+    DEFAULT_CRAWL_FROM_DATE,
     COUNTRY_CODE,
     LANGUAGE_CODE,
 )
@@ -317,9 +319,10 @@ def run_pipeline(
     clean_first: bool = False,
     annotator: str = "stanza",
     with_ana: bool = False,
-    limit: Optional[int] = 100,
+    limit: Optional[int] = 0,
     before_date: Optional[str] = None,
     after_date: Optional[str] = None,
+    until_date: Optional[str] = None,
 ) -> None:
     """Run the pipeline end-to-end or execute a single stage."""
     inbox_p = Path(inbox_dir)
@@ -331,15 +334,22 @@ def run_pipeline(
             print(f"[*] Stage: Refreshing Parliamentary Group rosters and deputy CV PDFs into {meta_p}...")
             from .deputy_cv_parser import crawl_and_cache_deputy_cvs
             crawl_and_cache_deputy_cvs(meta_p)
+        effective_after = after_date if after_date is not None else (None if before_date else DEFAULT_CRAWL_FROM_DATE)
+        effective_until = until_date if until_date is not None else (None if before_date else date.today().isoformat())
         cap_desc = "ALL" if (limit is None or limit <= 0) else str(limit)
-        date_desc = f" before {before_date}" if before_date else ""
-        if after_date:
-            date_desc += f" from {after_date}"
-        print(f"[*] Stage: Crawling and downloading PDFs (limit={cap_desc}{date_desc}) -> pdfs/ & {RAW_DIR}...")
+        date_desc = ""
+        if effective_after:
+            date_desc += f" from {effective_after}"
+        if effective_until:
+            date_desc += f" until {effective_until}"
+        if before_date:
+            date_desc += f" before {before_date}"
+        print(f"[*] Stage: Crawling PDFs (limit={cap_desc}{date_desc}) -> pdfs/, extracting -> {RAW_DIR}, curating -> {CLEANED_DIR}...")
         crawl_to_txt(
             limit=limit,
             before_date=before_date,
-            after_date=after_date,
+            after_date=effective_after,
+            until_date=effective_until,
             do_clean=True,
         )
         if stage == "crawl":
@@ -388,9 +398,10 @@ def main(argv: Optional[List[str]] = None):
         help="Pipeline stage to execute",
     )
     parser.add_argument("--crawl", action="store_true", help="Crawl PDFs before running stages")
+    parser.add_argument("--after", type=str, default=None, help=f"Crawl PDFs on or after YYYY-MM-DD (default: {DEFAULT_CRAWL_FROM_DATE} when --before is not set)")
+    parser.add_argument("--until", type=str, default=None, help="Crawl PDFs on or before YYYY-MM-DD (default: today when --before is not set)")
     parser.add_argument("--before", type=str, default=None, help="Crawl only PDFs strictly earlier than YYYY-MM-DD (e.g. 2025-01-01)")
-    parser.add_argument("--after", type=str, default=None, help="Crawl only PDFs on or after YYYY-MM-DD (e.g. 2021-09-01)")
-    parser.add_argument("--limit", type=int, default=100, help="Maximum number of PDFs to crawl (0 = ALL matching PDFs)")
+    parser.add_argument("--limit", type=int, default=0, help="Maximum number of PDFs to crawl (0 = ALL matching PDFs)")
     parser.add_argument("--clean", action="store_true", help="Clean raw transcripts before running stages")
     parser.add_argument("--inbox", type=str, default=CLEANED_DIR, help="Directory containing cleaned transcripts")
     parser.add_argument("--out", type=str, default=OUT_TEI_DIR, help="Output directory for TEI XML files")
@@ -412,6 +423,7 @@ def main(argv: Optional[List[str]] = None):
         limit=args.limit,
         before_date=args.before,
         after_date=args.after,
+        until_date=args.until,
     )
 
 

@@ -55,6 +55,7 @@ UDPIPE_MODEL_PATH = "models/udpipe/albanian.udpipe"
 PATH_UDPIPE_MODEL = PROJECT_ROOT / UDPIPE_MODEL_PATH
 
 # URLs Manifest & Seed URLs
+DEFAULT_CRAWL_FROM_DATE = "2025-01-01"
 PDF_URLS_FILE = PROJECT_ROOT / "pdf_urls.json"
 URLS_TXT_FILE = PROJECT_ROOT / "urls.txt"
 
