@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-03-05" xml:lang="sq" ana="#parla.sitting #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-03-05" xml:lang="sq" ana="#parla.committee.standing #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2025-03-05</title>
-        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2025-03-05</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Edukimin, Shkencën dhe Sportet, 2025-03-05</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Education, Science and Sports, 2025-03-05</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_KESS" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -566,7 +566,7 @@
           <seg xml:id="ParlaMint-AL_2025-03-05.seg201">Uluni aty afër, që të jeni gati dhe do të merrni fjalën sipas rendit që përmenda.</seg>
           <seg xml:id="ParlaMint-AL_2025-03-05.seg202">Zonja Dine fjala për ju.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-03-05.u82" ana="#regular" who="#AL_PERS_BorjanaDine">
+        <u xml:id="ParlaMint-AL_2025-03-05.u82" ana="#guest" who="#AL_PERS_BorjanaDine">
           <seg xml:id="ParlaMint-AL_2025-03-05.seg203">Përshëndetje!</seg>
           <seg xml:id="ParlaMint-AL_2025-03-05.seg204">Mirë se ju gjej!</seg>
           <seg xml:id="ParlaMint-AL_2025-03-05.seg205">Shumë faleminderit që na ftuat për të folur për diçka që na përket, sidomos ne të rinjve, ky është një diskutim me shumë vlerë, me një largpamje, si dhe shumë praktik për pjesën rinore, të cilës i përkasim.</seg>
@@ -582,7 +582,7 @@
           <seg xml:id="ParlaMint-AL_2025-03-05.seg213">Të dëgjojmë 3 folës, pastaj do të komunikojmë me përfaqësuesit e Ministrisë.</seg>
           <seg xml:id="ParlaMint-AL_2025-03-05.seg214">Zotit Pulaha, fjala për ju.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-03-05.u84" ana="#regular" who="#AL_PERS_KlaudioPulaha">
+        <u xml:id="ParlaMint-AL_2025-03-05.u84" ana="#guest" who="#AL_PERS_KlaudioPulaha">
           <seg xml:id="ParlaMint-AL_2025-03-05.seg215">Përshëndetje, zonja kryetare!</seg>
           <seg xml:id="ParlaMint-AL_2025-03-05.seg216">Përshëndetje, të nderuar anëtarë të komisionit!</seg>
           <seg xml:id="ParlaMint-AL_2025-03-05.seg217">Unë e dëgjova më shumë vëmendje pjesën e diskutimit për arsimin dhe ndërsa po diskutohej, si një aktivist rinor, por edhe si një i ri nga Lëvizja Rinore, pavarësisht se përfaqësoj Rrjetin Kombëtar për të Rinjtë në Shqipëri, doli një shifër shumë domethënëse gjatë krahasimit mes dy censeve, 2011 dhe 2023. Në vitin 2011 kemi pasur 704 mijë të rinj dhe të reja nga mosha 15 vjeç deri 29 vjeç dhe viti 2023 nxjerr po këtë grupmoshë, që konsiderohet i ri, të cilit i referohet i ligji i rinisë, 344 mijë.</seg>
@@ -621,7 +621,7 @@
           <seg xml:id="ParlaMint-AL_2025-03-05.seg241">Jo, këtë e them unë, është qëndrimi im dhe kërkoj të mos bëhet ky lloj diskutimi, që të mos intimidohet, sepse po flasim për ligjin e rinisë, jo për sjelljen e Bora Muzhaqit, sepse për sjelljen e saj mbaj unë qëndrim politik dhe përgjegjësi politike edhe në raport me organizatat dhe përzgjedhjen.</seg>
           <seg xml:id="ParlaMint-AL_2025-03-05.seg242">Zoti Pulaha, fjala për ju, por shumë shkurt, sepse duhet t’i dëgjojmë të gjithë, është një dëgjesë e gjatë dhe kemi aktivitete të tjera parlamentare.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-03-05.u88" ana="#regular" who="#AL_PERS_KlaudioPulaha">
+        <u xml:id="ParlaMint-AL_2025-03-05.u88" ana="#guest" who="#AL_PERS_KlaudioPulaha">
           <seg xml:id="ParlaMint-AL_2025-03-05.seg243">Shumë shkurt dhe do të jem korrekt në atë që them.</seg>
           <seg xml:id="ParlaMint-AL_2025-03-05.seg244">Së pari, sa i përket komisionit të rinisë, pa diskutim, ka struktura dhe ne i vlerësojmë, sepse nuk ka pasur më parë një ministre të dedikuar për rininë, por është pa portofol, ndaj sugjerojmë që të jetë një ministri me portofol, me qëllim që të ketë buxhetin e vet të dedikuar për të rinjtë, që të mund të mbështetet edhe zbatimi i ligjit të rinisë...</seg>
           <vocal type="interruption">
@@ -636,7 +636,7 @@
           <seg xml:id="ParlaMint-AL_2025-03-05.seg249">Fjala për zonjën Klara.</seg>
           <seg xml:id="ParlaMint-AL_2025-03-05.seg250">Ju lutem, vazhdoni shkurtimisht me sugjerimet tuaja!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-03-05.u90" ana="#regular" who="#AL_PERS_KlaraKodra">
+        <u xml:id="ParlaMint-AL_2025-03-05.u90" ana="#guest" who="#AL_PERS_KlaraKodra">
           <seg xml:id="ParlaMint-AL_2025-03-05.seg251">Faleminderit!</seg>
           <seg xml:id="ParlaMint-AL_2025-03-05.seg252">Edhe unë shkurtimisht do të flas, duke qenë se do të vazhdoj në të njëjtën linjë me kolegët.</seg>
           <seg xml:id="ParlaMint-AL_2025-03-05.seg253">Ne kemi paraqitur një sërë propozimesh pranë ministrit të Shtetit për të Rinjtë dhe Fëmijët, dhe një pjesë e tyre janë marrë parasysh, por kemi edhe një pjesë tjetër, të cilën duam që të jetë në vëmendje:</seg>
@@ -653,7 +653,7 @@
           </vocal>
           <seg xml:id="ParlaMint-AL_2025-03-05.seg260">Fjala për ju, zoti Granit.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-03-05.u92" ana="#regular" who="#AL_PERS_GranitSokolaj">
+        <u xml:id="ParlaMint-AL_2025-03-05.u92" ana="#guest" who="#AL_PERS_GranitSokolaj">
           <seg xml:id="ParlaMint-AL_2025-03-05.seg261">Faleminderit, zonja kryetare!</seg>
           <seg xml:id="ParlaMint-AL_2025-03-05.seg262">Të nderuar, deputetë,</seg>
           <seg xml:id="ParlaMint-AL_2025-03-05.seg263">Unë jam Granit Sokolaj, drejtoj qendrën ALERT, një organizatë e themeluar prej 6 vjetësh.</seg>
@@ -671,14 +671,14 @@
             <desc>Ndërhyrje pa mikrofon</desc>
           </vocal>
         </u>
-        <u xml:id="ParlaMint-AL_2025-03-05.u94" ana="#regular" who="#AL_PERS_GranitSokolaj">
+        <u xml:id="ParlaMint-AL_2025-03-05.u94" ana="#guest" who="#AL_PERS_GranitSokolaj">
           <seg xml:id="ParlaMint-AL_2025-03-05.seg272">Ju kërkoj ndjesë, sepse më duhet të largohem!</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-03-05.u95" ana="#chair" who="#AL_PERS_InaZhupa">
           <seg xml:id="ParlaMint-AL_2025-03-05.seg273">Në rregull, nuk ka problem, sepse ne së bashku me relatoren, zonjën Ulliri, i mbajtëm të gjitha shënim. Pastaj do të bëjmë edhe diskutimin me ministrinë.</seg>
           <seg xml:id="ParlaMint-AL_2025-03-05.seg274">Faleminderit shumë!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-03-05.u96" ana="#regular" who="#AL_PERS_OrjolaXhaholli">
+        <u xml:id="ParlaMint-AL_2025-03-05.u96" ana="#guest" who="#AL_PERS_OrjolaXhaholli">
           <seg xml:id="ParlaMint-AL_2025-03-05.seg275">E nderuara drejtuese e komisionit, Të nderuar anëtarë, Jam e nderuar që jam sot këtu!</seg>
           <seg xml:id="ParlaMint-AL_2025-03-05.seg276">Unë jam Orjola Xhaholli, këshilltare teknike për programin e të rinjve në organizatën “World Vision”.</seg>
           <seg xml:id="ParlaMint-AL_2025-03-05.seg277">Për të gjithë ata që e njohin ose nuk e njohin, organizata “World Vision” në Shqipëri ka 25 vjet që operon. Pra, operon në fushën e punës me fëmijë dhe me të rinjtë. Ne njihemi për punën e bërë ndër vite dhe dua ta theksoj këtë, sepse kontributi ynë te ligji “Për rininë” ka ardhur natyrshëm.</seg>
@@ -701,7 +701,7 @@
         <u xml:id="ParlaMint-AL_2025-03-05.u97" ana="#chair" who="#AL_PERS_InaZhupa">
           <seg xml:id="ParlaMint-AL_2025-03-05.seg293">Jo, ishit shumë e saktë dhe konkrete. Besoj se edhe ministria do të mbajë shënimet e duhura për...</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-03-05.u98" ana="#regular" who="#AL_PERS_OrjolaXhaholli">
+        <u xml:id="ParlaMint-AL_2025-03-05.u98" ana="#guest" who="#AL_PERS_OrjolaXhaholli">
           <seg xml:id="ParlaMint-AL_2025-03-05.seg294">Po, i kemi reflektuar dhe ua kemi dërguar edhe rekomandimet. Pra, të gjitha janë të dokumentuara, por kjo ishte thjesht për hir të komisionit.</seg>
           <seg xml:id="ParlaMint-AL_2025-03-05.seg295">Faleminderit!</seg>
         </u>
@@ -709,7 +709,7 @@
           <seg xml:id="ParlaMint-AL_2025-03-05.seg296">Në rregull, faleminderit!</seg>
           <seg xml:id="ParlaMint-AL_2025-03-05.seg297">Po, i nderuar.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-03-05.u100" ana="#regular" who="#AL_PERS_OltiBelliu">
+        <u xml:id="ParlaMint-AL_2025-03-05.u100" ana="#guest" who="#AL_PERS_OltiBelliu">
           <seg xml:id="ParlaMint-AL_2025-03-05.seg298">Përshëndetje të gjithëve!</seg>
           <seg xml:id="ParlaMint-AL_2025-03-05.seg299">Unë jam Olti Belliu dhe përfaqësoj organizatën jofitimprurëse SEA.</seg>
           <seg xml:id="ParlaMint-AL_2025-03-05.seg300">Atëherë, sugjerimet tona janë disi më pak se ato që parashtroi parafolësja, megjithatë organizata jonë propozon disa përmirësime për të siguruar një zbatim efektiv dhe gjithëpërfshirës të politikave rinore.</seg>
@@ -722,7 +722,7 @@
           <seg xml:id="ParlaMint-AL_2025-03-05.seg305">Tani, kush ka mbetur pa u prononcuar? Në rregull, vetëm Xhuliani.</seg>
           <seg xml:id="ParlaMint-AL_2025-03-05.seg306">Atëherë, le të bëjmë një përjashtim nga rregulli, sepse nuk të kishim ftuar, fjala për ju.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-03-05.u102" ana="#regular" who="#AL_PERS_XhulianKapexhiu">
+        <u xml:id="ParlaMint-AL_2025-03-05.u102" ana="#guest" who="#AL_PERS_XhulianKafexhiu">
           <seg xml:id="ParlaMint-AL_2025-03-05.seg307">E nderuar kryetare e komisionit, Të nderuar anëtarë, Është shumë kënaqësi që na jepet fjala për të folur dhe për të ndarë me të gjithë ju rishqyrtimin e projektligjit “Për rininë”.</seg>
           <seg xml:id="ParlaMint-AL_2025-03-05.seg308">Fillimisht më lejoni të prezantohem. Unë jam Xhulian Kapexhiu, një i ri, që prej 10 vjetësh jam i angazhuar në të gjitha kauzat rinore, po ashtu vij edhe nga Këshilli Kombëtar i Rinisë. Më duhet ta theksoj se Këshilli Kombëtar i Rinisë nuk është një forum politik, por është një institucion shtetëror që u shërben të rinjve. Patjetër, kemi të rinj që angazhohen në forume rinore politike, por kemi edhe shumë të rinj që angazhohen në forume të tjera ndërkombëtare, si dhe në organizata të shoqërisë civile, ku përfaqësojnë kauza rinore.</seg>
           <seg xml:id="ParlaMint-AL_2025-03-05.seg309">Unë besoj se të zgjedhurit në Këshillin Kombëtar të Rinisë ka qenë një nga proceset më të vështira dhe më të stërzgjatura për t’u bërë anëtar i Këshillit Kombëtar i Rinisë. Pse them këtë? E them sepse secili nga ne për t’u zgjedhur anëtar i Këshillit Kombëtar i Rinisë (unë, së bashku me Borjanën, Klarën, po ashtu edhe disa anëtarë të tjerë të Këshillit Kombëtar të Rinisë që janë në mungesë) jemi kandiduar nga organizata të shoqërisë civile, si dhe jemi votuar nga këto organizata, ku patjetër vetëm votimi ka kërkuar 7 dokumente. Dua ta cek pak pjesën që vetëm unë si anëtar i Këshillit Kombëtar të Rinisë me mandat 2-vjeçar jam votuar nga 46 organizata të shoqërisë civile në mbarë Shqipërinë, që patjetër ka qenë një proces shumë transparent. Ndonjëherë e përmend me krenari, kur them se e-mail-i më i gjatë që kam marrë nga shteti shqiptar ka qenë kur jam zgjedhur, sepse rreth 20 e ca vota u shpallën të pavlefshme, pasi nuk plotësonin kriteret e organizatave që më kishin votuar.</seg>
@@ -735,7 +735,7 @@
           <seg xml:id="ParlaMint-AL_2025-03-05.seg314">Faleminderit, Xhulian!</seg>
           <seg xml:id="ParlaMint-AL_2025-03-05.seg315">Në fakt, po e lidh me këtë të fundit që ju thatë, me diasporën. Nuk dua ta kthej nga fillimi diskutimin politik, por është e rëndësishme, sepse sot është dita e parë pas mbarimit të afatit. Dje në orën 12 të natës ka përfunduar afati për regjistrimin e emigrantëve, për të votuar për herë të parë në zgjedhjet e përgjithshme të 11 majit. Këtu shpreh keqardhjen që mazhoranca nuk pranoi ta shtynim edhe 5 ditë afatin e regjistrimit në sistemin PER, për t’u dhënë emigrantëve mundësinë e votimit. Është për të ardhur keq dhe, nga ana tjetër, një mënyrë për të kuptuar se sa frikë dhe se sa nuk e donte mazhoranca votën e diasporës, duke bërë gjithçka për ta mbyllur dhe për të mos u dhënë mundësi as 5 ditë për t’u regjistruar. Meqenëse ma kujtuat, do të ishte shumë e rëndësishme sikur ligji i rinisë të reflektonte hapësirën e diasporës për të marrë pjesë të rinjtë e diasporës dhe për të qenë “përfitues” apo bashkëpunues edhe në organizata të tjera, si një motivim që ata të rikthen në Shqipëri, por kjo qasje mungon nga qeveria dhe…</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-03-05.u104" ana="#regular" who="#AL_PERS_XhulianKapexhiu">
+        <u xml:id="ParlaMint-AL_2025-03-05.u104" ana="#guest" who="#AL_PERS_XhulianKafexhiu">
           <seg xml:id="ParlaMint-AL_2025-03-05.seg316">Më falni, se unë nuk dua ta kthej në debat politik, por thjesht doja të thosha që nuk e kam...</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-03-05.u105" ana="#chair" who="#AL_PERS_InaZhupa">
@@ -746,7 +746,7 @@
           </vocal>
           <seg xml:id="ParlaMint-AL_2025-03-05.seg319">Po, sepse jeni e fundit dhe ne nuk mund të presim më shumë.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-03-05.u106" ana="#regular" who="#AL_PERS_AnilaBusho">
+        <u xml:id="ParlaMint-AL_2025-03-05.u106" ana="#guest" who="#AL_PERS_AnilaBusho">
           <seg xml:id="ParlaMint-AL_2025-03-05.seg320">Përshëndetje!</seg>
           <seg xml:id="ParlaMint-AL_2025-03-05.seg321">Unë jam Anila Busho dhe vij në emër të organizatës Klubi Kombëtar i Prindërve të Fëmijëve me Çrregullime të Spektrit Autik “Autizmi flet”. Meqenëse zonja Eglantina nuk është, unë zgjedh të reflektoj dy vërejtje, sepse nuk kanë qenë sugjerime. Në ligjin për rininë, gjatë kohës kur janë bërë mbledhjet me grupet e caktuara, është vërejtur se përveç rinisë së diasporës, një nga vërejtjet që i është bërë ministres direkt nga unë personalisht, është se mungonin të rinjtë me aftësi të kufizuara. Kjo është shtuar në ligjin e rishikuar dhe i falënderoj për këtë gjë.</seg>
           <seg xml:id="ParlaMint-AL_2025-03-05.seg322">Ne e kemi parë të gjithë ligjin; sugjerimet dhe vërejtjet që organizata kishte bërë janë shtuar, por shpresojmë që edhe vërejtjet dhe sugjerimet e tjera që u parashtruan sot, sepse kanë qenë pjesë e Klubit Kombëtar të Prindërve, të reflektohen më së miri, sidomos pjesa e buxhetimit, sepse është shumë e rëndësishme që nëpërmjet këtij ligji rinia të paktën të ketë një buxhet.</seg>

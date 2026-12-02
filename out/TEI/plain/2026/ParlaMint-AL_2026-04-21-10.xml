@@ -3,10 +3,10 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Bujqësinë, Ushqimin dhe Zhvillimin Rural, 2026-04-21</title>
-        <title type="main" xml:lang="en">Parliament of Albania, Committee on Agriculture, Food and Rural Development, 2026-04-21</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Burimet Natyrore, Infrastrukturën dhe Zhvillimin e Qëndrueshëm, 2026-04-21</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Natural Resources, Infrastructure and Sustainable Development, 2026-04-21</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL_COM_BUZH" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_BNIZ" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -21,10 +21,10 @@
         <edition>5.0</edition>
       </editionStmt>
       <extent>
-        <measure unit="speeches" quantity="19" xml:lang="sq">19 fjalime</measure>
-        <measure unit="speeches" quantity="19" xml:lang="en">19 speeches</measure>
-        <measure unit="words" quantity="5522" xml:lang="sq">5522 fjalë</measure>
-        <measure unit="words" quantity="5522" xml:lang="en">5522 words</measure>
+        <measure unit="speeches" quantity="93" xml:lang="sq">93 fjalime</measure>
+        <measure unit="speeches" quantity="93" xml:lang="en">93 speeches</measure>
+        <measure unit="words" quantity="5808" xml:lang="sq">5808 fjalë</measure>
+        <measure unit="words" quantity="5808" xml:lang="en">5808 words</measure>
       </extent>
       <publicationStmt>
         <publisher>Kuvendi i Shqipërisë; CLARIN ERIC</publisher>
@@ -39,7 +39,7 @@
       <sourceDesc>
         <bibl>
           <title type="main" xml:lang="sq">Procesverbal i Kuvendit të Shqipërisë</title>
-          <idno type="URI">https://kuvendiwebfiles.blob.core.windows.net/webfiles/202610091129421098Procesverbal datë 21.04.2026%2C ora 10%3B00.pdf</idno>
+          <idno type="URI">https://kuvendiwebfiles.blob.core.windows.net/webfiles/202610061106198229Procesverbal datë 21.04.2026%2Cora 10%3B00.pdf</idno>
           <date when="2026-04-21">2026-04-21</date>
         </bibl>
       </sourceDesc>
@@ -55,8 +55,8 @@
           <tagUsage gi="body" occurs="1" />
           <tagUsage gi="div" occurs="1" />
           <tagUsage gi="note" occurs="1" />
-          <tagUsage gi="u" occurs="19" />
-          <tagUsage gi="seg" occurs="91" />
+          <tagUsage gi="u" occurs="93" />
+          <tagUsage gi="seg" occurs="279" />
         </namespace>
       </tagsDecl>
     </encodingDesc>
@@ -81,134 +81,470 @@
   <text ana="#reference">
     <body>
       <div type="debateSection">
-        <u xml:id="ParlaMint-AL_2026-04-21-10.u1" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg1">Mirëdita, të nderuar kolegë!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg2">Fillojmë mbledhjen e komisionit.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg3">Në rendin e ditës së mbledhjes së sotme kemi projektligjin “Për një ndryshim në ligjin 61/2012 “Për akcizat në Republikën e Shqipërisë”, i ndryshuar”.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg4">Po e nis me kolegun tonë, deputetin Enno Bozdo.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg5">Ne jemi komision për dhënie mendimi. Relator kemi kolegun Fadil Nasufi. Të ftuar për këtë pikë, përveç kolegut propozues, zotit Enno Bozdo, nga Ministria e Financave kemi zonjën Enkelejda Kuçi, drejtoreshë e Tatimeve Indirekte dhe nga Ministria e Ekonomisë dhe Inovacionit kemi zotin Rudolf Paver, këshilltar, si dhe Klodian Menen, drejtor i Tregut të Brendshëm.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg6">Fjalën e kanë kolegu Eno Bozdo, më pas relatori Fadil Nasufi.</seg>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u1" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg1">Përshëndetje, të nderuar kolegë!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg2">Në rendin e ditës së mbledhjes së sotme të komisionit kemi projektligjin “Për lirinë e vendosjes dhe ofrimit të shërbimeve në Republikën e Shqipërisë”. Kjo është një nismë e ardhur nga kolegia, zonja Denaj. E njëjta nismë ka ardhur edhe nga Këshilli i Ministrave.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg3">Para se të vijojmë me shqyrtimin në mënyrë të plotë të të dyja nismave, unë do të doja që t’i propozoja komisionit që t’i bashkonim të dyja nismat në një, duke qenë se kanë të njëjtën frymë dhe të njëjtën tematikë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg4">Kështu që, së pari, do të doja të votonim nëse jemi dakord për bashkimin e këtyre nismave në një dhe shqyrtimin e tyre si një të tërë. Kush është dakord për bashkimin e nismave? Kundër? Abstenim?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg5">Atëherë, miratohet bashkimi i nismave, duke marrë parasysh nismën e koleges deputete, Anila Denaj.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg6">Nga Ministria e Ekonomisë dhe Inovacionit kemi të ftuar: zonjën Olta Manjani, zëvendësministre për Ekonominë dhe Inovacionin; zonjën Mejvis Bajollari, drejtoreshë në Drejtorinë e Përgjithshme të Politikave të Nxitjes së Biznesit dhe Çështjeve të Tregtisë; zonjën Anxhela Bushati nga Drejtoria e Politikave të Nxitjes së Biznesit; zotin Enea Beqiri, këshilltar në Ministrinë e Ekonomisë dhe Inovacionit, si dhe zonjën Alba Rexha, këshilltare në Ministrinë e Ekonomisë dhe Inovacionit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg7">E nderuar zonja Denaj, fillojmë me prezantimin e nismës.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-21-10.u2" ana="#regular" who="#AL_PERS_EnnoBozdo">
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg7">Faleminderit, zoti kryetar!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg8">Do të mundohem të shpjegoj bazën e nismës, e cila ka lidhje me një kërkesë të kahershme, të logjikshme dhe të mbështetur të industrisë prodhuese për eliminimin e akcizës mbi gazin natyror, që përdoret për qëllime prodhimi, por jo për qëllime tregtimi apo për prodhim të energjisë. Shqipëria, për fat të mirë, ka ende një lloj industrie që e përdor këtë gaz sipas sektorëve të ndryshëm për qëllime prodhimi. Pra, është input për qëllime të prodhimit dhe, si i tillë, meqenëse përfaqëson një kosto relativisht të lartë në koston e përgjithshme të produktit, e cila, sipas shoqatës përkatëse varion sipas sektorëve, nga 30% deri në 35%, ndoshta më tepër, vendosja e akcizës e bën procesin e prodhimit të kushtueshëm dhe ul konkurrueshmërinë e këtyre ndërmarrjeve në eksport, sepse kompanitë prodhuese shqiptare në pjesën më të madhe të produktit të tyre eksportojnë. Duke e futur në koston e përgjithshme të produktit këtë akcizë, ajo ndikon direkt në cenimin e konkurrueshmërisë së produkteve shqiptare.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg9">Akciza, sipas ligjit aktual, është e vendosur me 6 lekë për litër, por ajo, meqenëse litri duhet të konvertohet në kilogram për qëllim të vlerësimit të kostos, konvertohet menjëherë në raportin 1 me 2 litër në kilogram, kështu që shkon deri në 12 lekë për litër apo 120 lekë të vjetër për litër, që realisht rëndon në koston e përgjithshme të produktit.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg10">Përveç faktit të kërkesës, që vjen nga kjo industri, ka pasur edhe një letërkëmbim të vazhdueshëm me ministrin përkatës prej 2 vjetësh. Është premtuar zgjidhja e një problemi të tillë, por, për fat të keq, ky problem nuk ka marrë zgjidhje. Gjithashtu, me këtë rast mund të bëjmë një transpozim edhe më të mirë me direktivën përgjegjëse të Bashkimit Evropian (direktiva 2003/96) për taksimin e produkteve energjetike, e cila praktikisht thotë që, sipas nenit 2, paragrafi 4, shkronja “b” kjo direktivë nuk zbatohet për produktet energjetike të përdorura për qëllime të tjera, përveç përdorimit si karburant apo për ngrohje.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg11">Jo vetëm kaq, por në thelbin e direktivës nxitet një akcizë, taksim shumë i ulët, në mos zero, siç në rastet e vendeve të rajonit dhe një pjesë të madhe të vendeve të Bashkimit Evropian, që gazin natyror, jo për qëllim të prodhimit të energjisë, por si input apo si lëndë e parë në prodhimet e industrisë, e kanë përjashtuar nga taksimi. Pra, qëllimi kryesor (në të njëjtën kohë është edhe përafrimi me acquis communautaire të Bashkimit Evropian) patjetër që është përmirësimi i konkurrueshmërisë së industrisë prodhuese dhe eliminimi i një barre fiskale që nuk reflekton natyrën ekonomike të përdorimit të gazit si lëndë e parë, pra si proces teknologjik, që e reflekton këtë gjë, dhe jo si energji për konsum final.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg12">Në rajon askush nuk e takson gazin kur përdoret për qëllime prodhimi, pra jo për prodhim energjie. Këtë gjë direktiva përkatëse e bën shumë të qartë. Pjesa më e madhe e vendeve të Bashkimit Evropian përdorin ose tarifa shumë të ulëta ose e kanë të përjashtuar totalisht nga taksimi, veçanërisht për degë që kanë lidhje me mineralogjinë. Për prodhimin industrial apo për procese teknologjike, që kanë intensitet të lartë të shfrytëzimit të energjisë, direktiva është specifike për ta zeruar taksimin e gazit natyror që përdoret si lëndë e parë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg13">Nga të dhënat që ka industria, të cilat i kemi verifikuar, ndikimi në buxhetin e shtetit është pothuajse i papërfillshëm. Buxheti mbledh diku rreth 3 milionë euro të ardhura në vit nga taksimi i këtij gazi dhe vetëm 1/3-ta e këtij gazi përdoret për qëllime prodhimi, pjesa tjetër pastaj shkon për ngrohje dhe për qëllime të tjera, të cilat janë brenda normës së taksimit. Pra, besoj se ka një efekt diku te 1,1-1,5 milionë euro në vit, por është edhe një sinjal që ne i japim industrisë prodhuese vendase, në mbështetje të tyre. Do të thosha është edhe një hap përpara në transpozimin e direktivës kryesore të Bashkimit Evropian për taksimin e lëndëve energjetike, e cila nuk është e transpozuar. Për ta përmbledhur arsyetimin, kjo direktivë bën një dallim të qartë midis produkteve energjetike, që janë inpute në prodhimin industrial dhe atyre që përdoren për qëllim të prodhimit të energjisë ose për ngrohje. Këto të dytat taksohen, direktiva vendos vetëm një normë bazë minimale për të mos cenuar konkurrueshmërinë mes vendeve të Bashkimit Evropian, kurse për ato që përdoren për qëllime prodhimi, siç është edhe qëllimi i projektligjit që unë kam sjellë përpara jush, direktiva, veçanërisht në sektorë të caktuar të prodhimit industrial, në energji intensive, në mineralogji, në petrokimi, kërkon që të përjashtohen plotësisht. Gjithsesi, ajo sugjeron që të ketë norma vërtet shumë të ulëta dhe modelet e Bashkimit Evropian janë të tilla që ky model është qartazi dominues në të gjithë Evropën.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg14">E përsëris, të gjitha vendet e rajonit kanë një përjashtim shumë të qartë të këtij produkti për prodhim industrial. Unë besoj se, në qoftë se ky projektligj miratohet, ne e para ndihmojmë industrinë tonë prodhuese në atë masë që e ndihmojmë; e dyta, përafrojmë frymën dhe germën e direktivës kryesore; e treta, i kemi bërë një shërbim edhe industrisë, por edhe procesit të përafrimit të legjislacionit.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg15">Unë do të ndalem këtu. Në qoftë se do të ketë pyetje, do të jem i lumtur që t'u përgjigjem.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg16">Faleminderit!</seg>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u2" ana="#regular" who="#AL_PERS_AnilaDenaj">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg8">Shumë faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg9">Të nderuar kolegë,</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg10">Kjo është një nismë, e cila është depozituar në fund të vitit të kaluar, në frymën e një pune të bërë gjatë viteve të fundit, si pjesë e një ekipi që ka bashkërenduar një veprimtari teknike brenda Ministrisë së Ekonomisë për lehtësimin e shërbimeve në rajon, për të shkuar më pas në ofrimin e shërbimeve në Bashkimin Evropian. Unë dua ta falënderoj edhe Ministrinë e Ekonomisë, e cila e bashkërendoi nismën time në të gjitha hallkat me të gjitha proceset që kërkon procesi i integrimit dhe solli një nismë më të plotë, sepse është ministria përgjegjëse për të nxjerrë aktet nënligjore dhe për ta vënë në zbatim këtë nismë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg11">Ndërkohë, në frymë të ligjit, dua të bëj një parashtrim, më pas, me lejen tuaj, dua t’ia kaloj fjalën zonjës Manjani për detajet teknike. Kjo është një nismë, e cila është vërtet një përafrim ligjor për ofrimin e shërbimeve në Shqipëri, sikundër edhe ofrimin e këtyre shërbimeve në Bashkimin Evropian, por, mbi të gjitha, është një risi në mbështetje të biznesit në Shqipëri, qoftë ai me kapital shqiptar, biznes i madh apo i vogël, me kapital shtetëror, për të marrë një vlerë të shtuar të shërbimeve si nga vendet në rajon, edhe në Bashkimin Evropian.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg12">Shumë nga kushtet dhe parakushtet që ofrohen në këtë ligj, njësojnë praktikat më të mira profesionale të ofrimit të shërbimit dhe heqin shumë barriera, duke filluar me barrierat burokratike, duke i lehtësuar këto barriera që nga licencimi, autorizimi, njëkohësisht, edhe elemente të caktuara që lidhen me diskriminimin, në veçanti pjesë të procesit të ofrimit të shërbimit ndërkufitar, që e bën këtë proces edhe më të lehtë për bizneset kur kërkojnë shërbime nga vende të tjera, por edhe kur ofertues të shërbimit, me autorësi shqiptare, duan ta ofrojnë këtë shërbim në vendet e rajonit dhe më gjerë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg13">Është një përafrim i plotë. Sigurisht, koha në dispozicion për ministrinë për të bërë aktet nënligjore është një kohë që do t’i duhet edhe biznesit për t’u adoptuar.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg14">Dua të vendos në fokus nevojën që të gjithë këtë bashkërendim do ta bëjmë në mënyrë të plotë me një sistem, i cili këmben informacion në kohë reale me të gjitha vendet e Bashkimit Evropian dhe ku cilësia e ofrimit të shërbimit vjen në kohë reale si informacion për të gjithë ofertuesit, të cilët, për arsye të ndryshme, qoftë në vendin tonë apo në vende të tjera, mund të kenë pasur cenim të Kodit të Etikës.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg15">Këto informacione janë të qarta në këtë sistem dhe nuk lejojnë që këto ofertime të ndodhin jashtë rregullave të lojës që ka përcaktuar dhe përvetësohen në kohë Bashkimi Evropian.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg16">Megjithatë, me lejen tuaj, unë do të kërkoja që, meqenëse nisma u bashkua dhe është një përmirësim në vijim nga Ministria e Ekonomisë, t’ia jap fjalën zëvendësministres, më pas të gjithë së bashku të kemi mundësi të japim përgjigje.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg17">Faleminderit!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-21-10.u3" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg17">Faleminderit, koleg!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg18">Fjalën duhet ta marrë relatori, zoti Nasufi, por unë mendoj që në fillim të kemi një opinion të ministrisë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg19">Fjalën e ka zonja Enkeleda Kuçi.</seg>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u3" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg18">Faleminderit, zonja Manjani!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-21-10.u4" ana="#guest" who="#AL_PERS_EnkeledaKuçi">
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg20">Përshëndetje të gjithëve!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg21">Në vijim të fjalës së deputetit, lidhur me propozimin për ndryshim në ligjin 61/2012 “Për akcizat në Republikën e Shqipërisë”, së pari, propozimi nuk na ka ardhur, sipas procedurës, nga Këshilli i Ministrave, por jemi njohur me propozimin nëpërmjet faqes së Kuvendit.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg22">Sikurse tha edhe deputeti dhe siç mund të jeni edhe në dijeni, vendi ynë është aktualisht i angazhuar me procesin e përafrimit të legjislacionit në kuadër të Bashkimit Evropian. Pikërisht një ndër ta është edhe kapitulli 16, pjesë e të cilit është edhe kuadri ligjor që rregullon akcizën në Bashkimin Evropian. Ndër to, është edhe direktiva që rregullon specifikisht produktet energjetike, por jo vetëm ajo, por edhe direktiva e përgjithshme që rregullon produktet e akcizës. Në këtë kuadër, jemi duke punuar intensivisht në bashkëpunim edhe me Komisionin Evropian për të shqyrtuar dhe për të vlerësuar të gjithë në tërësi politikën e akcizës, me qëllim që të jetë në përputhje me kuadrin rregullator të Bashkimit Evropian. Pra, edhe propozimi, që është paraqitur nga deputeti i nderuar, do të rishikohet në kuadër të politikës së përgjithshme të akcizave, me qëllim që e gjithë politika e akcizave të jetë e konsoliduar dhe në përputhje të plotë me kuadrin rregullator të Bashkimit Evropian. Pavarësisht se aktualisht, sikurse u përmend, ne kemi një nivel akcize, pa diferencim të qëllimit të përdorimit, është një nivel akcize që përafron minimumin e lejuar nga direktiva e Bashkimit Evropian, sepse direktiva vendos minimume për kategori të caktuara produktesh energjetike, ndërkohë që lë edhe hapësira, por gjithmonë, duke ua lënë në diskrecion vendeve anëtare dhe nën masa të mbikëqyrjes së evazionit fiskal, edhe për diferencime.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg23">Por, sikurse ju thashë, e gjithë politika e akcizave do të shikohet në tërësi, në kuadër të harmonizimit të plotë të legjislacionit të akcizave.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg24">Sipas planifikimit të bërë, ne synojmë që në fund të tremujorit të këtij viti të sjellim një projektligj tërësor të akcizave, i cili do të përmbajë komplet politikën e rishikuar në përputhje me kuadrin rregullator.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg25">Faleminderit!</seg>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u4" ana="#regular" who="#AL_PERS_OltaManjani">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg19">I nderuar nënkryetar,</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg20">Të nderuar deputetë, Zonja Denaj, faleminderit për parashtrimin!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg21">Do t’ju jap vetëm disa detaje teknike në lidhje me projektligjin “Për lirinë e vendosjes dhe ofrimit të shërbimeve në Republikën e Shqipërisë”, i cili përbën një hap kyç në procesin e përafrimit të legjislacionit shqiptar me acquis-në e Bashkimit Evropian, në kuadër të negociatave për kapitullin 3, që është pjesë e grupkapitullit 2. Ai është hartuar në përputhje me direktivën nr.123 të Bashkimit Evropian, të Komisionit Evropian të vitit 2006 “Për shërbimet në tregun e brendshëm” dhe synon që të krijojë një kuadër ligjor modern, transparent dhe konkurrues për sektorin e shërbimeve, që është edhe shtylla kryesore e ekonomisë shqiptare, duke përbërë rreth 50% të prodhimit të brendshëm bruto. Në të njëjtën kohë, është një kapitull shumë i rëndësishëm, pasi në bazë të tij është një ndër themelet e ngritjes së vetë Bashkimit Evropian, që lidhet me lirinë e ofrimit të shërbimeve, kurse tri të tjerat janë: liria e lëvizjes së mallrave, kapitalit dhe e lëvizjes së punëtorëve.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg22">Pse është i nevojshëm ky ligj, por edhe ndryshimet që e shoqërojnë atë?! Zbatimi i ligjit ekzistues ka pasur disa problematika dhe disa boshllëqe, të cilat janë plotësuar nëpërmjet bashkërendimit të nismës së deputetes Denaj, konsolidimit dhe plotësimit të saj nga ministria përgjegjëse dhe lidhen kryesisht me mungesën e mbulimit të plotë të shërbimeve ndërkufitare, procedurat administrative, që në disa raste kanë qenë të fragmentuara apo të paplota; mungesën e bazës së plotë ligjore për bashkëpunimin administrativ me Bashkimin Evropian, i cili në kuptim të këtij ligji ka vendosur edhe struktura, siç është ajo e IMI-t, që është sistemi apo platforma që do të bëjë ndërlidhjen dhe regjistrimin e të gjithë ofruesve të shërbimeve qoftë në Republikën e Shqipërisë apo në vendet e Bashkimit Evropian, si dhe kërkesat për licencim, të cilat me ligjin aktual nuk kanë pasur një test të qartë proporcionaliteti. Pra, në përgjithësi, sjell lehtësim të procedurave administrative dhe të elementeve, që unë përmenda.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg23">Ky projektligj i adreson këto sfida dhe vendos standarde të krahasueshme me vendet e Bashkimit Evropian.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg24">Disa nga risitë që sjell ky ligj, të grupuara në 7 elemente kryesore, janë, si vijon: liria e vendosjes si rregull dhe autorizimi si një përjashtim nga rregulli. Pra, ligji vendos një ndryshim themelor në filozofinë rregullatore të tij. Aktivitetet e shërbimeve nuk do t’i nënshtrohen autorizimit, përveç rasteve kur janë të justifikueshme, kur janë jodiskriminuese dhe proporcionale, duke i hapur rrugën një derregulimi real dhe eliminimin e lejeve të panevojshme.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg25">Grupi i dytë i përmirësimeve që sjell ligji, lidhen me ofrimin e shërbimeve ndërkufitare, duke na sjellë edhe një hap më pranë Bashkimit Evropian, ku për herë të parë lejohet ofrimi i përkohshëm i shërbimeve nga operatorë të Bashkimit Evropian, pa detyrimin për regjistrim në Shqipëri dhe vendoset parimi i reciprocitetit për operatorët shqiptarë, të cilët do të mund të ofrojnë shërbime në vendet e Bashkimit Evropian pas anëtarësimit në Union. Pra, ky është një hap konkret drejt integrimit të sektorit të shërbimeve në tregun e Bashkimit Evropian.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg26">Heqja e barrierave diskriminuese është një tjetër element dhe risi që sjell ligji, pasi projektligji qartësisht ndalon praktika të tilla, si kërkesat për shtetësi shqiptare, për ofrimin e shërbimeve apo kërkesa për një vendbanim në Shqipëri; kufizime për operim në më shumë se një vend apo teste ekonomike të pajustifikuara, pra të gjitha barriera, të cilat mund t’i pengonin bizneset shqiptare apo edhe të huaja që të ofronin shërbime ndërkufitare. Kjo garanton trajtim të barabartë, por edhe konkurrencë të ndershme.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg27">Thjeshtimi dhe digjitalizimi nëpërmjet pikës së vetme të kontaktit është një tjetër risi që sjell ligji në kontekstin e harmonizimit të tij me acquis-në të BE-së, ku do të ndërtohet një platformë, e cila do të funksionojë në të njëjtën kohë edhe në formën e një regjistri për gjithë ofruesit e shërbimeve qoftë të bizneseve apo individëve shqiptarë apo edhe të atyre në vendet e Bashkimit Evropian. Kjo platformë do të jetë një platformë e integruar në “e-Albania” dhe të gjitha procedurat administrative do të aksesohen në një platformë, pra në një portal të vetëm hyrës, që nënkupton jo vetëm më pak kontakt fizik, por edhe një thjeshtim të dokumentacionit dhe të procedurave të tjera, duke reduktuar barrën administrative, në të njëjtën kohë duke rritur edhe transparencën në ofrimin e shërbimeve. Përveç transparencës, përafrimi me ligjin e Bashkimit Evropian, ofron edhe një siguri juridike më të lartë për të gjithë ofruesit e shërbimeve, pasi autoritetet detyrohen që të ofrojnë informacion të qartë, të përditësuar në format elektronik në dy gjuhë, në shqip dhe në anglisht, duke rritur besimin e investitorëve dhe parashikueshmërinë e tregut për planet që ofruesit e bizneseve do të duhet të bëjnë edhe në terma afatmesëm apo afatgjatë. Gjithashtu, ofron një mbrojtje më të fortë për përfituesit e shërbimeve. Pra, nëse deri tani folëm për ofruesit e shërbimeve, biznese apo individë fizikë, është shumë e rëndësishme që, nëpërmjet lehtësirave që ofron ky ligj, të kuptohet që edhe konsumatorët e këtyre shërbimeve do të jenë përfitues, pasi ligji garanton ndalim të diskriminimit sipas shtetësisë apo vendbanimit për ofruesit e bizneseve, duke bërë që edhe konsumatorët të marrin një gamë më të gjerë dhe të diversifikuar të shërbimeve nga shumë operatorë, tarifa të barabarta, detyrime të qarta informimi për ofruesit, duke ndikuar në rritjen e cilësisë dhe në besueshmërinë në ofrimin e këtyre shërbimeve.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg28">Së fundi, por jo për nga rëndësia, është edhe bashkëpunimi administrativ me Komisionin Evropian, me vendet e Bashkimit Evropian, përmes platformës së përbashkët IMI, ku do të kenë akses ofruesit e shërbimeve nga të gjitha vendet anëtare të Bashkimit Evropian, duke përfshirë edhe Shqipërinë kur do të jetë vend anëtar, nëpërmjet ofrimit të një baze ligjore të parashikuar në ligj për mënyrën se si do të shkëmbehet informacioni, për mënyrën se si do të ruhet informacioni, për monitorimin e operatorëve dhe në përgjithësi për rritjen e transparencës në lidhje me shkeljet apo standardet profesionale. Pra, në këtë mënyrë forcohet integriteti i tregut dhe mbrojtja e konsumatorit në të gjitha hallkat.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg29">Pra, në thelb, risitë kryesore që sjell ky ligj, lidhen me uljen e barrës administrative, me rritjen e konkurrencës dhe të cilësisë në ofrimin e shërbimeve, me modernizimin e administratës, për shkak të ngritjes dhe përdorimit të platformave të përbashkëta me Bashkimin Evropian. Patjetër që të gjitha këto elemente ndihmojnë në përgatitjen e ekonomisë shqiptare dhe të operatorëve shqiptarë për të aksesuar një treg të përbashkët, siç është tregu i Bashkimit Evropian me mbi 400 milionë banorë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg30">Suksesi i kësaj reforme sigurisht që do të matet në praktikë në momentin që do të hyjë në zbatim dhe ne do të jemi anëtarë të Bashkimit Evropian, duke ofruar më pak burokraci, procedura më të shpejta, patjetër edhe një klimë më të mirë biznesi.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg31">Nuk është një ligj që synon vetëm harmonizimin me legjislacionin e Bashkimit Evropian, por është realisht një transformim real i mënyrës se si do të funksionojë tregu i shërbimeve dhe impakti pozitiv që do të ketë në zhvillimin e mëtejshëm ekonomik të vendit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg32">Faleminderit!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-21-10.u5" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg26">Faleminderit!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg27">Fjalën e ka kolegu Nasufi.</seg>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u5" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg33">Faleminderit, zonja Manjani!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg34">Ne si komision përgjegjës kemi relator zotin Klevis Jahaj.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg35">Ju lutem!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-21-10.u6" ana="#regular" who="#AL_PERS_FadilNasufi">
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg28">Faleminderit, kryetar!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg29">Faleminderit, zoti Bozdo, për nismën “Për një ndryshim në ligjin 61/2012 “Për akcizat në Republikën e Shqipërisë”.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg30">Por, siç tha edhe përfaqësuesja e Ministrisë së Financave, meqenëse kjo është një nismë ligjore që ka ndikim në buxhet, duhet të merret paraprakisht mendimi i qeverisë dhe, në zbatim të të gjitha procedurave të Rregullores dhe të teknikës legjislative, duhen ndjekur hapat proceduralë përkatës para se ne ta shqyrtojmë për vendimmarrje në komision dhe në seancën parlamentare. Kjo ka të bëjë me politikat aktuale mbi akcizat, në bazë të ligjit 61/2012, ku në përgjithësi regjimi i akcizave dhe regjimi tatimor garantojnë stabilitet, neutralitet fiskal, lehtësi në administrim dhe shmangin abuzimet, që mund të lindin nga diferencimet, të cilat mund të propozohen për kategori të caktuara të mallrave apo të produkteve që kanë akcizë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg31">Ju referuat edhe direktivës së Këshillit 2003/96, që parashikon mundësinë, por jo detyrimin, për vendet anëtare që të aplikojnë nivele të diferencuara akcize, në varësi të përdorimit të produkteve energjetike. Shqipëria ka zgjedhur të mos aplikojë diferencime, por ruan qëndrueshmërinë, transparencën e sistemit fiskal, për të kufizuar kostot dhe risqet, që lindin nga këto politika të diferencuara.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg32">Për sa i përket aspektit tjetër, që lidhet me këtë direktivë, siç e tha edhe përfaqësuesja e ministrisë, në zbatim të politikave fiskale të kujdesshme, për të respektuar edhe detyrimin që ne kemi për plotësimin e kapitullit 16 për tatimet, ku përfshihet edhe përafrimi i plotë i legjislacionit të taksave, punohet për të gjithë paketë në vazhdimësi, që nga viti 2012, kur ka hyrë regjimi i akcizave dhe i politikave fiskale në Republikën e Shqipërisë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg33">Për rrjedhojë, çdo ndryshim në politikën e akcizës nuk duhet të jetë një qasje, që lind për artikuj të veçantë, por duhet të jemi të dakordësuar me këto politika. Ndërkohë që çdo 2 vjet bëjmë edhe indeksimin, gati 1,5%, për të garantuar stabilitetin dhe parashikueshmërinë për biznesin dhe për konsumatorët.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg34">Edhe në aspektin e dakordësisë dhe të konsultimit me partnerët ndërkombëtarë shmanget çdo ndërhyrje që mund të ketë cenim për sa i përket koherencës në sistemin fiskal. Ndërkohë, ndërhyrjet që ndodhin, kushtëzohen nga rrethana të caktuara, siç është momenti i krizave që lindin nga çmimi i lartë i karburanteve dhe i gazit nga lufta në Lindjen e Mesme. Zakonisht të gjitha shtetet kanë ndërhyrë në këtë momente për ta shmangur këtë situatë të zakonshme, ku ka politika që bëjnë kombinimin e tavaneve, uljen e akcizës ose përdorimin e rezervave strategjike që mund të kenë, për të eliminuar pasojat e krizës dhe mosrëndimin e konsumatorëve.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg35">Por ne kemi një qasje tjetër, siç e dimë edhe nga akti normativ që ka nxjerrë qeveria, që është në muajin prill, me ngritjen e Bordit të Transparencës, i cili ka vendosur që te çmimet, që kalojnë pragun mbi 200 lekë benzinë dhe mbi 220 lekë gazoil, të bëhet një ndërhyrje për uljen 20% të akcizës. Pra, bëhet në këto kushte, në të cilat po kalon momentalisht jo vetëm Shqipëria, por edhe e gjithë bota, me qëllim shmangien e çdo deformimi të tregut, që të ruhet edhe disiplina fiskale. Ndryshe nga kjo, propozimi juaj për ulje të përgjithshme është joselektiv dhe jo i lidhur me situatën reale të tregut, duke rrezikuar humbje të panevojshme në të ardhurat që prekin strukturën buxhetore në përgjithësi dhe ka ndikim në uljen e të ardhurave, që realizohen nga akciza. Paketa është pjesë e mekanizmit të plotë stabilizues. Ne kemi mekanizmat përkatës, bordin që ndërhyn gjithmonë ndaj bursës së këtyre artikujve, si dhe ndikimin tek akciza. Bordi vendos çmime tavan dhe akciza ulet vetëm kur nuk është e mjaftueshme. Ky kombinim garanton kontroll të menjëhershëm të çmimeve; shmang abuzimet në treg dhe mbron konsumatorin në mënyrë direkte. Propozimi juaj alternativ nuk e adreson këtë mekanizëm kompleks, është i pjesshëm dhe joefektiv. Efekti është i menjëhershëm dhe i matshëm për konsumatorin, sepse ulja në 20% e akcizës e ul direkt çmimin në 7,9 lekë plus, duke ndikuar TVSH-ja; ulja shkon në gati 9,5 lekë. Kjo do të thotë se ka ndikim të drejtpërdrejtë në çmimin final dhe ka lehtësim real për familjet dhe për bizneset. Ndërkohë, një ulje e përgjithshme e taksave nuk garanton që përfitimi të transferohet tërësisht te konsumatori.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg36">Masa është e përkohshme dhe nuk synon politikën fiskale në afatgjatë. Ky akt zbatohet vetëm gjatë kësaj situate të veçantë; nuk ndryshon strukturën në afatgjatë të taksave; respekton kufizimin kushtetues të ndërhyrjes emergjente. Ndërsa propozimi që bëhet këtu, duke iu referuar edhe listës tjetër të gjatë, që e kemi në dispozicion të artikujve që kanë akcizë, krijon një gropë strukturore në buxhet dhe e dobëson kapacitetin fiskal afatgjatë të shtetit tonë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg37">Prandaj, pa u zgjatur edhe në linjat e tjera që ka gjuha teknike e linjës që merret me fushën e akcizave, në përfundim, paketa që kemi ne me aktin normativ të prillit, është e targetuar, është e përkohshme, është e balancuar dhe garanton mbrojtjen reale të konsumatorit, ruan stabilitetin fiskal dhe institucional. Propozimi juaj është i përgjithshëm, jo i lidhur me realitetin e tregut, jo në funksion të periudhës së krizës dhe rrezikon buxhetin e shtetit, nuk garanton efekte të drejtpërdrejta në çmime. Për këtë arsye, si relator, unë i propozoj komisionit që të rrëzohet propozimi ose nisma juaj ligjore.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg38">Faleminderit!</seg>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u6" ana="#regular" who="#AL_PERS_KlevisJahaj">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg36">Përshëndetje!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg37">Faleminderit për prezantimin qoftë koleges Denaj, por edhe zëvendësministres Manjani!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg38">Në cilësinë e relatorit, më lejoni të theksoj se projektligji është në përputhje me nenet 78 dhe 83 të Kushtetutës dhe me parashikimet e neneve 49 dhe 59 të Marrëveshjes së Stabilizim-Asociimit dhe detyrimet që rrjedhin prej tyre për përafrimin e legjislacionit shqiptar në fushën e të drejtës së vendosjes dhe lirinë e ofrimit të shërbimeve me acquis-në e BE-së në këtë fushë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg39">Projektligji i propozuar krijon një kuadër të qëndrueshëm ligjor për të gjithë procesin e rishikimit të legjislacionit sektorial, me qëllim përafrimin e tij me acquis-në e BE-së për të drejtën e vendosjes dhe lëvizjen e lirë të shërbimeve.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg40">Ky projektligj ka qëllim krijimin e një kuadri tërësisht të ri ligjor për ushtrimin e lirisë së vendosjes dhe lirisë së ofrimit të shërbimeve ndërkufitare, në përputhje të plotë me direktivën 2006/123 të Këshillit të Evropës. Projektligji ofron një rregullim horizontal që do të mundësojë harmonizimin e mëtejshëm të legjislacionit sektorial, me qëllim garantimin e ofrimit të shërbimeve cilësore, transparente dhe konkurruese, në interes të përfituesve të shërbimeve dhe në funksion të zhvillimit të tregut të brendshëm.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg41">Objektivat që synohen nëpërmjet këtij projektligji, janë pa diskutim përmirësimi i dispozitave ekzistuese ligjore në lidhje me të drejtën e vendosjes dhe mbrojtjen e përfituesve të shërbimeve; krijimi i kuadrit rregullator për nxitjen dhe mundësimin e ofrimit të shërbimeve ndërkufitare nëpërmjet Shqipërisë dhe vendeve anëtare të BE-së; rritja e eficiencës në shkëmbimin e informacionit nëpërmjet autoriteteve rregullatore, nëpërmjet ndërveprimeve në sistemin e informacionit të tregut të brendshëm IMI, me qëllim uljen e barrës burokratike dhe lehtësimin e mbikëqyrjes dhe zbatimit më të mirë të shërbimeve ndërkufitare. Ky projektligj është i domosdoshëm, pasi synon ta përafrojë legjislacionin sektorial dhe mundëson unifikimin e kërkesave në ofrimin e shërbimeve në kuadër të procesit të integrimit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg42">Ndryshimet ligjore të propozuara do të mbështesin realizimin e masës strategjike të përshkruar edhe në projektligj, duke siguruar që harmonizimi i plotë i ligjit të shërbimeve me direktivën 2006/123 të arrihet brenda afatit të parashikuar.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg43">Projektligji përbën një hap të rëndësishëm në procesin e përafrimit të legjislacionit shqiptar me acquis-në e Bashkimit Evropian në fushën e tregut të brendshëm të shërbimeve, duke synuar krijimin e një kuadri ligjor të harmonizuar që garanton lirinë e vendosjes dhe lirinë e ofrimit të shërbimeve ndërkufitare. Në thelb, ai reflekton parimet themelore të së drejtës së Bashkimit Evropian, si mosdiskriminimi, proporcionaliteti dhe transparenca, duke synuar eliminimin e barrierave ligjore dhe administrative, të cilat kufizojnë aksesin në treg dhe zhvillimin e aktiviteteve ekonomike në sektorin e shërbimeve.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg44">Institucioni përgjegjës për zbatimin, koordinimin dhe monitorimin do të jetë Ministria e Ekonomisë dhe Inovacionit, sigurisht, për risitë që do të sjellë në tërësi projektligji, veçanërisht në kuadër të implementimit në nivel vertikal për përshtatjen e parashikimeve me aktet nënligjore përkatëse për sa i takon legjislacionit sektorial.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg45">Të përfshira në proces janë ministritë e linjës, institucionet e ndërvarura, si dhe institucionet e qeverisjes vendore, sipas fushave dhe sektorëve të tyre të veprimit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg46">Ky projektligj nuk ka efekte financiare të menjëhershme në buxhetin e shtetit. Aktet e parashikuara për ndryshim janë evidentuar në raportin screening dhe kostot buxhetore do të evidentohen me përcaktimin e programit të punës për rishikimin e tyre.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg47">Ndikimi buxhetor i vetë projektligjit do të evidentohet me hyrjen në fuqi të dispozitave të tij pas anëtarësimit në Bashkimin Evropian.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg48">Zbatimi i këtij ligji pritet të sjellë harmonizim të plotën të kuadrit shqiptar për shërbimet me standardet e Bashkimit Evropian deri në fund të vitit 2026, në përputhje me objektivat që janë përcaktuar.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg49">Për këtë arsye, vlerësoj se është një nismë shumë e rëndësishme, qoftë edhe nga kolegia deputete, por edhe nga ministria, të cilën duhet ta votojmë të gjithë së bashku.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg50">Faleminderit!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-21-10.u7" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg39">Faleminderit!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg40">Fjalën e ka kolegu Bozdo.</seg>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u7" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg51">Faleminderit, zoti Jahaj!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg52">A ka ndonjë pyetje për nismën? Nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg53">Fillojmë me diskutimet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg54">Atëherë, zoti Himçi, ju lutem.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-21-10.u8" ana="#regular" who="#AL_PERS_EnnoBozdo">
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg41">Faleminderit, kryetar!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg42">E dëgjova me vëmendje relatorin dhe kam përshtypje që ose fjalën ia ka përgatitur dikush që nuk e ka lexuar, ose zotëria nuk e ka lexuar...</seg>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u8" ana="#regular" who="#AL_PERS_BlendiHimçi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg55">Faleminderit, zoti Klosi!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg56">Sot ne jemi përpara një propozimi të koleges sonë të komisionit, zonjës Denaj, sigurisht, është edhe një nismë e Këshillit të Ministrave po në këtë lloj këndvështrimi dhe po në këtë lloj qasjeje. Me jemi përpara përafrimit me një direktivë të Bashkimit Evropian dhe në parim jemi dakord për sa i përket pjesës së përafrimit të legjislacionit, për sa kohë aspirojmë integrimin në Bashkimin Evropian, aq më tepër që jemi edhe në kuadër të çeljes së të gjithë kapitujve për integrimin, dhe kjo direktivë, në mos gaboj, i përket kapitullit 3 për integrimin.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg57">Nga ana tjetër, për aq sa kemi parë në relacionin e paraqitur në këtë draftligj, sigurisht që shikojmë disa problematika. Për shembull, vërtet kemi përafrim të legjislacionit, por nuk kemi një analizë të tregut, të problematikave që hasim sot, por e kemi marrë besoj vetëm në aspektin deklarativ. Kjo për mua sjell edhe konceptin e një pasigurie qoftë juridike, qoftë edhe të konkretizimit të këtij draftligji.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg58">E dyta, mungon një analizë e detajuar e ndikimit ekonomik dhe social. Ky draftligj nuk paraqet në mënyrë substanciale dhe konkrete të dhëna të kostove dhe të përfitimeve.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg59">Një moment tjetër, që doja të vija në dukje, është edhe roli i Ministrisë së Ekonomisë dhe Inovacionit, ku shikohet si aktori kryesor, qoftë në pjesën e koordinimit, qoftë në pjesën e zbatimit apo edhe të monitorimit të këtij ligji. Ky rol centralizues për ne ngre pikëpyetje për kapacitetet reale administrative dhe teknike të kësaj ministrie me mënyrën se si të realizohet. Sigurisht, në një moment ju thoni se këto do të kryhen nëpërmjet “e-Albania”-s. Por ajo që ne shikojmë, është që, edhe duke u realizuar nëpërmjet “e-Albania”-s, përsëri ngrihen problematika në pjesën e fushës ndërsektoriale, ku kapacitetet janë të ndryshme. Në këtë këndvështrim, kjo sjell një pasiguri juridike.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg60">Një moment i fundit që doja të diskutoja, është edhe pjesa e procesit të konsultimit publik.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg61">Sigurisht, nga njëra anë thuhet që ka pasur konsultime të gjera publike, nga ana tjetër ne nuk kemi evidentuar asnjë sugjerim, vërejtje, konstatim, që janë mbajtur nga këto diskutime publike dhe më pas se çfarë është integruar apo është përfshirë këtë draftligj nga sugjerimet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg62">Këto janë qëndrimet tona si opozitë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg63">Ju faleminderit!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-21-10.u9" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg43">Ju lutem, kolegë, jo komente që s’kanë të bëjnë me projektligjin.</seg>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u9" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg64">Faleminderit, zoti Himçi!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg65">A ka ndonjë diskutim?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg66">Po, zonja Manjani, ju lutem.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-21-10.u10" ana="#regular" who="#AL_PERS_EnnoBozdo">
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg44">Kanë të bëjnë me projektligjin.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg45">Thuhet se propozimi është jo i targetuar, joselektiv, kur është ekzaktësisht e kundërta. Propozimi është shumë selektiv dhe targeton industrinë prodhuese që gazin natyror e ka si input për produktin përfundimtar.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg46">Arsyeja pse administrata tatimore preferon të mos e ndryshojë këtë situatë, edhe pse shkon në kundërshtim me frymën e direktivës, është shumë e thjeshtë: administrata tatimore mendon se nuk ka kapacitete për të kontrolluar ndonjë evazion të mundshëm në ndarjen e gazit në dy drejtime: në atë që përdoret nga konsumatori, por projektligji im nuk ka lidhje fare me konsumatorin. Ju përmendët në fjalën tuaj fjalën “konsumator”, por nuk ka lidhje me konsumatorin. Konsumatori në këtë rast është industria prodhuese dhe jo konsumatori i thjeshtë, i moduleve apo i mënyrave të ndryshme. Nuk është problemi i industrisë, as i direktivës pse Drejtoria e Tatimeve dhe Ministria e Financave nuk kanë kapacitete për të monitoruar një situatë të ndryshme. Unë nuk mendoj se duhet të shërbejë si justifikim fakti që ne jemi në procesin e përafrimit të legjislacionit, do të rishikojmë të gjithë paketën, edhe direktivën. Këtu kemi një kërkesë reale nga industria prodhuese. Në qoftë se jeni të interesuar, jua lexoj edhe emrat e kompanive, të cilat kanë vite që komunikojnë me administratën, duke kërkuar atë që për mua është shumë e logjikshme, e drejtë, e ndershme dhe në fund të ditës është në përputhje të plotë me direktivën 2003/96 të Bashkimit Evropian; harmonizon legjislacionin shqiptar me praktikën e vendeve të Bashkimit Evropian; rrit konkurrueshmërinë e industrisë vendase, veçanërisht një pjesë e mirë e saj që është industri eksportuese dhe nuk përbën lehtësi selektive të palejuar, por standard evropian. Nëse do të ishte kundërta, siç pretendohet nga relatori, edhe nuk do ta kishte inkorporuar direktiva këtë ndarje shumë të qartë në dy drejtime të taksimit dhe jo taksimit të produkteve energjetike. Besoj se është një kontribut që të mund të japim edhe për zhvillimin e produkteve industriale "Made in Albania".</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg47">Kështu që, arsyet mund të jenë gjithçka, por nuk mundet dot që kjo gjë të mbulohet me të kundërtën e fakteve që qëndrojnë. E them edhe një herë tjetër: është shumë selektiv, nuk ka lidhje me konsumatorin, por ka lidhje me industrinë; nuk përbën shkelje të rregullave të konkurrencës, përkundrazi, rrit konkurrencën, shkon në drejtim të transpozimit të plotë të frymës së direktivës dhe mendoj se duhet t'i japim një shans industrisë prodhuese, veçanërisht në kushte krize, duke e lehtësuar atë sadopak nga kostot e produkteve, input-eve, që të jetë konkurruese edhe në tregjet ndërkombëtare. Faleminderit!</seg>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u10" ana="#regular" who="#AL_PERS_OltaManjani">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg67">Faleminderit, zoti deputet, për gjitha çështjet që ngritët!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg68">Unë po i marr sipas radhës.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg69">Në lidhje me analizën e tregut, në fakt, është një pyetje që na u bë me të drejtë edhe në komisionet e tjera parlamentare, ku sqarova që izolimi i efekteve apo kostove financiare, për shkak të përafrimit vetëm të një ligji të vetëm, është shumë i vështirë për t'u bërë, pasi kuptohet që në këtë periudhë po bëjmë rishikimin dhe përafrimin e një pakete më të gjerë ligjore, në kuadër të 33 kapitujve të acqius, ku pjesa më e madhe e tyre, veçanërisht kapitujt që janë të përfshirë në grupkapitujt 2 dhe 3, “Tregu i brendshëm” dhe “Konkurrenca”, lidhen kryesisht me zhvillimin e sektorit privat dhe me çështje, të cilat prekin bizneset shqiptare. Qeveria shqiptare, ministria konkretisht, ka komisionuar një studim, që po kryhet në kuadër të asistencës teknike që ne përfitojmë nga Komisioni Evropian, nga projekti i GIZ-it, ku është kërkuar që të bëhet një analizë e mirëfilltë në lidhje me kostot, me të cilat do të përballen bizneset për shkak të përafrimit, jo vetëm në kontekstin e ligjit nr. 66 për shërbimet, por të gjithë legjislacionit që prek bizneset, duke filluar me analizën e investimeve në infrastrukturë që duhet të bëjnë ata; investimet në kapitalin njerëzor apo në infrastrukturën e burimeve njerëzore. Aktualisht një studim pak më i detajuar, që prek këtë grup kapitull, sipas rezultateve paraprake, tregon që përfitueshmëria e përkthyer në të ardhura më të larta të gjeneruara për të gjithë ofruesit e shërbimeve varion nga 0,2% deri nga 0,8% të prodhimit të brendshëm bruto. Gjithsesi, insistoj si ekonomiste që izolimi i efekteve financiare është shumë i vështirë, sepse një biznes mund t’i rritë marzhet e fitimit, mund të gjenerojë më shumë të ardhura, mund të ketë rritje të kostove jo vetëm për efekt të zbatimit të këtij ligji, por edhe për efekt të ndryshimeve të kushteve makroekonomike apo të faktorëve të tjerë të jashtëm, që nuk lidhen drejtpërdrejt me zbatimin e një reforme të caktuar apo me përafrimin e një ligji të caktuar.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg70">Në lidhje me të dhënat e kostove, që lidhet në mënyrë të drejtpërdrejtë edhe me pyetjen e parë, siç ju thashë, është e vështirë, pasi rritja e kostove nuk do të jetë lidhur në mënyrë të drejtpërdrejtë vetëm me përafrimin e legjislacionit apo me reformat, që po bëhen në kuadër të përafrimit të tij me acqius-në BE-së. Ndërkohë, në një analizë e përgjithshme, patjetër që përfitimet nga zbatimi i këtij legjislacioni në momentin që ne bëhemi anëtarë të Bashkimit Evropian, patjetër që i tejkalojnë kostot, jo vetëm për faktin që bizneset shqiptare do të kenë një qasje në një treg shumë më të madh se ç’është tregu shqiptar, pra në një treg prej 400 milionë banorësh, nga ana tjetër do të sigurohen që rritja e konkurrencës të realizohet nëpërmjet ofrimit të shërbimeve më cilësore dhe ofrimit të standardeve më të mira, që janë të denja për të konkuruar me biznese apo me ofrues të tjerë shërbimesh në Bashkimin Evropian.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg71">Kështu që, patjetër që bizneset shqiptare aktualisht janë në dijeni të të gjitha proceseve që po ndërmerr qeveria shqiptare për harmonizimin e legjislacionit, për t’i bërë të kuptojnë që është një proces, i cili do të ketë edhe kosto, por, nëse ata duan të përfitojnë nga ky proces, do të duhet që ta përkthejnë punën e përditshme që ata bëjnë në cilësi dhe në standarde më të mira, për të qenë pjesë e këtij tregu.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg72">Pra, janë dy anë: është pjesa e ofertës dhe pjesa e kërkesës. Në mënyrë që shërbimet e tyre të jenë të preferuara nga vendet e Bashkimit Evropian, do të duhet që ata t’i ofrojnë në një standard apo në një cilësi të caktuar.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg73">Ministria e Ekonomisë ka disa paketa mbështetëse, kryesisht të fokusuara te bizneset e vogla dhe të mesme që në fund të ditës përbëjnë mbi 90% të strukturës së bizneseve shqiptare, të cilat u vijnë në ndihmë bizneseve për investime, veçanërisht në infrastrukturën që lidhet me ndikimin që do të ketë harmonizimi i legjislacionit të Bashkimit Evropian.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg74">Ndërkohë, Ministria e Ekonomisë dhe Inovacionit ka rol vendimtar në monitorimin dhe zbatimin e kësaj direktive, si dhe harmonizimin e saj me direktivën 123 të Bashkimit Evropian; është kërkesë e vetë Bashkimit Evropian dizenjimi dhe përcaktimi i një institucioni të vetëm përgjegjës, veçanërisht kur flasim për ngritjen e platformës IMI, që është platforma që do të shërbejë si një regjistër për të gjitha bizneset që do të ofrojnë shërbime. Pra, nuk është një zgjedhja jonë, por është një detyrim që përcaktohet në këtë direktivë. Pra, për çështje të accountability, të llogaridhënies, duhet të jetë një institucion, i cili e monitoron të gjithë procesin.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg75">Nga ana tjetër, Agjencia Kombëtare e Shoqërisë së Informacionit do të jetë në rolin e mbështetëses teknike për zhvillimin e sistemit, në mënyrë që të integrohet kjo platformë brenda platformës “e-Albania” dhe do të kujdeset për mirëmbajtjen e sistemit, duke siguruar që ky sistem të funksionojë gjatë gjithë kohës në kohë reale.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg76">Në lidhje me procesin e konsultimit publik, ju e ngrini me shumë të drejtë këtë çështje, që u ngrit edhe në komisionet e tjera. Në fakt, është e drejtë që ne nuk kemi një listë të inventarizuar të komenteve, që janë sjellë në procesin e konsultimit publik, që është një detyrim ligjor të cilin e zbatojmë për të gjitha nismat ligjore; është i hapur për një periudhë 5-javore, pasi paralelisht me procesin e konsultimit publik, nëpërmjet portalit të dedikuar në kuadër të integrimit evropian, janë ngritur me urdhër të Kryeministrit disa platforma që quhen platformat e partneritetit publik-privat, ku janë të ftuar të marrin pjesë jo vetëm grupet ndërinstitucionale të punës për integrimin evropian, që në përbërje të tij kryesisht janë nga institucionet e qeverisë, por janë të ftuar edhe aktorë të ndryshëm, siç janë bizneset, grupe interesi, shoqëria civile, partnerë socialë, pra të gjitha ata aktorë, të cilët preken në mënyrë të drejtpërdrejtë ose të tërthortë nga zbatimi i ligjit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg77">Sigurisht që ka pasur shumë komente dhe diskutime, por, për shkak se diskutimet janë kryer në platforma joelektronike dhe nuk ka një gjurmueshmëri të komenteve apo diskutimeve, që janë përcjellë, ne i kemi reflektuar në mënyrë të drejtpërdrejtë në amendimin e ligjit, pra në propozimin e një ligji të ri për shërbimet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg78">Ndërkohë, ka edhe një dokumentim shumë të qartë nëpërmjet komunikimit shkresor që ne kemi gjatë procesit të bashkërendimit të ligjit me institucione të tjera, ministri përgjegjëse ose institucione, agjenci, që janë në varësi të ministrive, siç ndodh normalisht në çdo proces ligjor, ku komunikimi mbetet shkresor.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg79">Faleminderit!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-21-10.u11" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg48">Faleminderit!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg49">Fjalën do ta marrin deputetët.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg50">Kush e do fjalën i pari?</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg51">Zoti Mziu, pastaj kolegët e tjerë.</seg>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u11" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg80">Faleminderit, zonja Manjani!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg81">A kemi ndonjë diskutim tjetër për këtë ligj?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg82">Besoj se ky ligj është një gur tjetër drejt rrugëtimit që ka Shqipëria drejt Bashkimit Evropian, që synon ta përafrojë Shqipërinë me tregun e madh evropian. Kështu që, për mendim tim, ky është një ligj shumë i rëndësishëm dhe mjaft pozitiv.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg83">Prandaj, mendoj se duhet të ecim sa më shpejt, sepse nuk kemi edhe shumë diskutime.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg84">Kalojmë në votimin në parim të projektligjit “Për lirinë e vendosjes dhe ofrimit të shërbimit në Republikën e Shqipërisë”.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg85">Kush është dakord në parim? 8 vota pro. Kundër? 1 votë kundër. Abstenim? Nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg86">Miratohet në parim.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg87">Kalojmë në shqyrtimin nen për nen.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg88">Kemi disa propozime për amendime nga komisionet e tjera, të cilat do t’i trajtojmë një për një.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg89">Nenin 1.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-21-10.u12" ana="#regular" who="#AL_PERS_XhelalMziu">
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg52">Faleminderit, kryetar!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg53">Në fakt, projektin që ka paraqitur kolegu Enno Bozdo, e kërkon çdo qytetar shqiptar. Po e nis me çmimin e karburantit në Shqipëri, në krahasim me katër vendet përreth, Greqia, Maqedonia, Kosova dhe Mali i Zi. Në këtë periudhë lufte, por edhe kur është paqe, në të katra këto shtete ka një lëvizje të jashtëzakonshme të mjeteve tona për t’u furnizuar me karburant. Nëse i referohemi situatës që po kalojmë, jemi i vetmi vend në rajon, në Evropë dhe më gjerë, në të cilin qeveria, në dallim nga çdo shtet tjetër Perëndimor që përdorin instrumente për të krijuar lehtësi fiskale, për t'u ardhur në ndihmë grupeve të interesit, duke i ardhur në ndihmë bujqësisë nëpërmjet subvencionimit, duke i ardhur në ndihmë industrisë, sidomos asaj përpunuese, qëzohet kur ka një krizë, kur rritet çmimi, sepse për pasojë sjell më shumë të ardhura në buxhetin e shtetit. Pra, jo vetëm që kemi tarifat më të larta, por nuk kemi një tarifë fikse. Kjo do të thotë se qeveria, në dallim edhe nga periudha para luftës, vetëm në një muaj ka përfituar nga TVSH-ja 3,3 milionë euro; vetëm në një muaj ka fituar nga aplikimi i TVSH-së për të gjitha akcizat më shumë sesa 6 milionë euro; vetëm në një muaj qytetarët shqiptarë kanë nxjerrë nga xhepi i tyre më shumë sesa 11 milionë euro. Pra, kush e ka përballuar krizën?! E ka përballuar konsumatori, e ka përballuar qytetari shqiptar, i cili ka përballuar krizën e luftës, ndërkohë që i ka dhënë qeverisë edhe një haraç me 4 apo 5 milionë euro në muaj. Vetëm në 3 muaj, po ta shohësh, efekti i saj shkon mbi 25 milionë euro, që i paguajnë qytetarët shqiptarë, ndërkohë që më shumë sesa 40% të kësaj vlere e ka marrë në mënyrë të drejtpërdrejtë qeveria.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg54">Nuk e kuptoj kolegun Nasufi që, pa filluar akoma konsultimi apo diskutimi, po me urdhër partiak thotë se kjo nismë është anormale. Do ta quaj anormal, po ta quante thjesht një propozim të opozitës, sepse juve ju bëjnë alergji propozimet që vijnë nga opozita. Po si mund ta quash, zoti Nasufi, anormale kur çmimi i naftës në Shqipëri është mbi 2,2 euro, se ka shkuar deri edhe në 2,35 euro, ndërkohë që çmimi i naftës në Maqedoninë e Veriut është më pak sesa 1,6 euro; në Malin e Zi është më pak sesa 1,6 euro; në Kosovë është më pak sesa 1,7 euro. A nuk është skandaloze kjo?!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg55">Zoti Nasufi, në të gjithë rajonin dhe në Bashkimin Evropian subvencionohet nafta. Ne e kishim subvencionimin e naftës deri pak ditë më parë, por tani është hequr. Po t’i shohësh të gjitha parcelat, që nga Veriu, Shqipëria e Mesme dhe në Jug, nuk po punohen. Kush është ky fermer që do të shkojë ta blejë naftën me 2,35 euro, ndërkohë të prodhojë në bujqësi? Ka zgjedhur një rrugë të vetme: për ta lënë djerre ose për ta punuar me krah një sipërfaqe minimaliste. Për pasojë, po të dalësh sot në treg, ka domate me 4 000 lekë apo produkte të tjera, të cilat ishin prioritare në fushat e fermerëve në Shqipëri, të cilët, për shkak të këtij çmimi, nuk mbjellin. Pra, kjo ndodh se ka një konkurrencë të pandershme.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg56">Po merrem thjesht me naftën. Jemi i vetmi vend në rajon dhe në Evropë që aplikojmë më shumë sesa 6 taksa. Po i marr me radhë: kemi akcizë 37,4 lekë për litër; kemi taksë qarkullimi me 27 lekë për litër; kemi taksë karboni me 3 lekë për litër; kemi TVSH 20%. Ndërkohë që vendet e tjera nuk e kanë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg57">Po cila është më e keqja?! Ne nuk aplikojmë TVSH mbi çmimin e blerjes së naftës, por ne aplikojmë TVSH mbi akcizën, mbi taksën e qarkullimit, mbi taksën e karbonit, për pasojë totali i taksave dhe i tatimeve që merret te një litër naftë shkon nga 105 deri në 110 lekë. Në asnjë vend të Evropës dhe të rajonit nuk ndodh. Ndërkohë, shohim që barra fiskale edhe njëherë në Shqipëri mesatarisht vetëm në muajin që u mbyll ishte 1,16 euro për litër, në Maqedoninë e Veriut është 0,58 euro për litër, në Kosovë dhe në Malin e Zi është me 0,65 dhe 0,55 euro për litër. Kjo do të thotë se barra fiskale është të paktën dy herë më pak. Në vendet e Bashkimit Evropian intervali i saj është nga 45% deri në 55%. Pra, ne kemi një barrë fiskale më të madhe sesa të gjitha vendet e Bashkimit Evropian dhe shumë më lart sesa mesatarja e tyre. Përveç unë do ta quaja një nismë absolutisht me vend dhe që duhej të miratohej, kjo nismë duhej të zgjerohej edhe me këto problematika. Pra, ne kemi 5 apo 6 taksa, nga 2 që kanë Bashkimi Evropian dhe rajoni, madje aplikojmë TVSH mbi taksat. Në asnjë vend të botës nuk ndodh kjo, por TVSH-ja aplikohet mbi çmimin e blerjes së produktit dhe në shitje të produktit.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg58">Ne jemi i vetmi vend që kemi një Bord Transparence dhe atë ditë që ne kemi Parlament ose që ka protestë, mblidhet Bordi i Transparencës dhe e ul çmimin e naftës me 10 lekë. Ndërkohë, sa mbaron protesta ose seanca plenare, Bordi i Transparencës mblidhet në orën 02:00 dhe aplikon rritjen e çmimit të naftës me plus 9 lekë. Më gjeni një vend tjetër të botës që bën makinacione të tilla, sipas oreksit të Kryeministrit, të një seance apo të një proteste që bën qeveria.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg59">E njëjta gjë ndodh edhe me gazin. Këto ishin disa nga ilustrimet e propozimit të zotit Bozdo, i cili, realisht, është një zgjidhje dhe një gjetje. Nuk është zgjidhje as për Bozdon, as për Partinë Demokratike, por është zgjidhje për qytetarët shqiptarë, është zgjidhje për fermerët, është zgjidhje për industrinë, është zgjidhje edhe për drejtuesit e mjeteve, të cilët paguajnë dy herë taksë qarkullimi, paguajnë taksën e Rrugës së Kombit, paguajnë taksën e rrugës së Thumanës, për çdo litër naftë që blejnë paguajnë prapë taksë qarkullimi, paguajnë edhe një ekstra taksë qarkullimi, për shkak të rritjes së naftës nga Bordi i Transparencës apo nga lëvizja e bursës. Në fakt, kur ndodh lëvizja e bursës, për të rritur çmimin jemi koherentë, brenda pak minutash e rrisim çmimin dhe, kur ulet çmimi, na duhen 5 apo 6 muaj për të qenë koherentë me çmimet në botë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg60">Më çuditi pak edhe Ministria e Financës, që tha se nuk na i ka ardhur zyrtarisht ministrisë, por e kanë parë vetëm në faqe. Nuk e kuptoj, nuk i mjaftuaka që e sheh te faqja e Parlamentit, por duhet t’i shkojë në mënyrë të nominuar një përfaqësuesi të Ministrisë së Financave! Madje, nuk merret thjesht me problematikën ose për t'ua thënë në sytë qytetarëve shqiptarë këto që them unë: që në një muaj qytetarët shqiptarë kanë paguar 12 milionë euro më shumë, që buxheti i shtetit ka përfituar më shumë sesa 4,5 milionë euro dhe jemi qeveria e vetme në botë që përfitojmë nga krizat në dëm dhe në kurriz të qytetarëve shqiptarë, por nuk lehtësojmë asnjë nga sektorët apo shtresat vulnerabël në Shqipëri.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg61">Faleminderit!</seg>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u12" ana="#regular" who="#AL_PERS_BesaSpaho">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg90">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg91">Si fillim, në të gjithë përmbajtjen e projektligjit fjala “qasja”, “qasjen në një veprimtari shërbimi” të zëvendësohet me togfjalëshin “të drejtën për të ushtruar një veprimtari shërbimi”.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg92">Fillojmë me nenin 1.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg93">Pika 6 e nenit 1 të projektligjit sugjerojmë të riformulohet si më poshtë: “Ky ligj nuk cenon legjislacionin e punës, duke përfshirë çdo dispozitë ligjore ose kontraktore mbi kushtet e punësimit; kushtet e punës dhe marrëdhëniet ndërmjet punëdhënësit dhe punëmarrësit, si dhe rregullat për shëndetin e sigurinë në punë. Po kështu, ky ligj nuk cenon legjislacionin për sigurimet shoqërore, të cilat zbatohen në përputhje me të drejtën e Bashkimit Evropian.”.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-21-10.u13" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg62">Faleminderit, koleg!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg63">Fjalën e ka kërkuar zoti Nasufi për një koment, pastaj zoti Luku.</seg>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u13" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg94">Kush është dakord për miratimin e nenit, me të gjitha ndryshimet? 8 vota pro.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg95">Kundër? 1 votë kundër. Abstenim? Nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg96">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg97">Neni 2.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-21-10.u14" ana="#regular" who="#AL_PERS_FadilNasufi">
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg64">Fjalën e kam në aspektin e atyre që komentova si relator i këtij projektligji, por edhe për një debat që është i natyrshëm për këndvështrimet apo për politikat tona qeverisëse dhe alternativat që keni edhe ju si opozitë. Në këtë aspekt, duke qëndruar strikt te propozimi që vjen nga zoti Bozdo, mund t'i bëja unë pyetje si relator, për të dhënë shpjegime më të plota, që kanë të bëjnë me shtojcën që ka lista e paraqitur nga deputeti, që zëvendëson shtojcën e listës me akcizë të produkteve të qeverisë, duke i ndarë në dy fasha. Fjala vjen, për gazin që thotë 0 për qind dhe 6 për qind, duke e ndarë gazin që përdoret si lëndë për konsumim për mjetet lëvizëse dhe gazin industrial. Si mundet të bëhet mbikëqyrja e organit përkatës tatimor ose e administratës përkatëse, për ta bërë të matshme çfarë përfshin fasha e parë, që është me 6 për qind dhe çfarë përfshin fasha e dytë 0 për qind? Si kontrollohet ky përdorim dhe si ruhet monitorimi dhe neutraliteti fiskal në ndarjen me fasha(ose u referoheni pijeve, fjala vjen birrës me 200 mijë hektolitër dhe nën 200 mijë hektolitër)? Si mundet, se ky debat ka qenë edhe në kohën kur është miratuar paketa fiskale, ka ngrënë debat edhe në Komisionin e Ekonomisë, edhe në seancën parlamentare?</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg65">Ndërsa për sa i përket ndërhyrjes që bëri zoti Mziu për çmimin e karburanteve dhe krahasimit me vendet e rajonit, ne kemi për karburantet një politikë të palëvizshme dhe të qëndrueshme, që përfshin gati 39,4 lekë për litër akcizën, 27 lekë për litër taksën e qarkullimit, 3 lekë për litër taksën e karbonit, 20% TVSH-në. Politika fiskale që ka qeveria shqiptare, duhet parë në kompleks, jo vetëm në fushën e karburanteve, por duke parë edhe benefitet apo lehtësirat që iu bënë me politika të tjera mbështetëse subjekteve apo familjeve; biznesit të vogël deri në vitin 2029 s’i merret asnjë taksë dhe, nëpërmjet taksës së karburantit, mbështeten edhe funksionet bazë të investimeve apo të gjitha funksionet që kryen buxheti i shtetit.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg66">Kështu që, për sa u përket kontestimeve që mund të bëhen, nuk shikohen vetëm në këndvështrimin se si japim një mesazh publik për mbrojtjen e konsumatorit dhe për mbrojtjen e kategorive të caktuara, që kanë efekt ose pritshmëri nga politikat fiskale apo nga ulja e akcizës, por ta shikojmë në kompleks strukturën e buxhetit dhe qëllimin me të cilin qeveria del me këtë paketë ose me gjithë, si të thuash, arkitekturën e saj të buxhetit të shtetit.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg67">Faleminderit!</seg>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u14" ana="#regular" who="#AL_PERS_BesaSpaho">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg98">Germa “c” e pikës 1 të nenit 2 të projektligjit sugjerojmë të riformulohet, si më poshtë: “Shërbimeve dhe rrjeteve të komunikimeve elektronike, si dhe pajisjeve dhe shërbimeve të lidhura me to, vetëm për ato çështje që rregullohen nga legjislacioni për komunikimet elektronike dhe mbrojtjen e të dhënave personale, në përputhje me të drejtën e Bashkimit Evropian.”</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg99">Germa “gj” e pikës 1 të nenit 2 të projektligjit sugjerojmë të riformulohet si më poshtë: “Shërbimeve private të sigurisë”.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-21-10.u15" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg68">Faleminderit, koleg!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg69">Zoti Luku e ka kërkuar fjalën, pastaj, para se të kalojmë në procesin e votimit, zoti Bozdo.</seg>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u15" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg100">Kush është dakord me nenin 2, bashkë me ndryshimet? 8 vota pro. Kundër? 1 votë kundër. Abstenim? Nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg101">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg102">Neni 3.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-21-10.u16" ana="#regular" who="#AL_PERS_ArtanLuku">
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg70">Faleminderit, kryetar!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg71">Unë e falënderoj zotin Bozdo për propozimin që bën! Në fakt, ajo që më çudit, është që ne këtu jemi Komisioni i Bujqësisë dhe nuk jemi Komisioni i Ekonomisë që duhet ta trajtojmë çështjen vetëm duke u nisur nga sistemi tatimor apo nga ndikimet e drejtpërdrejta që ka në të ardhurat e menjëhershme në sistemin tatimor ulja e akcizës së gazit për kompanitë prodhuese. Po ndaloj pak te kjo pikë: edhe ndikimi i menjëhershëm vjen e zbutet me rritjen e tatimfitimit dhe TVSH-së, pra në afatgjatë sakrifica financiare nuk është aq e madhe. Por unë nuk dua të flas për ndikimin financiar të kësaj, por dua të flas për efektin që ka në biznes. Ulja e akcizës për kompanitë prodhuese, që përdorin gazin si burim kryesor ose burim alternativ energjie, ndikon në mënyrë të drejtpërdrejtë në rritjen e konkurrueshmërisë së bizneseve prodhuese, sidomos të bizneseve prodhuese agropërpunuese, që kanë të bëjnë pikërisht me Komisionin e Bujqësisë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg72">Kolegët folën duke e trajtuar çështjen shumë ekonomikisht, pa u nisur fare që ne këtu përfaqësojmë kompanitë prodhuese, përfaqësojmë agropërpunuesit shqiptarë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg73">Kështu që, unë e përgëzoj zotin Bozdo për iniciativën. Unë mendoj se kjo do të ndikojë në mënyrë të drejtpërdrejtë në uljen e kostove të kompanive prodhuese dhe do t'i bëjë ato që të jenë më konkurruese jo vetëm në rajon, por edhe më tutje.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg74">Gjithashtu, duke qenë se ne jemi në procesin e përafrimit të legjislacionit me Bashkimin Europian, duhej të thosha se dy nga direktivat shumë të rëndësishme të Bashkimit Europian janë rritja e eficiencës energjetike dhe ruajtja e ambientit. Gazi, duke qenë si burim alternativ i rëndësishëm energjie, krahasimisht me qymyrin dhe me naftën, ndikon në mënyrë të drejtpërdrejtë në uljen e kostove të kompanive, në rritjen e eficiencës dhe uljen e ndotjes ambientale. Kështu që, në tërësi ulja e akcizës ka ndikim të drejtpërdrejtë jo vetëm në rritjen e performancës së biznesit dhe në rritjen e të ardhurave, por ndikon edhe në rritjen e eficiencës dhe në mbrojtjen e ambientit.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg75">I ftoj kolegët ta votojnë propozimin e zotit Bozdo dhe ta mendojnë veten si anëtarë të Komisionit të Bujqësisë, jo të Komisionit të Ekonomisë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg76">Faleminderit!</seg>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u16" ana="#regular" who="#AL_PERS_BesaSpaho">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg103">Pika 2 e nenit 3 të projektligjit sugjerojmë të riformulohet, si më poshtë: “Ky ligj nuk zbatohet për rregullat e së drejtës ndërkombëtare private, në veçanti ato që përcaktojnë ligjin e zbatueshëm për detyrimet kontraktore dhe jashtëkontraktore, duke përfshirë ato që garantojnë mbrojtjen e konsumatorëve sipas legjislacionit përkatës.”.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-21-10.u17" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg77">Faleminderit, zoti Luku!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg78">Atëherë, meqenëse kolegët s'kanë më komente, fjala për zotin Bozdo.</seg>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u17" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg104">Kush është dakord për miratimin e nenit 3, bashkë me ndryshimet? 8 vota pro.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg105">Kundër? 1 votë kundër. Abstenim? Nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg106">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg107">Neni 4.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-21-10.u18" ana="#regular" who="#AL_PERS_EnnoBozdo">
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg79">Faleminderit, zoti kryetar!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg80">Kjo që kam këtu, është një letër që daton më 30 dhjetor 2023, pra afërsisht para 3 vjetësh. Kjo është një letër e Bashkimit të Prodhuesve Shqiptarë që i drejtohet qeverisë shqiptare me të gjitha argumentet që unë ngrita sot përpara jush.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg81">Grupet e industrive që përfitojnë nga kjo masë, janë përgjithësisht 4: industria e tullave; industria e fonderive; industria ushqimore; hoteleria dhe industria e infrastrukturës së ndërtimit, ku gazi natyror përdoret si lëndë e parë në prodhimin final dhe nuk përdoret për qëllime të tjera, që mund të taksohen.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg82">Meqenëse ka një shqetësim, i cili qëndron për mënyrën se si mundet që administrata tatimore të bëjë dallimin nga një furnizim në furnizimin tjetër, pse dikush do ta marrë me akcizë dhe dikush pa akcizë, do t'ju them se qeveria shqiptare e ka përdorur skemën e rimbursimit të akcizës për industritë prodhuese të paktën për 1 vit. Skema doli e pasuksesshme për shkak të kostove shumë të mëdha burokratike dhe të procedurave shumë të gjata, por thelbi i arsyetimit dhe i mekanizmit qëndron këtu: çfarë bëjnë administratat e tjera tatimore në Bashkimin Evropian, që bëjnë këtë dallim të cilin administrata jonë nuk e bën dot?! Qëndron këtu: në qoftë se gazi, si dhe çdo lëndë tjetër, përdoret në linja teknologjike për prodhimin e produktit final, çdo linjë teknologjike, të jeni të sigurt, ka edhe kartën e saj teknologjike, ku tregohen koeficientet e përdorimit dhe për çdo njësi produkti të prodhuar nga kompania, lehtësisht arrihet në sasinë e gazit të prodhuar. Skema më e përdorur sot në Evropë është rimbursimi i akcizës, pra akciza paguhet në burim dhe rimbursohet në varësi të output-it, të sasisë së prodhimit final të kompanisë. Nëse është vetëm ky shqetësimi, atëherë ju them se është një shqetësim lehtësisht i tejkaluar. Është një skemë që e bëjnë vendet e Bashkimit Evropian dhe në qoftë se do të kemi pastaj kundërargumentin që kanë administratë tatimore të zhvilluar, ju them që është një skemë që e bën edhe Kosova, që e ka të përjashtuar, e bën Maqedonia që e ka të përjashtuar këtë industri dhe, mbi të gjitha, efekti nuk është i madh për buxhetin e shtetit. Unë do të thosha që maksimalisht është në nivelin 1,5 milionë euro në vit.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg83">Kështu japim sinjalin më të fortë për mbështetjen e industrisë sonë prodhuese; është një përpjekje e gjatë dhe e gjerë e Bashkimit të Prodhuesve Shqiptarë, një ndër organizatat më serioze që unë njoh, për të sjellë përpara qeverisë një shqetësim, i cili, edhe pse ka vite që premtohet që do t’i jepet zgjidhje, nuk i jepet zgjidhje. Kjo është arsyeja që unë këtu jam përpara jush dhe nuk përbën problem as për administratën tatimore, as për buxhetin e shtetit, as nuk është selektiv, por është i gjithi në ndihmë të industrisë prodhuese dhe nuk e dëmton në fund të ditës konsumatorin, veçse ia lehtëson çmimet konsumatorit, meqenëse një pjesë e madhe e këtyre kompanive punojnë edhe për tregun vendas, përveçse janë eksportues dhe, mbi të gjitha, jemi totalisht në linjë me direktivën bazë të Bashkimit Evropian. Në qoftë se thuhet që deri në fund të vitit ne do të dalim me një paketë të plotë të transpozimit të kësaj direktive, atëherë ky është një problem administrimi që, në qoftë se nuk i jepet zgjidhje tani, do t’i jepet zgjidhje në fund të vitit. Pra, nuk është se kursejmë kohë të madhe. Faleminderit!</seg>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u18" ana="#regular" who="#AL_PERS_BesaSpaho">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg108">Te neni 4 i projektligjit sugjerojmë që pas çdo termi, që përkufizohet, të shtohen fjalët “është”, “janë” ose “nënkupton”, në varësi të kontekstit të fjalisë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg109">Për sa i takon paragrafit të parë të pikës 1 të nenit 4 të projektligjit, sugjerojmë që të riformulohet, si më poshtë: “Arsye madhore, të lidhura me interesin publik, janë arsyet e njohura si të tilla nga jurisprudenca e Gjykatës së Drejtës së Bashkimit Evropian.”.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg110">Pika 2 e nenit 4 të projektligjit sugjerojmë të riformulohet, si më poshtë: “Autoritet kompetent është çdo organ ose autoritet që ka rol mbikëqyrës apo rregullator në një veprimtari shërbimi, duke përfshirë veçanërisht organet administrative, gjykatat kur veprojnë si të tilla, organet profesionale dhe shoqatat ose organizata të tjera profesionale, të cilat në ushtrimin e autonomisë së tyre ligjore rregullojnë në mënyrë kolektive hyrjen në një veprimtari shërbimi ose ushtrimin e saj”.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg111">Pika 5 e nenit 4 të projektligjit sugjerojmë që të riformulohet, si më poshtë: “Kriteret, çdo detyrim, ndalim, kusht ose kufizim, i përcaktuar në dispozitat e legjislacionit në fuqi, në akte nënligjore ose akte administrative, ose që rrjedh nga praktika gjyqësore, praktika administrative, rregullat e organeve profesionale, si dhe nga rregullat e përbashkëta të shoqatave ose organizatave të tjera profesionale, të miratuara në ushtrimin e autonomisë së tyre ligjore. Rregullat e përcaktuara në marrëveshjet kolektive, të negociuara nga partnerët socialë, nuk konsiderohen si kritere në kuptim të këtij ligji.”</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg112">Vazhdojmë me paragrafin e dytë. Pika 13 e nenit 4 të projektligjit sugjerojmë që të riformulohet, si më poshtë: “Në kuptim të këtij ligji, termat “licencë, leje, autorizim, certifikatë, pëlqim, regjistrim pranë një urdhri ose organizatë profesionale, njoftim”, si dhe çdo term tjetër i ngjashëm me to në legjislacionin shqiptar në fuqi, nëpërmjet të cilit lejohet ushtrimi i një aktiviteti apo ofrimi i një shërbimi, konsiderohen si skemë autorizimi.”.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg113">Për sa i takon paragrafit të parë të pikës 14 të nenit 4 të projektligjit, sugjerojmë që të riformulohet, si më poshtë: “Shërbim, çdo veprimtari ekonomike e ushtruar në mënyrë të pavarur që kryhet zakonisht kundrejt një shpërblimi, sipas të drejtës së Bashkimit Evropian.”.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg114">Pika 21 e nenit 4 të projektligjit do të riformulohet, si më poshtë: “Vendosje është ushtrimi faktik i një veprimtarie ekonomike nga një ofrues, sipas të drejtës së Bashkimit Evropian, për një periudhë të pacaktuar dhe përmes një infrastrukture të qëndrueshme, ku realizohet realisht veprimtaria e ofrimit të shërbimeve.”.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-21-10.u19" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg84">Faleminderit, koleg!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg85">Pa dyshim, ne e dëgjuam me vëmendje propozimin tuaj dhe nuk na takon të bëjmë komente për sa i përket arsyes pse ju e drejtoni. Mbase arsyet tuaja janë të sinqerta, por, pa dyshim, është një projektligj, i cili ka nevojë që të ndiqet së bashku me politikat e Ministrisë së Financave për disa arsye.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg86">Së pari, ka nevojë që të kemi një analizë të plotë të situatës, të efekteve që ka në buxhet dhe të kundërshtive me nismat e tjera fiskale që ka në punë e sipër Ministria e Financave. Natyrisht, ka komente për sa i përket rrezikut që i hapet të gjithë strukturës sonë buxhetore, pasi, realisht, ne kemi një strukturë akcizash dhe tarifash të qëndrueshme dhe të dakordësuara me partnerët tanë monitorues të proceseve fiskale, pa dyshim, ka një hapësirë, e cila duhet të komentohet dhe ministria paraqet argumente negative për sa u përket shtrembërimeve që mund të pësojë tregu, abuzimit dhe evazionit fiskal që mund të vijë nga kjo politikë. Siç e thashë, ka nevojë që së bashku me shumë paketa të tjera ligjore, që ne po përgatisim, të kemi një dakordësi me raportin që kemi në Bashkimin Europian dhe me politikat që ndjekim në kuadër të BE-së për akcizat e përkohshme të targetuara në situata krize dhe, pa dyshim, ka nevojë që të ketë një dakordësi shumë më të fortë me të gjitha politikat qeveritare.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg87">Për këto arsye, ne, përfaqësuesit e Partisë Socialiste në komision, do ta votojmë kundër këtë projektligj.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg88">Hapim procesin e votimit. Kush pro? 2 vota pro. Kush është kundër? 7 vota kundër.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg89">Projektligji rrëzohet.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg90">Shumë faleminderit!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg91">Këtu e mbyllim mbledhjen.</seg>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u19" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg115">Atëherë, kush është dakord për miratimin e nenit 4, me të gjitha ndryshimet? 8 vota pro. Kundër? 1 votë kundër. Abstenim? Nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg116">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg117">Neni 5.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u20" ana="#regular" who="#AL_PERS_BesaSpaho">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg118">Nuk ka ndryshime.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u21" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg119">A jeni dakord me nenin 5? 8 vota pro. Kundër? 1 votë kundër. Abstenim? Nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg120">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg121">Neni 6.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg122">Nuk ka propozime. Kush është pro nenit 6? 8 vota pro. Kundër? 1 votë kundër. Abstenim? Nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg123">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg124">Neni 7.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u22" ana="#regular" who="#AL_PERS_BesaSpaho">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg125">Në nenin 7 kemi një propozim.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg126">Te pika 8 e nenit 7 të projektligjit, për teknikë legjislative, sugjerohet të zëvendësohet togfjalëshi “për t'u vlerësuar dhe të njoftuara" me togfjalëshin “objekt vlerësimi dhe njoftimi”.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u23" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg127">Kush është dakord me nenin 7, me të gjitha ndryshimet?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg128">8 vota pro. Kundër? 1 votë kundër. Abstenim? Nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg129">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg130">Neni 8.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u24" ana="#regular" who="#AL_PERS_BesaSpaho">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg131">Nuk ka ndryshime.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u25" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg132">Kush është dakord me nenin 8? 8 vota pro. Kundër? 1 votë kundër. Abstenim? Nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg133">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg134">Neni 9.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u26" ana="#regular" who="#AL_PERS_BesaSpaho">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg135">Nuk ka ndryshime.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u27" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg136">Kush është dakord me nenin 9?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg137">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg138">Neni 10.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg139">Kush është dakord me nenin 10? Kundër?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg140">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg141">Neni 11.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u28" ana="#regular" who="#AL_PERS_BesaSpaho">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg142">Nuk ka ndryshime.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u29" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg143">Kush është dakord me nenin 11? Kundër?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg144">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg145">Neni 12.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u30" ana="#regular" who="#AL_PERS_BesaSpaho">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg146">Pika 7 e nenit 12 të projektligjit, për teknikë legjislative, për të evituar subjektivizmin në zbatim, sugjerohet që te fjalia e dytë togfjalëshi "sipas rastit rekomandon mosmiratimin" të zëvendësohet me togfjalëshin "nëse konstaton mospërputhje, ministria rekomandon".</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u31" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg147">Kush është dakord me nenin 12, me të gjitha ndryshimet? Kundër?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg148">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg149">Neni 13.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u32" ana="#regular" who="#AL_PERS_BesaSpaho">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg150">Nuk ka ndryshime.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u33" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg151">Kush është dakord me nenin 13? Kundër?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg152">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg153">Neni 14.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u34" ana="#regular" who="#AL_PERS_BesaSpaho">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg154">Nuk ka ndryshime.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u35" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg155">Kush është dakord me nenin 14? Kundër?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg156">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg157">Neni 15.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u36" ana="#regular" who="#AL_PERS_BesaSpaho">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg158">Nuk ka ndryshime.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u37" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg159">Kush është dakord? Kundër?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg160">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg161">Neni 16.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u38" ana="#regular" who="#AL_PERS_BesaSpaho">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg162">Pika 1 e nenit 16 të projektligjit sugjerojmë që të riformulohet, si më poshtë: “Nëpërmjet PVK-së, autoritetet kompetente sigurojnë që informacioni vijues të jetë lehtësisht i aksesueshëm për ofruesit dhe përfituesit e shërbimeve.”.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg163">Germa “a” e pikës 1 të nenit 16 të projektligjit sugjerojmë që të riformulohet, si më poshtë: “Kërkesat që zbatohen për ofruesit e vendosur në territorin e tyre, në veçanti ato që lidhen me procedurat dhe formalitetet që duhen plotësuar për fillimin dhe ushtrimin e veprimtarisë së shërbimit.”.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg164">Germa b e pikës 1 të nenit 16 të projektligjit sugjerojmë që të riformulohet, si më poshtë: “Të dhënat e kontaktit të autoriteteve kompetente, që mundësojnë kontaktimin e drejtpërdrejtë të këtyre të fundit, duke përfshirë detajet e autoriteteve përgjegjëse për çështjet, që kanë të bëjnë me ushtrimin e veprimtarive të shërbimit.”.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg165">Pika 2 e nenit 16 të projektligjit sugjerojmë që të riformulohet, si më poshtë: “Informacioni, dhe ndihma e parashikuar sipas pikës 1 të këtij neni, duhet të jetë lehtësisht i aksesueshëm në mënyrë elektronike, i përditësuar, i qartë, i drejtpërdrejtë dhe i formuluar në gjuhë të thjeshtë e të kuptueshme në gjuhën shqipe dhe angleze.”.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u39" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg166">Kush është dakord me nenin 16, me të gjitha ndryshimet? Kundër?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg167">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg168">Neni 17.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u40" ana="#regular" who="#AL_PERS_BesaSpaho">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg169">Pika 2 e nenit 17 sugjerojmë që të riformulohet, si më poshtë: “Kur sipas legjislacionit përkatës të Bashkimit Evropian miratohen formularë të harmonizuar, këta formularë janë të barasvlershëm me certifikatat, vërtetimet dhe çdo dokument tjetër që kërkohet nga ofruesi.”.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u41" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg170">Pro? Kundër?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg171">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg172">Neni 18.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u42" ana="#regular" who="#AL_PERS_BesaSpaho">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg173">Nuk ka ndryshime.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u43" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg174">Kush është dakord me nenin 18? Kundër?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg175">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg176">Neni 19.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u44" ana="#regular" who="#AL_PERS_BesaSpaho">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg177">Nuk ka ndryshime.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u45" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg178">Kush është dakord me nenin 19? Kundër?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg179">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg180">Neni 20.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u46" ana="#regular" who="#AL_PERS_BesaSpaho">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg181">Nuk ka ndryshime.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u47" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg182">Kush është dakord me nenin 20? Kundër?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg183">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg184">Neni 21.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u48" ana="#regular" who="#AL_PERS_BesaSpaho">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg185">Pika 2 e nenit 21 sugjerojmë të riformulohet, si më poshtë: “Informacioni dhe asistenca jepen në mënyrë të qartë, të kuptueshme dhe të paanshme. Janë lehtësisht të aksesueshme në distancë dhe me mjete elektronike dhe mbahen të përditësuara. Kur është e përshtatshme, autoritetet kompetente vënë në dispozicion udhëzues të thjeshtë, hap pas hapi.”.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u49" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg186">Kush është dakord me nenin 21, me të gjitha ndryshimet? Kundër?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg187">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg188">Neni 22.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u50" ana="#regular" who="#AL_PERS_BesaSpaho">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg189">Nuk ka ndryshime.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u51" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg190">Kush është dakord me nenin 22? Kundër?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg191">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg192">Neni 23.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u52" ana="#regular" who="#AL_PERS_BesaSpaho">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg193">Nuk ka ndryshime.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u53" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg194">Pro? Kundër?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg195">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg196">Neni 24.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u54" ana="#regular" who="#AL_PERS_BesaSpaho">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg197">Nuk ka ndryshime.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u55" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg198">Kush është dakord me nenin 24? Kundër?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg199">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg200">Neni 25.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u56" ana="#regular" who="#AL_PERS_BesaSpaho">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg201">Nuk ka ndryshime.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u57" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg202">Pro? Kundër?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg203">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg204">Neni 26.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u58" ana="#regular" who="#AL_PERS_BesaSpaho">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg205">Nuk ka ndryshime.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u59" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg206">Pro? Kundër?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg207">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg208">Neni 27.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u60" ana="#regular" who="#AL_PERS_BesaSpaho">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg209">Pika 4 e nenit 27 sugjerojmë të riformulohet, si më poshtë: “Autoritetet kompetente sigurojnë që ofruesit, që i nënshtrohen një kodi etik ose që janë anëtarë të një shoqate tregtare apo organizate profesionale, që ofron mekanizma jashtëgjyqësorë për zgjidhjen e mosmarrëveshjeve, të informojnë përfituesit për ekzistencën e këtyre mekanizmave dhe të tregojnë qartë mënyrën e aksesit dhe përdorimin e tyre.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u61" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg210">Kush është dakord me nenin 27, me të gjitha ndryshimet? Kundër?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg211">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg212">Neni 28.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u62" ana="#regular" who="#AL_PERS_BesaSpaho">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg213">Nuk ka ndryshime.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u63" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg214">Pro? Kundër?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg215">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg216">Neni 29.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u64" ana="#regular" who="#AL_PERS_BesaSpaho">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg217">Nuk ka ndryshime.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u65" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg218">Pro? Kundër?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg219">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg220">Neni 30.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u66" ana="#regular" who="#AL_PERS_BesaSpaho">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg221">Te pika 2 e nenit 30 të projektligjit, për teknikë legjislative, fjala "ndëshkuese" sugjerohet të zëvendësohet me fjalën "administrative".</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u67" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg222">Pro? Kundër?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg223">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg224">Neni 31.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u68" ana="#regular" who="#AL_PERS_BesaSpaho">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg225">Nuk ka ndryshime.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u69" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg226">Pro? Kundër?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg227">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg228">Neni 32.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u70" ana="#regular" who="#AL_PERS_BesaSpaho">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg229">Nuk ka ndryshime.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u71" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg230">Pro? Kundër?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg231">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg232">Neni 33.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u72" ana="#regular" who="#AL_PERS_BesaSpaho">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg233">Nuk ka ndryshime.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u73" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg234">Pro? Kundër?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg235">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg236">Neni 34.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u74" ana="#regular" who="#AL_PERS_BesaSpaho">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg237">Pika 2 e nenit 34 për harmonizim me legjislacionin në fuqi sugjerohet që togfjalëshi “njofton datën e pritshme të marrjes së vendimit të apelit” të zëvendësohet me togfjalëshin “njofton se çështja është ende objekt ankimimi”.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u75" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg238">Kush është dakord me nenin 34, me të gjitha ndryshimet? Kundër?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg239">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg240">Neni 35.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u76" ana="#regular" who="#AL_PERS_BesaSpaho">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg241">Nuk ka ndryshime.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u77" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg242">Pro? Kundër?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg243">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg244">Neni 36.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u78" ana="#regular" who="#AL_PERS_BesaSpaho">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg245">Nuk ka ndryshime.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u79" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg246">Pro? Kundër?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg247">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg248">Neni 37.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u80" ana="#regular" who="#AL_PERS_BesaSpaho">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg249">Nuk ka ndryshime.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u81" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg250">Pro? Kundër?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg251">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg252">Neni 38.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u82" ana="#regular" who="#AL_PERS_BesaSpaho">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg253">Nuk ka ndryshime.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u83" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg254">Pro? Kundër?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg255">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg256">Neni 39.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u84" ana="#regular" who="#AL_PERS_BesaSpaho">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg257">Nuk ka ndryshime.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u85" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg258">Pro? Kundër?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg259">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg260">Neni 40.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u86" ana="#regular" who="#AL_PERS_BesaSpaho">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg261">Nuk ka ndryshime.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u87" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg262">Pro? Kundër?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg263">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg264">Neni 41.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u88" ana="#regular" who="#AL_PERS_BesaSpaho">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg265">Nuk ka ndryshime.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u89" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg266">Pro? Kundër?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg267">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg268">Neni 42.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u90" ana="#regular" who="#AL_PERS_BesaSpaho">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg269">Te pika 2 e nenit 42, për teknikë legjislative, sugjerohet që togfjalëshi "shfuqizohen automatikisht me hyrjen në fuqi të tyre" të zëvendësohet me togfjalëshin "me hyrjen në fuqi të akteve të reja të nxjerra sipas nenit 39 të këtij ligji".</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u91" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg270">Kush është dakord me nenin 42, me të gjitha ndryshimet? Kundër?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg271">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg272">Neni i fundit i këtij ligji, neni 43. Kush është dakord me nenin 43?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u92" ana="#regular" who="#AL_PERS_BesaSpaho">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg273">Nuk ka ndryshime.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-04-21-10.u93" ana="#chair" who="#AL_PERS_CenoKlosi">
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg274">Pro? Kundër?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg275">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg276">Faleminderit shumë, zonja Spaho!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg277">Kalojmë në votimin në tërësi të këtij projektligji. Kush është dakord? 8 vota pro. Kundër? 1 votë kundër.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg278">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-21-10.seg279">Shumë faleminderit të gjithëve!</seg>
           <note type="comment">MBYLLET MBLEDHJA</note>
         </u>
       </div>

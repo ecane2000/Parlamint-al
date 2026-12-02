@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-11-11-4" xml:lang="sq" ana="#parla.sitting #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-11-11-4" xml:lang="sq" ana="#parla.committee.standing #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2025-11-11</title>
-        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2025-11-11</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Çështjet e Brendshme dhe të Mbrojtjes, 2025-11-11</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Internal Affairs and Defence, 2025-11-11</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_KCBM" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -39,7 +39,7 @@
       <sourceDesc>
         <bibl>
           <title type="main" xml:lang="sq">Procesverbal i Kuvendit të Shqipërisë</title>
-          <idno type="URI">https://www.kuvendi.gov.al/</idno>
+          <idno type="URI">https://kuvendiwebfiles.blob.core.windows.net/webfiles/202601220817026143Kom._p_r_shtjet_e_brendshme_11.11._2025_pj_2_.pdf</idno>
           <date when="2025-11-11">2025-11-11</date>
         </bibl>
       </sourceDesc>
@@ -150,16 +150,16 @@
         <u xml:id="ParlaMint-AL_2025-11-11-4.u6" ana="#regular" who="#AL_PERS_JulianHodaj">
           <seg xml:id="ParlaMint-AL_2025-11-11-4.seg56">zëvendësministër i Punëve të Brendshme</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-11-4.u7" ana="#regular" who="#AL_PERS_KlediaNgjela">
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u7" ana="#guest" who="#AL_PERS_KlediaNgjela">
           <seg xml:id="ParlaMint-AL_2025-11-11-4.seg57">sekretare e Përgjithshme e Ministrisë së Brendshme</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-11-4.u8" ana="#regular" who="#AL_PERS_ViktorHysaj">
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u8" ana="#guest" who="#AL_PERS_ViktorHysaj">
           <seg xml:id="ParlaMint-AL_2025-11-11-4.seg58">drejtor i Buxhetit në Ministrinë e Brendshme</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-11-4.u9" ana="#regular" who="#AL_PERS_AlbanLaska">
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u9" ana="#guest" who="#AL_PERS_AlbanLaska">
           <seg xml:id="ParlaMint-AL_2025-11-11-4.seg59">drejtor i Përgjithshëm për Politikat e Rendit dhe Siguresë Publike në Ministrinë e Brendshme</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-11-4.u10" ana="#regular" who="#AL_PERS_EniDici">
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u10" ana="#guest" who="#AL_PERS_EniDici">
           <seg xml:id="ParlaMint-AL_2025-11-11-4.seg60">drejtoreshë e Kabinetit në Ministrinë e Brendshme</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-11-11-4.u11" ana="#chair" who="#AL_PERS_BledarÇuçi">
@@ -320,7 +320,7 @@
             <desc>Ndërhyrje pa mikrofon.</desc>
           </vocal>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-11-4.u25" ana="#regular" who="#AL_PERS_ViktorHysaj">
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u25" ana="#guest" who="#AL_PERS_ViktorHysaj">
           <seg xml:id="ParlaMint-AL_2025-11-11-4.seg173">Për çështjen e nivelit të pagave për punonjësit e sistemit me gradë, dua të them se ka një rritje të konsiderueshme në mënyrë të veçantë për Policinë e Shtetit dhe për Gardën, por edhe pjesa e investimeve është rreth 1,1 miliardë.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-11-4.seg174">Niveli i pagave sipas nivelit të gradave është ky: 252 mijë lekë për “Drejtuesin madhor”; 230 mijë lekë për “Drejtuesin e lartë”; 178 mijë lekë për “Drejtuesin e parë”; 158 mijë lekë për “Drejtuesin”; 141 mijë lekë për “Kryekomisarin” ose 1,4 milionë lekë me të vjetër; 1,1 milionë për nivelin “Nënkomisar” dhe 93 mijë lekë për punonjësit e rolit bazë.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-11-4.seg175">Duhet theksuar se këtu nuk është përfshirë kompensimi ushqimor, që është rreth 15% e pagës së nivelit të ulët. Këtë vit është risi, sepse do të hidhet drejtpërdrejt në llogari dhe jo me produkte ushqimore. Kjo është në favor të punonjësve të policisë. Gjithashtu, në pagë nuk janë të përfshirë as orët shtesë suplementare dhe orët e natës, të cilat në total janë rreth 2,2 miliardë lekë në vit ose rreth 12% e pagës. Pra, për punonjësit e policisë, përveç pagës, që është e detyrueshme, garantohet edhe mbështetja me orët suplementare shtesë dhe kompensimi ushqimor.</seg>
@@ -352,7 +352,7 @@
           </vocal>
           <seg xml:id="ParlaMint-AL_2025-11-11-4.seg183">Jo, dua të ma thoni ju, zonja Ministre.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-11-4.u28" ana="#regular" who="#AL_PERS_ViktorHysaj">
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u28" ana="#guest" who="#AL_PERS_ViktorHysaj">
           <seg xml:id="ParlaMint-AL_2025-11-11-4.seg184">Në këtë moment që po raportojmë, dhe në bazë të dhënave të 10-mujorit, janë paguar rreth 6 milionë euro për orët shtesë dhe për orët e natës, që janë të një kategorie edhe më të rëndësishme, sepse ekzekutohen drejtpërdrejt gjatë periudhës mujore të pagesës.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-11-4.seg185">Për pagesat e orëve suplementare mund të ketë pasur ndonjë situatë gjatë sezonit turistik, por pagesat janë bërë deri në fund të vitit, kjo për shkak të mbingarkesës. Faktikisht orët suplementare nuk mund të planifikohen saktësisht, sepse numri i shërbimeve është në raport me lëvizjet e tyre dhe orët suplementare jo gjithmonë janë në të njëjtin nivel, sepse varet nga aktivitetet, lëvizjet, turizmin dhe me angazhime të tjera. Pra, mund të kemi pasur vjet një situatë gjatë sezonit turistik, që u mbyll në fund të vitit, edhe këtë vit ne e kemi të garantuar, edhe me shtesat që morën me aktin normativ, pjesën e mbikohës së punës dhe nuk ka ndonjë problem. Pra, vitin tjetër, të paktën në bazë të dhënave që ne kemi për projektbuxhetin dhe me rritjen që është bërë, nuk do të ketë ndonjë problem, do të garantohen në masën 100%.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-11-4.seg186">Për pjesën e ushqimit, parvjet është aplikuar me pagesë të drejtpërdrejtë, por edhe këtë vit do të bëhet me pagesë të drejtpërdrejtë në llogari, si element i pagës.</seg>
@@ -390,7 +390,7 @@
             <desc>Ndërhyrje pa mikrofon.</desc>
           </vocal>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-11-4.u32" ana="#regular" who="#AL_PERS_ViktorHysaj">
+        <u xml:id="ParlaMint-AL_2025-11-11-4.u32" ana="#guest" who="#AL_PERS_ViktorHysaj">
           <seg xml:id="ParlaMint-AL_2025-11-11-4.seg199">Me rritjen e buxhetit të investimeve, në diskutim edhe me ministren dhe me grupin e menaxhimit strategjik, investimet mund të rishikohen. Duke pasur parasysh se kemi një shtesë të konsiderueshme në investime, dhe në bazë të legjislacionit financiar mund të rishikohet lista e investimeve, e cila do të diskutohet edhe me strukturat e Policisë së Shtetit, pasi, sipas legjislacionit në fuqi dhe kompetencave që ka në ligj, Policia e Shtetit e propozon vetë detajimin e buxhetit, që mund të jetë objekt rishikimi tek investimet, pasi lista e investimeve është pjesë e ligjit, por nuk e përjashton mundësinë e rishikimit në raport me projektet e tjera të rëndësishme që mund të ketë.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-11-11-4.u33" ana="#chair" who="#AL_PERS_BledarÇuçi">

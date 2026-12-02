@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-11-13-8" xml:lang="sq" ana="#parla.sitting #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-11-13-8" xml:lang="sq" ana="#parla.committee.standing #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2025-11-13</title>
-        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2025-11-13</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Nismat Qytetare, Bashkëpunimin dhe Mbikëqyrjen Institucionale, 2025-11-13</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Civic Initiatives, Cooperation and Institutional Oversight, 2025-11-13</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_NQBM" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -94,7 +94,7 @@
         <u xml:id="ParlaMint-AL_2025-11-13-8.u4" ana="#regular" who="#AL_PERS_EndiÇekani">
           <seg xml:id="ParlaMint-AL_2025-11-13-8.seg4">sekretar i Përgjithshëm</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-8.u5" ana="#regular" who="#AL_PERS_ThomasKoleka">
+        <u xml:id="ParlaMint-AL_2025-11-13-8.u5" ana="#guest" who="#AL_PERS_ThomasKoleka">
           <seg xml:id="ParlaMint-AL_2025-11-13-8.seg5">drejtor i Burimeve Njerëzore, Buxhetit dhe Komunikimit</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-11-13-8.u6" ana="#regular" who="#AL_PERS_VilmaGjata">
@@ -353,16 +353,16 @@
           <seg xml:id="ParlaMint-AL_2025-11-13-8.seg164">Onid Bejleri dhe Elda Hoti.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-8.seg165">Të ftuar:</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-8.u42" ana="#regular" who="#AL_PERS_ElsaDhuli">
+        <u xml:id="ParlaMint-AL_2025-11-13-8.u42" ana="#guest" who="#AL_PERS_ElsaDhuli">
           <seg xml:id="ParlaMint-AL_2025-11-13-8.seg166">drejtore e Përgjithshme e Institutit të Statistikave</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-8.u43" ana="#regular" who="#AL_PERS_HeldaMitre">
+        <u xml:id="ParlaMint-AL_2025-11-13-8.u43" ana="#guest" who="#AL_PERS_HeldaMitre">
           <seg xml:id="ParlaMint-AL_2025-11-13-8.seg167">drejtore e Përgjithshme e Teknologjisë së Informacionit dhe Mbledhjes së të Dhënave në Institutin Statistikave</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-11-13-8.u44" ana="#regular" who="#AL_PERS_ElonaSevrani">
           <seg xml:id="ParlaMint-AL_2025-11-13-8.seg168">drejtore e Përgjithshme e Prodhimit Statistikor në Institutin Statistikave</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-8.u45" ana="#regular" who="#AL_PERS_AnisaCaka">
+        <u xml:id="ParlaMint-AL_2025-11-13-8.u45" ana="#guest" who="#AL_PERS_AnisaCaka">
           <seg xml:id="ParlaMint-AL_2025-11-13-8.seg169">drejtore e Financës, Prokurimeve dhe Shërbimeve Mbështetëse në Institutin Statistikave</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-11-13-8.u46" ana="#chair" who="#AL_PERS_FatmirXhafaj">
@@ -374,7 +374,7 @@
           <seg xml:id="ParlaMint-AL_2025-11-13-8.seg175">Faleminderit që jeni këtu!</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-8.seg176">Fjala është për ju.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-8.u47" ana="#regular" who="#AL_PERS_ElsaDhuli">
+        <u xml:id="ParlaMint-AL_2025-11-13-8.u47" ana="#guest" who="#AL_PERS_ElsaDhuli">
           <seg xml:id="ParlaMint-AL_2025-11-13-8.seg177">Faleminderit, zoti kryetar!</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-8.seg178">Së pari, e vlerësoj mundësinë e krijuar për prezantimin e nevojave për fonde buxhetore, të paraqitura edhe në projektligjin “Për buxhetin e vitit 2026”.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-8.seg179">Kërkesat vijnë si rrjedhojë e realizimit të veprimtarisë normale të institucionit, si dhe realizimit të aktiviteteve të rëndësishme, sikurse është censi i bujqësisë dhe investimet në infrastrukturën teknologjike dhe zhvillimin e kapaciteteve. Kërkesat vijnë në përputhje të plotë me rekomandimet e rezolutës së Kuvendit dhe me kërkesat e procesit të anëtarësimit në Bashkimin Europian, për të siguruar realizimin e plotë të misionit të Institutit të Statistikave, përcaktuar në ligjin nr.30/2022 të miratuar nga Kuvendi i Shqipërisë. Janë përcaktuar objektivat strategjikë, që gjithashtu lidhen me përafrimin e akteve ligjore të Bashkimit Europian, prodhimin me cilësi të lartë të statistikave dhe modernizimin e proceseve, metodave dhe shërbimeve statistikore.</seg>
@@ -404,20 +404,20 @@
           <seg xml:id="ParlaMint-AL_2025-11-13-8.seg197">Faleminderit!</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-8.seg198">A ka pyetje? A ka komente nga kolegët? Nuk ka. Besoj se është e qartë ajo çfarë trajtoi relatori. Përpara se të dëgjojmë zonjën Gjata, zonja Dhuli ka kërkuar fjalën për një ndërhyrje sqaruese.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-8.u51" ana="#regular" who="#AL_PERS_ElsaDhuli">
+        <u xml:id="ParlaMint-AL_2025-11-13-8.u51" ana="#guest" who="#AL_PERS_ElsaDhuli">
           <seg xml:id="ParlaMint-AL_2025-11-13-8.seg199">Në lidhje me realizimin e censit të bujqësisë, sikurse edhe relatori e përmendi, edhe pse ligji është në proces, ka përfunduar konsultimi publik dhe është gati për të ardhur pranë Kuvendit për të ndjekur procedurat e tij, infrastruktura teknologjike është një nga elementet bazë që duhet të vijojë për implementimin e censit. Projektligji është i shoqëruar me një buxhet të detajuar për të gjithë zërat, të cilët janë të domosdoshëm për t’u realizuar gjatë vitit 2026.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-8.seg200">Faleminderit!</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-11-13-8.u52" ana="#chair" who="#AL_PERS_FatmirXhafaj">
           <seg xml:id="ParlaMint-AL_2025-11-13-8.seg201">Mesa kuptova, e keni gati projektligjin?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-8.u53" ana="#regular" who="#AL_PERS_ElsaDhuli">
+        <u xml:id="ParlaMint-AL_2025-11-13-8.u53" ana="#guest" who="#AL_PERS_ElsaDhuli">
           <seg xml:id="ParlaMint-AL_2025-11-13-8.seg202">Po, projektligji është gati dhe do të vijë nga Ministria e Bujqësisë. Ka përfunduar edhe konsultimi publik, ka përfunduar edhe...</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-11-13-8.u54" ana="#chair" who="#AL_PERS_FatmirXhafaj">
           <seg xml:id="ParlaMint-AL_2025-11-13-8.seg203">Kështu që, do të vijë bashkë me paketën buxhetore, ndaj nuk është shumë i nevojshëm ky diskutim.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-8.u55" ana="#regular" who="#AL_PERS_ElsaDhuli">
+        <u xml:id="ParlaMint-AL_2025-11-13-8.u55" ana="#guest" who="#AL_PERS_ElsaDhuli">
           <seg xml:id="ParlaMint-AL_2025-11-13-8.seg204">Po, do të vijë bashkë me paketën në nivel të detajuar.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-11-13-8.u56" ana="#chair" who="#AL_PERS_FatmirXhafaj">
@@ -433,7 +433,7 @@
         <u xml:id="ParlaMint-AL_2025-11-13-8.u58" ana="#chair" who="#AL_PERS_FatmirXhafaj">
           <seg xml:id="ParlaMint-AL_2025-11-13-8.seg211">A biem dakord, zonja Dhuli, me çfarë tha zonja Gjata?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-8.u59" ana="#regular" who="#AL_PERS_ElsaDhuli">
+        <u xml:id="ParlaMint-AL_2025-11-13-8.u59" ana="#guest" who="#AL_PERS_ElsaDhuli">
           <seg xml:id="ParlaMint-AL_2025-11-13-8.seg212">Biem dakord që të ridiskutojmë edhe njëherë. Unë e theksova dhe vazhdoj ta theksoj se infrastruktura teknologjike për Institutin e Statistikave është një kusht i domosdoshëm dhe është parapërgatitje për censin e bujqësisë. Pra, nuk mund të krijojmë boshllëqe, sepse duhet të vendoset infrastruktura në vendin e duhur dhe në kohën e duhur. Një prej prioriteteve duhet të jenë investimet në infrastrukturë.</seg>
           <vocal type="interruption">
             <desc>Ndërhyrje pa mikrofon.</desc>
@@ -460,10 +460,10 @@
           <seg xml:id="ParlaMint-AL_2025-11-13-8.seg228">Onid Bejleri dhe Elda Hoti.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-8.seg229">Të ftuar:</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-8.u62" ana="#regular" who="#AL_PERS_ArbërBasholli">
+        <u xml:id="ParlaMint-AL_2025-11-13-8.u62" ana="#guest" who="#AL_PERS_ArbërBasholli">
           <seg xml:id="ParlaMint-AL_2025-11-13-8.seg230">sekretar i Përgjithshëm i ILDKPKI-së</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-8.u63" ana="#regular" who="#AL_PERS_MirelaGegaj">
+        <u xml:id="ParlaMint-AL_2025-11-13-8.u63" ana="#regular" who="#AL_PERS_MirelaGega">
           <seg xml:id="ParlaMint-AL_2025-11-13-8.seg231">inspektore në ILDKPKI</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-11-13-8.u64" ana="#chair" who="#AL_PERS_FatmirXhafaj">
@@ -474,7 +474,7 @@
           <seg xml:id="ParlaMint-AL_2025-11-13-8.seg236">Kuvendi, nga njëra anë, u jep një sërë rekomandimesh institucioneve, nga ana tjetër, disa institucione, që kanë ardhur këtu, kanë provuar se kanë pasur pamundësi buxhetore për t’i realizuar. Ja, pra, pse ka qenë e nevojshme të bëhej një ushtrim i tillë, nga një komision i posaçëm, qoftë edhe vetëm për këtë do të ishte një gjë pozitive. Ky është një nga ushtrimet që ky komision do të marrë përsipër.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-8.seg237">Fjala për sekretarin e Përgjithshëm, ju lutem, shkurt, besoj se 6 minuta janë të mjaftueshme për ju.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-8.u65" ana="#regular" who="#AL_PERS_ArbërBasholli">
+        <u xml:id="ParlaMint-AL_2025-11-13-8.u65" ana="#guest" who="#AL_PERS_ArbërBasholli">
           <seg xml:id="ParlaMint-AL_2025-11-13-8.seg238">I nderuar zoti kryetar,</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-8.seg239">Të nderuar anëtarë të Komisionit për Nismat Qytetare, Bashkëpunimin, Mbikëqyrjen Institucionale, Duke ju falënderuar për ftesën e dërguar, në kuadër të realizimit të dëgjesave me institucionet e pavarura kushtetuese, si dhe ato të krijuara me ligj, ju prezantojmë performancën e treguesve buxhetorë për vitin 2025, si dhe kërkesat buxhetore të institucionet për vitin 2026.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-8.seg240">Raportimi fillon me përmbledhjen e nivelit të zbatimit të rekomandimeve të rezolutës për vlerësim e veprimtarisë së Inspektoratit të Lartë i Deklarimit dhe Kontrollit të Pasurive dhe Konfliktit të Interesave për vitin 2023. Duke ju vënë paraprakisht në dijeni se të gjitha rekomandimet e lëna nga Kuvendi i Shqipërisë, janë përmbushur plotësisht gjatë vitit 2025.</seg>
@@ -549,10 +549,10 @@
         <u xml:id="ParlaMint-AL_2025-11-13-8.u70" ana="#guest" who="#AL_PERS_RobertGajda">
           <seg xml:id="ParlaMint-AL_2025-11-13-8.seg300">Komisioner për Mbrojtjen nga Diskriminimi</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-8.u71" ana="#regular" who="#AL_PERS_AnaPeti">
+        <u xml:id="ParlaMint-AL_2025-11-13-8.u71" ana="#guest" who="#AL_PERS_AnaPeti">
           <seg xml:id="ParlaMint-AL_2025-11-13-8.seg301">drejtoreshë në Drejtorinë e Shërbimeve Mbështetëse</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-8.u72" ana="#regular" who="#AL_PERS_ErionLili">
+        <u xml:id="ParlaMint-AL_2025-11-13-8.u72" ana="#guest" who="#AL_PERS_ErionLili">
           <seg xml:id="ParlaMint-AL_2025-11-13-8.seg302">financier nga Drejtoria e Shërbimeve Mbështetëse</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-11-13-8.u73" ana="#regular" who="#AL_PERS_VilmaGjata">

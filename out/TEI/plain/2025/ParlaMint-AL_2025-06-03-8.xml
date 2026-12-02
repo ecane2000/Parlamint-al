@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-06-03-8" xml:lang="sq" ana="#parla.sitting #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-06-03-8" xml:lang="sq" ana="#parla.committee.standing #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2025-06-03</title>
-        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2025-06-03</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Evropën dhe Punët e Jashtme, 2025-06-03</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Europe and Foreign Affairs, 2025-06-03</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_KEPJ" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -267,7 +267,7 @@
         <u xml:id="ParlaMint-AL_2025-06-03-8.u32" ana="#regular" who="#AL_PERS_ShpresaShahaj">
           <seg xml:id="ParlaMint-AL_2025-06-03-8.seg109">drejtoreshë e Drejtorisë së të Drejtës Ndërkombëtare, Detit dhe Traktateve në Ministrinë për Evropën dhe Punët e Jashtme.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-03-8.u33" ana="#regular" who="#AL_PERS_GazmendBarbullushi">
+        <u xml:id="ParlaMint-AL_2025-06-03-8.u33" ana="#guest" who="#AL_PERS_GazmendBarbullushi">
           <seg xml:id="ParlaMint-AL_2025-06-03-8.seg110">drejtor i Drejtorisë së Përgjithshme të Çështjeve Politike dhe Strategjike në Ministrinë për Evropën dhe Punët e Jashtme.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-06-03-8.u34" ana="#regular" who="#AL_PERS_ArditÇollaku">

@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2026-03-30-5" xml:lang="sq" ana="#parla.sitting #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2026-03-30-5" xml:lang="sq" ana="#parla.committee.standing #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2026-03-30</title>
-        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2026-03-30</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Ekonominë, Punësimin dhe Financat, 2026-03-30</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Economy, Employment and Finance, 2026-03-30</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_KEPF" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -307,13 +307,13 @@
           <seg xml:id="ParlaMint-AL_2026-03-30-5.seg154">Besart Xhaferi.</seg>
           <seg xml:id="ParlaMint-AL_2026-03-30-5.seg155">Të ftuar:</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-03-30-5.u25" ana="#guest" who="#AL_PERS_BlertaRama">
+        <u xml:id="ParlaMint-AL_2026-03-30-5.u25" ana="#regular" who="#AL_PERS_BlertaRama">
           <seg xml:id="ParlaMint-AL_2026-03-30-5.seg156">zëvendësministre e Ekonomisë dhe Inovacionit</seg>
         </u>
         <u xml:id="ParlaMint-AL_2026-03-30-5.u26" ana="#guest" who="#AL_PERS_ElidaSokoli">
           <seg xml:id="ParlaMint-AL_2026-03-30-5.seg157">drejtoreshë e Drejtorisë së Politikave dhe Zhvillimit të Pronës në Ministrinë e Ekonomisë, Kulturës dhe Inovacionit</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-03-30-5.u27" ana="#regular" who="#AL_PERS_AdrianaShejti">
+        <u xml:id="ParlaMint-AL_2026-03-30-5.u27" ana="#guest" who="#AL_PERS_AdrianaShejti">
           <seg xml:id="ParlaMint-AL_2026-03-30-5.seg158">përgjegjëse e Sektorit të Politikave të Përdorimit të Pronës në Ministrinë e Ekonomisë, Kulturës dhe Inovacionit</seg>
         </u>
         <u xml:id="ParlaMint-AL_2026-03-30-5.u28" ana="#regular" who="#AL_PERS_EneaBeqiri">
@@ -322,7 +322,7 @@
         <u xml:id="ParlaMint-AL_2026-03-30-5.u29" ana="#regular" who="#AL_PERS_RudolfPapa">
           <seg xml:id="ParlaMint-AL_2026-03-30-5.seg160">këshilltar në Ministrinë e Ekonomisë dhe Inovacionit</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-03-30-5.u30" ana="#regular" who="#AL_PERS_FlorencaHaxhi">
+        <u xml:id="ParlaMint-AL_2026-03-30-5.u30" ana="#guest" who="#AL_PERS_FlorensaHaxhi">
           <seg xml:id="ParlaMint-AL_2026-03-30-5.seg161">drejtoreshë Ekzekutive e “Durana Tech Park”</seg>
         </u>
         <u xml:id="ParlaMint-AL_2026-03-30-5.u31" ana="#guest" who="#AL_PERS_GjergjiTaho">
@@ -391,7 +391,7 @@
           <seg xml:id="ParlaMint-AL_2026-03-30-5.seg209">Faleminderit!</seg>
           <seg xml:id="ParlaMint-AL_2026-03-30-5.seg210">Zoti Bozdo kërkon fjalën.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-03-30-5.u38" ana="#regular" who="#AL_PERS_EnoBozdo">
+        <u xml:id="ParlaMint-AL_2026-03-30-5.u38" ana="#regular" who="#AL_PERS_EnnoBozdo">
           <seg xml:id="ParlaMint-AL_2026-03-30-5.seg211">Faleminderit, zonja kryetare!</seg>
           <seg xml:id="ParlaMint-AL_2026-03-30-5.seg212">Kam disa çështje, që janë të rëndësishme dhe gati shqetësuese në lidhje me këtë projektligj, por edhe me kuadrin rregullator që rregullon funksionimin e parkut teknologjik, kësaj radhe virtual, qesharak, të “Duranës”.</seg>
           <seg xml:id="ParlaMint-AL_2026-03-30-5.seg213">Së pari, siç është e njohur botërisht, ju deri më sot keni njohur regjimin virtual të regjistrimit të kompanive, por një gjë e tillë nuk është e parashikuar dhe e përfshirë në ligjin kryesor të ngritjes së “Duranës” dhe as në 2 VKM-të përkatëse. Për këtë arsye, ju keni parë tashmë mundësinë që konceptin e virtualitetit ta fusni në ligj. Me pak fjalë, dikush regjistrohet në mënyrë virtuale, kur parku nuk ekziston dhe merr të gjitha benefitet, lehtësirat fiskale, dhe lehtësirat fiskale nuk janë pak: është përjashtimin për 10 vjet, minimalisht, nga tatimfitimi; përjashtimi nga TVSH-ja; toka jepet falas; infrastruktura ofrohet atje; subvencionim i formave të ndryshme, edhe i sigurimeve shoqërore, nëse është ky rasti, pra, praktikisht, është një parajsë e tërë fiskale, vetëm e vetëm për t’u regjistruar në mënyrë virtuale.</seg>
@@ -452,7 +452,7 @@
         <u xml:id="ParlaMint-AL_2026-03-30-5.u43" ana="#chair" who="#AL_PERS_MilvaEkonomi">
           <seg xml:id="ParlaMint-AL_2026-03-30-5.seg244">A ka Ministria e Ekonomisë diçka për të shtuar te pjesa e kapitujve të integrimit, që do ta bëni në të ardhmen e afërt lidhur me rregullimet në këtë sektor?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-03-30-5.u44" ana="#guest" who="#AL_PERS_BlertaRama">
+        <u xml:id="ParlaMint-AL_2026-03-30-5.u44" ana="#regular" who="#AL_PERS_BlertaRama">
           <seg xml:id="ParlaMint-AL_2026-03-30-5.seg245">Faleminderit, kryetare!</seg>
           <seg xml:id="ParlaMint-AL_2026-03-30-5.seg246">Në radhë të parë, kjo nismë, ky projektligj ka si qëllim plotësimin e vakumit ligjor në lidhje me zgjerimin e rrethit të përdoruesve, siç e përmendëm edhe pak më parë, të cilët do të operojnë në park dhe gjithashtu përfshirjen e punonjësve digjitalë lëvizës dhe institucionit për arsimin e lartë vendas dhe të huaj, të akredituar sipas legjislacionit përkatës të origjinës, dhe mundësisë së përfshirjes së enteve dhe autoriteteve publike, të cilat kërkojnë të ushtrojnë veprimtarinë e tyre në park, si dhe krijimin e shoqërive të përbashkëta përmes një përdoruesi të parkut dhe një enti publik.</seg>
           <seg xml:id="ParlaMint-AL_2026-03-30-5.seg247">Normalisht, i gjithë projektligji që ne kemi hartuar, bashkë me iniciativat e njëpasnjëshme, janë konsultuar dhe janë marrë shembuj edhe nga institucionet nga vendet e tjera që janë anëtare në Bashkimin Evropian.</seg>
@@ -520,7 +520,7 @@
           </vocal>
           <seg xml:id="ParlaMint-AL_2026-03-30-5.seg274">Po, patjetër, zonja Florenca.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-03-30-5.u54" ana="#regular" who="#AL_PERS_FlorencaHaxhi">
+        <u xml:id="ParlaMint-AL_2026-03-30-5.u54" ana="#guest" who="#AL_PERS_FlorensaHaxhi">
           <seg xml:id="ParlaMint-AL_2026-03-30-5.seg275">Atëherë, lidhur me pjesën e inovacionit që ju përmendët, e dimë të gjithë se është shumë e rëndësishme se vendi ynë, duke qenë se renditet shumë poshtë, le të themi, lidhur me inovacionin dhe investimet që bëhen në inovacion, jo vetëm nga qeveria, por kryesisht nga sektori privat, pikërisht ky park ka ardhur si rrjedhojë e këtij fakti. Parku është ngritur si instrument pikërisht për të nxitur inovacionin edhe te sektori privat.</seg>
           <seg xml:id="ParlaMint-AL_2026-03-30-5.seg276">Nga një analizë që ne kemi bërë, le të themi, se ne operojmë vetëm prej 6 muajsh, 7 muajsh, kështu që edhe analizat e deritanishme i përkasin kësaj periudhe kohore, që ndoshta nuk ka...</seg>
           <vocal type="interruption">
@@ -566,7 +566,7 @@
           <seg xml:id="ParlaMint-AL_2026-03-30-5.seg292">Prandaj unë ngula këmbë, në vazhdim të fjalës së zotit Haxhinasto, tek informacioni që keni për data center-at: çfarë bëni me komponentët që ka data center-i? Sepse statistikat tregojnë se në Shqipëri ka 5 deri në 7 data centers; ekzistojnë në Shqipëri. Albtelekom-i ka data center, siç ka projekte të tjera që kanë data center. Cila do të jetë risia që do të vijë te parku?</seg>
           <seg xml:id="ParlaMint-AL_2026-03-30-5.seg293">Ndaj do t’ju lutesha shumë që duke dhënë këtë ndihmë, të vazhdoni me pyetjet e zotit Haxhinasto.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-03-30-5.u57" ana="#regular" who="#AL_PERS_FlorencaHaxhi">
+        <u xml:id="ParlaMint-AL_2026-03-30-5.u57" ana="#guest" who="#AL_PERS_FlorensaHaxhi">
           <seg xml:id="ParlaMint-AL_2026-03-30-5.seg294">Atëherë, siç e thatë edhe ju, një produkt apo shërbim inovativ kërkon kohën e tij dhe kjo shihet qartësisht në të gjitha planet e biznesit që kanë sjellë këto 57 kompani që ne i kemi regjistruar. Duke lexuar planet e biznesit, aktiviteti i tyre bazohet tek aktivitetet që janë të lejuara nga VKM-ja, ku vetë VKM-ja thotë se asnjë përdorues i parkut nuk mund të hyjë në park apo të operojë në park në qoftë se nuk do të zhvillojë një produkt apo aktivitet inovativ, shërbim inovativ, sipas asaj liste që është e miratuar.</seg>
           <seg xml:id="ParlaMint-AL_2026-03-30-5.seg295">Duke parë ato plane biznesi, unë mund t’ju nxjerr dhe mund t’jua dërgoj edhe më vonë, një listë me çfarë produktesh inovative po zhvillojnë në park këto kompani që janë tashmë të regjistruara. Këto zhvillime ne do t’i hedhim shumë shpejt edhe në website-in tonë që do të lançohet, besoj, javën tjetër, ku do të jenë të gjitha listimet e kompanive që janë në park, cilat janë të huaja, cilat janë vendase, çfarë zhvillimesh po bëjnë ata dhe çfarë risish po sjellin në vend. Kjo analizë do të bëhet prej nesh, por ju thashë, kemi vetëm 6-7 muaj që kemi regjistruar kompanitë, të cilat në 6-7 muaj nuk mund të nxjerrin një zhvillim inovativ dhe ta lançojnë në treg, por kërkon kohën e vet.</seg>
           <seg xml:id="ParlaMint-AL_2026-03-30-5.seg296">Ndërkohë, për sa i përket pyetjes: çfarë kemi bërë dhe cila është performanca deri tani, dhe një analizë se çfarë kanë përfituar deri tani kompanitë që janë në park, mund t’ju bëj një përmbledhje të shkurtër, nëse ka kohë në dispozicion.</seg>
@@ -574,7 +574,7 @@
         <u xml:id="ParlaMint-AL_2026-03-30-5.u58" ana="#chair" who="#AL_PERS_MilvaEkonomi">
           <seg xml:id="ParlaMint-AL_2026-03-30-5.seg297">Patjetër.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-03-30-5.u59" ana="#regular" who="#AL_PERS_FlorencaHaxhi">
+        <u xml:id="ParlaMint-AL_2026-03-30-5.u59" ana="#guest" who="#AL_PERS_FlorensaHaxhi">
           <seg xml:id="ParlaMint-AL_2026-03-30-5.seg298">Atëherë, për vitin 2025 kanë qenë 52 kompani të regjistruara.</seg>
           <seg xml:id="ParlaMint-AL_2026-03-30-5.seg299">Regjistrimi i parë është bërë në qershor, pavarësisht se thirrja u hap për kompanitë në shkurt. Mori kohën e vet deri kur regjistrimi i parë dhe kontrata e parë u nënshkrua në qershor.</seg>
           <seg xml:id="ParlaMint-AL_2026-03-30-5.seg300">Pjesa më e madhe e këtyre 52 kontratave, le të themi, është regjistruar në periudhën nëntor-dhjetor. Kështu që, merrni parasysh që për këtë periudhë që unë po flas, po flas vetëm qershor-dhjetor. Gjatë kësaj periudhe, 52 kompanitë që janë regjistruar, gjenerojnë kanë gjeneruar ose deklarojnë se deri në fund të vitit 2026 do të gjenerojnë në park 30,6 milionë xhiro të parashikuar.</seg>
@@ -613,7 +613,7 @@
           <seg xml:id="ParlaMint-AL_2026-03-30-5.seg318">Unë mund t’ju flas për pjesën e propozimit të ndryshimit të ligjit.</seg>
           <seg xml:id="ParlaMint-AL_2026-03-30-5.seg319">Universitetet deri sot nuk mund të hynin për shkak se, nëse do të hynin, duhet të hapnin një NIPT sekondar, që automatikisht do të kërkonin edhe akreditim. Ndërsa për pjesën e detajeve, se si do të operojnë universitetet brenda parkut teknologjik, mund t’ju flasin kolegët.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-03-30-5.u63" ana="#regular" who="#AL_PERS_FlorencaHaxhi">
+        <u xml:id="ParlaMint-AL_2026-03-30-5.u63" ana="#guest" who="#AL_PERS_FlorensaHaxhi">
           <seg xml:id="ParlaMint-AL_2026-03-30-5.seg320">Universiteti është një element shumë thelbësor jo vetëm i parkut tonë, por i të gjitha parqeve shkencore dhe teknologjike që ekzistojnë në rajon, ku ka shumë (ne jemi të fundit që nuk kemi një park të tillë), por edhe në Bashkimin Evropian, ku jepen edhe incentiva, sepse u tha pak më parë që nuk ekzistojnë parqe në Evropë që japin incentiva të tilla, por ka plot parqe në vendet e Bashkimit Evropian që japin incentiva njësoj si ne.</seg>
           <seg xml:id="ParlaMint-AL_2026-03-30-5.seg321">Për sa i përket universiteteve, do të bashkëpunohet në tre mënyra me ta: e para, punësimi i studentëve që dalin nga universitetet; rregullimi i kurrikulës sipas nevojave që ka tregu për këta studentë dhe për profilet. “Durana Tech Park” mund të shihet si një pilotim edhe për tregun e gjerë të Shqipërisë, sepse, duke qenë se ne i mblodhëm 600 nevojat që kanë kompanitë me profile ekzakte se si i duan kompanitë, po mundohemi që të bashkëpunojmë me universitetet, që të shikojmë se si mund të ndryshohen këto kurrikula dhe si mund të zhvillohen disa kurse të shkurtra, të cilat mund të bëjnë reskilling dhe upskillign, dhe në kohë më të gjatë të ndryshojmë kurrikulat, sipas nevojave që ka tregu, por nevojave aktuale. Pra, këto nevoja ekzistojnë. Nëse universiteti mund t’i përmbushë këto nevoja, që nesër mund t’i çojë studentët të bashkëpunojë me kompanitë, të bëjnë internship-in, por edhe të merren në punë.</seg>
           <seg xml:id="ParlaMint-AL_2026-03-30-5.seg322">Në lidhje me pjesën e bashkëpunimit për të aplikuar për projektet dhe fondet e Bashkimit Evropian, ne, edhe kështu siç jemi sot, duke mos e pasur universitetin, për shkak të ngërçit ligjore rezident tonin, ne kemi bërë marrëveshje bashkëpunimi, sepse e kemi parë si një mënyrë për të ecur përpara dhe për të bashkëpunuar me universitetin. Nga këto marrëveshje bashkëpunimi, ne kemi kryer 51 aplikime për fonde “Horizon” dhe “Erasmus” bashkë me universitetin dhe me entitete të tjera, me bizneset që kemi ne brenda parkut dhe ne vetë, me parqe të tjera, për të cilat kemi bashkëpunime dhe kemi kryer MOU. Pra ne, si “Durana Tech Park”, kemi mundësi që pjesën e inovacionit, kërkimin shkencor dhe të aplikimet, që janë kaq të ulëta nga vendi ynë, t’i rrisim, duke bërë konsocium, pasi e kemi shumë kollaj, duke qenë se kemi të gjitha entitetet brenda nesh, por kemi edhe MOU dhe shumë bashkëpunime të tjera jashtë Shqipërisë.</seg>

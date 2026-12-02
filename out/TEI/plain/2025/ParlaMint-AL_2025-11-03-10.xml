@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-11-03-10" xml:lang="sq" ana="#parla.sitting #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-11-03-10" xml:lang="sq" ana="#parla.committee.standing #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2025-11-03</title>
-        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2025-11-03</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për të Drejtat e Njeriut dhe Mjetet e Informimit Publik, 2025-11-03</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Human Rights and Public Information Media, 2025-11-03</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_DNJM" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -234,10 +234,10 @@
         <u xml:id="ParlaMint-AL_2025-11-03-10.u19" ana="#regular" who="#AL_PERS_AntonetaNjehrrena">
           <seg xml:id="ParlaMint-AL_2025-11-03-10.seg101">drejtore në Ministrinë e Shëndetësisë dhe Mirëqenies Sociale</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-03-10.u20" ana="#regular" who="#AL_PERS_JenniLundmar">
+        <u xml:id="ParlaMint-AL_2025-11-03-10.u20" ana="#guest" who="#AL_PERS_JenniLundmar">
           <seg xml:id="ParlaMint-AL_2025-11-03-10.seg102">përfaqësues nga Delegacioni i Bashkimit Europian në Shqipëri</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-03-10.u21" ana="#regular" who="#AL_PERS_GentianSuli">
+        <u xml:id="ParlaMint-AL_2025-11-03-10.u21" ana="#guest" who="#AL_PERS_GentianSuli">
           <seg xml:id="ParlaMint-AL_2025-11-03-10.seg103">përkthyes</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-11-03-10.u22" ana="#chair" who="#AL_PERS_JoridaTabaku">

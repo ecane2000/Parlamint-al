@@ -87,7 +87,35 @@ def normalize_person_name(label: str) -> str:
     return SPEAKER_ALIASES.get(norm, norm)
 
 
-def _build_name_index(persons: Dict[str, PersonMetadata]) -> tuple[Dict[str, str], Dict[str, List[str]]]:
+def load_aliases_csv(path: Path | str) -> Dict[str, str]:
+    """
+    Load person aliases (normalized_key, alias_label, retired_id -> canonical_id)
+    from metadata/aliases.csv, including automatically deduplicated spelling variants.
+    """
+    p = Path(path)
+    alias_map: Dict[str, str] = {}
+    if not p.exists():
+        return alias_map
+    with p.open(newline="", encoding="utf-8") as f:
+        for row in csv.DictReader(f):
+            if (row.get("entity_type") or "").strip().lower() != "person":
+                continue
+            can_id = (row.get("canonical_id") or "").strip()
+            if not can_id:
+                continue
+            for col in ("normalized_key", "alias_label", "retired_id"):
+                val = (row.get(col) or "").strip()
+                if val:
+                    alias_map[normalize_name(val)] = can_id
+                    if col == "retired_id":
+                        alias_map[val] = can_id
+    return alias_map
+
+
+def _build_name_index(
+    persons: Dict[str, PersonMetadata],
+    aliases: Optional[Dict[str, str]] = None,
+) -> tuple[Dict[str, str], Dict[str, List[str]]]:
     """
     Build fast lookup maps:
     1. full_name (normalized) -> canonical person_id
@@ -117,11 +145,24 @@ def _build_name_index(persons: Dict[str, PersonMetadata]) -> tuple[Dict[str, str
         if can_pid in persons:
             full_map[var_norm] = can_pid
 
+    # Index all confirmed aliases from metadata/aliases.csv (including auto-deduplicated typos)
+    if aliases:
+        for a_key, can_pid in aliases.items():
+            target_pid = RETIRED_PERSON_IDS.get(can_pid, (can_pid,))[0]
+            if target_pid in persons:
+                full_map[a_key] = target_pid
+                full_map[normalize_name(a_key)] = target_pid
+
     return full_map, surname_map
 
 
-def match_speaker_label(label: str, persons: Dict[str, PersonMetadata]) -> SpeakerResolution:
-    """Match a raw speaker label against the known persons registry."""
+def match_speaker_label(
+    label: str,
+    persons: Dict[str, PersonMetadata],
+    aliases: Optional[Dict[str, str]] = None,
+    name_index: Optional[tuple[Dict[str, str], Dict[str, List[str]]]] = None,
+) -> SpeakerResolution:
+    """Match a raw speaker label against the known persons registry (never emitting dangling IDs)."""
     if not label or label.upper() in ("UNKNOWN", "NONE", "E PANJOHUR", "I PANJOHUR"):
         return SpeakerResolution(
             raw_label=label or "",
@@ -135,59 +176,77 @@ def match_speaker_label(label: str, persons: Dict[str, PersonMetadata]) -> Speak
 
     raw_norm = normalize_name(strip_titles(label))
     norm = normalize_person_name(label)
-    full_map, surname_map = _build_name_index(persons)
+    full_map, surname_map = name_index if name_index is not None else _build_name_index(persons, aliases=aliases)
 
-    # 1. Exact or alias match on normalized full name
-    if norm in full_map:
-        pid = full_map[norm]
-        if pid in RETIRED_PERSON_IDS:
-            pid = RETIRED_PERSON_IDS[pid][0]
-        pers = persons.get(pid)
-        conf = "alias" if raw_norm != norm else "exact"
-        return SpeakerResolution(
-            raw_label=label,
-            normalized_label=norm,
-            person_id=pid,
-            confidence=conf,
-            role="#regular",
-            speaker_name=f"{pers.forename} {pers.surname}" if pers else label,
-            speaker_gender=pers.sex if pers else None,
-            speaker_birth=pers.birth_date if pers else None,
-            reliability=pers.reliability if pers else "Verified",
-        )
+    # 1. Exact or alias match on normalized full name (including aliases.csv)
+    matched_pid = full_map.get(norm) or full_map.get(raw_norm)
+    if matched_pid:
+        pid = RETIRED_PERSON_IDS.get(matched_pid, (matched_pid,))[0]
+        if pid in persons:
+            pers = persons[pid]
+            conf = "alias" if raw_norm != normalize_name(f"{pers.forename} {pers.surname}") else "exact"
+            return SpeakerResolution(
+                raw_label=label,
+                normalized_label=norm,
+                person_id=pid,
+                confidence=conf,
+                role="#regular",
+                speaker_name=f"{pers.forename} {pers.surname}",
+                speaker_gender=pers.sex,
+                speaker_birth=pers.birth_date,
+                reliability=pers.reliability,
+            )
 
     # 2. Match on surname if unique
     if norm in surname_map:
         candidates = surname_map[norm]
         if len(candidates) == 1:
             pid = candidates[0]
-            pers = persons.get(pid)
+            pers = persons[pid]
             return SpeakerResolution(
                 raw_label=label,
                 normalized_label=norm,
                 person_id=pid,
                 confidence="alias",
                 role="#regular",
-                speaker_name=f"{pers.forename} {pers.surname}" if pers else label,
-                speaker_gender=pers.sex if pers else None,
-                speaker_birth=pers.birth_date if pers else None,
+                speaker_name=f"{pers.forename} {pers.surname}",
+                speaker_gender=pers.sex,
+                speaker_birth=pers.birth_date,
                 reliability="Reliable",
                 notes=f"Single candidate matching surname '{norm}'",
             )
 
-    # 3. Mint a canonical person_id if name appears to be a valid person
+    # 3. Check minted ID against retired IDs, aliases.csv, and active persons
     minted_id = mint_person_id(strip_titles(label))
     if minted_id in RETIRED_PERSON_IDS:
         minted_id = RETIRED_PERSON_IDS[minted_id][0]
+    if aliases and minted_id in aliases:
+        minted_id = aliases[minted_id]
+    if minted_id in persons:
+        pers = persons[minted_id]
+        return SpeakerResolution(
+            raw_label=label,
+            normalized_label=norm,
+            person_id=minted_id,
+            confidence="alias",
+            role="#regular",
+            speaker_name=f"{pers.forename} {pers.surname}",
+            speaker_gender=pers.sex,
+            speaker_birth=pers.birth_date,
+            reliability=pers.reliability,
+            notes="Matched via canonical/retired ID resolution",
+        )
+
+    # 4. Never emit a dangling @who pointing to a person_id absent from listPerson.xml (ParlaMint 5.0)
     return SpeakerResolution(
         raw_label=label,
         normalized_label=norm,
-        person_id=minted_id,
-        confidence="heuristic",
+        person_id=None,
+        confidence="unresolved",
         role="#regular",
         speaker_name=strip_titles(label),
         reliability="Unsure",
-        notes="Heuristically minted ID (not in persons.csv)",
+        notes=f"Unresolved speaker (not in persons.csv/listPerson; @who omitted; candidate={minted_id})",
     )
 
 
@@ -239,6 +298,8 @@ def resolve_speaker_for_date(
     sitting_chair_name: Optional[str] = None,
     orgs: Optional[Dict[str, OrgMetadata]] = None,
     org_relations: Optional[List[OrgRelation]] = None,
+    aliases: Optional[Dict[str, str]] = None,
+    name_index: Optional[tuple[Dict[str, str], Dict[str, List[str]]]] = None,
 ) -> SpeakerResolution:
     """
     Resolve a speaker label on `date` and determine:
@@ -248,7 +309,7 @@ def resolve_speaker_for_date(
     - v5 Speaker_party (prefers group_id, falls back to party_id)
     - Date-valid Party_status (Coalition vs Opposition)
     """
-    res = match_speaker_label(label, persons)
+    res = match_speaker_label(label, persons, aliases=aliases, name_index=name_index)
     if not res.person_id:
         return res
 
@@ -340,11 +401,14 @@ def resolve_speeches(
     sitting_chair_name: Optional[str] = None,
     orgs: Optional[Dict[str, OrgMetadata]] = None,
     org_relations: Optional[List[OrgRelation]] = None,
+    aliases: Optional[Dict[str, str]] = None,
+    name_index: Optional[tuple[Dict[str, str], Dict[str, List[str]]]] = None,
 ) -> Dict[str, SpeakerResolution]:
     """
     Resolve all speech turns in a sitting to speaker resolutions.
     Returns mapping: speech_id -> SpeakerResolution
     """
+    idx = name_index if name_index is not None else _build_name_index(persons, aliases=aliases)
     resolutions: Dict[str, SpeakerResolution] = {}
     for sp in speeches:
         if sp.raw_speaker_label:
@@ -355,6 +419,8 @@ def resolve_speeches(
                 sitting_chair_name=sitting_chair_name,
                 orgs=orgs,
                 org_relations=org_relations,
+                aliases=aliases,
+                name_index=idx,
             )
         else:
             res = SpeakerResolution(

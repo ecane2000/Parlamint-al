@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-03-11-8" xml:lang="sq" ana="#parla.sitting #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-03-11-8" xml:lang="sq" ana="#parla.committee.standing #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2025-03-11</title>
-        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2025-03-11</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Evropën dhe Punët e Jashtme, 2025-03-11</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Europe and Foreign Affairs, 2025-03-11</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_KEPJ" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -82,10 +82,10 @@
   <text ana="#reference">
     <body>
       <div type="debateSection">
-        <u xml:id="ParlaMint-AL_2025-03-11-8.u1" ana="#regular" who="#AL_PERS_FlorianSemani">
+        <u xml:id="ParlaMint-AL_2025-03-11-8.u1" ana="#guest" who="#AL_PERS_FlorianSemani">
           <seg xml:id="ParlaMint-AL_2025-03-11-8.seg1">zëvendësministër i Financave</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-03-11-8.u2" ana="#regular" who="#AL_PERS_KesjanaHalili">
+        <u xml:id="ParlaMint-AL_2025-03-11-8.u2" ana="#guest" who="#AL_PERS_KesjanaHalili">
           <seg xml:id="ParlaMint-AL_2025-03-11-8.seg2">drejtoreshë e Përgjithshme e Borxhit Shtetëror, në Ministrinë e Financave</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-03-11-8.u3" ana="#regular" who="#AL_PERS_ElonaMistrovica">
@@ -94,13 +94,13 @@
         <u xml:id="ParlaMint-AL_2025-03-11-8.u4" ana="#regular" who="#AL_PERS_TaulantBalla">
           <seg xml:id="ParlaMint-AL_2025-03-11-8.seg4">Ministër i Shtetit për Marrëdhëniet me Parlamentin</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-03-11-8.u5" ana="#regular" who="#AL_PERS_OdetaBerberi">
+        <u xml:id="ParlaMint-AL_2025-03-11-8.u5" ana="#guest" who="#AL_PERS_OdetaBerberi">
           <seg xml:id="ParlaMint-AL_2025-03-11-8.seg5">drejtore kabineti e Ministrit të Shtetit për Marrëdhëniet me Parlamentin</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-03-11-8.u6" ana="#regular" who="#AL_PERS_EridanaÇano">
+        <u xml:id="ParlaMint-AL_2025-03-11-8.u6" ana="#guest" who="#AL_PERS_EridanaÇano">
           <seg xml:id="ParlaMint-AL_2025-03-11-8.seg6">drejtore e Agjencisë Shtetërore të Programimit Strategjik dhe Koordinimit të Ndihmës (SASPAC)</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-03-11-8.u7" ana="#regular" who="#AL_PERS_JuljaMata">
+        <u xml:id="ParlaMint-AL_2025-03-11-8.u7" ana="#guest" who="#AL_PERS_JuljaMata">
           <seg xml:id="ParlaMint-AL_2025-03-11-8.seg7">drejtore e Agjencisë së Auditimit të Programeve të Asistencës, Akredituar nga BE-ja (AAPAA)</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-03-11-8.u8" ana="#chair" who="#AL_PERS_MimiKodheli">
@@ -110,7 +110,7 @@
           <seg xml:id="ParlaMint-AL_2025-03-11-8.seg11">Mirë se rivini në komision, zonja të nderuara!</seg>
           <seg xml:id="ParlaMint-AL_2025-03-11-8.seg12">Zoti zëvendësministër, ju lutem, dy fjalë për marrëveshjen! Fjala për ju.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-03-11-8.u9" ana="#regular" who="#AL_PERS_FlorianSemani">
+        <u xml:id="ParlaMint-AL_2025-03-11-8.u9" ana="#guest" who="#AL_PERS_FlorianSemani">
           <seg xml:id="ParlaMint-AL_2025-03-11-8.seg13">Ky projektligj synon ratifikimin e marrëveshjes së huas ndërmjet Republikës së Shqipërisë, si huamarrës, Bankës së Shqipërisë, si agjent i huamarrësit, dhe Bashkimit Evropian, të përfaqësuar nga Komisioni Evropian, për “Lehtësinë e reformës dhe zgjerimit për Ballkanin Perëndimor”, që do të mundësojë financimin e programit të sipërpërmendur. Bëhet fjalë për një hua rreth 922 milionë euro, nga e cila një grant është në shumën 264 milionë euro dhe huaja është në vlerën 657 milionë euro përafërsisht.</seg>
           <seg xml:id="ParlaMint-AL_2025-03-11-8.seg14">Objektivi i përgjithshëm i këtij programi është çlirimi i potencialit ekonomik të vendit, përmes stimulimit të transformimit ekonomik dhe përmirësimit të klimës së biznesit për të hyrë gradualisht dhe i përgatitur në tregun e vetëm të BE-së. Kjo është në kuadrin rajonal, sepse kjo iniciativë e re zhvillimore do të ofrojë mundësinë për mbështetje financiare deri në 6 miliardë euro për periudhën 2024-2027 për të gjashta vendet e Ballkanit Perëndimor.</seg>
           <seg xml:id="ParlaMint-AL_2025-03-11-8.seg15">Janë 4 shtylla në të cilat bazohet ky program: integrimi në tregun e vetëm të Bashkimit Evropian, integrimi rajonal, integrimi i përshpejtuar përmes reformave kombëtare të rritjes, instrumenti financiar për reforma dhe rritje në Ballkanin Perëndimor.</seg>
@@ -119,13 +119,13 @@
         <u xml:id="ParlaMint-AL_2025-03-11-8.u10" ana="#chair" who="#AL_PERS_MimiKodheli">
           <seg xml:id="ParlaMint-AL_2025-03-11-8.seg17">Zëvendësministër, ju lutem, ne relacionin e kemi përpara, vetëm dy fjali shkurt se ku konsiston marrëveshja!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-03-11-8.u11" ana="#regular" who="#AL_PERS_FlorianSemani">
+        <u xml:id="ParlaMint-AL_2025-03-11-8.u11" ana="#guest" who="#AL_PERS_FlorianSemani">
           <seg xml:id="ParlaMint-AL_2025-03-11-8.seg18">Marrëveshja konsiston në dhënien e një huaje nga Bashkimi Europian kundrejt Republikës së Shqipërisë, dhe çelësi kryesor i marrëveshjes janë pikërisht lehtësitë financiare që disponohen në këtë marrëveshje për buxhetin e shtetit shqiptar, sepse në bazë të metodologjisë së shpërndarjes së kostove, të alokimit të huas, gjithçka bëhet në mënyrë shumë kompetitive dhe nuk ka asnjë kosto shtesë që i bashkëngjitet buxhetit shtetëror të Republikës së Shqipërisë, përveç kostove të alokimit, që i përmban vetë Bashkimi Europian. Në njëfarë mënyre, ky është thelbi i kësaj marrëveshjeje, e cila është shumë e vlefshme për ne.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-03-11-8.u12" ana="#chair" who="#AL_PERS_MimiKodheli">
           <seg xml:id="ParlaMint-AL_2025-03-11-8.seg19">Faleminderit!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-03-11-8.u13" ana="#regular" who="#AL_PERS_FlorianSemani">
+        <u xml:id="ParlaMint-AL_2025-03-11-8.u13" ana="#guest" who="#AL_PERS_FlorianSemani">
           <seg xml:id="ParlaMint-AL_2025-03-11-8.seg20">Faleminderit juve!</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-03-11-8.u14" ana="#chair" who="#AL_PERS_MimiKodheli">
@@ -151,7 +151,7 @@
           <seg xml:id="ParlaMint-AL_2025-03-11-8.seg36">A ka pyetje dhe komente?</seg>
           <seg xml:id="ParlaMint-AL_2025-03-11-8.seg37">Zonja Halili, keni diçka për të thënë? Fjala për ju.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-03-11-8.u17" ana="#regular" who="#AL_PERS_KesjanaHalili">
+        <u xml:id="ParlaMint-AL_2025-03-11-8.u17" ana="#guest" who="#AL_PERS_KesjanaHalili">
           <seg xml:id="ParlaMint-AL_2025-03-11-8.seg38">Dëshiroj të sqaroj vetëm pjesën e ndarjes së financimit. Nga 922 milionë euro që pritet të përfitojë vendi ynë, rreth 30% e këtij financimi janë në formë granti, që do të shkojë për projekte investimesh nëpërmjet kushteve të Fondit të Investimeve të Ballkanit Perëndimor. Ndërkohë, mbështetja buxhetore, e cila kushtëzohet me zbatimin e reformave, është në masën 429 milionë euro. Pra, është shumë e rëndësishme të theksojmë që të gjitha këto kredi do të disbursohen në bazë të arritjes së masave të planifikuara në Agjendën Kombëtare të Reformave 2024-2027.</seg>
           <seg xml:id="ParlaMint-AL_2025-03-11-8.seg39">Sa u takon termave financiarë, kreditë me BE-në janë në termat më të favorshëm nga të gjitha institucionet e tjera financiare ndërkombëtare, ku maturiteti do të shkojë deri në 40 vjet dhe periudha pa pagesë principali deri në 10 vjet.</seg>
           <seg xml:id="ParlaMint-AL_2025-03-11-8.seg40">Faleminderit!</seg>
@@ -201,13 +201,13 @@
         <u xml:id="ParlaMint-AL_2025-03-11-8.u20" ana="#regular" who="#AL_PERS_TaulantBalla">
           <seg xml:id="ParlaMint-AL_2025-03-11-8.seg73">Ministër i Shtetit për Marrëdhëniet me Parlamentin</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-03-11-8.u21" ana="#regular" who="#AL_PERS_OdetaBerberi">
+        <u xml:id="ParlaMint-AL_2025-03-11-8.u21" ana="#guest" who="#AL_PERS_OdetaBerberi">
           <seg xml:id="ParlaMint-AL_2025-03-11-8.seg74">drejtore kabineti e Ministrit të Shtetit për Marrëdhëniet me Parlamentin.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-03-11-8.u22" ana="#regular" who="#AL_PERS_EridanaÇano">
+        <u xml:id="ParlaMint-AL_2025-03-11-8.u22" ana="#guest" who="#AL_PERS_EridanaÇano">
           <seg xml:id="ParlaMint-AL_2025-03-11-8.seg75">drejtore e Agjencisë Shtetërore të Programimit Strategjik dhe Koordinimit të Ndihmës (SASPAC)</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-03-11-8.u23" ana="#regular" who="#AL_PERS_JuljaMata">
+        <u xml:id="ParlaMint-AL_2025-03-11-8.u23" ana="#guest" who="#AL_PERS_JuljaMata">
           <seg xml:id="ParlaMint-AL_2025-03-11-8.seg76">drejtore e Agjencisë së Auditimit të Programeve të Asistencës, Akredituar nga BE-ja (AAPAA)</seg>
           <note type="comment">Pas pushimit.</note>
         </u>

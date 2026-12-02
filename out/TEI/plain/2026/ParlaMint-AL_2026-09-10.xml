@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2026-09-10" xml:lang="sq" ana="#parla.sitting #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2026-09-10" xml:lang="sq" ana="#parla.committee.standing #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2026-09-10</title>
-        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2026-09-10</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Çështjet Ligjore dhe Administratën Publike, 2026-09-10</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Legal Affairs and Public Administration, 2026-09-10</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_CLAP" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -747,7 +747,7 @@
         <u xml:id="ParlaMint-AL_2026-09-10.u94" ana="#regular" who="#AL_PERS_AldiDekavelli">
           <seg xml:id="ParlaMint-AL_2026-09-10.seg417">drejtor në Drejtorinë e Programimit, Standartizimit dhe Harmonizimit te Kuadrit Rregullator</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-09-10.u95" ana="#regular" who="#AL_PERS_LedionaDalipaj">
+        <u xml:id="ParlaMint-AL_2026-09-10.u95" ana="#regular" who="#AL_PERS_LedjonaDalipaj">
           <seg xml:id="ParlaMint-AL_2026-09-10.seg418">drejtore në Drejtorinë e Integrimit, Marrëveshjeve Ndërkombëtare dhe Projekteve</seg>
         </u>
         <u xml:id="ParlaMint-AL_2026-09-10.u96" ana="#chair" who="#AL_PERS_UlsiManja">

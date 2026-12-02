@@ -2943,7 +2943,7 @@ def auto_deduplicate_persons(
                     keep, drop = p1, p2
                     keep_id, drop_id = id1, id2
 
-                for field_k in ("sex", "birth_date", "birth_place", "wikidata_id", "wikipedia", "education", "occupation"):
+                for field_k in ("patronymic_raw", "sex", "birth_date", "birth_place", "wikidata_id", "wikipedia", "cv_url", "education", "occupation"):
                     if not keep.get(field_k) and drop.get(field_k):
                         keep[field_k] = drop[field_k]
 
@@ -3997,6 +3997,10 @@ def reconstruct_all_metadata(
     person_freq: Dict[str, int] = {}
     for part in all_participants:
         person_freq[part["person_id"]] = person_freq.get(part["person_id"], 0) + 1
+    pre_dedup_names: Dict[str, str] = {
+        pid: f"{p['forename']} {p['surname']}".strip()
+        for pid, p in discovered_persons.items()
+    }
     auto_merged = auto_deduplicate_persons(discovered_persons, baseline_ids=baseline_person_ids, name_frequencies=person_freq)
 
     if auto_merged:
@@ -4420,6 +4424,23 @@ def reconstruct_all_metadata(
             "retired_id": "",
             "alias_label": norm_var,
             "normalized_key": norm_var,
+            "source_id": "SRC_KUV_STRUKTURA",
+            "review_status": "confirmed",
+            "reviewer": "ParlaMint-AL",
+            "decision": reason,
+            "reliability": "Verified",
+        })
+        al_idx += 1
+
+    for old_pid, (keep_pid, _, _, reason) in sorted(auto_merged.items()):
+        old_label = pre_dedup_names.get(old_pid, old_pid)
+        aliases_rows.append({
+            "alias_id": f"ALIAS_AUTO_{al_idx:04d}",
+            "entity_type": "person",
+            "canonical_id": keep_pid,
+            "retired_id": old_pid,
+            "alias_label": old_label,
+            "normalized_key": normalize_name(old_label),
             "source_id": "SRC_KUV_STRUKTURA",
             "review_status": "confirmed",
             "reviewer": "ParlaMint-AL",

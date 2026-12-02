@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-12-02-4" xml:lang="sq" ana="#parla.sitting #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-12-02-4" xml:lang="sq" ana="#parla.committee.standing #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2025-12-02</title>
-        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2025-12-02</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Nismat Qytetare, Bashkëpunimin dhe Mbikëqyrjen Institucionale, 2025-12-02</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Civic Initiatives, Cooperation and Institutional Oversight, 2025-12-02</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_NQBM" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -39,7 +39,7 @@
       <sourceDesc>
         <bibl>
           <title type="main" xml:lang="sq">Procesverbal i Kuvendit të Shqipërisë</title>
-          <idno type="URI">https://www.kuvendi.gov.al/</idno>
+          <idno type="URI">https://kuvendiwebfiles.blob.core.windows.net/webfiles/202605051256379541Komisioni_nisma_qytetre_dat_2.12.2025_2_.pdf</idno>
           <date when="2025-12-02">2025-12-02</date>
         </bibl>
       </sourceDesc>
@@ -160,7 +160,7 @@
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg55">Faleminderit!</seg>
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg56">Po, zoti Gjilani.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-02-4.u12" ana="#regular" who="#AL_PERS_AbiGjilani">
+        <u xml:id="ParlaMint-AL_2025-12-02-4.u12" ana="#guest" who="#AL_PERS_AbiGjilani">
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg57">Faleminderit!</seg>
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg58">Për sa i përket konsultimit publik të projektligjit, është ndjekur rrugëtimi që ndjek çdo projektligj, pra është konsultuar së brendshmi me të gjitha organet e ekzekutivit, si dhe me organet e legjislativit, por edhe me publikun nëpërmjet regjistrit elektronik të njoftimeve dhe komunikimeve, në të cilin ka ndenjur për afat njëmujor; me Prokurorin e Përgjithshëm është konsultuar në rrugë shkresore zyrtare dhe është arritur dakordësia e këtij institucioni në raundin e tretë, në të cilin të gjitha sugjerimet e dhëna nga Prokurori i Përgjithshëm janë marrë parasysh dhe janë reflektuar në draftin e projektligjit.</seg>
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg59">Për sa i përket nevojës, ky projektligj ka qenë pjesë e paketës së vitin 2020, ku janë miratuar tri ligje të rëndësishme të sistemit penitenciar, pra është miratuar ligji për Policinë e Burgjeve, është miratuar ligji për të drejtat e të burgosurve dhe të paraburgosurve, si dhe ligji për shërbimin e provës. Ky projektligj ka qenë i përgatitur që atëherë dhe është vijimësi e shërbimit të kontrollit të brendshëm të burgjeve. Pra, kjo agjenci është një trashëgimtare, le të themi, me kompetenca pak më të zgjeruara sesa Shërbimi i Kontrollit të Brendshme.</seg>
@@ -182,27 +182,27 @@
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg73">Së fundi, ndjesë do ta shtoj dhe një pyetje të nëntë, ju nuk keni nevojë për shpenzime financiare, po infrastruktura e kësaj strukture a është sot e përshtatshme për këtë funksion të ri, se me siguri kjo do të ketë edhe shtim të numrit të punonjësve? Nëse po, a është e përshtatshme, apo keni nevojë për infrastrukturë të re?</seg>
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg74">Faleminderit</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-02-4.u14" ana="#regular" who="#AL_PERS_AbiGjilani">
+        <u xml:id="ParlaMint-AL_2025-12-02-4.u14" ana="#guest" who="#AL_PERS_AbiGjilani">
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg75">Faleminderit!</seg>
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg76">Për sa u përket shkeljeve kryesore dhe statistikave të bëra nga Drejtoria e Burgjeve dhe Shërbimi i Brendshëm, nuk mund të kthej përgjigje me shifra ekzakte, pasi jam pjesë e paketës për të cilën janë bërë propozime konkrete nga vetë SHKBB-ja, por, gjithsesi, do t’jua vëmë në vijim në dispozicion për sa u përket shifrave ekzakte, por kryesisht shkeljet që janë evidentuar kanë qenë të një natyre disiplinore deri tani, ndërsa tani i jep mundësinë SHKBB-së që të evidentojë dhe referojë drejtpërdrejtë edhe kundërvajtjet penale apo veprat penale, të cilat mund të konsumohen ose të kryhen brenda shërbimit të ekzekutimit të vendimeve penale. Pra, do të thotë që deri tani evidentimi dhe marrja e masave ka qenë e një natyre administrative disiplinore dhe tani mund të kemi dhe një kalim drejt një ndjekjeje penale, e cila mund të kryhet nga prokurorët normalisht, por provat të mblidhen nga kjo agjenci.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-12-02-4.u15" ana="#chair" who="#AL_PERS_FatmirXhafaj">
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg77">Më falni, SHKBB-ja nuk i ka atributet e Policisë Gjyqësore?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-02-4.u16" ana="#regular" who="#AL_PERS_AbiGjilani">
+        <u xml:id="ParlaMint-AL_2025-12-02-4.u16" ana="#guest" who="#AL_PERS_AbiGjilani">
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg78">Referimin po, por mbledhjen e provave unë e di që jo në këtë moment. Pra, vetëm mbledhje provash, se referimin e ka.</seg>
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg79">Për sa i përket modelit të ndjekur për kontrollin e dy shërbimeve të ndryshme, siç është Policia e Burgjeve dhe Shërbimi Provës, dhe për shërbimin e saj të brendshëm të inspektimit, inspektimi që i bëhet Shërbimit të Provës nga vetë ajo, pra inspektimi brendshëm, do të jetë komplementar nga ky i jashtmi, nuk do të ketë mbivendosje. Pra, fushat e mbikëqyrjes që do të kryejë agjencia do të jenë të ndryshme nga ato që kryen aktualisht shërbimi i inspektimit të brendshëm të agjencisë.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-12-02-4.u17" ana="#chair" who="#AL_PERS_FatmirXhafaj">
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg80">Pyetja e dytë ishte: cili është modeli që ju keni ndjekur? A ka një model që jeni bazuar, që e kanë dhe vende të tjera, që janë standarde të BE-së, të Këshillit të Europës, që i keni bërë bashkë mbikëqyren në këto dy institucione?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-02-4.u18" ana="#regular" who="#AL_PERS_AbiGjilani">
+        <u xml:id="ParlaMint-AL_2025-12-02-4.u18" ana="#guest" who="#AL_PERS_AbiGjilani">
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg81">Modeli ku jemi orientuar?</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-12-02-4.u19" ana="#chair" who="#AL_PERS_FatmirXhafaj">
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg82">Sigurisht, të orientuar. Apo është thjesht një nevojë jona dhe nuk ka ndonjë gjë të keqe...</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-02-4.u20" ana="#regular" who="#AL_PERS_AbiGjilani">
+        <u xml:id="ParlaMint-AL_2025-12-02-4.u20" ana="#guest" who="#AL_PERS_AbiGjilani">
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg83">Kjo ka lindur si një nevojë për zgjerimin e kontrollit nga shërbimi i burgjeve drejt Shërbimit të Provës. Kjo ka qenë ideja.</seg>
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg84">Pyetja e tretë lidhej me agjencinë dhe kontrollin që do të ushtrohet mbi këtë agjenci.</seg>
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg85">Kontrolli do të jetë i ushtruar nga ministri i Drejtësisë, nëpërmjet raporteve vjetore dhe sipas kërkesës së ministrit. Pra, drejtori i Agjencisë do të raportojë pranë ministrit të Drejtësisë për të gjithë aktivitetin e kryer vjetor...</seg>
@@ -210,7 +210,7 @@
         <u xml:id="ParlaMint-AL_2025-12-02-4.u21" ana="#chair" who="#AL_PERS_FatmirXhafaj">
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg86">Është tjetër gjë raporti dhe tjetër gjë kontrolli. Si kontrollohen dhe kush i kontrollon këta? Vetëm këtë mekanizëm keni.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-02-4.u22" ana="#regular" who="#AL_PERS_AbiGjilani">
+        <u xml:id="ParlaMint-AL_2025-12-02-4.u22" ana="#guest" who="#AL_PERS_AbiGjilani">
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg87">Po.</seg>
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg88">Pyetja tjetër ishte: si e adreson ky projektligj vijimin e aktivitetit kriminal në ambientet e vuajtjes së ekzekutimit të vendimeve penale? Më duhet t’ju them se, duke rritur kontrollin mbi ata që i kontrollojnë këta persona, të cilët vuajnë një vendim penal, do të ulet numri i personave që vijojnë aktivitetin kriminal, duke i ndëshkuar personat që e lejojnë vijimin e kësaj dukurie. Pra, për ata që mbikëqyrin personat që vuajnë një dënim penal, do të kenë një rritje të kontrollit, adresuar drejt tyre.</seg>
         </u>
@@ -218,26 +218,26 @@
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg89">Nuk arrij ta kuptoj ku gjendet kjo në projektligj, sepse kërkon një lloj veprimtarie inteligjente, gjurmuese dhe hetimore?</seg>
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg90">A keni ndonjë gjë apo do të na e thoni gjatë shqyrtimit?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-02-4.u24" ana="#regular" who="#AL_PERS_AbiGjilani">
+        <u xml:id="ParlaMint-AL_2025-12-02-4.u24" ana="#guest" who="#AL_PERS_AbiGjilani">
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg91">Po, neni 22 i projektligjit (dhe vazhdon me nenet 23 dhe 24), i jep mundësi Agjencisë të kryejë veprimtari inteligjente dhe parandaluese...</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-12-02-4.u25" ana="#chair" who="#AL_PERS_FatmirXhafaj">
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg92">Dakord, por në mision nuk e keni këtë aspekt.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-02-4.u26" ana="#regular" who="#AL_PERS_AbiGjilani">
+        <u xml:id="ParlaMint-AL_2025-12-02-4.u26" ana="#guest" who="#AL_PERS_AbiGjilani">
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg93">Te fusha e veprimtarisë, në fillim?</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-12-02-4.u27" ana="#chair" who="#AL_PERS_FatmirXhafaj">
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg94">Po. Ju merreni kryesisht me regjimin, pra me shkeljet në regjim; për të siguruar regjimin, thoni.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-02-4.u28" ana="#regular" who="#AL_PERS_AbiGjilani">
+        <u xml:id="ParlaMint-AL_2025-12-02-4.u28" ana="#guest" who="#AL_PERS_AbiGjilani">
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg95">Regjimi i brendshëm.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-12-02-4.u29" ana="#chair" who="#AL_PERS_FatmirXhafaj">
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg96">Po. Kështu e thoni ju, nuk e them unë.</seg>
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg97">Tjetër?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-02-4.u30" ana="#regular" who="#AL_PERS_AbiGjilani">
+        <u xml:id="ParlaMint-AL_2025-12-02-4.u30" ana="#guest" who="#AL_PERS_AbiGjilani">
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg98">Po vazhdoj me pyetjen që kishte të bënte me shtimin e numrit të personelit.</seg>
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg99">Shtim të numrit të personelit nuk ka, por ka vetëm ndryshim të trajtimit financiar të tyre, që është parashikuar tek efektet.</seg>
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg100">Për pjesën e infrastrukturës nuk kemi parashikime për shpenzime shtesë financiare sa i përket SHKBB-së. SHKBB-ja e ka infrastrukturën për të vazhduar implementimin e këtij projektligji.</seg>
@@ -250,7 +250,7 @@
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg105">Ju pyeta: cilat janë efektet dhe pritshmëritë që keni në lidhje me ndikimin e këtij ligji në integritetin e punonjësve të vetë Agjencisë dhe të institucioneve që mbikëqyren nga kjo Agjenci?</seg>
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg106">Nëse keni ndonjë koment për këto pyetje, do të ishte mirë, nëse jo, nuk ka problem.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-02-4.u32" ana="#regular" who="#AL_PERS_AbiGjilani">
+        <u xml:id="ParlaMint-AL_2025-12-02-4.u32" ana="#guest" who="#AL_PERS_AbiGjilani">
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg107">Efektet e pritshme janë rritja e sigurisë dhe e adresimit të ankesave që mund të kenë personat që vuajnë dënim penal, ose të familjarëve të tyre. Pra, do të kemi një rritje të sigurisë në këto struktura. Po ashtu, do të kemi një shmangie dhe një ndjekje proaktive të shkeljeve që mund të kryhen në shërbimin e vuajtjes së ekzekutimit të vendimeve penale.</seg>
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg108">Sa i përket inspektimit për sistemin e ekzekutimit të vendimeve penale, nuk do të kemi mbivendosje, pasi inspektimi do të jetë ad hoc, sipas kërkesës, ose në rast se kemi indicie për të cilën mund të ndiqet një hetim. Pra, agjencia e mbikëqyrjes së sistemit të ekzekutimeve penale nuk do të jetë një drejtori inspektimi e zakonshme, që do të operojë brenda sistemit të ekzekutimit të vendimeve penale, por do të jetë një pjesë e sipërme, e cila do të orientohet në ngjarje të caktuara, që do të jenë të referuara apo sipas ndjekjes së tyre kryesisht.</seg>
         </u>
@@ -259,7 +259,7 @@
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg110">Në rregull.</seg>
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg111">A keni përgjigje të tjera?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-02-4.u34" ana="#regular" who="#AL_PERS_AbiGjilani">
+        <u xml:id="ParlaMint-AL_2025-12-02-4.u34" ana="#guest" who="#AL_PERS_AbiGjilani">
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg112">Jo, i nderuar.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-12-02-4.u35" ana="#chair" who="#AL_PERS_FatmirXhafaj">
@@ -291,7 +291,7 @@
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg122">Kush do të përgjigjet?</seg>
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg123">Po, zoti Gjilani.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-02-4.u38" ana="#regular" who="#AL_PERS_AbiGjilani">
+        <u xml:id="ParlaMint-AL_2025-12-02-4.u38" ana="#guest" who="#AL_PERS_AbiGjilani">
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg124">Përgjigjet mund t’jua kthejmë edhe me shkrim zyrtarisht, që të jemi edhe më të saktë në citimin e statistikave dhe të shifrave.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-12-02-4.u39" ana="#chair" who="#AL_PERS_FatmirXhafaj">
@@ -772,7 +772,7 @@
           </vocal>
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg415">Ne sugjerojmë...</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-02-4.u86" ana="#regular" who="#AL_PERS_AbiGjilani">
+        <u xml:id="ParlaMint-AL_2025-12-02-4.u86" ana="#guest" who="#AL_PERS_AbiGjilani">
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg416">Kriteret janë te neni 79, i nderuar. Motivimi, rregullat, kriteret dhe procedurat për dhënien e certifikatave përcaktohen në rregulloren e përgjithshme...</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-12-02-4.u87" ana="#chair" who="#AL_PERS_FatmirXhafaj">
@@ -796,13 +796,13 @@
           </vocal>
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg429">Nëntë muaj thotë Këshilli i Ministrave. A t'i bëjmë të gjitha gjashtë muaj?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-02-4.u88" ana="#regular" who="#AL_PERS_AbiGjilani">
+        <u xml:id="ParlaMint-AL_2025-12-02-4.u88" ana="#guest" who="#AL_PERS_AbiGjilani">
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg430">Duke qenë se rregullorja, që parashikohet në pikën dy, ka një spektër të gjerë mbulimi, pra fillon nga procedurat e brendshme të agjencisë deri te procedurat për transferime e të tjera, është lënë nëntë muaj. Rregullorja e përgjithshme e agjencisë tregon se si do të veprohet, duke filluar nga marrja e lejeve të personelit e të tjera. Pra, informacioni voluminoz dikton edhe kohën, e cila është menduar në formën e tillë, siç është edhe te ligji nr. 80/2020, ku afatet janë marrë mot a mot me dispozitat e ligjit nr. 80/2020 “Për Policinë e Burgjeve”.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-12-02-4.u89" ana="#chair" who="#AL_PERS_FatmirXhafaj">
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg431">Dakord, por kur është bërë ligji “Për Policinë e Burgjeve”, sepse edhe unë e kam gjetur, kur kam shkuar ministër atje, por para 25 vjetësh, rreth 25 vjet më parë ka qenë ligji... Pra, ka qenë në kushtet, kur ne nuk e kemi pasur këtë përvojë dhe tani që ne kemi këtë përvojë, kemi të gjitha këto agjenci që kanë rregullore... Ne kemi vetë SHKBB-në që ka një rregullore, që thjesht do të përshtatet. Gjithsesi, nëse duhen nëntë muaj për të bërë një rregullore...</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-02-4.u90" ana="#regular" who="#AL_PERS_AbiGjilani">
+        <u xml:id="ParlaMint-AL_2025-12-02-4.u90" ana="#guest" who="#AL_PERS_AbiGjilani">
           <seg xml:id="ParlaMint-AL_2025-12-02-4.seg432">Janë afate maksimale, por mund t'i bëjmë edhe më parë. Këto janë afate maksimale brenda të cilave duhet ta bëjmë.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-12-02-4.u91" ana="#chair" who="#AL_PERS_FatmirXhafaj">

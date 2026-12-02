@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-11-17-4" xml:lang="sq" ana="#parla.sitting #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-11-17-4" xml:lang="sq" ana="#parla.committee.standing #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2025-11-17</title>
-        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2025-11-17</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Nismat Qytetare, Bashkëpunimin dhe Mbikëqyrjen Institucionale, 2025-11-17</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Civic Initiatives, Cooperation and Institutional Oversight, 2025-11-17</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_NQBM" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -276,7 +276,7 @@
         <u xml:id="ParlaMint-AL_2025-11-17-4.u24" ana="#regular" who="#AL_PERS_IldaMemia">
           <seg xml:id="ParlaMint-AL_2025-11-17-4.seg146">asistente e kryetares së Autoritetit për Informimin mbi Dokumentet e ish-Sigurimit të Shtetit</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-4.u25" ana="#regular" who="#AL_PERS_MigenaDemirxhi">
+        <u xml:id="ParlaMint-AL_2025-11-17-4.u25" ana="#regular" who="#AL_PERS_MigenaDemirxhiu">
           <seg xml:id="ParlaMint-AL_2025-11-17-4.seg147">zëdhënëse e Autoritetit për Informimin mbi Dokumentet e ish-Sigurimit të Shtetit</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-4.seg148">Vilma Gjata Çausholli – përgjegjëse e Sektorit të Analizës së Buxhetit Qendror në Ministrinë e Financave</seg>
         </u>

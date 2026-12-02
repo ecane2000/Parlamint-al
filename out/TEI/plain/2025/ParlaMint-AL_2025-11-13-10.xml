@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-11-13-10" xml:lang="sq" ana="#parla.sitting #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-11-13-10" xml:lang="sq" ana="#parla.committee.standing #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2025-11-13</title>
-        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2025-11-13</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Çështjet e Brendshme dhe të Mbrojtjes, 2025-11-13</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Internal Affairs and Defence, 2025-11-13</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_KCBM" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -100,16 +100,16 @@
         <u xml:id="ParlaMint-AL_2025-11-13-10.u6" ana="#guest" who="#AL_PERS_EmirianaSako">
           <seg xml:id="ParlaMint-AL_2025-11-13-10.seg6">kryetare e Shoqatës Kombëtare të Bashkive të Shqipërisë</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-10.u7" ana="#regular" who="#AL_PERS_JosifGorrea">
+        <u xml:id="ParlaMint-AL_2025-11-13-10.u7" ana="#guest" who="#AL_PERS_JosifGorrea">
           <seg xml:id="ParlaMint-AL_2025-11-13-10.seg7">kryetar i Bashkisë së Divjakës</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-10.u8" ana="#regular" who="#AL_PERS_AdelinaFarriçi">
+        <u xml:id="ParlaMint-AL_2025-11-13-10.u8" ana="#guest" who="#AL_PERS_AdelinaFarriçi">
           <seg xml:id="ParlaMint-AL_2025-11-13-10.seg8">drejtore ekzekutive e Shoqatës Kombëtare të Bashkive të Shqipërisë</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-10.u9" ana="#regular" who="#AL_PERS_QerimIsmailaj">
+        <u xml:id="ParlaMint-AL_2025-11-13-10.u9" ana="#guest" who="#AL_PERS_QerimIsmailaj">
           <seg xml:id="ParlaMint-AL_2025-11-13-10.seg9">kryetar i Bashkisë së Mallakastrës</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-10.u10" ana="#regular" who="#AL_PERS_AlketaDaja">
+        <u xml:id="ParlaMint-AL_2025-11-13-10.u10" ana="#guest" who="#AL_PERS_AlketaDaja">
           <seg xml:id="ParlaMint-AL_2025-11-13-10.seg10">menaxhere programesh në Shoqatën Kombëtare të Bashkive të Shqipërisë</seg>
           <note type="comment">Pas pushimit.</note>
         </u>
@@ -200,7 +200,7 @@
           <seg xml:id="ParlaMint-AL_2025-11-13-10.seg72">Nga shoqatat, kush ka diçka për të shtuar?</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-10.seg73">Po, zonja Farrici.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-10.u20" ana="#regular" who="#AL_PERS_AdelinaFarrici">
+        <u xml:id="ParlaMint-AL_2025-11-13-10.u20" ana="#guest" who="#AL_PERS_AdelinaFarriçi">
           <seg xml:id="ParlaMint-AL_2025-11-13-10.seg74">Atëherë, ne bashkë jemi dhe do të përpiqem të mos përsëris asgjë nga ato që tha kryetarja e shoqatës, por t’i bie shkurt.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-10.seg75">E para, për ne është shumë pozitive që buxheti për qeverisjen lokale është me rritje dhe kemi një rritje 9%. Është zbatuar ligji për financat lokale, që të mos jetë më pak se viti i kaluar dhe jo më pak se 1% e GDP-së, por përsëri ne jemi në kushtet për të kërkuar më shumë, për ofrimin e funksioneve me standardet e kërkuara, aq më tepër në situatën në të cilën gjendemi, ku pushteti lokal ka përgjegjësinë e implementimit të 70% të asquis-së, e cila ka për të plotësuar standarde për shumë funksione.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-10.seg76">Kështu që, një nga rekomandimet që japim ne, si shoqatë, meqenëse ligji nr.68 për financat vendore e ka të përcaktuar që shuma totale e fondeve për t’iu ndarë njësive të vetëqeverisjes vendore të jetë jo më pak se 1% e GDP-së, është respektuar vlera 1%, por ne do të donim që kjo të mos shërbejë si tavan, por të shërbejë si dysheme dhe le të jepet sinjali qysh këtë vit, duke e rritur qoftë edhe me 0,1%. Le të jepet sinjali që vit pas viti kjo përqindje do të fillojë të rritet. Jo më kot është vendosur kjo dysheme, që vit pas viti ne ta rrisim përqindjen që kalon për pushtetin lokal, si transfertë e përgjithshme e pakushtëzuar.</seg>
@@ -250,7 +250,7 @@
           <seg xml:id="ParlaMint-AL_2025-11-13-10.seg105">Faleminderit, zoti Haxhimali!</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-10.seg106">Fjala është për zotin Gorrea.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-10.u24" ana="#regular" who="#AL_PERS_JosifGorrea">
+        <u xml:id="ParlaMint-AL_2025-11-13-10.u24" ana="#guest" who="#AL_PERS_JosifGorrea">
           <seg xml:id="ParlaMint-AL_2025-11-13-10.seg107">Faleminderit!</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-10.seg108">Kënaqësi që jam sot këtu, zoti kryetar!</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-10.seg109">Të nderuar anëtarë,</seg>
@@ -267,7 +267,7 @@
           <seg xml:id="ParlaMint-AL_2025-11-13-10.seg118">Faleminderit, zoti Gorrea!</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-10.seg119">Zoti Ismailaj keni edhe ju diçka për të shtuar?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-10.u26" ana="#regular" who="#AL_PERS_QerimIsmailaj">
+        <u xml:id="ParlaMint-AL_2025-11-13-10.u26" ana="#guest" who="#AL_PERS_QerimIsmailaj">
           <seg xml:id="ParlaMint-AL_2025-11-13-10.seg120">Faleminderit, kryetar!</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-10.seg121">Përshëndetje të gjithëve!</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-10.seg122">Tashmë është fakt që mbështetja për pushtetin vendor nga viti në vit ka pasur një rritje të konsiderueshme, sepse rritja me 9% nga viti i kaluar nuk është një rritje e vogël. Natyrisht, nevojat e bashkive janë gjithmonë në rritje dhe sa më shumë është gjithmonë më mirë.</seg>

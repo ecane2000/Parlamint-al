@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-10-07-2" xml:lang="sq" ana="#parla.sitting #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-10-07-2" xml:lang="sq" ana="#parla.committee.standing #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2025-10-07</title>
-        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2025-10-07</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Çështjet Ligjore dhe Administratën Publike / Komisioni për Nismat Qytetare, Bashkëpunimin dhe Mbikëqyrjen Institucionale, 2025-10-07</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Legal Affairs and Public Administration / Committee on Civic Initiatives, Cooperation and Institutional Oversight, 2025-10-07</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_CLAP #AL_ORG_PARL_COM_NQBM" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -39,7 +39,7 @@
       <sourceDesc>
         <bibl>
           <title type="main" xml:lang="sq">Procesverbal i Kuvendit të Shqipërisë</title>
-          <idno type="URI">https://www.kuvendi.gov.al/</idno>
+          <idno type="URI">https://kuvendiwebfiles.blob.core.windows.net/webfiles/202510210842103336Mbledhje_e_perbashket_Ligje_nisma_qytetare_7.10.2025_002_.pdf</idno>
           <date when="2025-10-07">2025-10-07</date>
         </bibl>
       </sourceDesc>
@@ -544,7 +544,7 @@
         <u xml:id="ParlaMint-AL_2025-10-07-2.u63" ana="#regular" who="#AL_PERS_UlsiManja">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg263">Faleminderit, zoti Strazimiri!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-10-07-2.u64" ana="#regular" who="#AL_PERS_IlrjanCelibashi">
+        <u xml:id="ParlaMint-AL_2025-10-07-2.u64" ana="#guest" who="#AL_PERS_IlirjanCelibashi">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg264">Ndjesë!</seg>
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg265">Nuk jam në pozitën për të debatuar, por thjesht për saktësi: është e qartë se nuk ka qenë proces i lehtë, sepse nivelet e sigurisë që ne aplikuam për procesin e regjistrimit, nuk e bënin atë të thjeshtë, por, përtej kësaj, jemi te kjo shifër. Kjo është një gjë që mund të verifikohet lehtësisht.</seg>
         </u>
@@ -625,37 +625,37 @@
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg312">Mungojnë:</seg>
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg313">Ermal Elezi, Onid Bejleri dhe Belind Këlliçi Të ftuar:</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-10-07-2.u78" ana="#regular" who="#AL_PERS_GentianaSula">
+        <u xml:id="ParlaMint-AL_2025-10-07-2.u78" ana="#guest" who="#AL_PERS_GentianaSula">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg314">kryetare e Autoritetit të Dosjeve për Informimin mbi Dokumentet e ish-Sigurimit të Shtetit</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-10-07-2.u79" ana="#regular" who="#AL_PERS_AltinHoxha">
+        <u xml:id="ParlaMint-AL_2025-10-07-2.u79" ana="#guest" who="#AL_PERS_AltinHoxha">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg315">anëtar në Autoritetin për Informimin mbi Dokumentet e ish-Sigurimit të Shtetit Shtetit Shtetit</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-10-07-2.u80" ana="#regular" who="#AL_PERS_AlbertNikolla">
+        <u xml:id="ParlaMint-AL_2025-10-07-2.u80" ana="#guest" who="#AL_PERS_AlbertNikolla">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg316">anëtar në Autoritetin për Informimin mbi Dokumentet e ish-Sigurimit të</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-10-07-2.u81" ana="#regular" who="#AL_PERS_GjergjMarku">
+        <u xml:id="ParlaMint-AL_2025-10-07-2.u81" ana="#guest" who="#AL_PERS_GjergjMarku">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg317">anëtar në Autoritetin për Informimin mbi Dokumentet e ish-Sigurimit të</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-10-07-2.u82" ana="#regular" who="#AL_PERS_SkënderVrioni">
+        <u xml:id="ParlaMint-AL_2025-10-07-2.u82" ana="#guest" who="#AL_PERS_SkënderVrioni">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg318">anëtar në Autoritetin për Informimin mbi Dokumentet e ish-Sigurimit të Shtetit</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-10-07-2.u83" ana="#regular" who="#AL_PERS_SofiNoti">
+        <u xml:id="ParlaMint-AL_2025-10-07-2.u83" ana="#guest" who="#AL_PERS_SofiNoti">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg319">sekretare e Përgjithshme e Autoritetit për Informimin mbi Dokumentet e ish-Sigurimit të Shtetit</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-10-07-2.u84" ana="#regular" who="#AL_PERS_ErmiraShtino">
+        <u xml:id="ParlaMint-AL_2025-10-07-2.u84" ana="#guest" who="#AL_PERS_ErmiraShtino">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg320">drejtoreshë e Përgjithshme në Autoritetin për Informimin mbi Dokumentet e ish-Sigurimit të Shtetit</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-10-07-2.u85" ana="#regular" who="#AL_PERS_MimozaZeneli">
+        <u xml:id="ParlaMint-AL_2025-10-07-2.u85" ana="#guest" who="#AL_PERS_MimozaZeneli">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg321">drejtoreshë e Shërbimeve të Brendshme dhe Financës në Autoritetin për Informimin mbi Dokumentet e ish-Sigurimit të Shtetit</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-10-07-2.u86" ana="#regular" who="#AL_PERS_MigenaDemirxhiu">
+        <u xml:id="ParlaMint-AL_2025-10-07-2.u86" ana="#guest" who="#AL_PERS_MigenaDemirxhiu">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg322">zëdhënëse në Autoritetin për Informimin mbi Dokumentet e ish-Sigurimit të Shtetit</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-10-07-2.u87" ana="#regular" who="#AL_PERS_LilianaÇoçoli">
+        <u xml:id="ParlaMint-AL_2025-10-07-2.u87" ana="#guest" who="#AL_PERS_LilianaÇoçoli">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg323">drejtoreshë e Verifikimi të Figurave në Autoritetin për Informimin mbi Dokumentet e ish-Sigurimit të Shtetit</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-10-07-2.u88" ana="#regular" who="#AL_PERS_IldaMemia">
+        <u xml:id="ParlaMint-AL_2025-10-07-2.u88" ana="#guest" who="#AL_PERS_IldaMemia">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg324">asistente e Kryetares së Autoritetit për Informimin mbi Dokumentet e ish-Sigurimit të Shtetit</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-10-07-2.u89" ana="#regular" who="#AL_PERS_UlsiManja">
@@ -671,7 +671,7 @@
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg334">Do të ishim më tepër të interesuar të fokusoheshit tek ajo që ju nuk keni arritur të bëni për vitin 2024, në lidhje me të cilën kërkohet ndihma e këtij komisioni, por edhe e Kuvendit të Shqipërisë.</seg>
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg335">Gjithsesi, fjala për ju, zonja Sula!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-10-07-2.u90" ana="#regular" who="#AL_PERS_GentianaSula">
+        <u xml:id="ParlaMint-AL_2025-10-07-2.u90" ana="#guest" who="#AL_PERS_GentianaSula">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg336">I nderuar kryetar i Komisionit të Ligjeve!</seg>
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg337">Të nderuar deputetë, përfaqësues të të dyja komisioneve!</seg>
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg338">Ju falënderojmë për këtë seancë, dhe njëkohësisht, në emër të të gjithë anëtarëve dhe të grupit që kam sjellë me vete, dëshirojmë t’ju urojmë punë të mbarë në këtë sesion. Njëkohësisht, urime edhe për deputetët e rinj, që i janë bashkuar Kuvendit.</seg>
@@ -766,7 +766,7 @@
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg408">Faleminderit, zonja Çaushi!</seg>
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg409">Zonja Sulaj, ju do të përgjigjeni?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-10-07-2.u96" ana="#regular" who="#AL_PERS_GentianaSula">
+        <u xml:id="ParlaMint-AL_2025-10-07-2.u96" ana="#guest" who="#AL_PERS_GentianaSula">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg410">Do të përgjigjem shkurt, sepse nuk e di nëse është kuptuar që skanimi vjen pasi bëhet deklasifikimi dhe deklasifikimet kanë ritmin e vet. Ne kemi filluar me skanimet e një fondi të paklasifikuar, që bëhet shpejt, ndërkohë që presim të deklasifikohet një fond, që më pas të mund të skanohet. Synimi ynë është që brenda mandatit të jetë çdo gjë e deklasifikuar dhe e skanuar. Pra, do të ecet me këtë mënyrë.</seg>
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg411">Për sa u përket deklasifikimeve, do të flasim pak më gjatë me zotin ...</seg>
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg412">Bile, a mund të jetë tani momenti për ta diskutuar, sepse kemi pasur disa ngërçe?</seg>
@@ -778,7 +778,7 @@
           </vocal>
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg414">Fjalën e ka zoti Hoxha, shumë shkurt, për deklasifikimin.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-10-07-2.u98" ana="#regular" who="#AL_PERS_AltinHoxha">
+        <u xml:id="ParlaMint-AL_2025-10-07-2.u98" ana="#guest" who="#AL_PERS_AltinHoxha">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg415">Faleminderit!</seg>
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg416">Ideja e ndryshimeve ligjore të bëra në vitin 2022 në ligjin nr. 45/2015 ishte që procesi i deklasifikimit të liberalizohej dhe, në fakt, ligji shprehet që këto dokumente nuk vlerësohen më si dokumente të klasifikuara. Në rast se gjatë punës sonë ne vlerësojmë se këto dokumente kanë rëndësi apo cenojnë sigurinë kombëtare, atëherë mund të ndodhë procesi i rivlerësimit të tyre dhe mund të riklasifikohen.</seg>
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg417">Më pas ndryshoi ligji i informacionit të klasifikuar. Lidhur me këtë pikë, ligji i informacionit të klasifikuar, në nenin 22, e thotë qartë: “Konsiderohen të deklasifikuara të gjitha dokumentet e ish-Sigurimit të Shtetit. Përjashtim nga ky deklasifikim bëjnë vetëm ato dokumente që kanë të bëjnë me marrëdhëniet ndërshtetërore”. Për këto vazhdon të ruhet akoma klasifikimi i tyre.</seg>
@@ -793,14 +793,14 @@
           </vocal>
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg422">Riklasifikimit.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-10-07-2.u100" ana="#regular" who="#AL_PERS_GentianaSula">
+        <u xml:id="ParlaMint-AL_2025-10-07-2.u100" ana="#guest" who="#AL_PERS_GentianaSula">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg423">Zoti kryetar, ideja është që nuk mund t’i trajtojmë dokumentet e ish-Sigurimit të Shtetit si dokumente që kanë të njëjtën peshë me ato që prodhohen sot për sigurinë kombëtare. Kështu që, e kemi vrarë mendjen ...</seg>
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg424">Gjithsesi, ne do t’i zbatojmë ligjet dhe rekomandimet e institucionit mbikëqyrës për sigurinë, që është AKSIK-u, por jemi të bindur që duhet bërë patjetër një ndryshim ligjor që të dallojë. Kemi qenë më fleksibël dhe më rehat në procese më përpara. Dy ndryshimet u bënë që të na lehtësonin procesin, por, në fakt, na janë kthyer në bumerang, në lojëra fjalësh. Ne kemi marrë qasjen konservatore, do t’i bëjmë ashtu siç mund të bëhen me këtë kuadër ligjor, por, siç e keni edhe në shkresë ...</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-10-07-2.u101" ana="#regular" who="#AL_PERS_UlsiManja">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg425">A ka përplasje ligji juaj me ligjin e informacionit të klasifikuar?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-10-07-2.u102" ana="#regular" who="#AL_PERS_GentianaSula">
+        <u xml:id="ParlaMint-AL_2025-10-07-2.u102" ana="#guest" who="#AL_PERS_GentianaSula">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg426">Po. Institucionet e sotme, qoftë ligji, qoftë, VKM-ja, trajtojnë dokumentet që prodhohen për sigurinë kombëtare sot. Tani, ne jemi kthyer në një standard shumë të rëndë për aq trashëgimi të madhe sa kemi, miliona faqe, po të bëjmë procedurat që kërkon shteti sot. Pra, është një proces që na merr shumë kohë. Besojmë se kjo është çështje teknike dhe do ta vlerësonim shumë nëse do ta zgjidhim bashkë.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-10-07-2.u103" ana="#regular" who="#AL_PERS_UlsiManja">
@@ -819,7 +819,7 @@
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg435">Faleminderit, zoti Bylykbashi!</seg>
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg436">Zonja Sula.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-10-07-2.u106" ana="#regular" who="#AL_PERS_GentianaSula">
+        <u xml:id="ParlaMint-AL_2025-10-07-2.u106" ana="#guest" who="#AL_PERS_GentianaSula">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg437">U ngritën disa çështje, dhe të falënderoj, i nderuar, që ngrite çështje që edhe ne na kanë shqetësuar. Për shembull, pyetja e parë që bëtë ju lidhej me ndjeshmërinë që ka publiku ose se si ndihemi ne si institucion. Ne po bëjmë ç’është e mundur që të shkojmë te publiku sipas grup-moshave, ndryshe te grup-moshat e të rriturve, ndryshe te fëmijët, por në këtë pikë kërkohet ndihmë nga ju, sepse ne e dimë se ku duam të shkojmë. Ne kemi platformën “Mediateka” për mësimdhënien elektronike, por kërkojmë burime, madje i kemi kërkuar që në planin buxhetor afatmesëm. Buxheti do të vijë këtu për diskutim dhe shpresoj shumë që të na mirëkuptoni që këto gjëra kërkojnë edhe burime të posaçme. Ne tashmë e dimë se ku duam të shkojmë, partneritetet i kemi, do të bëjmë edhe më shumë, por natyrisht që kërkohen burime.</seg>
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg438">Një ndër gjërat që do të doja të ngrija, në raport edhe me këtë që thatë ju, është se, për shembull, vihet re që ka një dezinformim në mediet sociale duke përdorur video të propagandës diktatoriale. Besoj se i keni parë dhe e keni vënë re që ka glorifikim të diktatorit, ka glorifikim të “fitoreve”. Ne, aty ku punojmë, e dimë mirë se çfarë kostosh njerëzore ka një minierë në Spaç, sepse, për shembull, ne kemi zbardhur produktet e punës në Spaç, kemi zbardhur faktin që sot të dënuarit nuk marrin as pagën e punës së papaguar, as pensionet. Domethënë, ne i kemi sjellë këtu në Kuvend dhe prapë do t’i sjellim, por çfarëdo që bëjmë ne, një dezinformim i tillë duket që është i fuqishëm. Ne i jemi drejtuar edhe Komisionit për Dezinformimin këtu dhe, duke parë edhe Strategjinë Kombëtare për Sigurinë, që tashmë ka kaluar në ligj në vitin 2024, mendojmë se çdo fushatë dezinformimi që glorifikon diktaturën është kundër interesit kombëtar, sipas vetë ligjeve të Shqipërisë (s’po përmend rezolutat e vitit 2006 dhe vitit 2016, as nuk po them se çfarë thotë Parlamenti Europian për sistemet totalitare). Unë besoj se nuk bëhet fjalë vetëm për ish-Sigurimin e Shtetit, por për një ideologji kundërnjerëzore. Këtu mund të flasim sa të duam: ta luftojmë nostalgjinë, ta luftojmë mohimin e krimit, ta luftojmë dezinformimin, por të gjitha këto ne i dimë si bëhen, prandaj, ju lutem, na ndihmoni për çdo iniciativë, për çdo propozim! Ligji na ka dhënë mundësinë që ne të bëjmë propozime ligjore, të cilat i kemi sjellë, madje i sjellim disa herë brenda vitit.</seg>
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg439">Për shembull, sa u përket kurrikulave, natyrisht, ne nuk do të zëvendësojmë Ministrinë e Arsimit, por ne do të bëjmë aq sa kemi në dorë. Jemi lidhur me marrëveshje...</seg>
@@ -836,7 +836,7 @@
         <u xml:id="ParlaMint-AL_2025-10-07-2.u107" ana="#regular" who="#AL_PERS_UlsiManja">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg443">Zoti Nikolla, ju lutem, shumë shkurt, sepse kanë pyetje edhe disa kolegë.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-10-07-2.u108" ana="#regular" who="#AL_PERS_GentianaSula">
+        <u xml:id="ParlaMint-AL_2025-10-07-2.u108" ana="#guest" who="#AL_PERS_GentianaSula">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg444">Ju lutem, mos na e shkurtoni kohën! Ne shyqyr që erdhëm!</seg>
           <vocal type="interruption">
             <desc>Ndërhyrje pa mikrofon.</desc>
@@ -849,7 +849,7 @@
           </vocal>
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg446">Jo, kanë ndodhur shumë gjëra, por bëjmë të njëjtat pyetje sa herë vjen.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-10-07-2.u110" ana="#regular" who="#AL_PERS_AlbertNikolla">
+        <u xml:id="ParlaMint-AL_2025-10-07-2.u110" ana="#guest" who="#AL_PERS_AlbertNikolla">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg447">Përshëndetje të gjithëve!</seg>
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg448">Përshëndetje, zoti kryetar!</seg>
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg449">Unë mendoj se ajo që tha pak më parë zoti Bylykbashi është shumë interesante, por është edhe e ndërlidhur, e ndërthur, në mënyrë perfekte me ligjin organik që kemi ne, që ka të bëjë me edukimin.</seg>
@@ -862,7 +862,7 @@
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg454">Pra, ju me siguri keni të dhëna që duhet të jenë rrëqethëse, pra edhe si shifra, edhe si statistikë. Mundet që studimi, pra kërkimi shkencor të çojë edhe në konkluzione, por të dhënat që keni ju, nëse lexohen... Për shembull, ne sot kemi mitin e 28 mijë dëshmorëve, që nuk janë aq. Askush nuk bën kërkim për këtë, por është krijuar një mit, ndërkohë që shifra e personave të dënuar, të vrarë dhe të tjerë me radhë nga regjimi komunist e kapërcen shifrën reale të Luftës së Dytë Botërore dhe është më e tmerrshme, është edhe më e hidhur, sepse është brendapërbrenda nesh. Por edhe pa bërë shumë studime, vetëm duke dhënë shifra njerëzit kuptojnë që ishte një regjim që nuk mund të glorifikohet, që ata të cilët vazhdojnë dhe përhapin propagandë, qoftë edhe duke dezinformuar, kanë një qëllim tjetër, nuk është histori nostalgjie. Vetëm tani vonë, ne parlamentarëve na është shpërndarë si një figurë që duhet nderuar, që ka lindur në muajin tetor, pra që duhet nderuar Enver Hoxha, duhet kujtuar (ka ardhur nëpër e-mail-et e deputetëve). E pamenduar 10, 15 apo 20 vjet më parë. Kemi ardhur te kjo pjesë.</seg>
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg455">Pra, po të nxirren shifrat, po të thuhen fakte, qoftë edhe pa asnjë studim, por ashtu siç kanë ndodhur, ata që fillojnë dhe lexojnë, në faza të ndryshme kuptojnë që ishte regjim monstruoz, kriminal. Duhet të shkëputemi nga çdo gjë që e reflekton atë. Sot ende ka debat nëse duhet apo s’duhet t’i ndalojmë simbolet e komunizmit në Shqipëri! Shtetet e tjera e kanë me ligj; përvese e kanë të ndaluar, kanë edhe penalizmi për to, përfshirë atë penal, jo vetëm administrativ. Te ne ende diskutohet dhe mbahet në sirtar 3 vjet ligji për lustracionin.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-10-07-2.u112" ana="#regular" who="#AL_PERS_GentianaSula">
+        <u xml:id="ParlaMint-AL_2025-10-07-2.u112" ana="#guest" who="#AL_PERS_GentianaSula">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg456">Ju e përmendët dhe ne e kemi vënë re që ka bërë bujë fakti që është vënë figura e diktatorit Hoxha si figurë për t’u nderuar në tetor. Nëse ju, si Kuvend, zoti kryetar, do të sillnit figurën e Enver Hoxhës për ta verifikuar tek Autoriteti ynë, ne do të përdornim standardin e ligjit, i cili në këto raste do t’ju informonte për prezencën e vendimmarrjes së diktatorit Hoxha...</seg>
           <vocal type="interruption">
             <desc>Ndërhyrje pa mikrofon.</desc>
@@ -887,7 +887,7 @@
           </vocal>
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg464">Gjithsesi, Kuvendi do të duhet t’i mbledhë këto gjëra aty ku duhet fokusuar puna, se do të vijë të raportojë pas pak ditësh edhe ai këtu, dhe ai kërkon të njëjtat gjëra, duke thënë se po studion të kaluarën...</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-10-07-2.u114" ana="#regular" who="#AL_PERS_GentianaSula">
+        <u xml:id="ParlaMint-AL_2025-10-07-2.u114" ana="#guest" who="#AL_PERS_GentianaSula">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg465">Më falni që po ju ndërpres, por nga më shumë se 100 vjet shtet shqiptar, gjysma është një periudhë shumë e rëndësishme, nuk është vetëm sigurimi, por është raporti i shtetit me individin në çdo sektor dhe është shumë e gjerë si çështje! Pra, lidhet me vetë ne, është identitare, dhe me shumë gjëra.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-10-07-2.u115" ana="#regular" who="#AL_PERS_UlsiManja">
@@ -909,7 +909,7 @@
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg477">Faleminderit, zoti Blushi!</seg>
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg478">Do t’ju lutesha që për pyetjet personale, sepse këtu jeni për të raportuar për veprimtarinë e Autoritetit për Informimin mbi dokumentet e Ish-Sigurimit të Shtetit për vitin 2024 dhe të gjithë si anëtarë keni marrë një votë nga Kuvendi i Shqipërisë në momentin e emërimit, ta vlerësoni ju nëse do t’u përgjigjeni ose jo. Merrini me radhë pyetjet dhe në fund mund ta merrni fjalën për pyetjet që janë personale. Pra, fillimisht mund t’u përgjigjeni pyetjeve që lidhen thelbësisht me veprimtarinë e Autoritetit, zonja Sula, pastaj mund t’u përgjigjeni edhe pyetjeve personale.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-10-07-2.u118" ana="#regular" who="#AL_PERS_GentianaSula">
+        <u xml:id="ParlaMint-AL_2025-10-07-2.u118" ana="#guest" who="#AL_PERS_GentianaSula">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg479">Së pari, për pyetjen se sa deputetë e kanë bërë verifikimin e figurës, pyeta kolegen time, drejtoreshën e Verifikimit të Figurave, e cila më tha se 6 veta kanë ardhur në mënyrë individuale për të bërë verifikim figure. A kemi ne mundësi si Autoritet?! E kemi përdorur atë mundësi, sepse u jemi drejtuar me shkresë të gjitha partive, duke i edukuar përmes formularëve, kemi bërë edhe propozimet ligjore që të jetë i detyrueshëm verifikimi, kaq kemi arritur...</seg>
           <vocal type="interruption">
             <desc>Ndërhyrje pa mikrofon.</desc>
@@ -933,7 +933,7 @@
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg491">Faleminderit, zonja Sula!</seg>
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg492">Fjalën e ka zoti Nikolla.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-10-07-2.u120" ana="#regular" who="#AL_PERS_AlbertNikolla">
+        <u xml:id="ParlaMint-AL_2025-10-07-2.u120" ana="#guest" who="#AL_PERS_AlbertNikolla">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg493">Falënderoj zotin Blushi, për pyetjen, por nuk e kuptova shumë qartë!</seg>
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg494">Unë jam profesor në universitet, jap mësim edhe në dy universitete italiane, kam botuar 3 libra në Itali; jam në proces botimi dhe në kontakt me autoritetet për të botuar edhe 2 libra në Poloni dhe në Rumani. Kjo është puna ime, të cilën ma garanton Kushtetuta: të kem liri mendimi dhe liri shprehjeje.</seg>
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg495">Për ato që tha zoti Blushi, i sugjeroj që t’i hedhë një sy nenit 9 të ligjit për Autoritetin e Dosjeve, pasi unë i përmbush në mënyrë perfekte të gjitha kriteret e këtij ligji. Përpara se të zgjidhesha nga Kuvendi i Shqipërisë, kam dhënë dorëheqjen nga Këshilli Bashkiak i Tiranës dhe nga anëtarësia e Partisë Socialiste, ku kam qenë përgjegjës për medien në Bashkinë e Tiranës. Pra, unë nuk shikoj askund asnjë lloj mospërputhje personale. Këtë e them jo për faktin se unë mund të dëmtohem dhe të largohem nga kjo punë, pasi kam gati një kontratë pune me universitetin shtetëror sapo të largohem nga këtu, pra nuk është çështje pune, është çështje morali, për të thënë që unë e përmbush në mënyrë perfekte, madje, pa mendjemadhësi, do të thosha se jam i mbikualifikuar për këtë vend pune ku jam.</seg>
@@ -950,7 +950,7 @@
             <desc>Ndërhyrje pa mikrofon.</desc>
           </vocal>
         </u>
-        <u xml:id="ParlaMint-AL_2025-10-07-2.u122" ana="#regular" who="#AL_PERS_AltinHoxha">
+        <u xml:id="ParlaMint-AL_2025-10-07-2.u122" ana="#guest" who="#AL_PERS_AltinHoxha">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg500">Lidhur me konstatimin e zotit Blushi...</seg>
           <vocal type="interruption">
             <desc>Ndërhyrje pa mikrofon.</desc>
@@ -974,7 +974,7 @@
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg511">Faleminderit, zoti Strazimiri!</seg>
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg512">Fjalën e ka zonja Sula.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-10-07-2.u126" ana="#regular" who="#AL_PERS_GentianaSula">
+        <u xml:id="ParlaMint-AL_2025-10-07-2.u126" ana="#guest" who="#AL_PERS_GentianaSula">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg513">ISKK-ja është partner i çmuar, ka qenë dera e parë ku kam trokitur që kur kam filluar punën. Kemi një marrëveshje bashkëpunimi (e kam me vete) që në 2017-ën. Gjatë vitit 2024 kemi...</seg>
           <vocal type="interruption">
             <desc>Ndërhyrje pa mikrofon.</desc>
@@ -1019,7 +1019,7 @@
           </vocal>
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg530">Fjala për zonjën Sula.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-10-07-2.u129" ana="#regular" who="#AL_PERS_GentianaSula">
+        <u xml:id="ParlaMint-AL_2025-10-07-2.u129" ana="#guest" who="#AL_PERS_GentianaSula">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg531">Pyetja qëndron. Ne ju thamë: ka limite të asaj që ne duam të ndodhi dhe të asaj që ndodh.</seg>
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg532">Kur vjen puna te pushteti vendor, që ju e ngritët me të drejtë, janë 60 e ca bashki, natyrisht, ne nuk mund të kontrollojmë dot çdo emër rruge...</seg>
           <vocal type="interruption">
@@ -1033,7 +1033,7 @@
         <u xml:id="ParlaMint-AL_2025-10-07-2.u130" ana="#regular" who="#AL_PERS_GentStrazimiri">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg534">Për të gjitha këto fenomene, që janë jashtë vullnetit tuaj, pra nuk e keni ju përgjegjësi se si i vendosin emrat e rrugëve kryetarët e bashkive apo këshillat bashkiakë, sigurisht që nuk ju vura juve përgjegjësi për këtë. Ajo që kërkova ishte: a keni pasur ndonjë reagim publik, në përmbushje të funksionit që keni dhe të buxhetit që merrni? Nëse jo, a mendoni që ka ardhur koha të ketë një reagim publik për t’i treguar kësaj shoqërie që po harxhojmë lekë që kjo të mos ndodhë, në një kohë që po harxhojmë lekë të tjera që kjo të përsëritet? Pra, a keni pasur reagim publik dhe a mendoni se do të keni?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-10-07-2.u131" ana="#regular" who="#AL_PERS_GentianaSula">
+        <u xml:id="ParlaMint-AL_2025-10-07-2.u131" ana="#guest" who="#AL_PERS_GentianaSula">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg535">Po, kam pasur reagim personal, por si institucion kemi një ligj...</seg>
           <vocal type="interruption">
             <desc>Ndërhyrje pa mikrofon.</desc>
@@ -1074,7 +1074,7 @@
             <desc>Ndërhyrje pa mikrofon.</desc>
           </vocal>
         </u>
-        <u xml:id="ParlaMint-AL_2025-10-07-2.u134" ana="#regular" who="#AL_PERS_GentianaSula">
+        <u xml:id="ParlaMint-AL_2025-10-07-2.u134" ana="#guest" who="#AL_PERS_GentianaSula">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg549">Nuk është kaq e thjeshtë, sepse neni 10 thotë që kryetari përfaqëson institucionin me të tretët, pra zëri i institucionit jam unë, por, kur vjen puna për vendimet tona, është neni 9. Pra, është kompetenca: informo për dokumentet dhe rri aty. Kemi pasur debate dhe, sa herë kam dashur të bëj deklarim publik, e kam bërë në emrin tim, sepse nuk është në fushën e veprimit...</seg>
           <vocal type="interruption">
             <desc>Ndërhyrje pa mikrofon.</desc>
@@ -1090,7 +1090,7 @@
         <u xml:id="ParlaMint-AL_2025-10-07-2.u136" ana="#regular" who="#AL_PERS_GentStrazimiri">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg552">A mendoni se personi apo instanca që dje ka përkujtuar Enver Hoxhën në faqen e Kuvendit, e bën këtë se nuk është i informuar dhe nuk ka kërkuar informacion se cili është Enver Hoxha në Autoritetin e Dosjeve? Pra, është një lapsus për shkak të injorancës që ka mbi bazën e dokumentacionit, apo mendoni se është një veprim i qëllimshëm që ka dashur ta bëjë, edhe pse e di shumë mirë se kush është Enver Hoxha? A mendoni se është për shkak të mosinformimit, apo është vullnet i pastër, që ju bie juve? Po ose jo.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-10-07-2.u137" ana="#regular" who="#AL_PERS_GentianaSula">
+        <u xml:id="ParlaMint-AL_2025-10-07-2.u137" ana="#guest" who="#AL_PERS_GentianaSula">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg553">Mendoj se të nderosh Enver Hoxhën, do të thotë të mos nderosh viktimat.</seg>
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg554">Nuk e mendoj se është e qëllimshme, shpresoj shumë që nuk është e qëllimshme...</seg>
           <vocal type="interruption">
@@ -1117,7 +1117,7 @@
           </vocal>
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg560">Janë bërë me shkrim, do t’i komunikosh dhe përsëri të njëjtin rezultat do të kesh.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-10-07-2.u139" ana="#regular" who="#AL_PERS_SkënderVrioni">
+        <u xml:id="ParlaMint-AL_2025-10-07-2.u139" ana="#guest" who="#AL_PERS_SkënderVrioni">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg561">Nuk kam marrë përgjigje, prandaj po i ribëj pyetjet.</seg>
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg562">Kërkesa e parë lidhet me kërkesën për ndryshimin e pagës së anëtarëve të Autoritetit.</seg>
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg563">Kërkesa e dytë lidhet me rregullimin e shërbimit të transportit për anëtarët e Autoritetit.</seg>
@@ -1128,39 +1128,39 @@
         <u xml:id="ParlaMint-AL_2025-10-07-2.u140" ana="#regular" who="#AL_PERS_UlsiManja">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg567">Skënder, të lutem...</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-10-07-2.u141" ana="#regular" who="#AL_PERS_SkënderVrioni">
+        <u xml:id="ParlaMint-AL_2025-10-07-2.u141" ana="#guest" who="#AL_PERS_SkënderVrioni">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg568">Duhet të na dëgjoni.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-10-07-2.u142" ana="#regular" who="#AL_PERS_UlsiManja">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg569">Nuk është ky qëllimi i këtij informimi...</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-10-07-2.u143" ana="#regular" who="#AL_PERS_SkënderVrioni">
+        <u xml:id="ParlaMint-AL_2025-10-07-2.u143" ana="#guest" who="#AL_PERS_SkënderVrioni">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg570">Të lutem, kjo është një e drejtë e mohuar!</seg>
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg571">Duhet të më dëgjoni edhe 5 minuta.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-10-07-2.u144" ana="#regular" who="#AL_PERS_UlsiManja">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg572">Të lutem shumë, jeni thirrur këtu për të raportuar për veprimtarinë e Autoritetit të Dosjeve për vitin 2024. Këto janë marrëdhënie institucionale, nuk janë marrëdhënie për...</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-10-07-2.u145" ana="#regular" who="#AL_PERS_SkënderVrioni">
+        <u xml:id="ParlaMint-AL_2025-10-07-2.u145" ana="#guest" who="#AL_PERS_SkënderVrioni">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg573">Nuk po i zgjidhim dot!</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-10-07-2.u146" ana="#regular" who="#AL_PERS_UlsiManja">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg574">Më falni, të lutem!</seg>
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg575">I jeni drejtuar me shkresë Kuvendit të Shqipërisë, pra qenka shkresa këtu në Kuvend, i jeni drejtuar me shkresë edhe Komisionerit të Avokatit të Popullit...</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-10-07-2.u147" ana="#regular" who="#AL_PERS_SkënderVrioni">
+        <u xml:id="ParlaMint-AL_2025-10-07-2.u147" ana="#guest" who="#AL_PERS_SkënderVrioni">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg576">Kryeministrit...</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-10-07-2.u148" ana="#regular" who="#AL_PERS_UlsiManja">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg577">Kryeministrit, Ministrisë së Financave e të gjithëve, e morëm këtë shqetësim, do ta shikojmë edhe një herë, por kjo nuk ka të bëjë me thelbin e raportimit. Këto janë privilegje që kërkohen, për shkak të ligjit, nga anëtarët e Autoritetit të Dosjeve, pra ju mendoni se është bërë regres me ligjin...</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-10-07-2.u149" ana="#regular" who="#AL_PERS_SkënderVrioni">
+        <u xml:id="ParlaMint-AL_2025-10-07-2.u149" ana="#guest" who="#AL_PERS_SkënderVrioni">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg578">Nuk janë privilegje, por një e drejtë e mohuar...</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-10-07-2.u150" ana="#regular" who="#AL_PERS_UlsiManja">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg579">Kjo e zhvlerëson raportimin. Jemi për një çështje shumë madhore: jeni thirrur për të raportuar për veprimtarinë e një autoriteti shumë të rëndësishëm, që ka të bëjë me krimet e komunizmit në Shqipëri, ndaj kjo është një marrëdhënie që e zgjidh Kuvendi me ju, pra ne me ju. Do të marrim informacionin e duhur dhe do t’ju përgjigjemi. Nëse jeni cenuar në pagë, ka gjykata që mund t’jua rivendosin këtë të drejtë. Nuk e di pse nuk e keni dërguar çështjen në gjykatë, sepse mund ta kishit fituar në gjykatë, nëse është kështu siç thoni ju.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-10-07-2.u151" ana="#regular" who="#AL_PERS_SkënderVrioni">
+        <u xml:id="ParlaMint-AL_2025-10-07-2.u151" ana="#guest" who="#AL_PERS_SkënderVrioni">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg580">Nuk kemi pse. Ne varemi direkt nga ju.</seg>
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg581">Nëse ju jepni përgjigje negative, patjetër...</seg>
         </u>
@@ -1206,7 +1206,7 @@
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg599">Faleminderit, zoti Pacaj!</seg>
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg600">Zonja Sula, ju lutem, një përgjigje të shkurtër!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-10-07-2.u159" ana="#regular" who="#AL_PERS_GentianaSula">
+        <u xml:id="ParlaMint-AL_2025-10-07-2.u159" ana="#guest" who="#AL_PERS_GentianaSula">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg601">Për sa i përket rolit të AIDSSH-së, në ligj është edukimi qytetar për sa u përket dokumenteve të ish-Sigurimit të Shtetit. Më lejoni të sqaroj se prandaj jemi të kufizuar dhe kërkojmë më shumë hapësirë veprimi. Komunizmi ka pasur disa mekanizma të ushtrimit të dhunës: partia, institucione të tjera dhe Sigurimi i Shtetit. Kështu që çështja është më e madhe. Për shembull, Enver Hoxha nuk ka qenë anëtar i Sigurimit, ka qenë kryetar i partisë dhe si kryetar i partisë ka ideuar, pra çështja është më e gjerë.</seg>
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg602">Tani këtu ne jemi të kufizuar:</seg>
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg603">Së pari, ne lëvizim vetëm me kërkesë, nuk e bëjmë dot kryesisht. Kështu është ligji, hajde ta ndërrojmë dhe ta bëjmë kryesisht.</seg>
@@ -1216,7 +1216,7 @@
             <desc>Ndërhyrje pa mikrofon.</desc>
           </vocal>
         </u>
-        <u xml:id="ParlaMint-AL_2025-10-07-2.u160" ana="#regular" who="#AL_PERS_AltinHoxha">
+        <u xml:id="ParlaMint-AL_2025-10-07-2.u160" ana="#guest" who="#AL_PERS_AltinHoxha">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg606">Dua të shtoj diçka: për sa u përket titujve të nderit, që japin institucionet e pushtetit lokal, ka vetëm një klauzolë në ligjin e tyre, të cilat verifikohen tek Autoriteti: janë apo nuk janë bashkëpunëtorë të Sigurimit të Shtetit, dhe nuk është diçka më e zgjeruar.</seg>
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg607">Shpeshherë ne kemi debate më të gjera, kur propozohen emra. Fjala vjen, një ish-gjyqtar i asaj periudhe mund të ketë dhënë edhe dënime të formave që parashikon ligji, a do ta paraqesim ne këtë fakt, apo nuk do ta paraqesim? Ligji i pushtetit lokal “Për titujt e nderit” ka vetëm këtë kufizim: vetëm nëse është apo nuk është bashkëpunëtor i Sigurimit të Shtetit, gjë që mund të jetë e panevojshme për këtë kategori vlerësimi. Kjo tjetra është më e gjerë. Pra, është momenti që edhe në këtë aspekt të shihet një mundësi për t’i parë më gjerë këto ligje, pra përshtatjen e ligjit nr. 45/2015 me ligjin për dhënien e titujve të nderit nga pushteti vendor.</seg>
         </u>
@@ -1224,21 +1224,21 @@
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg608">Po, faleminderit, zoti Hoxha!</seg>
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg609">Po, edhe një të fundit.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-10-07-2.u162" ana="#regular" who="#AL_PERS_GentianaSula">
+        <u xml:id="ParlaMint-AL_2025-10-07-2.u162" ana="#guest" who="#AL_PERS_GentianaSula">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg610">Kemi pasur rastin e një emri rruge në Tiranë, i cili kishte qenë një hetues, gjyqtar në 300 e ca raste dënimesh politike, duke përfshirë me shumë ato me vdekje, të cilin na e sjell komuniteti si kërkesë për informim, ne e konstatojmë, ia dërgojmë bashkisë përkatëse, por ajo nuk e ka ndryshuar. Pra, këtu duhet kuptuar se institucioni nuk mund të funksionojë vetëm, por duhet që të gjithë të jenë të ndërgjegjësuar dhe të detyruar pak me mekanizma ligjorë, por rastin e kemi edhe në manual dhe mund t’jua jap. Prandaj, nuk mjafton të bësh burokraci, por duhet të marrin vendime edhe institucionet përkatëse.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-10-07-2.u163" ana="#regular" who="#AL_PERS_UlsiManja">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg611">Faleminderit, zonja!</seg>
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg612">Po, zoti Vrioni.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-10-07-2.u164" ana="#regular" who="#AL_PERS_SkënderVrioni">
+        <u xml:id="ParlaMint-AL_2025-10-07-2.u164" ana="#guest" who="#AL_PERS_SkënderVrioni">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg613">Në shumicën e pyetjeve thuhet: pse nuk ndërhyn Autoriteti? E vetmja gjë që kërkohet, është ndryshimi ligjor që, përveç kërkesës që ne vihemi në lëvizje nga Kuvendi apo nga ministritë në lidhje me funksionet shtetërore, për rrugët duhet të vendosim një dispozitë ligjore që na lejon të veprojmë kryesisht. Nëse ne do të vihemi në lëvizje kryesisht, atëherë do të vihemi në dijeni për atë që ju, të nderuar deputetë, thatë dhe atëherë do të reagojmë menjëherë. Ky është i vetmi ndryshim ligjor, që t’i japim fund kësaj pyetjeje pse nuk ndërhyn Autoriteti. Pikërisht, sepse nuk e ka kompetencë ligjore. Bëjeni këtë ndryshim dhe ne do të jemi të gatshëm të punojmë me vullnet dhe të themi ato që thanë zoti Strazimiri, zoti Bylykbashi apo edhe të tjerë deputetë.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-10-07-2.u165" ana="#regular" who="#AL_PERS_UlsiManja">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg614">Faleminderit!</seg>
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg615">Po, zoti Marku ka diçka për të shtuar.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-10-07-2.u166" ana="#regular" who="#AL_PERS_GjergjMarku">
+        <u xml:id="ParlaMint-AL_2025-10-07-2.u166" ana="#guest" who="#AL_PERS_GjergjMarku">
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg616">Shumë gjëra i tha zonja kryetare, por, meqenëse unë jam përfaqësues i ish-të përndjekurve politikë, janë disa nisma ligjore, të cilat janë bërë këtu, por, fatkeqësisht, nuk kanë lëvizur.</seg>
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg617">Së pari, është kërkuar që Spaçi të jetë muze kombëtar, i cili nuk është bërë akoma; është kërkuar që të bëhet muze kombëtar burgu i Tepelenës, që vazhdon të jetë në sirtar, pa u bërë.</seg>
           <seg xml:id="ParlaMint-AL_2025-10-07-2.seg618">Gjithashtu, kemi bërë një kërkesë, kur ju ishit ministër, për 3 200 dosje për të përndjekurit politikë, të cilat janë pranuar nga ana juaj, por akoma nuk ka filluar kjo lloj lëvizjeje, që në vitin 2009 ka qenë e avancuar. Të gjitha palët, të dy personat, për shembull, si unë dhe zotëria në krahun tim kemi qenë të dënuar njësoj, por unë i marr paratë, ky nuk i merr, sepse ligji i 31 korrikut i vitit 2009 nuk e ka të përfshirë.</seg>

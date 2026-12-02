@@ -67,6 +67,8 @@ from .person_org_metadata import (
 )
 from .taxonomies import write_all_taxonomies
 from .resolve_speakers import (
+    load_aliases_csv,
+    _build_name_index,
     resolve_speeches,
     write_unresolved_report,
     write_speech_metadata_tsv,
@@ -119,6 +121,7 @@ def convert_inbox_to_tei(
     affs_csv = meta_path / "affiliations.csv"
     orgs_csv = meta_path / "orgs.csv"
     org_rels_csv = meta_path / "org_relations.csv"
+    aliases_csv = meta_path / "aliases.csv"
 
     # Load metadata layers
     doc_table = load_metadata_table(docs_csv) if docs_csv.exists() else {}
@@ -128,6 +131,8 @@ def convert_inbox_to_tei(
         load_affiliations_csv(affs_csv, persons)
     orgs = load_orgs_csv(orgs_csv) if orgs_csv.exists() else {}
     org_relations = load_org_relations_csv(org_rels_csv) if org_rels_csv.exists() else []
+    aliases = load_aliases_csv(aliases_csv) if aliases_csv.exists() else {}
+    name_index = _build_name_index(persons, aliases=aliases)
 
     generated_files: List[Path] = []
     unresolved_all = {}
@@ -203,6 +208,8 @@ def convert_inbox_to_tei(
                 sitting_chair_name=meta.chair_name or sitting.chair_name,
                 orgs=orgs,
                 org_relations=org_relations,
+                aliases=aliases,
+                name_index=name_index,
             )
             unresolved_all.update(resolutions)
 

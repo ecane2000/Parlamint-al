@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-11-18-6" xml:lang="sq" ana="#parla.sitting #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-11-18-6" xml:lang="sq" ana="#parla.committee.standing #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2025-11-18</title>
-        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2025-11-18</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Çështjet e Brendshme dhe të Mbrojtjes, 2025-11-18</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Internal Affairs and Defence, 2025-11-18</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_KCBM" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -195,10 +195,10 @@
         <u xml:id="ParlaMint-AL_2025-11-18-6.u13" ana="#regular" who="#AL_PERS_AltinJani">
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg72">drejtor i Përgjithshëm në Autoritetin Kombëtar për Sigurimin e Informacionit të Klasifikuar (AKSIK)</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-18-6.u14" ana="#regular" who="#AL_PERS_KlaritaBejko">
+        <u xml:id="ParlaMint-AL_2025-11-18-6.u14" ana="#guest" who="#AL_PERS_KlaritaBejko">
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg73">drejtoreshë e Vlerësimit, Mbikëqyrjes Shtetërore dhe Marrëveshjeve Ndërkombëtare në AKSIK</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-18-6.u15" ana="#regular" who="#AL_PERS_ErvinBrari">
+        <u xml:id="ParlaMint-AL_2025-11-18-6.u15" ana="#guest" who="#AL_PERS_ErvinBrari">
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg74">përgjegjës në Sektorin e Financave dhe Shërbimeve Mbështetëse në AKSIK</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-11-18-6.u16" ana="#chair" who="#AL_PERS_BledarÇuçi">
@@ -399,13 +399,13 @@
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg177">Ilirian Pendavinji, Fatmir Mediu dhe Olta Xhaçka.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg178">Të ftuar:</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-18-6.u42" ana="#regular" who="#AL_PERS_SimonZereci">
+        <u xml:id="ParlaMint-AL_2025-11-18-6.u42" ana="#guest" who="#AL_PERS_SimonZereci">
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg179">drejtor i Përgjithshëm në Gardën e Republikës së Shqipërisë</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-18-6.u43" ana="#regular" who="#AL_PERS_SamiKuti">
+        <u xml:id="ParlaMint-AL_2025-11-18-6.u43" ana="#guest" who="#AL_PERS_SamiKuti">
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg180">zëvendësdrejtor i Përgjithshëm në Gardën e Republikës së Shqipërisë</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-18-6.u44" ana="#regular" who="#AL_PERS_AstritOsmani">
+        <u xml:id="ParlaMint-AL_2025-11-18-6.u44" ana="#guest" who="#AL_PERS_AstritOsmani">
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg181">shef sektori për buxhetin në Gardën e Republikës së Shqipërisë</seg>
           <note type="comment">Pas pushimit.</note>
         </u>
@@ -416,7 +416,7 @@
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg185">Pa humbur kohë, do t’ia jap fjalën drejtorit të Gardës, për të parashtruar parashikimin e buxhetit për Gardën, për vitin 2026, dhe nëse ka propozime për ndonjë shtesë apo për ndonjë ndryshim.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg186">Fjala për ju.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-18-6.u46" ana="#regular" who="#AL_PERS_SimonZereci">
+        <u xml:id="ParlaMint-AL_2025-11-18-6.u46" ana="#guest" who="#AL_PERS_SimonZereci">
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg187">Faleminderit!</seg>
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg188">I nderuar kryetar i komisionit,</seg>
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg189">Të nderuar anëtarë,</seg>
@@ -511,7 +511,7 @@
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg253">Nëse nuk ka diçka tjetër nga kolegët, fjala për drejtorin e Gardës, për zotin Zereci.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg254">Fjala për ju për përgjigjen e pyetjeve që bënë kolegët.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-18-6.u58" ana="#regular" who="#AL_PERS_SimonZereci">
+        <u xml:id="ParlaMint-AL_2025-11-18-6.u58" ana="#guest" who="#AL_PERS_SimonZereci">
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg255">Atëherë, lidhur me pyetjen e parë: a është i mjaftueshëm buxheti për Gardën e Republikës? Ne për momentin, duke bërë krahasimin me vitin 2025, mendojmë se jemi më mirë, rritja është bërë, por nuk mjafton. Sa më shumë të kërkosh, aq më mirë është, por me aq sa arritëm, besoj se për këtë vit jemi më mirë. Për pjesën tjetër specifike të buxhetit të detajuar, sipas pyetjeve, do të flasë shef Astriti.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg256">Për pjesën e hapësirave në të cilat ndodhet Garda, është e vërtetë ajo që ne jemi pak ngushtë, por na është dhënë shpresë për ngritjen e polit të sigurisë, ku është parashikuar e gjithë hapësira që Garda disponon dhe që do t’i duhet, duke filluar me ndërtimin e poligoneve të reja, me ndërtimin e fushave të reja të stërvitjes për parkim mjetesh dhe motorësh dhe të gjitha hapësirat e nevojshme, pra për çdo gjë që ka të nevojshme Garda e Republikës, të cilat do të bëhen te poli i sigurisë. Kjo ka qenë arsyeja pse jemi mbledhur pak dhe jemi në pritje.</seg>
           <vocal type="interruption">
@@ -544,7 +544,7 @@
         <u xml:id="ParlaMint-AL_2025-11-18-6.u60" ana="#chair" who="#AL_PERS_BledarÇuçi">
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg266">Po, faleminderit!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-18-6.u61" ana="#regular" who="#AL_PERS_SimonZereci">
+        <u xml:id="ParlaMint-AL_2025-11-18-6.u61" ana="#guest" who="#AL_PERS_SimonZereci">
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg267">Patjetër, këto që thatë ne, do t'i kemi në konsideratë dhe do të punojmë për ndonjë strukturë të re, por edhe kjo ka qenë e lidhur...</seg>
           <vocal type="interruption">
             <desc>Ndërhyrje pa mikrofon.</desc>
@@ -564,7 +564,7 @@
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg272">Për buxhetin do të flasë shef Astriti.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg273">Fjala për ju.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-18-6.u63" ana="#regular" who="#AL_PERS_AstritOsmani">
+        <u xml:id="ParlaMint-AL_2025-11-18-6.u63" ana="#guest" who="#AL_PERS_AstritOsmani">
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg274">Fillojmë me pyetjen e zotit Malaj: a mjafton buxheti për Gardën e Republikës së Shqipërisë?</seg>
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg275">Garda e Republikës së Shqipërisë ka një buxhet prej 26 milionë eurosh për një numër personeli 1 505 punonjësish, nga të cilët 14 janë punonjës mbështetës, ndërsa pjesa tjetër 1 491 janë punonjës me uniformë. Buxheti këtë vit është rritur me 9%. E mira nuk ka fund, por rritja prej 9% është një nga rritjet më të mira që ne kemi përfituar. Kemi 40 milionë lekë të rritura në artikullin 602, që janë mallrat dhe shërbime të tjera; 40 milionë lekë janë rritur tek investimet dhe 160 milionë lekë janë rritur te shpenzimet e personelit.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg276">Në lidhje me pyetjen e zotit Çelaj nëse do të ketë rritje pagash, në projektbuxhetin afatmesëm është parashikuar rritja e pagave, por, si gjithmonë, rritja e pagave është politikë e qeverisë, por fondet janë dhënë që në fillim të vitit, sepse i shikojmë nga shifrat.</seg>
@@ -635,7 +635,7 @@
         <u xml:id="ParlaMint-AL_2025-11-18-6.u64" ana="#chair" who="#AL_PERS_BledarÇuçi">
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg295">Dakord, në qoftë se nuk ke gjë tjetër për të shtuar...</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-18-6.u65" ana="#regular" who="#AL_PERS_SimonZereci">
+        <u xml:id="ParlaMint-AL_2025-11-18-6.u65" ana="#guest" who="#AL_PERS_SimonZereci">
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg296">Kaq ishin të gjitha pyetjet.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-11-18-6.u66" ana="#chair" who="#AL_PERS_BledarÇuçi">
@@ -643,7 +643,7 @@
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg298">Nëse kolegët nuk kanë diçka tjetër, i urojmë suksese drejtorit në drejtimin e Gardës dhe në zbatimin e buxhetit për 2026-n. Këtu e mbyllim edhe pikën e tretë të rendit të ditës.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg299">Faleminderit shumë, drejtor, mund të largoheni!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-18-6.u67" ana="#regular" who="#AL_PERS_SimonZereci">
+        <u xml:id="ParlaMint-AL_2025-11-18-6.u67" ana="#guest" who="#AL_PERS_SimonZereci">
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg300">Faleminderit edhe juve!</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-11-18-6.u68" ana="#chair" who="#AL_PERS_BledarÇuçi">
@@ -663,13 +663,13 @@
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg312">Ilirian Pendavinji, Fatmir Mediu dhe Olta Xhaçka.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg313">Të ftuar:</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-18-6.u70" ana="#regular" who="#AL_PERS_VasilÇyri">
+        <u xml:id="ParlaMint-AL_2025-11-18-6.u70" ana="#guest" who="#AL_PERS_VasilÇyri">
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg314">zëvendësdrejtor i Përgjithshëm i AISM-së</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-11-18-6.u71" ana="#regular" who="#AL_PERS_NuriLaknori">
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg315">drejtor i Drejtorisë së Buxhetit dhe Menaxhimit Financiar në Ministrinë e Mbrojtjes</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-18-6.u72" ana="#regular" who="#AL_PERS_KlaritaGalica">
+        <u xml:id="ParlaMint-AL_2025-11-18-6.u72" ana="#guest" who="#AL_PERS_KlaritaGalica">
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg316">përgjegjëse e Sektorit të Financës, Planifikimit dhe Buxhetimit në AISM</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-11-18-6.u73" ana="#chair" who="#AL_PERS_BledarÇuçi">
@@ -679,7 +679,7 @@
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg320">Pa humbur kohë, po i japim fjalën përfaqësuesit të AISM-së për të na paraqitur buxhetin për vitin 2026, nëse ka nevojë për shtesa apo ndonjë ndryshim. Faleminderit!</seg>
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg321">Fjala për ju, zoti Çyri.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-18-6.u74" ana="#regular" who="#AL_PERS_VasilÇyri">
+        <u xml:id="ParlaMint-AL_2025-11-18-6.u74" ana="#guest" who="#AL_PERS_VasilÇyri">
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg322">I nderuar zoti kryetar i komisionit, Të nderuar anëtarë të komisionit, Agjencia e Inteligjencës dhe Sigurisë së Mbrojtjes, në zbatim të ligjit nr. 65/2014, ka mision të mbështesë autoritetet e drejtim-komandimit të Forcave të Armatosura me inteligjencë në fushën e zbulimit, kundërzbulimit dhe sigurisë, në përmbushje të misionit të tyre kushtetues.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg323">Në nenin 20 të këtij ligji, parashikohen burimet financiare. AISM-ja ka dhe e përdor buxhetin e saj brenda buxhetit të miratuar për ministrinë që mbulon fushën e mbrojtjes.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg324">Në funksion të përmbushjes së misionit, AISM-ja synon modernizimin e plotë të strukturave organizative, të proceseve të punës dhe të infrastrukturës teknologjike, me qëllim rritjen e efikasitetit, cilësisë dhe transparencës për realizimin e misionit. Përmes implementimit të teknologjive të avancuara, digjitalizimit të proceseve informative, kualifikimit të kapaciteteve njerëzore dhe adoptimit të praktikave bashkëkohore të menaxhimit, do të sigurojë një funksionim të qëndrueshëm dhe në përputhje me standardet moderne të administrimit të proceseve të punës. Modernizimi orientohet drejt rezultateve të matshme, përmirësimit të performancës dhe rritjes së cilësisë dhe në kohë të produkteve informative të agjencisë.</seg>
@@ -730,7 +730,7 @@
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg357">Faleminderit, zoti Kapri!</seg>
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg358">Nëse nuk ka diçka tjetër nga kolegët, fjalën e ka zoti Çyri, për përgjigjet.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-18-6.u81" ana="#regular" who="#AL_PERS_VasilÇyri">
+        <u xml:id="ParlaMint-AL_2025-11-18-6.u81" ana="#guest" who="#AL_PERS_VasilÇyri">
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg359">Faleminderit për pyetjet!</seg>
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg360">Do të mundohem të jem konkret, jashtë këtyre gjërave, politikave...</seg>
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg361">Për sa u përket sulmeve kibernetike, pyetjes që u bë nga deputeti Çelaj, Ministria e Mbrojtjes ka krijuar Komandën Kibernetike, është NJUSK-u që merret me këtë gjë, dhe ka dy sektorë, sektorin e operacioneve dhe sektorin e identifikimit, ku vijnë sulmet kibernetike, dhe AISM-ja është përfshirë brenda kësaj njësie. Ne në AISM nuk kemi një sektor ose një njësi që të merret me sulme kibernetike, por jemi futur brenda Komandës Kibernetike.</seg>
@@ -752,7 +752,7 @@
         <u xml:id="ParlaMint-AL_2025-11-18-6.u83" ana="#regular" who="#AL_PERS_RominaKuko">
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg368">Ta sqaroj, nuk ka të bëjë me ushtarakët dhe me sigurinë e tyre, por me ekstremizmin e dhunshëm, që ka diferencë nga terrorizmi. Pra, është radikalizmi dhe ekstremizmi i dhunshëm që ndikon në sigurinë kombëtare. Dua të di nëse jeni duke trajtuar informacione, të dhëna apo ka një shtim të tyre; është më tepër në hapësirën kibernetike, nuk e kam për pjesën e ushtrisë, absolutisht.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-18-6.u84" ana="#regular" who="#AL_PERS_VasilÇyri">
+        <u xml:id="ParlaMint-AL_2025-11-18-6.u84" ana="#guest" who="#AL_PERS_VasilÇyri">
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg369">Fusha jonë e përgjegjësisë është vetëm për Forcat e Armatosura dhe për pjesëtarët e Forcave të Armatosura jashtë shtetit. Shërbimin që merret me këtë pjesë e kemi jashtë.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg370">Kur fola pak më parë, doja të thosha që, në qoftë se ka personel të Forcave të Armatosura të përfshirë në këto grupe, atëherë futet Agjencia jonë në pjesën e parandalimit, por gjithmonë në kuadër të bashkëpunimit me partnerët dhe me shërbimet e tjera të inteligjencës që janë në Shqipëri.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg371">Për sa i përket dezinformimit dhe nevojës që ne kemi, me strukturën e re kemi parashikuar një minisektor, që ka të bëjë me Njësinë e Burimeve të Hapura (OSINT), i cili merret vetëm me fushën e dezinformimit. Tentativa nga shërbimet e huaja ka pasur zakonisht vetëm nëpërmjet thirrjeve telefonike me prefikset e tyre, pra kanë tentuar të komunikojnë me numra të fshehur, që kanë prefikse të vende të tjera të Botës së Tretë. Ne zakonisht bëjmë briefing për pjesëtarët e Forcave të Armatosura edhe para se të ikin në mision, edhe kur kthehen nga misioni, edhe për ata që shërbejnë në Shqipëri, që, kur të marrin thirrje telefonike nga numrat me prefiks, për shembull, 77 apo 78, të raportojnë, dhe ne t’ia raportojmë Komandës Kibernetike që merret me këtë punë, për të bërë identifikimin e këtyre thirrjeve telefonike.</seg>
@@ -765,7 +765,7 @@
         <u xml:id="ParlaMint-AL_2025-11-18-6.u85" ana="#chair" who="#AL_PERS_BledarÇuçi">
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg374">Në qoftë se mbaruat, fjalën e ka zoti Rexha.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-18-6.u86" ana="#regular" who="#AL_PERS_VasilÇyri">
+        <u xml:id="ParlaMint-AL_2025-11-18-6.u86" ana="#guest" who="#AL_PERS_VasilÇyri">
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg375">Më fal! Kam edhe përgjigjen për pyetjen e fundit të zotit Kapri.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg376">Atëherë, për sa u përket municioneve dhe lëndëve kimike të trashëguara, ne kemi një pjesë të informacionit për lëndët kimike. Ato janë të grupuara nëpër depo dhe ruhen, nuk kemi më lëndë të shpërndara dhe jashtë kontrollit. Për pjesën e armatimeve ose lëndëve plasëse qysh nga Lufta e Dytë Botërore, çdo njësi bashkiake raporton tek Emergjencat Civile dhe është ekipi i xhenios që merret me demontimin dhe asgjësimin e tyre. Poligonin ku bëhet asgjësimi i tyre e kemi në Bizë, kurse lëndët kimike janë të grupuara, janë të sigurta dhe ruhen me njësi ushtarake nëpër tunele.</seg>
         </u>
@@ -780,7 +780,7 @@
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg380">Faleminderit!</seg>
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg381">Zoti Çyri.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-18-6.u90" ana="#regular" who="#AL_PERS_VasilÇyri">
+        <u xml:id="ParlaMint-AL_2025-11-18-6.u90" ana="#guest" who="#AL_PERS_VasilÇyri">
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg382">Faleminderit!</seg>
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg383">Komunikimin e rrjeteve dhe të sistemeve e kontrollon Komanda Kibernetike. Kjo do të thotë se, që nga e-mail-et zyrtare, adresat e ndryshme që ka Ministria e Mbrojtjes, rrjetet e komunikimit, serverat, të gjitha këto sisteme kontrollohen nga Komanda Kibernetike.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-18-6.seg384">Domethënë, është njësia e parë që shikon nëse një server ose një kompjuter është hakeruar apo jo, për sa u përket sistemeve të komunikimit që ka Komanda.</seg>

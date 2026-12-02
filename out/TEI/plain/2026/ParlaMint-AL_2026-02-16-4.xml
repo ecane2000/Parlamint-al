@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2026-02-16-4" xml:lang="sq" ana="#parla.sitting #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2026-02-16-4" xml:lang="sq" ana="#parla.committee.standing #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2026-02-16</title>
-        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2026-02-16</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Çështjet e Brendshme dhe të Mbrojtjes, 2026-02-16</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Internal Affairs and Defence, 2026-02-16</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_KCBM" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -265,7 +265,7 @@
           </vocal>
           <seg xml:id="ParlaMint-AL_2026-02-16-4.seg127">Nuk ka problem, mund të shtoni.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-02-16-4.u23" ana="#regular" who="#AL_PERS_NevilaRepishti">
+        <u xml:id="ParlaMint-AL_2026-02-16-4.u23" ana="#guest" who="#AL_PERS_NevilaRepishti">
           <seg xml:id="ParlaMint-AL_2026-02-16-4.seg128">Përshëndetje!</seg>
           <seg xml:id="ParlaMint-AL_2026-02-16-4.seg129">Zoti deputet e cilësoi disa herë gjatë fjalës së tij pjesën e mosndryshimeve që ka situata aktuale sa i përket ownership-it të të dhënave. Ligji që kemi aktualisht në fuqi “Për qeverisjen elektronike” nuk është i vetmi që e rregullon këtë marrëdhënie. Që nga viti 2011 ne kemi në fuqi edhe ligjin “Për bazat e të dhënave shtetërore”, i cili është një transpozim dhe përcakton qartazi, është koherent edhe me situatën aktuale të negocimeve që ne kemi me Bashkimin Evropian, pra ndan qartazi kush është, le të themi, pronari i të dhënave, që, në të vërtetë, për të gjithë regjistrat elektronikë, baza të dhënash shtetërore, mbetet institucioni i cili ka të implementuar regjistrin elektronik. Për një shembull më konkret, Regjistri Kombëtar i Gjendjes Civile administrohet teknikisht nga AKSHI. Pronari i të dhënave të këtij regjistri është vetë institucioni, Drejtoria e Përgjithshme e Gjendjes Civile; kjo është një lidhje që nuk do të ndryshojë.</seg>
           <seg xml:id="ParlaMint-AL_2026-02-16-4.seg130">Pjesa operacionale e realizimeve të zhvillimeve teknike, të mirëmbajtjeve, të proceseve të ndryshme, që nga siguria deri te garantimi i funksionimit për të gjithë përdoruesit e këtyre sistemeve elektronike, është ajo çfarë ka menaxhuar AKSHI deri tani.</seg>

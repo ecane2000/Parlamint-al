@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-11-17-10" xml:lang="sq" ana="#parla.sitting #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-11-17-10" xml:lang="sq" ana="#parla.committee.standing #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2025-11-17</title>
-        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2025-11-17</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për të Drejtat e Njeriut dhe Mjetet e Informimit Publik, 2025-11-17</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Human Rights and Public Information Media, 2025-11-17</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_DNJM" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -406,16 +406,16 @@
           <seg xml:id="ParlaMint-AL_2025-11-17-10.seg216">Jorida Tabaku, Iris Luarasi, Ardit Bido, Arbian Mazniku, Ramion Kurti, Etleva Budini, Piro Dhima, Sara Mila dhe Agron Gjekmarkaj.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-10.seg217">Të ftuar:</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-10.u38" ana="#regular" who="#AL_PERS_AriolaAgolli">
+        <u xml:id="ParlaMint-AL_2025-11-17-10.u38" ana="#guest" who="#AL_PERS_AriolaAgolli">
           <seg xml:id="ParlaMint-AL_2025-11-17-10.seg218">përfaqësuese nga Partnerët Shqipëri për Ndryshim dhe Zhvillim</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-10.u39" ana="#regular" who="#AL_PERS_AnaDervishi">
+        <u xml:id="ParlaMint-AL_2025-11-17-10.u39" ana="#guest" who="#AL_PERS_AnaDervishi">
           <seg xml:id="ParlaMint-AL_2025-11-17-10.seg219">përfaqësuese nga Shoqata përtej Barrierave</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-10.u40" ana="#regular" who="#AL_PERS_IrenaTopalli">
+        <u xml:id="ParlaMint-AL_2025-11-17-10.u40" ana="#guest" who="#AL_PERS_IrenaTopalli">
           <seg xml:id="ParlaMint-AL_2025-11-17-10.seg220">eksperte</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-10.u41" ana="#regular" who="#AL_PERS_MentorKikia">
+        <u xml:id="ParlaMint-AL_2025-11-17-10.u41" ana="#guest" who="#AL_PERS_MentorKikia">
           <seg xml:id="ParlaMint-AL_2025-11-17-10.seg221">përfaqësues nga Korpusi Shqiptar i Vullnetarëve</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-10.seg222">Ardjana Kalo Shehi – përfaqësuese nga AK Partners, Legal &amp; Consulting</seg>
         </u>
@@ -428,7 +428,7 @@
           <seg xml:id="ParlaMint-AL_2025-11-17-10.seg228">Faleminderit!</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-10.seg229">Brenda mundësive, zgjidhni dy përfaqësues, nëse jeni koordinuar me njëri-tjetrin. Nëse jo, do të organizohemi.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-10.u43" ana="#regular" who="#AL_PERS_AriolaAgolli">
+        <u xml:id="ParlaMint-AL_2025-11-17-10.u43" ana="#guest" who="#AL_PERS_AriolaAgolli">
           <seg xml:id="ParlaMint-AL_2025-11-17-10.seg230">Shumë faleminderit!</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-10.seg231">E nderuar zonja kryetare,</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-10.seg232">Të nderuar anëtarë të Komisionit,</seg>
@@ -460,7 +460,7 @@
           <seg xml:id="ParlaMint-AL_2025-11-17-10.seg255">Këto ishin në mënyrë të përmbledhur.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-10.seg256">Për sa i përket vullnetarizmit pasiv dhe vështirësive që hasin në terren vullnetarët për t’u organizuar, po ia kaloj fjalën Mentorit.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-10.u44" ana="#regular" who="#AL_PERS_MentorKikia">
+        <u xml:id="ParlaMint-AL_2025-11-17-10.u44" ana="#guest" who="#AL_PERS_MentorKikia">
           <seg xml:id="ParlaMint-AL_2025-11-17-10.seg257">Faleminderit!</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-10.seg258">Do të përpiqem të jem shumë ekonomik në kohë. Qëllimi është të bëhet një ligj: e para të jetë i zbatueshëm; e dyta të jetë suportues. Të mos bëjmë një ligj për ta arkivuar dhe pastaj të shikojmë se kjo nuk funksion, kjo nuk zbatohet, kjo na prish punë, pastaj pas disa vjetësh kujtohemi që ta korrigjojmë përsëri.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-10.seg259">Ne nuk kemi një traditë të fortë, të gjatë për çështjen e vullnetarizmit, prandaj ky sektor është mbështetur më tepër në informalitet, por që nuk ka pasur asnjë lloj pasoje si informaliteti ekonomik. Vullnetarizmi nuk është thjesht punë e papaguar dhe, si e tillë, nuk mund të konsiderohet punë. Unë punoj me grupe vullnetarësh në fushën e mjedisit, por jo vetëm, dhe njerëzit që vijnë e marrin pjesë, janë me vetëdijen e tyre të plotë, janë grupe të rinjsh, familjarë që marrin edhe fëmijët për të bërë një punë, e cila ka 2 impakte: punë në pastrimin e një parku, por ajo që është më e rëndësishme, është dimensioni edukativ i kësaj pune. Nëse Inspektorati i Punës do ta quajë këtë punë, do të vijë dhe të më thotë se ti po shfrytëzon një të mitur këtu, 7-10 vjeç që ka ardhur bashkë me familjen dhe do të mbledhë 5 shishe të hedhura në lëndinë. Për mua ky fëmija, që vjen në këtë aktivitet, është shumë më i vlefshëm sesa i rrituri, sepse përcjell mesazhe tek të tjerët, pasi përmes kësaj pune ne duam të mbjellim edukatën qytetare dhe mjedisore. Në 18 vjet angazhim kam dokumentacionin tim si organizatë, kam të angazhuar të paktën 27 mijë vullnetarë.</seg>
@@ -474,7 +474,7 @@
           <seg xml:id="ParlaMint-AL_2025-11-17-10.seg265">Faleminderit, zoti Kikia!</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-10.seg266">A keni ndonjë koment të fundit?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-10.u46" ana="#regular" who="#AL_PERS_AriolaAgolli">
+        <u xml:id="ParlaMint-AL_2025-11-17-10.u46" ana="#guest" who="#AL_PERS_AriolaAgolli">
           <seg xml:id="ParlaMint-AL_2025-11-17-10.seg267">Kam diçka për të shtuar për dispozitat ndëshkuese dhe më pas ia kaloj fjalën Ardjanës.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-10.seg268">Dispozitat ndëshkuese, sepse është shumë e rëndësishme, janë në kundërshtim me frymën nxitëse të ligjit. Projektligji parashikon masa ndëshkuese për subjektet që ofrojnë vullnetarizëm nga 20 mijë deri në 50 mijë lekë. Këto dispozita nuk përputhen me natyrën e ligjeve për vullnetarizëm në asnjë nga vendet e Bashkimit Europian dhe në asnjë nga vendet e Bashkimit Europian nuk ka dispozita ndëshkuese për ofruesit e vullnetarizmit. Kjo është shumë e rëndësishme, sikurse e nisi diskutimin edhe zonja kryetare në kushtet që jemi në procesin e integrimit europian dhe në kushtet që janë hapur negociatat.</seg>
         </u>
@@ -523,7 +523,7 @@
         <u xml:id="ParlaMint-AL_2025-11-17-10.u52" ana="#regular" who="#AL_PERS_IrisLuarasi">
           <seg xml:id="ParlaMint-AL_2025-11-17-10.seg295">Ardjana, për ta sqaruar ne brenda vetes, ku ndryshon koncepti i një praktike internship-i nga vullnetarizmi, sepse kjo ndoshta mund të bëjë diferencën, ku bizneset lejohen për të bërë intership-e, por jo vullnetarizëm? Pra, do të ishte mirë të na e saktësonit se ku është diferenca ndërmjet një internship-i dhe vullnetarizmit.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-10.u53" ana="#regular" who="#AL_PERS_MentorKikia">
+        <u xml:id="ParlaMint-AL_2025-11-17-10.u53" ana="#guest" who="#AL_PERS_MentorKikia">
           <seg xml:id="ParlaMint-AL_2025-11-17-10.seg296">Mund të sjell unë dy gjëra konkrete për ta sqaruar këtë. Kompanitë, ka një ligj tjetër, nuk po ia vë gishtin tani, janë të detyruara të paguajnë praktikantët. Pra, në qoftë se një student që mbaron për inxhinieri dhe do të shkojë në një kompani për të bërë 3 muaj praktikë, kompanitë e marrin dhe e shfrytëzojnë këtë student si praktikant dhe nuk e paguajnë, ndonëse ligji i detyron që ta paguajnë. Sot, nëse e kalojmë këtë draft kështu, ky do ta regjistrojë si vullnetar këtë praktikantin dhe nuk do ta paguajë, mirëpo qëllimi është që ne t’i motivojmë të rinjtë që edhe të shkojnë të perfeksionohen, por edhe të paguhen për punën që bëjnë dhe kjo do të krijojë mbivendosje. Prandaj punëdhënësi, kompania e ndërtimit apo kompania e konsulencës nuk mundet të ushtrojnë vullnetarizëm, ndërkohë që duhet ta paguajnë praktikantin për punën që i bën.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-10.seg297">E dyta, që është përsëri shumë e rëndësishme, institucioni prodhon vullnetarizëm. Çfarë ka ndodhur gjatë këtyre viteve? Kemi parë se si bashkitë, drejtoritë, ministritë nxjerrin me urdhër të gjithë administratën të mbledhin letra në anë të rrugëve, me ato historitë e pastrimit. Do të themi se çfarë të keqe ka, sikur 5 shishe të largojnë nga rruga, por kjo mund të ketë dy të këqija paralelisht. Nëse qeveria do të ketë një fond të dedikuar për vullnetarizmin, ky fond mund të orientohet brenda për brenda institucioneve, sepse e kanë shumë më të lehtë. Tjetra, vullnetarizmi nuk është thjesht punë, meqenëse po më urdhëron ministri dhe drejtori, hajdeni ta bëjmë kështu: njëri bën sikur punon dhe katër të tjerët i shtyjnë bidonët me këmbë, sepse i kemi parë, por kjo e dëmton vullnetarizmin si normë qytetare. Vullnetarizmi nuk është thjesht punë, por është kulmi i edukatës qytetare. Një njeri lë punën e tij dhe shkon të punojë në ndihmë të dikujt tjetri, ndaj ne po përpiqemi të këmbëngulim që vullnetarizmi të jetë atribut vetëm i organizatave.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-10.seg298">Së fundi, janë sigurimet.</seg>
@@ -585,7 +585,7 @@
         <u xml:id="ParlaMint-AL_2025-11-17-10.u58" ana="#chair" who="#AL_PERS_JoridaTabaku">
           <seg xml:id="ParlaMint-AL_2025-11-17-10.seg324">Ju nuk jeni institucioni përgjegjës për projektligjin, nuk po ju kërkojmë llogari, por ngriti disa shqetësime nga një pikëpamje tjetër, se ndoshta na ndihmoni. Ne shumë nga këto gjëra do t’i diskutojmë edhe nen për nen, por, nëse janë për fushat që ju prekeni, e mira është që të kemi një koment nga ju, qoftë edhe shkresor.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-10.u59" ana="#regular" who="#AL_PERS_AnaDervishi">
+        <u xml:id="ParlaMint-AL_2025-11-17-10.u59" ana="#guest" who="#AL_PERS_AnaDervishi">
           <seg xml:id="ParlaMint-AL_2025-11-17-10.seg325">Do të doja të ndalesha te pjesa e përkufizimit, sepse ngatërrohet shpesh.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-10.seg326">Ne flasim për intership dhe vullnetarizëm. Kur flasim për vullnetarizëm, janë tri kriteret e pranuara botërisht: është i papaguar; me vullnet të lirë dhe me benefit të një pale të tretë, që në këtë rast është komuniteti dhe kjo është e bazuar në atë që quhet value-based approach, pra është e bazuar në vlera për qytetari aktive. Kjo është e njohur botërisht edhe në Bashkimin Europian, edhe në programet që ka Bashkimi Europian, sidomos për vullnetarizmin, që është European Solidarity Corps.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-10.seg327">Kur flasim për intership-et, kjo është një iniciativë personale për zhvillimin profesional dhe social të njerëzve, pra të dyja duhet të jenë të qarta. Ne po flasim për vullnetarizëm dhe ajo që ne kemi merak, është që praktikat në Ballkan kanë treguar që ka pasur abuzime, duke u kamufluar nën petkun e vullnetarizmit, por në të vërtetë shumë persona janë hequr nga puna, ose kanë ndodhur shumë keqkuptime apo edhe abuzime. Nëse shikojmë praktikën që është në Maqedoni: ligji ka dështuar totalisht dhe nuk funksionon për këto problematika që shoqëria civile i ka ngritur; e njëjta gjë është në Serbi dhe në Mal të Zi dhe në Serbi ligji është duke u riparë. Ne mund të shikojmë disa praktika shumë të mira, që janë në Bashkimin Europian, për shembull: Italinë, sepse Italia ka ligj, por ajo që e dallon pak nga ky ligj që ne kemi këtu, është që ai është ligj për vullnetarizëm të strukturuar dhe jo për vullnetarizëm informal, sepse ka lloje të ndryshme vullnetarizmi, por Italia e ka shumë të përcaktuar, ka një skemë konkrete që financohet nga shteti dhe nga bizneset dhe quhet vullnetarizëm i strukturuar; edhe Franca, Spanja, Kroacia kanë një model shumë të mirë. Ne duam të mos shkojmë në të njëjtat situata, siç ka ndodhur në Ballkan.</seg>

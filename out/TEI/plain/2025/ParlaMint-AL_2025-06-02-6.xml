@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-06-02-6" xml:lang="sq" ana="#parla.sitting #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-06-02-6" xml:lang="sq" ana="#parla.committee.standing #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2025-06-02</title>
-        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2025-06-02</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Çështjet Ligjore dhe Administratën Publike / Komisioni për të Drejtat e Njeriut dhe Mjetet e Informimit Publik, 2025-06-02</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Legal Affairs and Public Administration / Committee on Human Rights and Public Information Media, 2025-06-02</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_CLAP #AL_ORG_PARL_COM_DNJM" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -333,10 +333,10 @@
           <seg xml:id="ParlaMint-AL_2025-06-02-6.seg165">Elda Hoti, Gazmend Bardhi, Oerd Bylykbashi, Pandeli Majko, Saimir Korreshi, Arkend Balla, Bledion Nallbati, Saimir Hasalla, Klevis Xhoxhi dhe Gledis Çeliku.</seg>
           <seg xml:id="ParlaMint-AL_2025-06-02-6.seg166">Të ftuar:</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-02-6.u42" ana="#regular" who="#AL_PERS_SofjanJaupaj">
+        <u xml:id="ParlaMint-AL_2025-06-02-6.u42" ana="#guest" who="#AL_PERS_SofjanJaupaj">
           <seg xml:id="ParlaMint-AL_2025-06-02-6.seg167">zëvendësministër i Turizmit dhe Mjedisit</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-02-6.u43" ana="#regular" who="#AL_PERS_KlodianaMarika">
+        <u xml:id="ParlaMint-AL_2025-06-02-6.u43" ana="#guest" who="#AL_PERS_KlodianaMarika">
           <seg xml:id="ParlaMint-AL_2025-06-02-6.seg168">drejtoreshë në Drejtorinë e Natyrës dhe Pyjeve.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-06-02-6.u44" ana="#chair" who="#AL_PERS_KlotildaBushka">
@@ -345,7 +345,7 @@
           <seg xml:id="ParlaMint-AL_2025-06-02-6.seg171">Fjala është për zotin Jaupaj, për të bërë një prezantim të projektligjit dhe më pas fjala është për relatorin.</seg>
           <seg xml:id="ParlaMint-AL_2025-06-02-6.seg172">Zoti Jaupaj, fjala për ju.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-02-6.u45" ana="#regular" who="#AL_PERS_SofjanJaupaj">
+        <u xml:id="ParlaMint-AL_2025-06-02-6.u45" ana="#guest" who="#AL_PERS_SofjanJaupaj">
           <seg xml:id="ParlaMint-AL_2025-06-02-6.seg173">Faleminderit!</seg>
           <seg xml:id="ParlaMint-AL_2025-06-02-6.seg174">Ky projektligj synon ratifikimin e marrëveshjes sipas Konventës së Kombeve të Bashkuara për të drejtën e detit mbi ruajtjen dhe përdorimin e qëndrueshëm të diversitetit biologjik detar të zonave përtej juridiksionit kombëtar.</seg>
           <seg xml:id="ParlaMint-AL_2025-06-02-6.seg175">Nisur nga nevoja për të trajtuar në mënyrë koherente dhe bashkëpunuese humbjen dhe degradimin e diversitetit biologjik të ekosistemeve të oqeanit, për shkak të ndikimeve të ndryshimeve klimatike, ndotjes e të tjera, si dhe deoksigjenimin e oqeanit, palët kanë rënë dakord të bashkëpunojnë për përmbushjen e detyrimeve të tyre ndërkombëtare lidhur me mbrojtjen dhe ruajtjen e mjedisit detar.</seg>
@@ -395,7 +395,7 @@
         <u xml:id="ParlaMint-AL_2025-06-02-6.u51" ana="#regular" who="#AL_PERS_ShpresaShahaj">
           <seg xml:id="ParlaMint-AL_2025-06-02-6.seg208">drejtoreshë në Drejtorinë e së Drejtës Ndërkombëtare, Detit dhe Traktateve në Ministrinë për Europën dhe Punët e Jashtme</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-02-6.u52" ana="#regular" who="#AL_PERS_ArbenGazioni">
+        <u xml:id="ParlaMint-AL_2025-06-02-6.u52" ana="#guest" who="#AL_PERS_ArbenGazioni">
           <seg xml:id="ParlaMint-AL_2025-06-02-6.seg209">drejtor në Drejtorinë e Marrëdhënieve Dypalëshe në Ministrinë për Europën dhe Punët e Jashtme</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-06-02-6.u53" ana="#chair" who="#AL_PERS_KlotildaBushka">

@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-03-11-9" xml:lang="sq" ana="#parla.sitting #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-03-11-9" xml:lang="sq" ana="#parla.committee.standing #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2025-03-11</title>
-        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2025-03-11</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Evropën dhe Punët e Jashtme, 2025-03-11</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Europe and Foreign Affairs, 2025-03-11</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_KEPJ" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -81,7 +81,7 @@
   <text ana="#reference">
     <body>
       <div type="debateSection">
-        <u xml:id="ParlaMint-AL_2025-03-11-9.u1" ana="#regular" who="#AL_PERS_EndritYzeiraj">
+        <u xml:id="ParlaMint-AL_2025-03-11-9.u1" ana="#guest" who="#AL_PERS_EndritYzeiraj">
           <seg xml:id="ParlaMint-AL_2025-03-11-9.seg1">zëvendësministër i Ministrisë për Evropën dhe Punët e Jashtme.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-03-11-9.u2" ana="#chair" who="#AL_PERS_MimiKodheli">
@@ -90,7 +90,7 @@
           <seg xml:id="ParlaMint-AL_2025-03-11-9.seg4">Mirë se keni ardhur, zoti Zëvendësministër! Kënaqësi që ju kemi mes nesh.</seg>
           <seg xml:id="ParlaMint-AL_2025-03-11-9.seg5">Fjala për zotin Yzeiraj në lidhje me hapjen e kësaj përfaqësie në Tiranë.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-03-11-9.u3" ana="#regular" who="#AL_PERS_EndritYzeiraj">
+        <u xml:id="ParlaMint-AL_2025-03-11-9.u3" ana="#guest" who="#AL_PERS_EndritYzeiraj">
           <seg xml:id="ParlaMint-AL_2025-03-11-9.seg6">Faleminderit, zonja kryetare!</seg>
           <seg xml:id="ParlaMint-AL_2025-03-11-9.seg7">Banka Evropiane e Investimeve është një institucion i Bashkimit Evropian, një bankë zhvillimore, e cila ngre kapitale nga burime publike dhe private për të asistuar projekte zhvillimore në Bashkimin Evropian ose në vendet kandidate. Shqipëria ka një marrëveshje kuadër që nga viti 1998 me BEI-n. Në bazë të kësaj marrëveshjeje, janë investuar gati 458 milionë euro në Shqipëri në projekte të ndryshme, përfshirë infrastrukturë ujore, arsimore dhe energji. Së fundi BEI është bërë një nga kreditorët më të rëndësishëm në projektet e rivitalizimit të projekteve hekurudhore në Shqipëri.</seg>
           <seg xml:id="ParlaMint-AL_2025-03-11-9.seg8">Në kuadër të procesit të integrimit, më konkretisht të paketës së Planit të ri të Rritjes, Shqipëria ka të drejtë të përfitojë thuajse 1 miliard euro në grante dhe kredi të ndryshme, të cilat do të disbursohen nëpërmjet institucioneve financiare, si BEI. Për këtë arsye BEI e ka gjetur të përshtatshme të ketë një zyrë fizike në Shqipëri, ku do të ndjekë projektet që lidhen ngushtësisht me Planin e ri të Rritjes, për të ndjekur zbatimin e tyre dhe për ta asistuar gjithmonë e më shumë për akses në financë qoftë qeverinë, por më pas, me shpresë, edhe sektorin privat. Marrëveshjen që kemi përpara, është marrëveshje kuadër që rregullon mënyrën se si BEI do të funksionojë në Tiranë. Më konkretisht, u jep pjesëtarëve të ardhshëm të zyrës së BEI-it në Tiranë të njëjtin status si statusin e diplomatëve të tjerë, që jetojnë dhe funksionojnë sot në Tiranë, bazuar në Konventën e Vjenës të vitit 1961. Kësisoj, është një marrëveshje që nuk ka kosto për shtetin shqiptar, përveç disa të ardhurave të munguara tatimore që janë standard për trupat diplomatikë, për më tepër, në planin politik dhe strategjik është një hap dhe themel i rëndësishëm në procesin tonë të vazhdueshëm të integrimit evropian.</seg>

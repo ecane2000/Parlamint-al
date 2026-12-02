@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2026-01-20-2" xml:lang="sq" ana="#parla.sitting #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2026-01-20-2" xml:lang="sq" ana="#parla.committee.standing #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2026-01-20</title>
-        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2026-01-20</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Çështjet Ligjore dhe Administratën Publike, 2026-01-20</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Legal Affairs and Public Administration, 2026-01-20</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_CLAP" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -181,7 +181,7 @@
           <seg xml:id="ParlaMint-AL_2026-01-20-2.seg78">Faleminderit, zonja Ismaili!</seg>
           <seg xml:id="ParlaMint-AL_2026-01-20-2.seg79">Kush është personi i duhur për të dhënë përgjigjen, le të ndezë mikrofonin, vetëm prezantohuni.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-01-20-2.u8" ana="#regular" who="#AL_PERS_RudinaBollano">
+        <u xml:id="ParlaMint-AL_2026-01-20-2.u8" ana="#guest" who="#AL_PERS_RudinaBollano">
           <seg xml:id="ParlaMint-AL_2026-01-20-2.seg80">Jam Rudina Bollano, drejtoresha e Përgjithshme e Pronësisë Industriale.</seg>
           <seg xml:id="ParlaMint-AL_2026-01-20-2.seg81">Institucioni që do të zbatojë këtë traktat do të jetë Drejtoria e Përgjithshme e Pronësisë Industriale. Siç e thamë, ky traktat nuk bën gjë tjetër, veçse saktëson procedurat e regjistrimit të patentave për shpikje. Nuk ka nevojë për trajnime të mëtejshme, pasi kapacitetet administrative ekzistojnë. Megjithatë, nga ky traktat lind detyrimi për aplikuesin që, në rast se një patentë e depozituar për regjistrim si shpikje, përdor material biologjik ose njohuri tradicionale të lidhura me burimet gjenetike, ai duhet t’i deklarojë këto në momentin e aplikimit.</seg>
           <seg xml:id="ParlaMint-AL_2026-01-20-2.seg82">Zyra nuk ka detyrim të provojë vërtetësinë e deklarimit, por, siç e dimë, një nga kushtet e lëshimit të patentës është që ajo duhet të jetë e re. Në qoftë se janë përdorur njohuri tradicionale, që lidhen me një burim gjenetik (genetic resources). Ajo nuk mund të bëhet monopol i një kompanie, që e ka përdorur këtë njohuri tradicionale për të regjistruar, për shembull, një medikament. Pra, është një pronë, e cila na përket të gjithëve. Ky traktat ndihmon për transparencën në procesin e dhënies së patentave dhe vendos drejtësi në dhënien e të drejtave.</seg>
@@ -236,13 +236,13 @@
         <u xml:id="ParlaMint-AL_2026-01-20-2.u11" ana="#regular" who="#AL_PERS_EnkelejdMusabelliu">
           <seg xml:id="ParlaMint-AL_2026-01-20-2.seg117">zëvendësministër i Ekonomisë dhe Inovacionit</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-01-20-2.u12" ana="#regular" who="#AL_PERS_AnilaMuka">
+        <u xml:id="ParlaMint-AL_2026-01-20-2.u12" ana="#guest" who="#AL_PERS_AnilaMuka">
           <seg xml:id="ParlaMint-AL_2026-01-20-2.seg118">drejtoreshë në Drejtorinë e Integrimit, Koordinimit, Marrëveshjeve dhe Asistencës, në Ministrinë e Ekonomisë dhe Inovacionit</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-01-20-2.u13" ana="#regular" who="#AL_PERS_DorisPasha">
+        <u xml:id="ParlaMint-AL_2026-01-20-2.u13" ana="#guest" who="#AL_PERS_DorisPasha">
           <seg xml:id="ParlaMint-AL_2026-01-20-2.seg119">përgjegjës në Sektorin e Bashkëpunimit, Marrëveshjeve dhe Kontratave, në Ministrinë e Ekonomisë dhe Inovacionit</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-01-20-2.u14" ana="#regular" who="#AL_PERS_MejvisBejollari">
+        <u xml:id="ParlaMint-AL_2026-01-20-2.u14" ana="#guest" who="#AL_PERS_MejvisBejollari">
           <seg xml:id="ParlaMint-AL_2026-01-20-2.seg120">drejtor i Përgjithshëm në Drejtorinë e Përgjithshme të Politikave të Nxitjes së Biznesit  dhe Çështjeve të Tregtisë, në Ministrinë e Ekonomisë dhe Inovacionit.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2026-01-20-2.u15" ana="#regular" who="#AL_PERS_AlketaVejseli">
@@ -518,10 +518,10 @@
         <u xml:id="ParlaMint-AL_2026-01-20-2.u43" ana="#regular" who="#AL_PERS_AntonetaNjehrrena">
           <seg xml:id="ParlaMint-AL_2026-01-20-2.seg275">drejtoreshë në Ministrinë e Shëndetësisë dhe Mbrojtjes Sociale</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-01-20-2.u44" ana="#regular" who="#AL_PERS_LunedaSufali">
+        <u xml:id="ParlaMint-AL_2026-01-20-2.u44" ana="#guest" who="#AL_PERS_LunedaSufali">
           <seg xml:id="ParlaMint-AL_2026-01-20-2.seg276">drejtoreshë e ISHSH-së</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-01-20-2.u45" ana="#regular" who="#AL_PERS_EmanuelaTollozhina">
+        <u xml:id="ParlaMint-AL_2026-01-20-2.u45" ana="#guest" who="#AL_PERS_EmanuelaTollozhina">
           <seg xml:id="ParlaMint-AL_2026-01-20-2.seg277">përgjegjëse Sektori në Ministrinë e Shëndetësisë dhe Mbrojtjes Sociale</seg>
         </u>
         <u xml:id="ParlaMint-AL_2026-01-20-2.u46" ana="#chair" who="#AL_PERS_UlsiManja">
@@ -611,7 +611,7 @@
         <u xml:id="ParlaMint-AL_2026-01-20-2.u52" ana="#regular" who="#AL_PERS_PetritMalaj">
           <seg xml:id="ParlaMint-AL_2026-01-20-2.seg350">ministër i Financave</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-01-20-2.u53" ana="#regular" who="#AL_PERS_MimozaDhembi">
+        <u xml:id="ParlaMint-AL_2026-01-20-2.u53" ana="#regular" who="#AL_PERS_MimozaDhëmbi">
           <seg xml:id="ParlaMint-AL_2026-01-20-2.seg351">drejtoreshë e Përgjithshme e Buxhetit në Ministrinë e Financave</seg>
         </u>
         <u xml:id="ParlaMint-AL_2026-01-20-2.u54" ana="#regular" who="#AL_PERS_XhoanaAgolli">

@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-12-03-4" xml:lang="sq" ana="#parla.sitting #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-12-03-4" xml:lang="sq" ana="#parla.committee.standing #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2025-12-03</title>
-        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2025-12-03</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Çështjet Ligjore dhe Administratën Publike / Komisioni për të Drejtat e Njeriut dhe Mjetet e Informimit Publik, 2025-12-03</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Legal Affairs and Public Administration / Committee on Human Rights and Public Information Media, 2025-12-03</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_CLAP #AL_ORG_PARL_COM_DNJM" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -200,7 +200,7 @@
         <u xml:id="ParlaMint-AL_2025-12-03-4.u15" ana="#chair" who="#AL_PERS_UlsiManja">
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg88">Po, zoti Jaupllari.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-03-4.u16" ana="#regular" who="#AL_PERS_ArjanJaupllari">
+        <u xml:id="ParlaMint-AL_2025-12-03-4.u16" ana="#regular" who="#AL_PERS_ArianJaupllari">
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg89">Unë e thashë paraprakisht që ky ligj nuk ka efekte buxhetore në buxhetin e shtetit. Ky ligj do të zbatohet nga subjektet private, të cilat nuk marrin këto produkte, i hedhin dhe nuk nxjerrin të ardhura... Ky është një ligj që është në proces të transformimit, të përpunimit, të shitjes dhe të përfitimit. Pra, kjo pjesë nuk e obligon shtetin shqiptar për ta implementuar këtë ligj.</seg>
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg90">Pjesa tjetër, që lidhet me standardin që Bashkimi Europian ka vendosur për ndryshimet që mund të ndodhin edhe në të ardhmen, për shembull, një pulë duhet të ketë një kafaz prej 0,3, ndërsa tani është 0,4... edhe pse rregulloret e Bashkimit Europian përditësohen dhe ndryshohen përditë.</seg>
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg91">Atëherë, në këtë moment, duhet të ndërhyhet. Po sa është në gjendje të paguajë një privat për të arritur standardin dhe sa është në gjendje t’i kërkojë shtetit apo Bashkimit Europian fonde, për ta arritur këtë standard? Këto pastaj do të jenë në një fazë tjetër. Por me këto që kemi sot, është përllogaritur se ky ligj nuk ka efekt buxhetor në buxhetin e shtetit.</seg>
@@ -216,7 +216,7 @@
         <u xml:id="ParlaMint-AL_2025-12-03-4.u19" ana="#chair" who="#AL_PERS_UlsiManja">
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg96">Po, zoti Jaupllari.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-03-4.u20" ana="#regular" who="#AL_PERS_ArjanJaupllari">
+        <u xml:id="ParlaMint-AL_2025-12-03-4.u20" ana="#regular" who="#AL_PERS_ArianJaupllari">
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg97">Po, ligji është konsultuar dy herë me subjektet që preken nga ky ligj dhe është bërë një konsultim shumë i gjerë. Ka pasur kërkesa edhe nga subjekte të tjera, që nuk përputhen totalisht me kërkesat që ky ligj ka marrë përsipër të zgjidhë, dhe një pjesë e këtyre mendimeve janë reflektuar. Por, kur kemi të bëjmë me ndryshime ligjore ose përshtatje me Rregulloren e Bashkimit Europian, ne nuk mund të ndërhyjmë në ato kërkesa, të cilat nesër do të jenë të njëlloj si në Bashkimin Europian, sepse ne e dimë që, në momentin kur bëhemi anëtarë të Bashkimit Europian, të gjitha këto ligje që kemi miratuar bien poshtë dhe do të zbatojmë Rregulloren e Bashkimit Europian. Pra, jemi të detyruar shpeshherë për t’iu referuar dhe i kemi qartësuar subjektet, që kjo është në përputhje të plotë me Rregulloren e Bashkimit Europian.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-12-03-4.u21" ana="#chair" who="#AL_PERS_UlsiManja">
@@ -231,7 +231,7 @@
         <u xml:id="ParlaMint-AL_2025-12-03-4.u23" ana="#chair" who="#AL_PERS_UlsiManja">
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg103">Faleminderit, zotit Strazimiri!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-03-4.u24" ana="#regular" who="#AL_PERS_AltinTelo">
+        <u xml:id="ParlaMint-AL_2025-12-03-4.u24" ana="#guest" who="#AL_PERS_AltinTelo">
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg104">Për sqarimin, ligji për shëndetin e kafshëve, që është miratuar edhe nga Kuvendi i Shqipërisë, është një përafrim i Rregullores së Bashkimit Europian, të miratuar në vitin 2016, dhe në Bashkimin Europian ka hyrë në fuqi në vitin 2021. Pra, Bashkimit Europian i janë dashur 5 vjet, pas miratimit të rregullores, për të përgatitur të gjithë kuadrin ligjor të akteve të deleguara dhe rregulloreve zbatuese, për ta bërë këtë ligj të zbatueshëm. E njëjta gjë ka ndodhur edhe me ligjin që kemi paraqitur për nënproduktet, i cili është miratuar në vitin 2009, ndërkohë që rregullorja bazë e tij, që e bën të zbatueshëm, është e vitit 2011.</seg>
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg105">Pra, janë rregullore voluminoze. Legjislacioni që do të shoqërojë ligjin “Për shëndetin e kafshëve”, është mbi 2000 faqe. Këto rregullore duhen përafruar në vendimet e Këshillit të Ministrave dhe rregulloret e ministrave. E njëjta gjë ndodh edhe me këtë ligj, prandaj nuk mund të hyjë menjëherë në fuqi. Edhe vetë inspektorët nuk arrijnë dot ta lexojnë.</seg>
         </u>
@@ -247,7 +247,7 @@
         <u xml:id="ParlaMint-AL_2025-12-03-4.u27" ana="#chair" who="#AL_PERS_UlsiManja">
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg111">Po, zoti Jaupllari.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-03-4.u28" ana="#regular" who="#AL_PERS_ArjanJaupllari">
+        <u xml:id="ParlaMint-AL_2025-12-03-4.u28" ana="#regular" who="#AL_PERS_ArianJaupllari">
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg112">Për ta sqaruar edhe një herë, këtë ligj, edhe sot, ka subjekte që e zbatojnë. Ky ligj i ka të kategorizuar subjektet dhe mënyrën se si do të zbatohet për subjekte të veçanta.</seg>
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg113">Për sa i përket legjislacionit në tërësi, i gjithë legjislacioni për sigurinë ushqimore në Kapitullin 12, ka rreth 600 akte për të bërë, dhe shumicën e tyre, rreth 60%, i kemi miratuar dora-dorës, ku është bërë ndonjë ndryshim në rregullore, sepse ato ndryshojnë në vazhdimësi. Pra, kjo do të jetë e gjitha një paketë, prandaj ideja jonë është që të shkojmë në bllok me të gjitha aktet e tjera.</seg>
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg114">Në qershor të vitit 2026, ne kemi në plan, sipas angazhimit që kemi marrë në Bashkimin Europian, të miratojmë edhe ligjin për kontrollet zyrtare, duke mbyllur kështu paketën bazë ligjore për Kapitullin 12, pastaj aktet nënligjore do të vazhdojnë të miratohen. Pra, ne jemi të detyruar që, deri në vitin 2027, t’i realizojmë të gjitha këto legjislacione, ndaj kemi kërkuar edhe shtesë personeli dhe kapacitete të burimeve njerëzore, por edhe mbështetje nga projektet dhe nga Bashkimi Europian, dhe duam t’i realizojmë me patjetër.</seg>
@@ -266,7 +266,7 @@
         <u xml:id="ParlaMint-AL_2025-12-03-4.u31" ana="#chair" who="#AL_PERS_UlsiManja">
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg122">Po, zoti Jaupllari.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-03-4.u32" ana="#regular" who="#AL_PERS_ArjanJaupllari">
+        <u xml:id="ParlaMint-AL_2025-12-03-4.u32" ana="#regular" who="#AL_PERS_ArianJaupllari">
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg123">Unë e përmenda që kemi një strategji se si do të veprojmë me të gjitha bizneset, për t’u thënë se çfarë duhet të bëjnë, sipas fushave të përgjegjësisë ose të operimit. Nga janari do të fillojmë një tur në të gjitha qarqet për të mbledhur bizneset sipas fushave. Pastaj kemi planin për fazën e dytë, të ndarë sipas kapitujve 11, 12 dhe 13, për të gjitha fushat. Kemi ndër mend të bëjmë një dëgjesë edhe në Kuvendin e Shqipërisë dhe të kërkojmë se si do ta organizojmë për t’ua bërë të ditur fermerëve dhe të gjitha bizneseve që operojnë në fushat e ushqimit, të bimëve, të kafshëve, sepse kjo është një ndërmarrje shumë e madhe.</seg>
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg124">Unë jam dakord me atë që thua ti, që, nëse nuk arrijmë ta bëjmë këtë që sot (dhe duhet ta bëjmë që sot dhe të mos presim vitin 2028, kur të implementohet legjislacioni), bizneset tona do të shkojnë ashtu si thatë ju. Pra, e kemi të qartë që duhet ta bëjmë këtë gjë dhe duam bashkëpunimin e të gjithëve, sepse nuk bëhet vetëm. Të gjithë duhet të jemi të angazhuar dhe secili duhet të mësojë një fermer se si duhet t’u qaset skemave të Bashkimit Europian, se si duhet të përfitojë nga fondet e Bashkimit Europian, sepse sot shumica e tyre nuk e kanë të qartë këtë gjë. Këtë jemi duke bërë.</seg>
         </u>
@@ -275,14 +275,14 @@
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg126">Edhe për teknikën legjislative që përdoret, që ligji kalon sot dhe hyrja në fuqi, së bashku me aktet nënligjore, siç parashikohet, të jenë gati në datën 1 janar 2027, edhe këtë e kuptojmë, sepse nuk është ligji i parë që kalojmë në Parlament, sepse kemi ligje që do të hyjnë në fuqi edhe pas 2 vjetësh pjesërisht.</seg>
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg127">Pyetja ime është kjo: a kemi ne sot një kuadër ligjor, që rregullon trajtimin e nënprodukteve me origjinë shtazore dhe derivateve të tyre, apo kemi vetëm ligjin “Për shërbimin veterinar në Republikën e Shqipërisë”? Pra, sot që flasim, pa shkuar te miratimi i këtij ligji dhe as te përafrimi i pjesshëm me direktivën, cili është niveli i trajtimit të nënprodukteve me origjinë shtazore dhe çfarë kuadri ligjor kemi në fuqi?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-03-4.u34" ana="#regular" who="#AL_PERS_ArjanJaupllari">
+        <u xml:id="ParlaMint-AL_2025-12-03-4.u34" ana="#regular" who="#AL_PERS_ArianJaupllari">
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg128">Sot ne kemi një kuadër ligjor kontradiktor. Dhe ky kuadër ligjor kontradiktor na ka nxitur që ta çojmë sa më shpejt këtë ligj për miratim, sepse ngatërrohen mbetjet me produktet me origjinë shtazore jo për konsum human. Këtu ndahet përfundimisht. Unë e përmenda, prej vitesh kemi pasur një kontradiktë me Ministrinë e Mjedisit për kuadrin ligjor që ata kanë për menaxhimin e integruar të mbetjeve.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-12-03-4.u35" ana="#chair" who="#AL_PERS_UlsiManja">
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg129">Ju thatë se e keni çuar për të marrë mendim në komision, pra për të pritur opinionet e komisionit. Sigurisht, komisioni do t’ju sjellë përgjigje për nivelin e përafrimit me direktivën e vet. Ky është përafrim i pjesshëm me direktivën, nuk është përafrim i plotë. Pyetja është: përtej asaj që ka direktiva me këtë projektligj, çfarë problematikash të tjera, që ju i keni hasur në tërë këto vite, zgjidh ky projektligj?</seg>
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg130">Përtej asaj që është implementimi direkt i rregullores së vitit 2009, çfarë keni synuar të rregulloni me këtë projektligj? Duke konsideruar edhe problematikat që keni pasur me ministritë përkatëse, pra që janë trajtuar si mbetje, por që, në fakt, nuk janë mbetje, çfarë zgjidhni me këtë projektligj?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-03-4.u36" ana="#regular" who="#AL_PERS_ArjanJaupllari">
+        <u xml:id="ParlaMint-AL_2025-12-03-4.u36" ana="#regular" who="#AL_PERS_ArianJaupllari">
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg131">Atëherë, projektligji teknikisht është në përputhje të plotë me rregulloren, ndërsa praktikisht mbetet të zbatohet plotësisht kur të bëhemi vend anëtar, sepse rregulloret thonë: zbatohet kur je vend anëtar. Ky është ndryshimi.</seg>
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg132">Ne nuk presim që Komisioni Europian të sjellë diçka që ta hedhë poshtë ligjin dhe të thotë: duhet të ndryshoni këtë apo atë, sepse ne e kemi bërë në përputhje me të gjithë rregulloren e Bashkimit Europian.</seg>
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg133">Eksperiencën e kemi edhe me ligje të tjera që kemi dërguar, të cilat kanë qenë në përputhje me rregulloren, sepse e kemi të qartë. Edhe në komitetin ku ishim në datën 20, na e thanë qartë: çdo gjë që do të miratoni në Shqipëri, duhet të vijë te ne, dhe ne duhet t’ju dërgojmë miratimin.</seg>
@@ -296,7 +296,7 @@
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg136">Pra, të martën.</seg>
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg137">Ju nuk keni dijeni nëse atje do të ketë dëgjesa të tjera, thjesht do të kalojë ligj, besoj?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-03-4.u38" ana="#regular" who="#AL_PERS_ArjanJaupllari">
+        <u xml:id="ParlaMint-AL_2025-12-03-4.u38" ana="#regular" who="#AL_PERS_ArianJaupllari">
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg138">Dëshira ime është që të kishim edhe dëgjesa të tjera, patjetër.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-12-03-4.u39" ana="#chair" who="#AL_PERS_UlsiManja">
@@ -307,13 +307,13 @@
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg143">Shpresoj që opinioni i komisionit të vijë sa më shpejt, ndoshta brenda këtij sesioni parlamentar, por kurdo që të vijë opinioni, në komisionin përgjegjës duhet të ketë dëgjesa publike për këtë projektligj. Sigurisht, në komisionin përgjegjës janë edhe kolegët e opozitës, por edhe ne, si Komision për Çështjet Ligjore dhe Administratën Publike, pse jo, do të ishte mirë që të marrim pjesë në dëgjesat publike që do të organizohen atje.</seg>
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg144">Unë e di që rregulloret e Bashkimit Europian janë rregullore me mijëra faqe, edhe për ata që i shkruajnë për t’i përafruar ka problematika e jo më për ata që nesër do t’i zbatojnë.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-03-4.u40" ana="#regular" who="#AL_PERS_ArjanJaupllari">
+        <u xml:id="ParlaMint-AL_2025-12-03-4.u40" ana="#regular" who="#AL_PERS_ArianJaupllari">
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg145">A mund të shtoj diçka?</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-12-03-4.u41" ana="#chair" who="#AL_PERS_UlsiManja">
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg146">Po.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-03-4.u42" ana="#regular" who="#AL_PERS_ArjanJaupllari">
+        <u xml:id="ParlaMint-AL_2025-12-03-4.u42" ana="#regular" who="#AL_PERS_ArianJaupllari">
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg147">Shumë faleminderit!</seg>
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg148">Jam plotësisht dakord me gjithçka që thatë. Ne kemi pasur një eksperiencë me disa relatorë, të cilët, para se të miratohej një ligj, kanë marrë pjesë edhe në dëgjesat publike që kemi bërë në Ministrinë e Bujqësisë dhe Zhvillimit Rural.</seg>
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg149">Mendoj se mund ta bëjmë normë këtë, që çdo relator, në të gjitha komisionet ku do të kalojë ligji, në momentin kur ne do të bëjmë dëgjesën publike, të jenë aty prezentë të shikojnë, të dëgjojnë dhe të japin mendimet e tyre. Kjo është një gjë shumë e mirë për ne. Kështu që, është ky është një bashkërendim, mendoj që duhet ta institucionalizojmë, për mendimin tim.</seg>
@@ -372,7 +372,7 @@
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg186">Mungojnë:</seg>
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg187">Oerd Bylykbashi, Damian Gjiknuri Të ftuar:</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-03-4.u48" ana="#regular" who="#AL_PERS_VilmaPremti">
+        <u xml:id="ParlaMint-AL_2025-12-03-4.u48" ana="#guest" who="#AL_PERS_VilmaPremti">
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg188">zëvendësministre për Evropën dhe Punët e Jashtme</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-12-03-4.u49" ana="#regular" who="#AL_PERS_ArmandSkapi">
@@ -395,7 +395,7 @@
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg197">Zonja Premti do të na bëjë një prezantim të shkurtër të këtij projektligji! Me mirëkuptimin e të gjithë anëtarëve të komisionit, nëse do të zgjasë pas diskutimi pas prezantimit, t’i japim leje zonjës Premti të shkojë në mbledhjen e qeverisë në orën 12:00.</seg>
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg198">Zonja Premti, keni fjalën.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-03-4.u54" ana="#regular" who="#AL_PERS_VilmaPremti">
+        <u xml:id="ParlaMint-AL_2025-12-03-4.u54" ana="#guest" who="#AL_PERS_VilmaPremti">
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg199">Të nderuar deputetë,</seg>
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg200">Paraqesim sot për shqyrtim projektligjin “Për disa ndryshime dhe shtesa në ligjin nr.16/2018 “Për diasporën”, i ndryshuar”, një nismë e rëndësishme, që synon të modernizojë dhe forcojë kuadrin ligjor që rregullon marrëdhënien e shtetit shqiptar me diasporën.</seg>
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg201">Qëllimi kryesor i këtij projektligji është përshtatja e ligjit ekzistues me ndryshimet institucionale të ndodhura pas kalimit të përgjegjësive për diasporën te Ministria për Evropën dhe Punët e Jashtme. Kjo përgjegjësi sot është pjesë integrale e politikave të Ministrisë për Evropën dhe Punët e Jashtme, duke sjellë nevojën për rishikimin e rolit dhe funksioneve të institucioneve të përfshira.</seg>
@@ -450,7 +450,7 @@
         <u xml:id="ParlaMint-AL_2025-12-03-4.u59" ana="#chair" who="#AL_PERS_UlsiManja">
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg241">Po, zonja Premti.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-03-4.u60" ana="#regular" who="#AL_PERS_VilmaPremti">
+        <u xml:id="ParlaMint-AL_2025-12-03-4.u60" ana="#guest" who="#AL_PERS_VilmaPremti">
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg242">Faleminderit për komentin; e vlerësoj!</seg>
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg243">Patjetër që krijimi i një database apo i regjistrimit të popullsisë, ka qenë një ndër sfidat edhe për popullsinë brenda vendit, por mbetet edhe ajo për regjistrimin e popullsisë jashtë vendit.</seg>
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg244">E kam thënë edhe në një komision tjetër, ku kam qenë e ftuar për të prezantuar buxhetin e Agjencisë, që legjislacionet në fuqi, në lidhje me të dhënat personale, e bëjnë pak më të vështirë ndërmarrjen e kësaj nisme, e cila duhet të jetë e rregulluar. Natyrisht, në Strategjinë Kombëtare për Diasporën, si në atë 2021-2025, e cila është drejt finalizimit, është përfshirë realizimi i masave të lidhura edhe me regjistrimin e popullsisë, dhe në fund të këtij muaji do të kemi rezultatet e zbatimit të kësaj strategjie. Patjetër që është në sfidat e Agjencisë Kombëtare për Diasporën, përveç shumë aktiviteteve që lidhen me veprimtarinë e saj, edhe krijimi i një database të të dhënave të diasporës në Shqipëri, brenda kushteve dhe kritereve të parashikuara nga ligjet përkatëse, në lidhje me mbrojtjen e të dhënave personale. Kjo do t’i takojë së ardhmes, sa i takon edhe një akti nënligjor në lidhje me këtë proces.</seg>
@@ -542,16 +542,16 @@
         <u xml:id="ParlaMint-AL_2025-12-03-4.u70" ana="#regular" who="#AL_PERS_MartinKajo">
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg304">zëvendësministër i Ekonomisë dhe Inovacionit</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-03-4.u71" ana="#regular" who="#AL_PERS_EdmondLala">
+        <u xml:id="ParlaMint-AL_2025-12-03-4.u71" ana="#guest" who="#AL_PERS_EdmondLala">
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg305">drejtor i Koncesioneve në Ministrinë e Financave</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-03-4.u72" ana="#regular" who="#AL_PERS_GeriPilaca">
+        <u xml:id="ParlaMint-AL_2025-12-03-4.u72" ana="#guest" who="#AL_PERS_GeriPilaca">
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg306">përgjegjës i sektorit të Integrimit dhe Marrëdhënieve me Jashtë në Agjencinë e Prokurimit Publik</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-12-03-4.u73" ana="#regular" who="#AL_PERS_BesjanDemiraj">
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg307">specialist në sektorin e Integrimit dhe Marrëdhënieve me Jashtë në Drejtorinë e Zbatimit te Politikave Strategjike dhe Integrimit në Agjencinë e Prokurimit Publik</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-03-4.u74" ana="#regular" who="#AL_PERS_EmilianoGjika">
+        <u xml:id="ParlaMint-AL_2025-12-03-4.u74" ana="#guest" who="#AL_PERS_EmilianoGjika">
           <seg xml:id="ParlaMint-AL_2025-12-03-4.seg308">drejtor në Agjencinë e Trajtimit të Koncesioneve</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-12-03-4.u75" ana="#chair" who="#AL_PERS_UlsiManja">

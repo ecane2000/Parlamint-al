@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-11-04-6" xml:lang="sq" ana="#parla.sitting #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-11-04-6" xml:lang="sq" ana="#parla.committee.standing #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2025-11-04</title>
-        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2025-11-04</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për të Drejtat e Njeriut dhe Mjetet e Informimit Publik, 2025-11-04</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Human Rights and Public Information Media, 2025-11-04</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_DNJM" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -21,10 +21,10 @@
         <edition>5.0</edition>
       </editionStmt>
       <extent>
-        <measure unit="speeches" quantity="35" xml:lang="sq">35 fjalime</measure>
-        <measure unit="speeches" quantity="35" xml:lang="en">35 speeches</measure>
-        <measure unit="words" quantity="7235" xml:lang="sq">7235 fjalë</measure>
-        <measure unit="words" quantity="7235" xml:lang="en">7235 words</measure>
+        <measure unit="speeches" quantity="42" xml:lang="sq">42 fjalime</measure>
+        <measure unit="speeches" quantity="42" xml:lang="en">42 speeches</measure>
+        <measure unit="words" quantity="5179" xml:lang="sq">5179 fjalë</measure>
+        <measure unit="words" quantity="5179" xml:lang="en">5179 words</measure>
       </extent>
       <publicationStmt>
         <publisher>Kuvendi i Shqipërisë; CLARIN ERIC</publisher>
@@ -39,7 +39,7 @@
       <sourceDesc>
         <bibl>
           <title type="main" xml:lang="sq">Procesverbal i Kuvendit të Shqipërisë</title>
-          <idno type="URI">https://kuvendiwebfiles.blob.core.windows.net/webfiles/2025110410260938857.10.2025%2C ERRU.pdf</idno>
+          <idno type="URI">https://kuvendiwebfiles.blob.core.windows.net/webfiles/202601261124198434Procesverbal%2C datë 4.11.2025.pdf</idno>
           <date when="2025-11-04">2025-11-04</date>
         </bibl>
       </sourceDesc>
@@ -54,10 +54,10 @@
           <tagUsage gi="text" occurs="1" />
           <tagUsage gi="body" occurs="1" />
           <tagUsage gi="div" occurs="1" />
-          <tagUsage gi="note" occurs="1" />
-          <tagUsage gi="u" occurs="35" />
-          <tagUsage gi="seg" occurs="184" />
-          <tagUsage gi="vocal" occurs="7" />
+          <tagUsage gi="note" occurs="2" />
+          <tagUsage gi="u" occurs="42" />
+          <tagUsage gi="seg" occurs="183" />
+          <tagUsage gi="vocal" occurs="16" />
         </namespace>
       </tagsDecl>
     </encodingDesc>
@@ -82,280 +82,321 @@
   <text ana="#reference">
     <body>
       <div type="debateSection">
-        <u xml:id="ParlaMint-AL_2025-11-04-6.u1" ana="#regular" who="#AL_PERS_AnilaDenaj">
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg1">Përshëndetje!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg2">Fillojmë mbledhjen e përbashkët të Komisionit për Burimet Natyrore, Infrastrukturën dhe Zhvillimin e Qëndrueshëm dhe Komisionit për Nismat Qytetare, Bashkëpunimin dhe Mbikëqyrjen Institucionale, me këtë rend dite: raporti i veprimtarisë vjetore të Entit Rregullator të Ujit për vitin 2024.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg3">Dua të kërkoj mirëkuptimin e të gjithë anëtarëve për të shtuar në rendin e ditës edhe miratimin në parim të tri rezolutave për të tria institucionet e pavarura, të cilat kemi pasur mundësinë t’i kishim dje dhe sot në dëgjesë.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg4">Kuorumi është i plotë.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg5">Të ftuar nga Enti Rregullator i Ujit janë: zonja Gerta Lubonja, kryetare; zoti Hermon Bonati, anëtar i komisionit, i cili nuk është prezent; zonja Fjola Beqiri, drejtoreshë juridike; zonja Elona Kuçi, drejtoreshë teknike-ekonomike, dhe zonja Nevila Saliu, përgjegjëse sektori.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg6">Mirë se erdhët!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg7">Fjala është për ju. Shpresoj që në një kohë optimale të prezantohen të gjithë objektivat dhe realizimi i tyre për vitin 2024. Relator është zoti Klevis Jahaj. Do të kemi pyetje-përgjigje.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg8">Dua t’u kërkoj anëtarëve të komisionit që të fokusohen te veprimtaria e këtij komisioni, jo për çështje kohe, por dalja jashtë fokusit të veprimtarisë dhe bashkërendimi i një dëgjese me një raportim, ndoshta krijon probleme jo vetëm për përfaqësuesit, por edhe për ne.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg9">Shumë faleminderit, edhe një herë!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg10">Fjala për ju, zonja Lubonja.</seg>
+        <u xml:id="ParlaMint-AL_2025-11-04-6.u1" ana="#chair" who="#AL_PERS_JoridaTabaku">
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg1">Të nderuar kolegë, mirëmëngjesi!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg2">Faleminderit, ndoshta edhe për fillimin pak më herët të ditës parlamentare sot!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg3">Ne e lamë ditën e djeshme pa votuar projektligjin “Për barazinë gjinore”, i cili është një ligj, për të cilin komisioni ynë është në rolin e komisionit për dhënie mendimi, kurse komision përgjegjës është Komisioni i Shëndetësisë dhe i Çështjeve Sociale.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg4">Para votimit, a ka ndonjë koment, pyetje, sugjerim apo shqetësim?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg5">Po, zoti Gjekmarkaj, ka një koment të fundit.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-04-6.u2" ana="#regular" who="#AL_PERS_GertaLubonja">
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg11">E nderuar zonja Denaj,</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg12">I nderuar zoti Xhafaj,</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg13">Të nderuar anëtarë të komisionit,</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg14">Është kënaqësi për mua që të jem sot këtu në të dyja komisionet, sepse besoj se do të jetë me interes edhe për ju paraqitja e raportit vjetor të punës së Entit Rregullator të Ujit, por edhe e sektorit të ujit në tërësi për vitin 2024, si një sektor shumë i rëndësishëm për vendin, por edhe për qytetarët. Prandaj unë do të mundohem që, sa më shkurt, të paraqes punën tonë, që është sjellë përpara jush me anë të raportit.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg15">Enti Rregullator i sektorit të furnizimit me ujë dhe largimit të përpunimit të ujërave të ndotura është një institucion i pavarur, përgjegjës për rregullimin e sektorit të furnizimit me ujë dhe kanalizimeve në Shqipëri. Enti Rregullator e ushtron veprimtarinë e tij në përputhje me ligjin nr. 8102 të vitit 1996 “Për kuadrin rregullator të sektorit të furnizimit me ujë dhe të largimit dhe përpunimit të ujërave të ndotura”, i ndryshuar, i cili përcakton kornizën ligjore për rregullimin e këtij sektori, duke garantuar funksionimin e drejtë dhe të qëndrueshëm të operatorëve që ofrojnë këto shërbime, pa i anashkaluar dhe duke përmbushur nevojat e konsumatorëve.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg16">Si një organ i pavarur, Enti Rregullator i Ujit luan një rol të rëndësishëm rregullator dhe mbikëqyrës, duke siguruar që të gjitha palët e përfshira në këtë sektor të përmbushin detyrimet e tyre dhe të operojnë sipas rregullave të caktuara.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg17">Normalisht, puna jonë fokusohet në disa drejtime kryesore, që kanë të bëjnë me: licensimin e shoqërive ujësjellës-kanalizime, vendosjen e tarifave për shërbimet, përcaktimin e standardeve dhe kushteve të shërbimit, monitorimin e performancës së operatorëve, si dhe mbrojtjen e interesave të konsumatorëve.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg18">Struktura e Entit Rregullator të Ujit është miratuar me vendimin nr.33 të vitit 2022, të Kuvendit të Republikës së Shqipërisë.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg19">Burimet financiare të aktivitetit të Entit Rregullator të Ujit janë pagesat rregullatore vjetore, të përcaktuara në kontratat që ne kemi me shoqëritë ujësjellës-kanalizime dhe pagesat e licensimeve.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg20">Të ardhurat totale nga veprimtaria gjatë vitit 2024 kanë qenë 81 milionë e 850 mijë lekë, buxheti i miratuar për vitin 2024 për institucionin tonë ishte 71 milionë e 217 mijë lekë, ndërsa shpenzimet e realizuara gjatë këtij viti kanë qenë 85%.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg21">Për të kaluar më në detaje në raportin vjetor të aktivitetit të Entit Rregullator të Ujit për vitin 2024, si një instrument informimi dhe transparence, paraqitet veprimtaria e institucionit në përmbushje të detyrimeve që rrjedhin prej ligjit në të cilin ne operojmë, pra ligjit nr. 8102, zbatimit të objektivave të përcaktuar për vitin 2024, si dhe rezolutës së Kuvendit për vlerësimin e veprimtarisë së Entit Rregullator për vitin 2023.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg22">Qëllimi i raportimit është informimi dhe transparenca ndaj Kuvendit të Shqipërisë, Kryeministrisë, publikut dhe institucioneve që lidhen me sektorin e ujit, në përmbushje të misionit të tij, që shoqëritë, të cilat ofrojnë shërbimin e ujësjellës-kanalizimeve për konsumatorët dhe që shërbejnë në këtë fushë, të kenë cilësinë më të mirë të mundshme, me një çmim të arsyeshëm, si dhe të jenë financiarisht të qëndrueshme.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg23">Pjesë e raportit është edhe analiza për gjendjen dhe performancën e sektorit të ujit, e shoqëruar edhe me rekomandimet përkatëse për rritjen e performancës. Gjithashtu, në raport përcaktohen edhe objektivat e punës së Entit Rregullator të Ujit për vitin e ardhshëm, në drejtim të forcimit të rolit të tij si institucion rregullator. Ky raport është hartuar dhe, sipas detyrimeve ligjore që kemi, është dorëzuar në Kuvend në shkurt të vitit 2025.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg24">Për sa i përket aktivitetit që ne kemi ushtruar gjatë vitit 2024, dua të ndalem kryesisht në licensimin e shoqërive ujësjellës-kanalizime. Gjatë vitit 2024 kanë operuar në sektor 17 shoqëri, prej të cilave 14 janë shoqëri rajonale dhe 3 prej tyre janë shoqëri ekzistuese, që në këtë rast janë: Tirana, Vora dhe Kamza.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg25">Gjatë vitit 2024 kanë aplikuar për herë të parë për t’u pajisur me licensë si shoqëri rajonale: 1 shoqëri, që në këtë rast është Shoqëria Rajonale Vlorë, 2 për efekt përfundimi afati, 4 për ndryshim drejtuesi ligjor, si dhe 1 për ndryshimin e drejtuesit teknik.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg26">Si rezultat i reformës në sektorin e furnizimit me ujë dhe kanalizimeve, ne kemi kapërcyer edhe disa vështirësi, që lidheshin kryesisht me licensimin e shoqërive të vogla të ujësjellës-kanalizimeve, të cilat në disa raste nuk arrinin të plotësonin kriteret kryesore që ishin vendosur për licensimin e tyre. Kështu, në mbyllje të vitit 2024 rezulton që të jenë pajisur me licensë të gjitha shoqëritë që operojnë në sektor, pra 17 shoqëritë e ujësjellës-kanalizime.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg27">Në kuadër të reformës në sektorin e ujësjellës-kanalizimeve, në zbatim të vendimit nr. 302 të vitit 2022, ERRU-ja ka luajtur një rol aktiv edhe gjatë procesit të aplikimit të shoqërive rajonale për nivel të ri tarifor, duke dhënë asistencën e nevojshme në këtë drejtim, pasi rajonalizimi i sektorit ka përkuar pikërisht edhe me një tjetër dokument të rëndësishëm, që ka të bëjë me metodologjinë e re të tarifave, të miratuar me vendimin nr. 539 të KKRR-së. Në këtë kuadër, të gjitha shoqëritë rajonale, të cilat kanë aplikuar për nivel të ri tarifor që nga momenti i fillimit të reformës, që janë nënshoqëri, janë asistuar nga Enti Rregullator i Ujit në përmbushje të kërkesave të parashikuara në metodologjinë e tarifave. Gjatë vitit 2024, kanë aplikuar për nivel të ri tarifor si shoqëri rajonale, 6 shoqëri dhe në fund të këtij viti 3 prej tyre janë pajisur me tarifat e reja, pra të miratuara. Gjithashtu, në fund të vitit 2024, është marrë vendimi edhe për 3 shoqëri, që kishin aplikuar gjatë vitit 2023 për t’u pajisur me tarifa. Në këtë rast, pra gjatë vitit 2024, rezultojnë 6 shoqëri të pajisura me nivel të ri tarifor, që janë: Lezha, Fieri dhe Durrësi, që kishin aplikuar që në vitin 2023, dhe 3 shoqëri të tjera, që kanë aplikuar gjatë vitit 2024: Pogradeci, Gjirokastra dhe Shkodra. Ndërkohë, për 3 shoqëritë e tjera ka vijuar procesi i shqyrtimit të dokumentacionit dhe vlerësimit të tyre përgjatë vitit 2025.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg28">Për sa i përket monitorimit të performancës së shoqërive ujësjellës-kanalizime, nga ana e ERRU-së ka vijuar duke u ndjekur një politikë komunikimi ndëraktive me shoqëritë, me qëllim mbështetjen e tyre gjatë procesit të riorganizimit. Në këtë kuadër, janë realizuar takime dhe vizita monitoruese në vend me shoqëritë rajonale mbi problematikat që ato kanë pasur lidhur me licensimin, tarifimin, pagesat rregullatore, diskutimet për zgjidhjen e problematikave të ndryshme e të tjera.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg29">Vlen të theksohet se saktësia dhe besueshmëria e të dhënave të raportuara nga shoqëritë ujësjellës-kanalizime do të konsolidohet akoma më shumë dhe do të ketë ndikim akoma më pozitiv me ngritjen e sistemit të integruar të të dhënave të treguesve kryesorë të performancës (IPIS), i cili tashmë është në proces për t’u konkluduar dhe midis Entit Rregullator të Ujit dhe AKUK-ut ekziston një marrëveshje për përdorimin dhe trajtimin e këtyre të dhënave.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg30">Për të kaluar më pas te mbrojtja e konsumatorit, e cila është një nga objektivat e institucionit dhe një objektiv i rëndësishëm dhe për të siguruar që shërbimet e furnizimit me ujë dhe largimit të ujërave të ndotura të jenë të qëndrueshme, të sigurta dhe të përballueshme për konsumatorin, edhe në vitin 2024, në funksion të punës së ERRU-së ka qenë rritja e cilësisë së shërbimit dhe përmirësimi i mekanizmave të informimit dhe trajtimit të ankesave të konsumatorëve.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg31">Enti Rregullator i Ujit gjatë vitit 2024 ka dhënë kontributet e tij në hartimin e strategjisë ndërsektoriale për mbrojtjen e konsumatorit dhe mbikëqyrjen e tregut, dokument i cili është hartuar dhe do të jetë në fuqi nga viti 2024 deri në vitin 2030.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg32">Gjithashtu, vlen të theksohet edhe natyra e ankesave për këtë vit, që përgjithësisht kanë të bëjnë me: faturimin aforfe, cilësinë e shërbimit të ofruar nga shoqëritë UK, zbatueshmërinë e kushteve të kontratës për shërbimin e ujësjellës-kanalizimeve dhe të tjera.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg33">Monitorimi i performancës në sektorin e ujësjellës-kanalizimeve është në fokus të vazhdueshëm të punës së Entit Rregullator të Ujit, i cili realizohet në bazë të treguesve kryesorë të performancës së miratuar nga KKRR-ja.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg34">Konstatohet se reforma në sektorin e ujësjellës-kanalizimeve në vitin e dytë të implementimit të saj ka dhënë efekte mjaft pozitive në drejtim të përmirësimit në përgjithësi të situatës financiare të sektorit dhe të rritjes së cilësisë së shërbimit të ofruar, krahasuar me vitin paraardhës 2023. Pothuajse të gjithë treguesit tekniko-financiarë të performancës paraqiten të përmirësuar, me përjashtim të dy treguesve: normës korrente të arkëtimit dhe asaj të përgjithshme, të cilat kanë një rënie të lehtë dhe jo të përfillshme. Vlen të theksohet se kjo nuk ka influencuar negativisht në performancën financiare të sektorit për vitin 2024, pasi mbulimi i kostove operacionale është në nivelin 109,8% dhe paraqitet i përmirësuar krahasuar me vitin paraardhës, kur ka qenë 9,3%.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg35">Të përmirësuar paraqiten edhe tregues të tjerë të performancës, të cilët kanë ndikuar në përmirësimin e situatës financiare të shoqërive UK dhe në cilësinë e ofrimit të shërbimit ndaj konsumatorëve.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg36">Në detaje, mund të paraqes edhe treguesit kryesorë të performancës, të cilët janë si më poshtë.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg37">Uji pa të ardhura për vitin 2024 është përmirësuar ndjeshëm krahasuar me vitin 2023, me 3,6%, përkatësisht ka kaluar nga 64,7% në 61,1%. Përmirësimi i këtij treguesi ka ardhur si rezultat i rritjes së volumit të faturuar (në këtë rast kemi të bëjmë me 5,7 milionë metër kub) dhe uljes së atij të prodhuar me 16,5 milionë metër kub, nga të cilat 13 milionë metër kub kanë qenë me ngritje mekanike.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg38">Mbulimi i kostove operacionale është në nivelin 109,8%, nga 100,5% që ka qenë në vitin 2023.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg39">Norma e arkëtimit, korrente dhe e përgjithshme, për vitin 2024, ashtu siç e citova edhe më lart, ka një rënie shumë të lehtë, pra nga 83,9% në vitin paraardhës, në 83,2%, dhe e përgjithshmja është 102,4%, nga 103,5% në vitin paraardhës.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg40">Për sa i përket nivelit të matjes prej 87,9%, është përmirësuar me 1,4% krahasuar me vitin 2023. Eficienca e stafit, nga 4,51 staf për 1000 lidhje që llogaritet për çdo UK, ka shkuar në 4,57 pra ka një përmirësim të lehtë, 0,05%, dhe kjo ka ardhur si rezultat i shtimit të numrit të lidhjeve.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg41">Kohëzgjatja e furnizimit me ujë në rang sektori raportohen 17,3 orë në ditë, me një përmirësim një orë në ditë; mbulimi i furnizimit me ujë është në nivelin 77,2%, është përmirësuar me 1,9% krahasuar me vitin 2023; mbulimi me kanalizime është përmirësuar me 1,4% dhe paraqitet në nivelin 56,2%; eficienca e energjisë sot është 0,58 kilovat/orë për metër/kub nga 0,63 kilovat/orë për metërkub që ka qenë në vitin 2023.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg42">Unë u përpoqa të bëja një përmbledhje sa më koncize të raportit, të cilin secili prej jush ka pasur mundësinë ta ketë.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg43">Gjatë këtij viti ka pasur përmirësim të ndjeshëm, që ka ardhur edhe falë rajonalizimit, i cili ka bërë të mundur që stafi dhe ujësjellësit, pra këto ndërmarrje, të operojnë në mënyrë më eficiente.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg44">Faleminderit!</seg>
+        <u xml:id="ParlaMint-AL_2025-11-04-6.u2" ana="#regular" who="#AL_PERS_AgronGjekmarkaj">
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg6">Faleminderit, zonja kryetare!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg7">Ne diskutuam pak edhe dje për këtë projektligj, i cili është shumë i turbullt në çdo pikëpamje. Është aq i turbullt, sa edhe vetë identiteti politik i kësaj qeverie, që votohet si qeveri e majtë dhe është një qeveri oligarkësh; është po kaq i turbullt, sa janë vizionet e zotit Mazniku për reformën territoriale që synon ta bëjë të gjithë Shqipërinë një bashki të madhe. Ka plot turbullira të tjera, që nuk mendoj se u bëjnë mirë as gjinive, as familjes, as traditës, ndaj Partia Demokratike e voton kundër, duke shprehur qëndrimin e saj të qartë që është kundër çdolloj diskriminimi, duke mbështetur në veçanti moralisht nenin 6 të këtij ligji.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg8">Faleminderit!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-04-6.u3" ana="#regular" who="#AL_PERS_AnilaDenaj">
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg45">Shumë faleminderit!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg46">Zoti Jahaj.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-04-6.u4" ana="#regular" who="#AL_PERS_KlevisJahaj">
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg47">Shumë faleminderit, kryetare!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg48">Të nderuar kolegë,</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg49">Falënderoj përfaqësuesen e ERRU-s, zonjën Lubonja, për raportin dhe prezantimin e shkurtër që bëri!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg50">Në cilësinë e relatorit, bazuar në nenin 31 të ligjit nr. 8102, datë 28.03.1996 “Për kuadrin rregullator të sektorit të furnizimit me ujë dhe largimit të përpunimit të ujërave të ndotura”, të ndryshuar”, Enti Rregullator i Sektorit të Furnizimit me Ujë dhe Largimit të Përpunimit të Ujërave të Ndotura ka paraqitur në Kuvendin e Shqipërisë raportin vjetor të punës për vitin 2024.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg51">Sa i takon raportit vjetor të vitit 2024, ai është paraqitur në Kuvend në datën 24.02.2025.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg52">Përmbajtja e raportit respekton përgjithësisht vendimin e Kuvendit nr. 134 të vitit 2018 “Për miratimin e manualit të monitorimit vjetor dhe periodik dhe rregullat e përgjithshme për raportin e institucioneve në monitorim”.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg53">Siç dihet, reforma në sektorin e ujësjellës-kanalizimeve, e cila ka filluar në maj të vitit 2022, me miratimin e VKM-së nr. 302 nga qeveria shqiptare, synonte agregimin e sektorit të ujësjellës-kanalizimeve në 15 shoqëri rajonale, nga një sektor i fragmentizuar në 58 shoqëri ujësjellës-kanalizimesh, që operonin në 61 bashkitë e vendit.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg54">Objekti kryesor i reformës ishte që, nëpërmjet ekonomisë së shkallës, të përmirësonte cilësinë e shërbimit, të rriste efikasitetin dhe të përmirësonte qëndrueshmërinë financiare të ofruesve të shërbimit të ujësjellës-kanalizimeve.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg55">Gjatë viti 2024, siç shihet edhe në raport, procesi i rajonalizimit ka hyrë në një fazë të plotë operimi, me formimin e 14 shoqërive të ujësjellës-kanalizimeve rajonale, të krijuara nga totali prej 15 të tilla. Si rezultat i reformës janë kapërcyer vështirësitë e paraqitura më parë nga shoqëritë e vogla të ujësjellës-kanalizimeve, të cilat në disa raste paraqisnin vështirësi për plotësimin e dokumentacionit përkatës për licencim, si: aktmiratimet higjenosanitare apo vendosja e drejtuesve teknikë, të kualifikuar sipas përcaktimeve ligjore.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg56">Në mbyllje të vitit 2024 rezultojnë të pajisura me licencë të gjitha shoqëritë e ujësjellës-kanalizimeve që operojnë në sektor.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg57">Duke iu referuar indikatorëve të performancës, të paraqitur në raport, vihet re një përmirësim i ndjeshëm gjatë dy vjetëve të zbatimit të reformës në sektorin e ujësjellës-kanalizimeve, ku mund të theksojmë ujin pa të ardhura, i cili për herë të parë në 9 vjet bie në nivelin 61%, ndërkohë që vitet e shkuara ka qenë në nivelet më të larta. Shoqëritë e ujësjellës-kanalizimeve duhet të vijojnë përmirësimin e këtij treguesi, duke kryer investime për instalimin e matësve në burim, për një përcaktim më të saktë të sasisë së ujit të prodhuar, plotësimin 100% të klientëve me matës dhe individual, si dhe rritjen e faturimit.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg58">Sa i përket mbulimit të kostove të operimit dhe mirëmbajtjes për vitin 2024, vihet re një përmirësim domethënës prej 9,3%, si rezultat i zbatimit të reformës në sektorin e ujësjellës-kanalizimeve, por edhe komponentëve të tjerë, si: kontrata e performancës dhe monitorimi i vazhdueshëm nga Ministria e Infrastrukturës dhe Energjisë. është viti i dytë radhazi që ky tregues shënon një rritje të ndjeshme.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg59">Një tjetër komponent, që ka ndikuar në mbulimin e kostos së operimit dhe mirëmbajtjes, ka qenë edhe indikatori i eficiencës së energjisë, i cili për vitin 2024 ka ardhur duke u përmirësuar dhe ka sjellë një ulje të konsumit me rreth 5 milionë kilovat/orë.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg60">Për herë të parë në vitin 2024 është shlyer fatura e energjisë elektrike në normën e 93%, duke sjellë në këtë mënyrë një lehtësim jo vetëm për sektorin e ujësjellës-kanalizimeve, por edhe për atë të energjisë.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg61">Niveli i matjes krahasuar me vitin 2023 ka shënuar një përmirësim të lehtë prej 1,4%, por vlen të theksohet që niveli i matjes totale të abonentëve është mbi 87%. Ky proces përbën një element thelbësor të shoqërive rajonale, pasi kontribuon në përmirësimin e ndjeshëm të menaxhimit të kërkesës për ujë, njëkohësisht u jep fund abuzimeve të shkaktuara nga klientët e papërgjegjshëm.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg62">Duke iu referuar raportit, janë 8 shoqëri të ujësjellës-kanalizimeve rajonale, që ofrojnë shërbim furnizimin me ujë nga 20 deri në 24 orë në ditë, thënë kjo, në 43 zona urbane dhe 98 zona rurale. Nëse shohim ecurinë në 9 vjetët e fundit, rezulton se kemi një përmirësim me afro 5 orë në ditë, nga 12,3 orë më 2016-ën në 17,3 orë në vitin 2024.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg63">Reforma në sektorin e ujësjellës-kanalizimeve ka dhënë impaktin e vet në drejtimin e përmirësimit në përgjithësi të situatës financiare të sektorit të ujësjellës-kanalizimeve, duke sjellë një përmirësim të treguesve kryesorë të performancës, si uji pa të ardhura, mbulimi i kostove - operim mirëmbajtjeje, nivelin e mbetjes, eficiencën e stafit, kohëzgjatja e furnizimit me ujë. Duke pasur parasysh sfidat e sektorit të ujësjellës-kanalizimeve dhe reformën e ndërmarrë nga qeveria në këtë fushë, bëhet i domosdoshëm miratimi sa më parë i ligjit “Për ujin”, si dhe përmirësimi i kodit të ujit.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg64">Kjo ndërhyrje do t’u mundësojë të gjithë të aktorëve të sektorit të ujit përafrim me standardet dhe direktivat e Bashkimit Europian.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg65">Në datën 06.06.2024 Kuvendi i Republikës së Shqipërisë ka miratuar rezolutën “Për vlerësimin e veprimtarisë së ERRU-s për vitin 2023”. Kjo ishte rezoluta e 11-të që Kuvendi i Shqipërisë miratoi për veprimtarinë e ERRU-s. Në rezolutën e Kuvendit të datës 06.06.2024 në total ishin 13 rekomandime, nga të cilat 5 rekomandime janë realizuar plotësisht, ndërkohë që 8 rekomandime janë realizuar pjesërisht ose janë në proces.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg66">Vlen të theksohet se si rezultat i reformës janë kapërcyer vështirësitë e paraqitura më parë në shoqëritë e vogla të ujësjellës-kanalizimeve. Gjithashtu, në raport evidentohet që për herë të parë në vitin 2024 subvencioni, i cili shpërndahet nga qeveria, nuk është përdorur fare për pagesat e detyrimeve të prapambetura të shoqërisë për paga ose sigurime, duke qenë se shoqëritë kanë qenë të afta t’i paguanin vetë këto, por është përdorur edhe për subvencionimin e shtresave në nevojë, sipas rregullit dhe punës që ka dalë në bashkëpunim me AKUK-un dhe Entin Rregullator, ku parashikohet mbulimi i shpenzimeve për familjet në nevojë në nivelin 5 metërkubë, jo vetëm për furnizimin me ujë, por edhe atë të kanalizimeve, me një vlerë rimbursimit rreth 30 milionë e 865 mijë 624 lekë, që ka shkuar direkt te qytetari.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg67">ERRU-ja duhet të vijojë të luajë një rol kryesor dhe të bashkëpunojë me të gjithë aktorët që operojnë në sektorin e ujit, për të bërë të mundur realizimin e objektivave strategjikë sektorialë për krijimin e një mjedisi, që siguron stabilitet për shoqëritë e ujësjellës-kanalizimeve dhe shërbim më të mirë për konsumatorin; të nxisë dhe promovojë më tej, në bashkëpunim me AKUK-un, vendosjen e sistemeve të monitorimit me kamera dhe atyre me mbrojtje perimetrale inteligjente, të cilat realizojnë një mbrojtje më efikase të sigurisë së objekteve të rëndësisë së veçantë, të sistemeve të furnizimin me ujë dhe atyre të trajtimit të ujërave të ndotura; të ndikojë drejtpërdrejt në uljen e kostove të stafit dhe përmirësimin e treguesve të performancës.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg68">Iniciativa e dy shoqërive rajonale, Fier dhe Durrës, në zbatimin e sistemeve të monitorimit me kamera, duhet të promovohet edhe për shoqëritë e tjera.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg69">ERRU-ja duhet të bashkëpunojë ngushtë me AKUK-un për të bërë të mundur sa më shpejt sistemin e integruar të informacionit të performancës, që u përmend edhe nga kryetarja e Entit Rregullator, që të jetë funksional edhe në përdorim, pasi saktësia dhe unifikimi i të dhënave, të raportuara nga shoqëritë e ujësjellës-kanalizimeve, janë shumë të rëndësishme dhe shërbejnë si një bazë e fortë për planifikimin e politikave të zhvillimit të këtij sektori, në funksion të qytetarëve.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg70">Shumë faleminderit!</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-04-6.u5" ana="#regular" who="#AL_PERS_AnilaDenaj">
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg71">Shumë faleminderit juve!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg72">Hapim fazën e diskutimeve dhe pyetjeve.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg73">Meqë zoti Himçi do të relatojë, fjala për të.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-04-6.u6" ana="#regular" who="#AL_PERS_BlendiHimçi">
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg74">Faktikisht, unë do të merrem me problematikat konkrete që ka hasur ERRU-ja, në funksion të raportit që na keni paraqitur.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg75">Ka mungesë transparence dhe vonesë në digjitalizimin e plotë. ERRU-ja e pranon vetë që saktësia dhe besueshmëria e të dhënave nga shoqëritë e ujësjellës-kanalizimeve mbeten problem dhe pritet të përmirësohen vetëm në vitin 2025, me ngritjen e sistemit IPIS. Kjo tregon se për disa vite më radhë sektorit i ka munguar raportimi i besueshëm financiar dhe ai teknik, duke përgatitur edhe rregullimin efektiv.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg76">8 rekomandime nuk janë përmbushur ende nga detyrat e lëna nga Kuvendi për vitin 2024.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg77">Reforma e rajonalizimit është ende e papërfunduar dhe me ndikim të pabarabartë. Vetëm 14, nga 15 shoqëritë rajonale, janë licencuar, kurse Tirana Kamza, Vora ende nuk janë përfshirë në këtë reformë. Qeveria ka shpërndarë subvencione vetëm për shoqëritë që janë pjesë të reformës, duke diskriminuar konsumatorët e zonave të tjera. Gjithashtu, ankesat e konsumatorëve mbeten të përsëritura dhe pa zgjidhje strukturore: nga 37 ankesa të trajtuara, vetëm 20 janë zgjidhur plotësisht, 17 të tjera mbeten të pazgjidhura. Ankesat më të shpeshta lidhen me faturimin aforfe dhe me cilësinë e ujit, çka tregon mungesë kontrolli dhe standardesh.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg78">Një aspekt tjetër është dobësia në kontrollin e kostove dhe të efikasitetit. Vetë ERRU-ja pranon se kostot e punës zënë 45% të shpenzimeve, ndërsa mungon ende një metodologji për analizën e organigramës së shoqërive rajonale. Këtu duhet të kishim një monitorim nga ana juaj, pra duhet të kishit qenë më të thelluar, edhe për shkak të fryrjes së administratës në të gjitha këto shoqërish, sidomos gjatë periudhës së fushatës, por dhe para fushatës, të cilat ju duhet t’i kishit konstatuar, të paktën për vitin 2025. Ky është një abuzim me punësimet dhe mungesë të menaxhimit eficient.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg79">Mungesa e ndikimit real në politikat publike. ERRU-ja raporton bashkëpunimin ndërkombëtar dhe pjesëmarrjen në seminare, por nuk na paraqet rezultate konkrete për konsumatorët shqiptarë, se çfarë efikasiteti kanë pasur këto lloj bashkëpunimesh ndërkombëtare.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg80">Konstatuam, gjithashtu, por edhe vetë e raportuat, që kohëzgjatja e furnizimit është rritur me një orë dhe ka shkuar në 17,3 orë në ditë furnizimi për qytetarët.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg81">Unë po flas si përfaqësues i qarkut të Elbasanit, të gjitha bashkitë furnizohen me rreth 6 orë në ditë. Domethënë, nga 17,3 orë, siç pretendoni ju, me 6 orë furnizim në ditë, sigurisht që është një aspekt shumë i madh dhe shumë i rëndësishëm për t’u trajtuar, ndoshta edhe për t’u argumentuar nga ju pse jemi në këto lloj nivelesh të pritshmërive që keni ju, me 17,3 orë.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg82">Unë kaq kisha në lidhje me raportimin.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg83">Nëse më lejoni, unë kam disa pyetje.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-04-6.u7" ana="#regular" who="#AL_PERS_AnilaDenaj">
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg84">Po, vazhdoni.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-04-6.u8" ana="#regular" who="#AL_PERS_BlendiHimçi">
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg85">Pyetja ime është: a e keni monitoruar ju rritjen e numrit të të punësuarve në këtë sektor, dhe cila ka qenë pjesa e rritjes, domethënë e një argumenti financiar apo strukturor, sa i përket rritjes së numrit të punonjësve në këtë sektor? Me çfarë e kanë justifikuar shoqëritë? A keni pasur ndonjë lloj monitorimi të tillë?</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg86">E dyta, që doja të thosha: kemi një rritje të tarifave të ujit për 2025-ën, pore dhe në 2024-ën ka pasur rritje të tarifave të ujit. Sigurisht që kanë kaluar nëpërmjet këshillave bashkiake, pa diskutim, por normalisht është miratuar edhe nga ana juaj si ERRU. Pse keni pasur të njëjtin qëndrim në lidhje me rritjen? A e ka cenuar kjo pjesën e të ardhurave të konsumatorit? Sepse edhe vetë qëllimi juaj parësor në funksionimin e saj është mbrojtja e interesit të qytetarëve, e jo për të shkuar pas fillit të shoqërive të Ujësjellës-Kanalizimeve.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg87">Pyetja e tretë është: pse uji i pijshëm është 17, 3 orë? A mund të na e argumentoni edhe këtë?</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg88">Faleminderit!</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-04-6.u9" ana="#regular" who="#AL_PERS_GertaLubonja">
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg89">Atëherë, për sa i përket pyetjes së parë, mbase mund të bëja edhe një debat të shkurtër lidhur me ato që kemi cituar në raportin tonë. Është e vërtetë ajo që thatë ju, që ka të bëjë me dhënien e informacionit, prandaj edhe situata po vjen duke u përmirësuar. Edhe treguesit janë drejt përmirësimit. Pra, rajonalizimi dhe shumë efekte të tjera po ndjehen tashmë, dhe kjo është e prekshme.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg90">Sa i përket pjesës së rritjes së numrit të punësuarve, është një nga treguesit që ne kemi dhënë, dhe numri i punonjësve që është rritur në këtë rast në shoqëri rezulton të jetë... Për sa i përket eficiencës së stafit, ka lëvizur nga 51 staf për njëmijë lidhje, që është në vitin aktual, ndërsa më përpara ka qenë 4, 56. Pra, në krahasim me vitin paraardhës ka një përmirësim, i cili ka ardhur në funksion të lidhjeve të reja, që në këtë rast janë 29 mijë e 233 lidhje. Pra, nuk kemi një tregues që raporton rritje të numrit të stafit, po përkundrazi ky tregues ka ardhur drejt përmirësimit.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg91">Lidhur me tarifat, që ju pretendoni se janë rritur, së pari, patjetër që konsumatori është në fokusin tonë kryesor. Gjatë vlerësimit të tarifave është marrë në konsideratë përmirësimi i standardeve të ofrimit të shërbimit me furnizim e me ujë dhe përballueshmëria. Normalisht, këto tarifa janë dhënë në bazë të një metodologjie të miratuar e të standardizuar, e cila është një nga praktikat më të mira që përdoret edhe në Europë.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg92">Këto ishin, besoj.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg93">Po, patjetër, edhe ajo është dhënë: që janë disa bashki që ofrojnë shërbimin e furnizimit me ujë nga 20 deri në 24 orë, dhe ka shumë bashki të tilla. Ka bashki të tjera, të cilat ofrojnë disi më pak, dhe kjo është një mesatare në nivel vendi. Kësisoj, besoj se kjo është e qartë. Edhe në raport është shprehur qartë se sa janë orët e furnizimit me ujë për çdo bashki. Po ashtu, tregohet që nga viti paraardhës është përmirësuar situata me një orë më shumë.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg94">Pra, jepen edhe shoqëri, të cilat ofrojnë furnizim me ujë nga zero deri në 24 orë. Nëse doni, mund t’jua citoje dhe një herë: është bashkia Korçë, bashkia Lezhë, bashkia Berat, bashkia Gjirokastër, bashkia Pogradec, bashkia Shkodër, bashkia Sarandë, bashkia Dibër. Ndërkohë, katër shoqëri rajonale, si dhe shoqëria UK Tiranë, ofrojnë 13-20 orë ujë në ditë.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-04-6.u10" ana="#regular" who="#AL_PERS_AnilaDenaj">
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg95">Zoti Jahaj!</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-04-6.u11" ana="#regular" who="#AL_PERS_KlevisJahaj">
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg96">Në fakt, unë do të bëj edhe nja dy pyetje, të shoqëruara edhe nga dy komente.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg97">Është për t’u përgëzuar fakti që për herë të parë kemi një licencim të plotë të 17 shoqërive, të cilat operojnë në vend, teksa më parë kishim shoqëri që nuk plotësonin kriteret për të ofruar shërbimin, kjo për shkak të fragmentizimit, të mungesës së drejtuesve teknikë dhe gjithë elementëve të tjera që duheshin. Politika e qeverisë ishte e bazuar në vullnetin e lirë të bashkive për t’u bërë pjesë e shoqërive në përgjithësi, të ndarjes së kompetencave, prandaj dhe tre shoqëritë e tjera nuk janë pjesë e rajonalizimit, por besoj se ju si Ent Rregullator, së bashku me rezultatet e marra nga 14 shoqëritë e tjera, do të kryeni ato konsultimet tuaja për të avancuar në lidhje me rajonalizimin e shoqërisë së fundit.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg98">Vlen të theksohet se 17, 3 orë është një kohë mesatare për të gjithë territorin e vendit, ku përfshihen edhe zonat rurale. Përmendëm më përpara, po edhe në raport përcaktohet, që janë 43 zona urbane me ujë 24 orë, nga 4 orë që kanë qenë para vitit 2013, por duhet theksuar se kjo është edhe brenda strategjisë për vitin 2024, ku është përcaktuar që furnizimi me ujë duhet të jetë mesatarisht në 17 orë. Pra, është arritur edhe targeti, objektivi i përcaktuar edhe në strategjinë për vitin 2024.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg99">Në fakt, do të doja një vlerësim nga ana juaj, nëse ka shoqëri të tjera, të cilat duhet të bëjnë aplikim për rritjen e tarifave të ujit, duke qenë se kostot e prodhimit të ujit e të kanalizimeve janë më të larta se ato që aplikohen aktualisht, nëse të gjitha tarifat e miratuara tani janë brenda përqindjes së përballueshmërisë së shpenzimeve të tyre, dhe sa është ky nivel.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg100">Në dijeninë time niveli i përballueshmërisë së shpenzimeve të furnizimit me ujë dhe kanalizime është në nivelin 5 %. A janë nën këtë nivel të gjitha tarifat e reja të miratuara për shoqëritë rajonale, që janë bërë gjatë vitit 2024 dhe ato që janë gjatë 2025-ës?</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg101">Do të doja një saktësim dhe një mendim nga ana juaj, sepse në raport parashikohet se përqindja e mbulimit me shërbimin e ujësjellësit nga 2016 deri në 2017 ka një reduktim. A ka ndonjë nevojë për ndryshimin e metodologjisë së llogaritjes së këtij treguesi, dhe cila është problematika që mund të ketë ndodhur në lidhje me këtë? Sepse, në dijeninë tonë rritja e investimeve në këtë fushë ka qenë shumë e madhe, kryesisht gjatë viteve të fundit. Gjithashtu, një status në lidhje me ligjin e ujit ose kodin e ujit, i cili duhet të ndryshojë e të reflektojë të gjitha ndryshimet përkatëse, që t’i vijë në ndihmë edhe sektorit me reformën e re të sektorit.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg102">Faleminderit!</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-04-6.u12" ana="#regular" who="#AL_PERS_GertaLubonja">
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg103">Faleminderit!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg104">Atëherë, për sa i përket sektorit, normalisht që me hyrjen e metodologjisë së re filloi edhe procesi i rajonalizimit, dhe shumë shoqëri filluan të bëjnë aplikimin për herë të parë. Tani janë disa shoqëri, që gjenden në proces për ët filluar aplikimin, por në lidhje me këtë shoqëri që janë në proces aplikimi do të raportojmë gjatë vitit 2025.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg105">Gjithashtu, disa shoqërive u ka ardhur përsëri koha që të fillojnë procesin e dytë. Në këtë rast ne do të shohim edhe problematikat që mund të kemi hasur gjatë fazës së parë, duke e krahasuar këtë metodologji me problematikat që mund të na kenë dalë gjatë kësaj faze. Kësisoj, do të ketë edhe një vlerësim të situatës në tërësi. Patjetër që gjatë rritjes së çmimit është në fokus edhe përballueshmëria, që në këtë rast është 1, 3 %, pra më poshtë se 3 % që ne raportojmë.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg106">Sa i përket ligjit të ujit, në dijeninë tonë është një proces që po ndiqet nga Ministria e Infrastrukturës dhe Energjisë, e normalisht ne jemi të hapur për të dhënë kontributin tonë në lidhje me këtë proces.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-04-6.u13" ana="#regular" who="#AL_PERS_AnilaDenaj">
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg107">Po, zonja Hoti!</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-04-6.u14" ana="#regular" who="#AL_PERS_EldaHoti">
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg108">Faleminderit, kryetare!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg109">Faleminderit për raportimin!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg110">Në fakt, është e turpshme që sot, kur Shqipëria aspiron Bashkimin Europian, në fakt bëhet lajm në mediat e huaja, siç ishte edhe raportimi që bëri sot media publike gjermane, e cila e tha qartë se në Tiranë nuk ka ujë nëpër rubinetë. Ndërkohë, Kryeministri Rama premton Diellën dhe ngre kulla prej xhami.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg111">Fatkeqësisht, ky është realiteti i Shqipërisë ku ne jetojmë, në vitin 2025. Kemi kulla që shkëlqejnë, por ndërkohë qytetarët jetojnë duke pasur ujë vetëm një orë në ditë. Pas 13 vitesh qeverisje ky nuk është më një problem teknik, por një e vërtetë që dëshmon se shteti ka dështuar, gjë për të cilën përgjegjësia nuk është vetëm e qeverisë, por edhe juaja, e Entit Rregullator të Ujit, që heshtni përballë mungesës së furnizimit dhe abuzimeve të bashkive. Kjo është Shqipëria reale, jo ajo e raporteve që na paraqisni ju. Sepse është e turpshme të flasim sot që Tirana, kryeqyteti i vendit, ka sot vetëm një orë në ditë ujë. E kjo është Tirana e vërtetë e njerëzve, jo Tirana e propagandës që paraqet kjo qeveri. Është kjo Tirana, ku qytetarët ndjehen të mashtruar e të harruar.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg112">Si deputete, në emër të atyre qytetarëve që paguajnë për shërbime që nuk i marrin, kërkoj llogari Enti Rregullator i Ujit: a e konsideroni normale që një kryeqytet europian si Tirana të ketë ujë vetëm një orë në ditë? A ka ndonjë plan real për të garantuar ujë të pijshëm 24 orë në ditë, apo do të mbetemi vetëm me premtime të ricikluara në çdo mandat? A u keni kërkuar llogari bashkive për mungesën e investimeve e për abuzimet që bëhen me faturat?</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg113">Si deputete e qarkut Lezhë po ngre disa shqetësime të qytetarëve të qarkut, që unë përfaqësoj, meqë ju e cilësuat si një nga bashkitë që ka ujë 24 orë. Po ju sjell një fakt: fshati Pllanë i Lezhës është pa ujë të pijshëm që prej 48 orësh, për shkak të djegies së pompës së ujit, dhe banorët akoma nuk kanë asnjë përgjigje se çfarë do të ndodhë. E njëjta gjë ndodh edhe në Kurbin, ku banorët janë lënë me javë të tëra pa ujë. Qytetarët trokasin nëpër institucione, por nuk marrin asnjë përgjigje, siç ndodh në qytetin e Milotit, në Adriatik, Laç, Mamurras e të gjithave me radhë, për të mos i përmendur.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg114">Kjo duke marrë parasysh që rritja e çmimit të ujit preku edhe qarkun që unë përfaqësoj si deputete, pra tri bashkitë: Lezhë, Mirditë, Kurbin. Edhe pse ishin kosto të papërballueshme nga qytetarët e atij qarku, ata paguajnë ujin, por ujë nuk ka.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg115">Edhe një shqetësim tjetër, që kanë banorët e Mirditës: prej nëntë vjetësh banorët e Kaçinarit protestojnë kundër ndërtimit të katër H/C-ve. projekti i hidrocentralit në Kaçinar parashikon devijimin e rrjedhës natyrore të lumit, gjë që rrezikon të ulë sasinë e ujit për komunitetin dhe të dëmtojë ekosistemin lokal. Banorët nuk janë pyetur, ndonëse ligji për burimet ujore e mjedisin kërkon detyrimisht konsultim publik. Kjo protestë është simbol i gjithë Shqipërisë së harruar, ku burimet natyrore po grabiten në emër të investimeve, të cilat nuk sjellin asnjë përfitim për banorët dhe njerëzit që jetojnë aty.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg116">ERRU ka detyrimin ligjor për të siguruar që çdo projekt që ndikon në sistemet e furnizimit me ujë të pijshëm të mos dëmtojë interesin publik, ndaj pyetja ime për ju është: nëse një hidrocentral si ai i planifikuar në Kaçinar rrezikon burimet ujore, që përdoren për jetesë e bujqësi, a e ka për detyrë institucioni juaj të ndërhyjë, të verifikojë e të rekomandojë pezullimin e këtij projekti?</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg117">Faleminderit!</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-04-6.u15" ana="#regular" who="#AL_PERS_FatmirXhafaj">
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg118">Besoj se do të përgjigjeni ju, në lidhje me ato pyetje që ju takojnë juve, që përfshihen brenda kompetencave tuaja.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-04-6.u16" ana="#regular" who="#AL_PERS_GertaLubonja">
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg119">Unë do të përgjigjem për ato që neve...</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-04-6.u17" ana="#regular" who="#AL_PERS_FatmirXhafaj">
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg120">Të lutem, se kam edhe diçka tjetër: komenteve nuk keni pse t’u përgjigjeni, sepse komentet bëjnë pjesë në të drejtën e deputetit, në të drejtën e këtij komisioni, sepse kjo është seancë dëgjimore. Ju përgjigjeni për pyetjet. Duhet t’u përgjigjeni një për një të gjitha pyetjeve që bëri deputetja.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-04-6.u18" ana="#regular" who="#AL_PERS_GertaLubonja">
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg121">Atëherë unë do të përgjigjem për situatën e Ujësjellës-Kanalizimeve në Tiranë. Të paktën nga raportimi dhe nga ajo që ne kemi të shkruar, rezulton se është 17 orë në ditë.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg122">Tirana performon me një mbulim të furnizimit me ujë për 105 %, në juridiksionin e saj, dhe 99 % për fushën e kanalizimeve.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg123">Për sa i përket shoqërisë rajonale të Lezhës, ajo është një nga shoqëritë që ka performuar për të punuar më mirë gjatë këtij viti. Ndaj nuk kam ndonjë koment tjetër.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg124">Për sa i përket ligjit që u citua, për burimet ujore, nuk i përket fushës sonë të përgjegjësisë, ndaj nuk mund të jap ndonjë koment.</seg>
+        <u xml:id="ParlaMint-AL_2025-11-04-6.u3" ana="#chair" who="#AL_PERS_JoridaTabaku">
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg9">Faleminderit, zoti Gjekmarkaj!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg10">Falënderoj kolegët për diskutimet e djeshme dhe stafin e komisionit për një punë voluminoze!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg11">Të gjitha komentet e shoqërisë civile do t’i shkojnë edhe komisionit përgjegjës, të dyja pikëpamjet që ne kemi marrë. Megjithëse, siç e tha zoti Gjekmarkaj, procesi ligjvënës nuk është se ka qenë aq transparent dhe ndryshimet e momentit të fundit kanë krijuar edhe pak paqartësi për draftin final. Ne do të shohim edhe komente të tjera, të cilat do të shkojnë në komisionin përgjegjës edhe amendamentet e tjera që do të shkojnë atje.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg12">Filloj procesin e votimit për projektligjin “Për barazinë gjinore”.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg13">Kalojmë në votimin në parim.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg14">Pro? Kundër? Abstenim?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg15">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg16">Kalojmë në votimin nen për nen.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg17">Neni 1. Pro? Kundër? Abstenim?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg18">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg19">Neni 2. Pro? Kundër? Abstenim?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg20">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg21">Neni 3. Pro? Kundër? Abstenim?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg22">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg23">Neni 4, pika 1, pas shkronjës “b” shtohet shkronja “c” me këtë përmbajtje: “Diskriminimi ndërsektorial, formë diskriminimi në të cilën disa shkaqe veprojnë dhe bashkëveprojnë me njëra-tjetrën në të njëjtën kohë, në mënyrë të tillë që ato të jenë të pandashme dhe të prodhojnë forma të veçanta të diskriminimit”.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg24">Pro? Kundër? Abstenim?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg25">Miratohet.</seg>
           <vocal type="interruption">
             <desc>Ndërhyrje pa mikrofon.</desc>
           </vocal>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg125">Jo, në këtë rast ne nuk jemi përgjegjës për pjesën e investimeve.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-04-6.u19" ana="#regular" who="#AL_PERS_AnilaDenaj">
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg126">Po, zonja Hoti.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-04-6.u20" ana="#regular" who="#AL_PERS_EldaHoti">
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg127">Unë e citova ligjin nr.111 të vitit 2012, që kërkon detyrimisht konsultim publik. Pra, kur vendoset që të ndërtohet një hidrocentral, minimumi duhet të pyeten banorët e asaj zone...</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg26">Urdhëro!</seg>
           <vocal type="interruption">
             <desc>Ndërhyrje pa mikrofon.</desc>
           </vocal>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg128">Po, sepse e lexova ligjin dhe ka detyrim ligjor...</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg27">Jo, nuk votoj. Do ta sqaroj.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg28">Zonja zëvendëskryetare, në procesin e votimit nuk ndërhyhet, pastaj në fund në qoftë se ka pyetje...</seg>
           <vocal type="interruption">
             <desc>Ndërhyrje pa mikrofon.</desc>
           </vocal>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg129">Dhe nuk ka nevojë për avokat, se, sa herë flasim, flet ai zotëria aty. Ta dimë, nëse është avokati i institucioneve...</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg29">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg30">Neni 4, pika 1, shkronja “ë”, i projektligjit riformulohet me këtë përmbajtje: “Gjini” nënkupton rolet e ndërtuara në kontekstin social, sjelljet, aktivitetet dhe atributet që një shoqëri e caktuar i konsideron të përshtatshme për gratë dhe burrat”.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg31">Neni 4, pika 1, shkronja “k”, rregullon termin “përkatësi e shumëfishtë”: “Përkatësia e shumëfishtë është ndërlidhja, kombinimi i gjinisë me karakteristika të ndryshme të parashikuara në legjislacionin në fuqi për mbrojtjen nga diskriminimi”.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg32">Nenit 4, pika 1, shkronja “ll”, të projektligjit i shtohet një paragrafi i ri me këtë përmbajtje: “Stereotipat gjinorë janë idetë e paracaktuara, sipas të cilave grave dhe burrave u caktohen në mënyrë arbitrare cilësi dhe role të përcaktuara vetëm nga gjinia e tyre, të cilat përkufizojnë mundësitë e zhvillimit të tyre në jetën publike dhe private”.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg33">Neni 4. Pro? Kundër? Abstenim?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg34">Miratohet me të gjitha ndryshimet në përkufizime që unë citova.</seg>
+          <note type="comment">Nga neni 5 deri te neni 52 miratohen me të njëjtën procedurë votimi.</note>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg35">Kalojmë në votimin në tërësi të projektligjit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg36">Pro? Kundër? Abstenim?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg37">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg38">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg39">Zonja Luarasi, unë nuk mora pjesë në votim.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg40">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg41">Kolegët, që kanë mbledhje të tjera komisioni, mund të vazhdojnë, ndërkohë që ne kemi edhe një pikë tjetër në rendin e ditës.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg42">Dy minuta pushim, më pas do të vazhdojmë me diskutimin e pikës tjetër.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg43">Sekretari i Komisionit Ardit Bido Përgjegjësja e Sektorit të Redaktorëve Euzheni Pengili Koordinatore e Komisionit Anida Fejzaj</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg44">REPUBLIKA E SHQIPËRISË</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg45">KUVENDI</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg46">Komisioni për të Drejtat e Njeriut dhe Mjetet e Informimit Publik</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg47">PROCESVERBAL</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg48">Tiranë, më 4.11.2025, ora 9:35</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg49">Drejton mbledhjen:</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-04-6.u4" ana="#chair" who="#AL_PERS_JoridaTabaku">
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg50">kryetare e Komisionit</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg51">Rendi i ditës:</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg52">Shqyrtimi në parim i projektligjit “Për vullnetarizmin”.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg53">Marrin pjesë:</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg54">Jorida Tabaku, Iris Luarasi, Arbian Mazniku, Ramion Kurti, Etleva Budini, Kiduina Zaka, Sara Mila, Alma Selami, Greta Bardeli dhe Agron Gjekmarkaj.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg55">Të ftuar:</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-04-6.u5" ana="#regular" who="#AL_PERS_BlertaRama">
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg56">zëvendësministre e Ekonomisë dhe Inovacionit</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-04-6.u6" ana="#regular" who="#AL_PERS_KlevisHysa">
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg57">drejtor i Përgjithshëm i Agjencisë Kombëtare të Punësimit dhe Aftësive</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-04-6.u7" ana="#regular" who="#AL_PERS_AlbinGega">
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg58">drejtor i Përgjithshëm i Politikave të Punësimit, Aftësimit Profesional dhe Sigurimeve</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-04-6.u8" ana="#chair" who="#AL_PERS_JoridaTabaku">
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg59">Bëhemi gati për të diskutuar projektligjin “Për vullnetarizmin”.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg60">Është një nga këto format popullore të organizimit, zoti Gjekmarkaj.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg61">Zonja Zhupa ka qenë një nga propozueset e këtij projektligji, që lejon që edhe puna vullnetare të regjistrohet si punë dhe lidhet kryesisht me studentët.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg62">Bëhemi gati për të vazhduar me pikën e dytë të rendit të ditës.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg63">Zoti Gjekmarkaj vëren me të drejtë si shqetësim nivelin e përfaqësimit. Sot kemi të ftuar Ministrinë e Turizmit, Kulturës dhe Sportit dhe me të drejtë do të kishim shpresuar që këtu të kishim prezent ministrin, pasi është një ligj i ri, i cili prezantohet për herë të parë. Me gjithë respektin për zonjën zëvendësministre, nuk është zonja Lira Pipa, por është zonja Blerta Rama....Ndjesë, sepse isha pa mikrofon. Për procedurë, fjalën e kërkon zoti Gjekmarkaj.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-04-6.u9" ana="#regular" who="#AL_PERS_AgronGjekmarkaj">
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg64">Unë e shoh që është bërë normë mosbegenisja e institucioneve. E përsëris që nuk është çështje dëshire që një ministër të paraqitet, e ka detyrim përballë Rregullores dhe Kushtetutës. Nuk është favor që na e bëni ju apo komisioni. Unë s'kam asgjë me zëvendësministrat apo drejtorët që vijnë, por nuk është tavolina e tyre kjo. Këto janë ligje me vulë politike që duhet të vijë t’i mbrojë dhe t’i diskutojë ministri, i cili është edhe i shëndetshëm dhe ka nevojë të dobësohet, të vijë deri në Parlament herë pas here, në qoftë se s’e ka penguar moti i keq.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg65">Kështu që, zonja Zëvendësministre, transmetojani shefit tuaj që nuk është normale kjo që bën, është shenjë e pastër arrogance dhe fudullëku. Unë e kuptoj që është i zënë duke numëruar, por ndonjëherë edhe duhet të flasë. Unë e di që ai flet me duar, por duhet të përdorë edhe gojën herë pas here.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg66">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-04-6.u10" ana="#chair" who="#AL_PERS_JoridaTabaku">
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg67">Faleminderit, zoti Gjekmarkaj!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg68">Zoti Mazniku, për procedurë.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-04-6.u11" ana="#regular" who="#AL_PERS_ArbjanMazniku">
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg69">U diskutua edhe në një mbledhje tjetër komisioni kjo çështje.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg70">Së pari, edhe në respekt të ligjit, por edhe në respekt të konceptit si funksionon ligji, zëvendësministrat për çdo efekt, përgjegjësi dhe element janë të barabartë me ministrat kur janë të deleguar me tagrin e tyre. Kështu që, kanë të gjithë kapacitetin, madje shpeshherë, duke qenë se mbulojnë në mënyrë specifike një fushë brenda një ministrie që ka disa fusha, mund të jenë edhe më adaptë për një fushë specifike, të cilën e kanë mbuluar ata si fushë përgjegjësie. E kuptoj që ndonjëherë kemi qejf të bëjmë këtë tërheqjen e vëmendjes politike, sepse duket interesante dhe populiste, por nga pikëvështrimi i qëllimit që ka në vetvete ky komision dhe të gjitha komisionet parlamentare, diskutimi i elementeve specifike të ligjit dhe në kuptim të ligjit, jo vetëm që zëvendësministri është njësoj me ministrin, por shpeshherë e them që mund të jetë më mbarë që diskutimi të bëhet nga ana teknike për të kuptuar, për të pasur pyetje për ata njerëz që kanë drejtuar drejtpërdrejt punën apo mbulojnë fushën përgjegjëse sesa ministri i cili mbulon tri-katër fusha.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-04-6.u12" ana="#regular" who="#AL_PERS_AgronGjekmarkaj">
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg71">Unë e kuptoj përpjekjen e zotit Mazniku, është detyrim për t’u justifikuar, por nuk justifikon asgjë, nuk është e njëjta gjë. Ka një traditë 35-vjeçare që ministrat kanë ardhur në këtë Parlament, por ka dy vjet që u duket e tepërt, u duket e tepërt edhe vota, u duket i tepërt Parlamenti, janë nën aurën e arrogancës dhe meskinitetit, megjithatë, bien në këtë ingranazh njëri pas tjetrit, si heronj pa lavdi.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg72">E kuptoj që zoti Gonxhe nga kolaudues makinash, u bë ministër Kulture dhe e ka të vështirë të vijë e të ballafaqohet. Ndoshta zëvendësministrja mund të jetë më e zonja sesa ai, dhe s’kam dyshim për këtë, urime, por ai ka një detyrë në këtë librin e vogël që quhet Rregullore e Parlamentit, pjesa tjetër është diskutim tjetër.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-04-6.u13" ana="#chair" who="#AL_PERS_JoridaTabaku">
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg73">Doja të thosha edhe unë diçka, por po ua kaloj fjalën dy kolegeve, zonjës Mila dhe zonjës Bardeli, sipas radhës.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-04-6.u14" ana="#regular" who="#AL_PERS_SaraMila">
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg74">Zoti Gjekmarkaj, do të doja vetëm t’ju thosha që ju nuk keni ardhur në seancat tona të para, por të paktën në këtë komision, në Komisionin për të Drejtat e Njeriut, kemi lënë një rregull që të paktën këtu të mos kemi përfolje personale dhe ndonjë etiketim të pakëndshëm, që në këtë tryezë më shumë se në tryezat e tjera nuk shkon fare, siç ajo që ju thatë pak më parë për ministrin. Megjithatë, dua t’ju them edhe diçka të vogël: duhet të keni parasysh që ky projektligj kalon në disa komisione, sigurisht, në disa për dhënie mendimi dhe në njërin prej tyre si komision përgjegjës. Kam përshtypjen që edhe ju vetë e kuptoni, sepse keni më shumë kohë sesa unë në këtë punë, që, nëse ministrat do të paraqiteshin çdo ditë, duke konsumuar të gjithë paraditen e tyre në të gjitha komisionet për dhënie mendimi, i bie që punët e Shqipërisë t’i bënte tjetërkush.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg75">Megjithatë, nëse ju keni nevojë për sqarime apo për detaje të ndryshme, unë jam e sigurt që zoti Gonxhja mund t’ju kthejë përgjigje në seancën parlamentare.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-04-6.u15" ana="#regular" who="#AL_PERS_AgronGjekmarkaj">
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg76">Sigurisht, zonjushë e nderuar, unë s’kam asgjë personale, madje nuk kam asnjë nevojë për zotin Gonxhja, i uroj shëndet atje ku është, por çështja është institucionale.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg77">Mos i keqinterpretoni fjalët e mia, sepse, zakonisht, unë e di çfarë them, kur e them dhe pse e them një gjë. Nuk jam ofensiv ndaj askujt, por gjykova sjelljen, jo individin. Sjellja është prej fodulli, sjellja është prej arroganti, sjellja është apolitike, sjellja është joinstitucionale. Me kalimin e kohës do të të bjerë entuziazmi i militantit dhe do ta mësosh që prevalon Rregullorja mbi shumëçka.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg78">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-04-6.u16" ana="#chair" who="#AL_PERS_JoridaTabaku">
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg79">Fjalën e ka zonja Luarasi, pastaj zonja Bardeli.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-04-6.u17" ana="#regular" who="#AL_PERS_IrisLuarasi">
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg80">Mendoj se duhet të sqarojmë që zëvendësministrja përfaqëson Ministrinë e Ekonomisë dhe nuk ka lidhje me zotin Gonxhja, por ka lidhje me ministrinë e zonjës Delina Ibrahimaj, kështu që...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg81">Kështu që, pavarësisht vënies së personave në vendin e duhur atje ku duhet, duhet t’i sqarojmë pak më mirë këto gjëra se po bëhemi humoristë dhe do të përfundojmë në ndonjë program humori. Doja ta sqaroja këtë gjë, sepse ishte e nevojshme për pjesën e komisionit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg82">Nuk vlen, Agron, ajo pjesa për kolaudimin, sepse zonja Ibrahimaj nuk ka asnjë lidhje me kolaudimin, ndërsa në rastin e zotit Gonxhja...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg83">Ta mbaroj pak. Zoti Gonxhja ka qenë drejtor, nuk ka qenë kolaudues. Unë jam dakord me atë që tha Sara që përpjekja për të bërë etiketime këtij komisioni nuk i shkon, pastaj pjesa tjetër, që bëjmë politikë jashtë këtij komisioni, absolutisht është e mirëseardhur. Ne përpiqemi t’i mbrojmë të drejtat e njeriut, por vetë nuk mund të përdorim këtë lloj standardi.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg84">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-04-6.u18" ana="#chair" who="#AL_PERS_JoridaTabaku">
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg85">Kam vetëm një koment. Zonja Blerta Rama, ndërkohë që flasim, është në faqen e internetit zëvendësministre në ministrinë e zotit Gonxhja. Kështu që, stafi i komisionit nuk ka absolutisht asnjë faj, sepse ka kontrolluar, ka verifikuar dhe ju dilni atje. Kështu që, edhe kolegët e opozitës, me të gjithë të drejtën dhe me të gjithë informacionin që kanë, iu referuan atij pozicioni. Qeveria të marrë masat dhe t’i përcaktojë qartë këto ndarje.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg86">Unë e kuptoj që duhet patjetër të bëjmë diçka. Mua më vjen mirë, e dëgjova me shumë interes fjalën e zonjës Luarasi dhe shpresoj që të njëjtat parime, zonja Luarasi, t’i zbatoni edhe për vete: ofendimet, sulmet ndaj kolegëve, hipokrizinë ta lëmë në këtë sallë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg87">Zoti Gjekmarkaj.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-04-6.u19" ana="#regular" who="#AL_PERS_AgronGjekmarkaj">
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg88">Atëherë, unë jam shumë i përkushtuar që të mbroj të drejtat e njeriut, edhe të zonjës Luarasi, që të shprehë të gjithë pasionin e saj me shumë horizonte.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg89">Njihemi prej 30 vjetësh bashkë, kështu që...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-04-6.u20" ana="#chair" who="#AL_PERS_JoridaTabaku">
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg90">Ky është një diskutim përtej këtij emisioni, unë nuk e di se çfarë...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg91">Ju lutem, ta përfundojë zoti Gjekmarkaj, ju lutem!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-04-6.u21" ana="#regular" who="#AL_PERS_AgronGjekmarkaj">
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg92">Më qortoi zonja Luarasi për çështjen e kolaudimit, dhe unë tërhiqem, sepse njeriu kur gabon... “Burri luan, muri nuk luan”, po e spostoj çështjen e kolaudimit te ministrja Ibrahimaj që të vijë dhe të kolaudojë autoritetin e vet si ministre dhe institucionet përballë këtij komisioni, sepse ka ende të pakolauduar. Kaq.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg93">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-04-6.u22" ana="#chair" who="#AL_PERS_JoridaTabaku">
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg94">Po, zonja Bardeli.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-04-6.u23" ana="#regular" who="#AL_PERS_GretaBardeli">
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg95">Më vjen mirë që kemi të gjithë këtë energji pozitive sot në këtë ditë me shi, por, meqenëse jemi komision përgjegjës për sa i përket këtij projektligji, tradita e mirë parlamentare ka dashur dhe ka bërë përherë që në prezantimin e parë të një projektligji të rëndësishëm, sidomos në komisionet përgjegjëse, ka ardhur dhe e ka përfaqësuar vetë ministri.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg96">Prandaj, meqenëse ministri është edhe përfaqësues politik i qeverisë, duhej të ishte sot në këtë tryezë për ta prezantuar atë. Nuk kam argument tjetër më të rëndësishëm se ky, pasi shikoj që në të gjitha komisionet, sidomos ato që drejtohen nga opozita, nuk prezantohen ministrat përgjegjës, por delegohen kompetencat te një zëvendësministër. Zëvendësministri është aty për të kryer një funksion teknik, procedural, por jo politik, edhe pse ju doni që të jetë politik. Normal që është politik, sepse ka ardhur nga radhët e patronazhistëve, dhe këtë ne e mirëkuptojmë, i nderuar. Nuk ka nevojë më për replikë, sepse zonja po pret aty për të prezantuar projektligjin.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg97">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-04-6.u24" ana="#chair" who="#AL_PERS_JoridaTabaku">
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg98">Unë kam një propozim procedural. Kam shumë dëshirë t'ua jap fjalën të gjithëve, sidomos kur kemi kaq energji pozitive dhe kaq pasion ndërmjet anëtarëve, por unë propozoj që t'ia japim fjalën zëvendësministres. Hapim diskutimet e projektligjit dhe, kur të fillojmë diskutimin nen për nen, por edhe të mbledhim komentet, unë këtu dua ministren. Biem dakord të dyja palët që ne duhet të vendosim një standard në këtë komision: këtu duhet të vijnë të japin llogari njerëzit politikë. Këtë duhet ta vendosim në Parlament, së pari, por edhe në këtë komision.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg99">Zoti Mazniku, ju keni qenë vetë ministër, ka shumë punë të rëndësishme qeveria, por nuk ka punë më të rëndësishme sesa të mbash përgjegjësi për atë që shkruan dhe për atë që prezanton.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg100">Keni ardhur disa herë nëpër komisione parlamentare, keni ardhur për buxhetin, keni ardhur për shumë tema të tjera. Të njëjtin standard e mbajmë me të gjithë. Këta ministra, që sillen sikur janë drejtorë drejtorish dhe nuk vijnë këtu të mbajnë përgjegjësi për gjërat që sjellin, unë nuk besoj se duhet të kenë vend, jo në Parlament, por as në qeveri.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg101">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg102">Kërkesa e fundit procedurale nga zoti Mazniku dhe më pas...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-04-6.u25" ana="#regular" who="#AL_PERS_ArbjanMazniku">
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg103">Meqenëse unë kam qenë edhe ministër, kam qenë edhe zëvendësministër</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-04-6.u26" ana="#chair" who="#AL_PERS_JoridaTabaku">
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg104">Ke ardhur edhe si zëvendëskryetar bashkie kur u prish teatri.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-04-6.u27" ana="#regular" who="#AL_PERS_ArbjanMazniku">
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg105">Kam ardhur si zëvendëskryetar bashkie, por çështja e rëndësishme për të thënë është kjo: së pari, zëvendësministri është person politik, është emërim politik, ka përgjegjësi politike për fushën respektive të kompetencës që i caktohet nga mëngjesi deri në darkë.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-04-6.u28" ana="#chair" who="#AL_PERS_JoridaTabaku">
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg106">Kush ka firmosur te projektligji, zëvendësministri apo ministri?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-04-6.u29" ana="#regular" who="#AL_PERS_ArbjanMazniku">
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg107">Ju lutem, sepse nuk ju ndërpreva në asnjë rast! Ka plot projektligje, të cilat firmosen nga zëvendësministri. Zëvendësministri përfaqëson rregullisht ministrin në Këshill të Ministrave dhe, kur ulet në Këshill të Ministrave, voton projektligjin, e firmos projektligjin si zëvendësministër. Ky është kuptimi bazik i mënyrës si funksionon ligji. Unë e kuptoj që ka kaluar ca kohë që s’keni pasur mundësi që të keni qeverisni dhe mund të mos i dini këto gjëra, por mënyra si funksionon është kjo...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-04-6.u30" ana="#chair" who="#AL_PERS_JoridaTabaku">
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg108">Ironinë nuk e pranoj, më vjen keq! Zoti Mazniku, ironinë ndaj kolegëve nuk jua lejoj.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-04-6.u31" ana="#regular" who="#AL_PERS_ArbjanMazniku">
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg109">Mënyra si funksionon është kjo: zëvendësministri në Shqipëri është politik nga mëngjesi në darkë dhe është një person, i cili zëvendëson ministrin në Këshill të Ministrave dhe, për sa kohë që e zëvendëson në Këshill të Ministrave, e zëvendëson plotësisht dhe mund ta zëvendësojë patjetër edhe në një komision. Madje, kjo kishte edhe logjikë, e thashë edhe më parë, sepse në një sërë çështjesh të caktuara, ku një ministër mbulon pesë, gjashtë, shtatë fusha kompetencash, kur është një fushë e caktuar kompetence zëvendësministri përgjigjegjës për atë fushë është shpeshherë më adapti për diskutimet që do të bëjmë ne. Ne nuk do të bëjmë këtu diskutimin e një fushe politike, ne do të diskutojmë një projektligj të caktuar dhe ka një grup njerëzish që kanë punuar dhe që kanë përgjegjësi politike për këtë projektligj, të cilën janë më adaptë sesa edhe ministri shpeshherë. Pa dyshim që ka momente të caktuara që duhet të jetë dhe mund të jetë ministri, s'po e them këtë gjë, por diskutimi që ministri është teknik nuk vlen. Kaq kisha për të thënë, që është e rëndësishme.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-04-6.u32" ana="#chair" who="#AL_PERS_JoridaTabaku">
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg110">Zonja Bardeli ka komentin e fundit për procedurë për këtë çështje dhe më pas vazhdojmë diskutimet.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg111">Zonja Bardeli.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-04-6.u33" ana="#regular" who="#AL_PERS_GretaBardeli">
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg112">Më thirri në kauzë, prandaj. Se si e stisni dhe si e kollarisni ju çështjen e ekzekutivit dhe kë delegoni atje për të përfaqësuar ministrinë përkatëse, kjo është çështje juaj e brendshme dhe e zgjidhni ju si parti politike, këtu jemi në Parlamentin e Shqipërisë dhe gjithsecili prej nesh përfaqëson një njësi administrative të caktuar, pra përfaqësojmë interesat e atyre që na kanë votuar. Pra, të popullit shqiptar.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg113">Më lejoni të përfundoj.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg114">Në respekt të asaj vote dhe në respekt të atyre qytetarëve ministri, meqenëse jemi komision përgjegjës dhe po diskutohet një projektligj që vetë e kanë hartuar, duhej të ishte këtu, të paktën në fillim të prezantimit të këtij projektligji, pastaj nuk e ndalte askush që të vinte zëvendësministrja dhe të fliste për anën teknike të projektligjit. Kaq kisha, kryetare.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg115">Faleminderit.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-04-6.u34" ana="#chair" who="#AL_PERS_JoridaTabaku">
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg116">Unë i falënderoj të gjithë kolegët dhe bie shumë dakord edhe me zotin Gjekmarkaj, edhe me zonjën Bardeli që këtu ne duhet të diskutojmë politikisht, sepse e kemi zhveshur fare Parlamentin edhe nga politika, edhe nga debati përmbajtjesor! Edhe propozimin procedural që i bëra përfaqësueses së mazhorancës, zonjës Luarasi, është që ne do të fillojmë të bëjmë prezantimin e parë të projektligjit, do të mbledhim komentet, ku u kërkoj të gjitha organizatave të shoqërisë civile, të gjitha palëve të interesuara që të sjellin komente për projektligjin, ndërkohë që kanë ardhur disa, ne do të presim edhe të tjera dhe do ta mbyllim diskutimin pa konkluduar në votim, sepse, kur ta diskutojnë dhe kur të flasin kolegët, ne do të kemi ministren apo ministrin, kurdo që do të vendosë qeveria, kur të vendosë edhe zëvendësministren ku ndodhet përkatësisht, në cilën ministri, atëherë do kemi një debat edhe këtu në Komisionin e Medias, Mjeteve të Informimit dhe të Drejtave të Njeriut.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg117">Ia kaloj fjalën zëvendësministres që të na sqarojë dhe të na iluminojë ku ndodhet dhe cila ministri po e sjell projektligjin këtu, cila e ka propozuar.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg118">Ju lutem, nga pikëpamja e fushave që mbulon ky komision, i cili do të jetë edhe përgjegjës, por edhe e mënyrës sesi keni menduar që ta organizoni këtë konceptin e vullnetarizmit, do të kisha dëshirë t'jua jepja fjalën juve!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg119">Ju kujtoj që ky projektligj ka ardhur në legjislaturën e kaluar dhe është ripranuar edhe një herë nga qeveria, ndërkohë që ka pasur edhe një projektligj po për vullnetarizmin, i propozuar nga deputetja e opozitës, zonja Ina Zhupa.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg120">Zonja Rama.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-04-6.u35" ana="#regular" who="#AL_PERS_BlertaRama">
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg121">E nderuar kryetare,</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg122">Të nderuar deputetë,</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg123">Shumë faleminderit për fjalën!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg124">Në radhë të parë sot jemi mbledhur për një çështje shumë të rëndësishme dhe unë politikën në këtë rast do ta lija në Parlament. Dëshiroj të theksoj se pozicioni im është sa politik, por edhe teknik, duke përfaqësuar në këtë rast Ministrinë e Ekonomisë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg125">Për sa e drejtuat fjalën dhe pyetjen, e nderuar kryetare, për t'ju iluminuar, në bazë të pozicionit aktual që unë kam, dua t'ju informoj që nuk është çështja dhe as momenti që unë të iluminoj komisionin se te cila ministri jam, pasi, nëse komisioni do të ndalej pak më gjatë për të lexuar në sitet që ju lexoni online, por edhe nga krijimi i ri i qeverisë, për t'u mirinformuar, jo vetëm për të krijuar polemika aty ku nuk është e nevojshme.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg126">Ministria e Ekonomisë, Kulturës dhe Inovacionit nuk ekziston më dhe unë sapo e kontrollova personalisht, është sajti i vjetër i Ministrisë së Ekonomisë, Kulturës dhe Inovacionit, ministri që nuk ekziston më, sepse është ndarë në Ministrinë e Ekonomisë dhe Inovacionit. Jemi shumë të ngarkuar në punë dhe ndoshta pjesën e krijimit të një sajti online e kemi lënë pak pas dore për këtë vit...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-04-6.u36" ana="#chair" who="#AL_PERS_JoridaTabaku">
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg127">Me thënë të drejtën, nuk kemi kohë të ndjekim se çfarë bën qeveria nëpër faqe interneti. Kështu që, ju lutem, me respekt për kolegët, me shumë respekt, siç po ju trajtoj unë ju, edhe për kolegët, unë besoj që komentet ironike nga ana juaj janë të tepërta.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg128">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-04-6.u37" ana="#regular" who="#AL_PERS_BlertaRama">
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg129">Zonja kryetare, unë ju dëgjova deri në këtë moment që polemikat u bënë nga ju, në bazë të emrit tim duke më thënë që t’ju iluminoj dhe të paraqes në cilin pozicion aktual jam, ajo nuk varet nga komisioni juaj, varet nga një ministër dhe nga një Kryeministër në këtë rast...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg130">Ju kuptoj shumë mirë, por thjesht krijuat shumë polemika për sa i përket pozicionit aktual.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg131">Jam pjesë e Ministrisë së Ekonomisë dhe Inovacionit.</seg>
           <vocal type="interruption">
             <desc>Ndërhyrje pa mikrofon.</desc>
           </vocal>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-04-6.u21" ana="#regular" who="#AL_PERS_AnilaDenaj">
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg130">Besoj se asnjëri prej nesh nuk ka nevojë për avokat këtu, se jemi të gjithë deputetë që kemi mundësi të komentojmë, të lexojmë dhe të argumentojmë.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg131">Zonja Lubonja, zonja deputete bëri referencë për një ligj specifik, a mund t’i jepni shpjegime për këtë, që të mos ngelet e paezauruar?</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-04-6.u22" ana="#regular" who="#AL_PERS_GertaLubonja">
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg132">Unë mund t’ju jap përgjigje për këtë pikë, por kjo nuk lidhet me raportin për të cilin po diskutojmë.</seg>
+        <u xml:id="ParlaMint-AL_2025-11-04-6.u38" ana="#chair" who="#AL_PERS_JoridaTabaku">
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg132">Për procedurë, kolegë! Tha: “Ligj për patronazhistët”.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg133">Atëherë, i japim fjalën zëvendësministres, edhe zëvendësministrja i trajton me shumë respekt...</seg>
           <vocal type="interruption">
             <desc>Ndërhyrje pa mikrofon.</desc>
           </vocal>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg133">Atëherë, për sa u përket procedurave që zonja citoi, ato ndiqen në bazë të ligjit për burimet ujore, i cili është një ligj specifik, që përcakton etapat që duhen ndjekur, çdo përdorues të burimeve ujore, deri në marrjen e lejes dhe të autorizimeve. Por ERRU-ja nuk është pjesë e këtij procesi.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-04-6.u23" ana="#regular" who="#AL_PERS_AnilaDenaj">
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg134">Institucioni përgjegjës për këtë është AMBU-ja.</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg135">Dakord, thjesht të mbyllim një cikël informacioni, pavarësisht se nuk është në përgjegjësinë tuaj.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg134">Zonja Zaka, e drejtoj unë këtë komision, ju pëlqen, s’ju pëlqen.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg135">Ia japim fjalën zëvendësministres që të përfundojë prezantimin.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-04-6.seg136">Faleminderit!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg137">Fjala për zonjën Ismaili.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-04-6.u24" ana="#regular" who="#AL_PERS_ErjonaIsmaili">
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg138">Faleminderit!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg139">Të them të drejtën, dua t’ju komplimentoj për raportin dhe informacionin që na keni dërguar, si dhe për të gjithë punën që keni bërë, sado sfiduese që ka qenë, për të arritur këtu ku jemi, për të standardizuar cilësinë e ofrimit të shërbimit me ujë të pijshëm në të gjithë Shqipërinë.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg140">Personalisht më duhet të prezantoj në këtë tryezë një problem që nuk lidhet direkt me raportin, ndaj jeni e lirë të përgjigjeni ose jo. Ky problem ka qenë relativisht shqetësues për Vlorën dhe kam përshtypjen se të gjithë e keni dëgjuar se sa sfidues ka qenë sezoni turistik për shkak të një projekti shumë ambicioz që është duke u zbatuar në Vlorë, i cili, në dijeninë time, është duke i ka kaluar afatet e përcaktuara për t’u implementuar dhe për të siguruar atë standard dhe atë cilësi për ujin e pijshëm. Në këtë sezon kemi pasur disa ditë mungesë të ujit, dhe menaxhimi i kësaj emergjence nga ujësjellësi i Vlorës ka qenë në kohë rekord, por, nga ana tjetër, ka pasur edhe një sfidë që lidhet me ndërhyrjen në infrastrukturë, për shkak të projektit, që ka sjellë shqetësim për të gjithë qytetarët.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg141">Unë kam dy pyetje.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg142">Dua të di: kur do të përfundojë ky projekt, pra afatin, duke pasur qoftë ujë të pijshëm për banorët, qoftë edhe rehabilitim të infrastrukturës? A do të jetë i shtrirë në të gjithë territorin e Bashkisë së Vlorës, pasi, nga informacioni që kam në nivel lokal, herë më jepet informacion jozyrtar (duhet ta theksoj këtë) që do të jetë i shtrirë në të gjithë territorin e Vlorës dhe herë më është thënë që disa zona do të jenë jashtë projektit? Këto pyetje i bëj nga meraku se mund të mos ketë 24 orë ujë të pijshëm për ndonjë zonë të Vlorës.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg143">Faleminderit!</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-04-6.u25" ana="#regular" who="#AL_PERS_GertaLubonja">
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg144">Faleminderit për pyetjen!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg145">Në këtë rast nuk dua t’ju jap një informacion të pasaktë, sepse ky investim nuk lidhet me institucionin tonë direkt, por ne mund ta marrim informacionin tek institucionet përkatëse që po e kryejnë këtë investim dhe mund t’ia kalojmë komisionit.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-04-6.u26" ana="#regular" who="#AL_PERS_AnilaDenaj">
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg146">Fjala për zotin Muçi.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-04-6.u27" ana="#regular" who="#AL_PERS_RediMuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg147">Faleminderit!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg148">Faleminderit për raportimin!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg149">Do ta nis me një deklaratë të Kryeministrit të vendit, në vitin 2013, i cili thoshte: është turp që në vitin 2013 ende nuk kemi 24 orë ujë, ndërkohë që ne vazhdojmë të flasim për 17 orë, e me radhë e me radhë.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg150">Megjithatë, nisur nga raporti juaj për sa i përket mbulimit me furnizim me ujë, ju përmendni disa shifra, pra rreth 75% apo 77% e territorit mbulohet nga furnizimi me ujë dhe është përmirësuar, nga viti 2023 deri në vitin 2024, me 1,9%. Ndërkohë, kanalizimet mbulojnë 56% të territorit dhe përmirësimi është 1,4%.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg151">Tani, bazuar në këto shifra, po kthehem pak tek tarifat e shërbimit të ujit dhe si shembull po marr Gjirokastrën, meqenëse jam gjirokastrit. Ju propozoni që, nga viti 2025 deri në vitin 2027, t’i katërfishoni tarifat fikse të shërbimit për bizneset private, si dhe të rrisni tarifat e tjera, le të themi. Pra, për familjet, nga 100 lekë për metër kub të bëhet 200 lekë, dhe për konsumatorët privatë nga 100 lekë të bëhet 400 lekë. Në bazë të kësaj besoj se llogaritet edhe fatura e ujit. Me një llogari të thjeshtë që kam bërë, për një familje gjirokastrite, në vitin 2027 çmimi ose fatura e ujit do të jetë rritur me 75%, ndërsa për bizneset private me 118%. Tani, ne gjirokastritët vërtet jemi kursimtarë, por një rritje e tillë e faturës a ju duket sikur e justifikon shërbimin që ju ofroni, përmirësimin për të cilin thoni se në kanalizime është 1,4% dhe 1,9% në furnizimin me ujë? Siç e thashë, vërtet jemi kursimtarë, por, nga ana tjetër, me një rritje të tillë, kam përshtypjen se turistët në Gjirokastër nuk kanë për t’u larë.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg152">Faleminderit!</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-04-6.u28" ana="#regular" who="#AL_PERS_GertaLubonja">
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg153">Faleminderit për pyetjen dhe për ngritjen e shqetësimit nga ana juaj!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg154">Gjirokastra ka një kohëzgjatje të furnizimit me ujë, në rang shoqërish rajonale, 22 orë në ditë. Për përmirësimin e mbulimit të furnizimit me ujë, që, siç e thatë edhe ju, është më i lartë se ai i kanalizimeve, po punohet shumë, por besoj se edhe investimet do ta përmirësojnë edhe më shumë situatën. Konkretisht në Gjirokastër mbulimi i furnizimit me ujë është 79%, ndërkohë që ka një ulje në krahasim me sistemin e kanalizimeve, i cili është 36%.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg155">Të nderuar kryetarë, nëse më lejoni, dua t’ia kaloj fjalën koleges sime për të dhënë disa detaje ekstra në lidhje me tarifat për shoqërinë rajonale të Gjirokastrës, meqenëse është miratuar së fundmi.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-04-6.u29" ana="#regular" who="#AL_PERS_NevilaSaliu">
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg156">Përshëndetje!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg157">Shoqëria rajonale në Gjirokastër ka pasur 7 njësi, dhe pas agregimit që është bërë këto njësi janë përfshirë në shoqërinë rajonale. Ndaj është kërkuar nga Enti Rregullator që të ketë një unifikim të tarifave për ujësjellës-kanalizime Gjirokastër. Është e vërtetë që tarifat i kemi dhënë deri në vitin 2027, pastaj për pjesën e përqindjeve ne do të bëjmë një kalkulim dhe përgjigjen do t’jua kthejmë me e-mail, në mënyrë që të mos jap një përgjigje...</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-04-6.u30" ana="#regular" who="#AL_PERS_GertaLubonja">
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg158">Meqenëse kemi të bëjmë me shifra, është më mirë që edhe ju përgjigjet t’i keni të sakta.</seg>
+        <u xml:id="ParlaMint-AL_2025-11-04-6.u39" ana="#regular" who="#AL_PERS_BlertaRama">
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg137">E nderuar kryetare, më vjen shumë keq që unë gjendem në këtë polemikë kaq të madhe. Unë dëgjova disa minuta të flitej nga kushdo në këtë sallë për emrin dhe mbiemrin tim, duke m’u referuar me emër dhe mbiemër. Tashmë le t’i lëmë polemikat për Parlament dhe të fillojmë me projektligjin.</seg>
           <vocal type="interruption">
             <desc>Ndërhyrje pa mikrofon.</desc>
           </vocal>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg159">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg138">Me të gjithë respektin që kam për ju, nuk është hera e parë që jemi në një komision së bashku; me gjithë respektin dhe etikën që më përfaqëson dhe profesionalizmin nuk po e zgjas më shumë këtë temë, por sapo më thatë që kontrolluat sajtin dhe në sajt ju rezulton se te Ministria e Ekonomisë, Kulturës dhe Inovacionit...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg139">Është e saktë, është një sajt....</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg140">Jo, ministria e re zotit Gonxhja është Ministria e Kulturës, Turizmit dhe Sportit dhe ju ftoj ta hapni në këtë moment dhe të shikoni që zëvendësministre është zonja Lira Pipa. Këtu mbyllet i gjithë debati, se nuk kemi asnjë vlerë të shtuar.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg141">Sot jemi përpara jush të prezantojmë një projektligj me rëndësi të veçantë për zhvillimin shoqëror dhe demokratik të vendit tonë, i cili është projektligji “Për vullnetarizmin|. Ky akt normativ nuk është thjesht një rishikim teknik i një ligji ekzistues, por një reformë e thellë dhe vizionare e mënyrës sesi ne e konceptojmë dhe e mbështesim vullnetarizmin në Shqipëri. Ky projektligj ka si qëllim ndërtimin e një kuadri rregullator dhe institucional të favorshëm për kryerjen e vullnetarizmit në Republikën e Shqipërisë. Ai synon të rritë pjesëmarrjen dhe kontributin e individëve në veprimtari vullnetare, duke promovuar vlera njerëzore, solidaritetin shoqëror dhe ndjenjën e përkatësisë qytetare.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg142">Në thelb, projektligji adreson dhe zgjidh problematikat që kanë penguar zbatimin efektiv të legjislacionit aktual për vullnetarizmin, përkatësisht ligjin nr. 45 i vitit 2016 “Për vullnetarizmin”. Ai përmirëson tërësisht kuadrin ligjor për organizimin dhe kryerjen e raportimit të veprimtarive vullnetare, duke sjellë instrumente të reja ligjore, institucionale dhe financiare për rritjen dhe mbështetjen e këtij angazhimi qytetar. Projektligji është në përputhje me një sërë dokumentesh strategjike të rëndësishme, duke përfshirë Planin Kombëtar për Integrimin Europian 2024-2026, Udhërrëfyesin për Funksionimin e Institucioneve demokratike dhe, gjithashtu, Strategjinë Kombëtare të Rinisë të vitit 2022-2029. Kjo përputhje tregon se projektligji është një pjesë e një vizioni të gjerë institucional për forcimin e shoqërisë civile, përfshirjen e të rinjve dhe konsolidimin e institucioneve demokratike. Por, përtej përputhjes me dokumentet strategjike, projektligji sjell një sërë risish konkrete dhe të prekshme në këtë rast;</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg143">Edukimi mbi vullnetarizmin.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg144">Shteti angazhohet të mbështesë posaçërisht fëmijët dhe të rinjtë, duke i edukuar me vlera të larta njerëzore dhe duke u dhënë mundësi reale për të zhvilluar kompetencat vullnetare.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg145">Njohja e vullnetarizmit si përvojë pune.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg146">Kjo është një kërkesë e artikuluar nga vetë të rinjtë gjatë konsultimeve që kemi kryer dhe projektligji adreson përmes librezës së vullnetarit një instrument ligjor që vërteton përvojën e tyre dhe u jep një vlerë të shtuar në tregun e punës.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg147">Sigurimi i vullnetarëve është një risi.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg148">Projektligji parashikon kompensimin nga shteti të kontributit të sigurimeve ndaj aksidenteve dhe sëmundjeve profesionale, duke ulur kostot për organizatat që ofrojnë vullnetarizëm.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg149">Tri programe të dedikuara janë një risi në këtë rast: çmime kombëtare për vullnetarët; financim për programet e vullnetarizmit dhe një platformë elektronike interaktive për ndërlidhjen mes vullnetarëve dhe organizatave.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg150">Thjeshtim dhe digjitalizim.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg151">Raportimi dhe përfitimi i shërbimeve publike lidhet me vullnetarizmin dhe do të bëhet më i thjeshtë dhe më i shpejtë përmes kalimit në platformat elektronike.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg152">Statistika zyrtare dhe të dhëna administrative.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg153">Për herë të parë do të kemi një sistem të strukturuar për të matur kontributin e vullnetarizmit në zhvillimin ekonomik dhe shoqëror të vendit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg154">Detyra të posaçme për institucionet publike.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg155">Në fushat e arsimit, punësimit, rinisë dhe mbrojtjes sociale projektligji përcakton angazhime konkrete për promovimin e vullnetarizmit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg156">Rregullim i marrëdhënieve juridike.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg157">Projektligji përcakton qartë dallimin mes marrëdhënieve vullnetare dhe formave të tjera juridike, si: marrëdhënia e punës apo e praktikës profesionale, duke sjellë siguri juridike për të gjithë aktorët.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg158">Zgjidhje për format e ndryshme të vullnetarizmit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg159">Prezantimi i vullnetarizmit afatgjatë dhe afatshkurtër, si dhe rregullat për format që nuk mund të formalizohen me kontratë, zgjidhin pasigurinë që kanë penguar zhvillimin e veprimtarisë vullnetare në të kaluarën.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg160">Projektligji përmban 9 krerë të strukturuar në 51 nene duke ndërtuar një kuadër të plotë ligjor, institucional dhe operacional për zhvillimin e vullnetarizmit në vend. Ky është një akt politik i pavarur, i ndershëm dhe i orientuar drejt të ardhmes. Ky akt dëshmon se Shqipëria mund të ndërtojë politika cilësore të bazuara në konsultim publik, në përvoja konkrete dhe vlera universale, pa pritur që të na udhëheqë dikush tjetër. Prandaj ju ftoj ta mbështesim sot këtë projektligj me bindje dhe me vizion. Le t'i japim një mesazh të qartë se vullnetarizmi është vlerë, se rinia është dhe duhet të jetë patjetër një prioritet dhe politika jonë mund të jetë e pavarur, e ndershme, e orientuar drejt zhvillimit të qëndrueshëm.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg161">Shumë faleminderit!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-04-6.u31" ana="#regular" who="#AL_PERS_AnilaDenaj">
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg160">Kush e do fjalën?</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg161">Zonja Çapja.</seg>
+        <u xml:id="ParlaMint-AL_2025-11-04-6.u40" ana="#chair" who="#AL_PERS_JoridaTabaku">
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg162">Shumë faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg163">Ne do ta vazhdojmë diskutimin e këtij projektligji, por unë dua t'i jap fjalën relatorit, zotit Kurti, dy-tri minuta, pa dhënë konkluzione përfundimtare, por thjesht për të hapur diskutimet, pastaj do të vazhdojmë, ashtu siç ramë dakord, me praninë e ministres, zonjës Delina Ibrahimaj, e cila jam e sigurt që do të vijë patjetër në komision.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-04-6.u32" ana="#regular" who="#AL_PERS_KlodianaÇapja">
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg162">Faleminderit për prezantimin!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg163">Është shumë paradoksale: Shqipëria është një vend që noton nën ujë, por ujë në rubinete nuk kemi!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg164">Me sa u njoha me raportin, nuk më rezulton aspak në përputhje me situatën në terren. Këtu i referohem qarkut të Elbasanit, i cili në vitin e fundit ka pasur problematika për sa i përket ujit të pijshëm në shtëpitë e qytetarëve. Përveç rritjes së tarifave, që është realiteti që prekin qytetarët e Elbasanit, furnizimin me ujë 13, 17 deri në 20 orë, nuk e kemi hasur, dhe as nuk e ëndërrojmë të kemi 17 orë ujë. Dua t’ju pyes edhe për një pikë tjetër. Fakti është që nuk ka ujë në rubinetet e qytetarëve, por ndërkohë dua të di, për mungesën e ujit, sa kompensime keni bërë për qytetarët?</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg165">Nëse nuk keni bërë kompensime për mungesën e ujit, a keni në plan që të ngrihet një sistem që të bëni kompensime qoftë për qytetarët, qoftë për bizneset, kur u shkaktoni problematika nga këto mungesa? Faleminderit!</seg>
+        <u xml:id="ParlaMint-AL_2025-11-04-6.u41" ana="#regular" who="#AL_PERS_RamionKurti">
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg164">Faleminderit, kryetare!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg165">Komisioni për të Drejtat e Njeriut dhe Mjetet e Informimit Publik e shqyrton këtë projektligj në cilësinë e komisionit përgjegjës, në përputhje me rregullat dhe procedurat e parashikuara në nenet 32 dhe 33 të Rregullores së Kuvendit. Në tërësi projektligji synon të modernizojë dhe të unifikojë rregullimin e veprimtarisë vullnetare në Shqipëri duke garantuar standarde ligjore, mbrojtje efektive për vullnetarët me mekanizma funksionalë për nxitjen e pjesëmarrjes qytetare.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg166">Nisma synon të zëvendësojë ligjin ekzistues nr. 45/2016 duke adresuar mangësitë e konstatuara në zbatimin e tij, si mungesa e përkufizimeve standarde, e mekanizmave monitorues dhe masave mbrojtëse për vullnetarët. Projektligji synon krijimin e një baze të qartë juridike për rregullimin e veprimtarisë vullnetare, me qëllim garantimin e sigurisë juridike për të gjitha palët e përfshira dhe të shmangies së mbivendosjeve me marrëdhënie të tjera të së drejtës private apo publike.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg167">Projektligji synon rritjen e transparencës, llogaridhënies dhe të gjurmueshmërisë në administrimin e veprimtarisë së vullnetarizmit përmes ndërtimit të një sistemi të integruar dhe të qëndrueshëm të të dhënave, si: Regjistri Elektronik Kombëtar i Vullnetarizmit, platforma kombëtare e vullnetarizmit dhe librezës së vullnetarit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg168">Projektligji synon forcimin e mbrojtjes ligjore dhe sociale të vullnetarëve, duke garantuar kushte të sigurta dhe standardet e përcaktuara për ushtrimin e veprimtarisë së tyre. Projektligji parashikon detyrimin dhe sigurimin e detyrueshëm ndaj aksidenteve dhe sëmundjeve profesionale për çdo program të miratuar vullnetarizmi, ndalimin e çdo forme shfrytëzimi ekonomik ose profesional të vullnetarëve, kompensimin e shpenzimeve të justifikuara, pa e konsideruar si përfitim material, garanci shtesë për vullnetarët e mitur, personat me aftësi të kufizuara dhe anëtarët e grupeve të veçanta.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg169">Projektligji synon krijimin e një mjedisi gjithëpërfshirës për zhvillimin e kulturës së vullnetarizmit përmes instrumenteve mbështetëse dhe stimuluese që promovojnë pjesëmarrjen qytetare, forcojnë ndjenjën e solidaritetit dhe nxitin praktika të organizuara të angazhimit shoqëror.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg170">Projektligji parashikon njohjen e përvojës vullnetare si përvojë pune, duke mundësuar që ajo të merret në konsideratë në proceset e rekrutimit dhe zhvillimit të karrierës. Kjo risi përbën një mekanizëm praktik dhe motivues që lidh kontributin qytetar me zhvillimin personal dhe profesional të individëve; nxit pjesëmarrjen e të rinjve në aktivitete me vlerë formuese dhe profesionale; forcon ndërveprimin përmes vullnetarizmit dhe tregut të punës, si dhe rrit vlerësimin shoqëror dhe institucional të angazhimit vullnetar.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg171">Projektligji nuk synon përafrimin me ndonjë acquis të Bashkimit Europian, por është konceptuar në përputhje me parimet dhe praktikat europiane që rregullojnë fushën e vullnetarizmit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg172">Projektligji shoqërohet me efekte financiare buxhetore të Agjencisë Kombëtare për Punësim dhe Aftësim, ku pagesat nga buxheti i shtetit për financimin e programeve të vullnetarizmit dhe çmimet për vullnetarët e vitit parashikohet të fillojnë në vitin 2026. Projektligji është në përputhje me Kushtetutën e Republikës së Shqipërisë dhe legjislacionin në fuqi.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg173">Projektligji respekton procedurat e parashikuara në Rregulloren e Kuvendit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg174">Faleminderit!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-04-6.u33" ana="#regular" who="#AL_PERS_GertaLubonja">
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg166">Faleminderit për ndërhyrjen!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg167">Që në fillim e përcaktova se cilat janë detyrat dhe funksionet e institucionit tonë, dhe vendosja e kompensimeve nuk është në kompetencat tona.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg168">Për sa u përket orëve të furnizimit me ujë për Elbasanin, rezulton rreth 18 orë në ditë dhe mbulohet rreth 64% e territorit me furnizim me ujë, ndërsa kanalizimet mbulohen rreth 42%.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-04-6.u34" ana="#regular" who="#AL_PERS_KlodianaÇapja">
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg169">Ky është një informacion i pasaktë; mjafton të bëni një kërkim të shkurtër në Google dhe do të kuptoni realitetin vetëm nga rastet që denoncohen çdo ditë nga qytetarët e Elbasanit.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg170">Faleminderit!</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-04-6.u35" ana="#regular" who="#AL_PERS_AnilaDenaj">
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg171">Nëse nuk ka pyetje të tjera, e konkludojmë këtë raportim. Sikurse e thamë që në fillim, do të vijojmë me aprovimin e rezolutës nga të tre relatorët, për të tria çështjet.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg172">Ju falënderojmë për prezencën tuaj! Vazhdoni punën për të përmirësuar treguesit që përmendët në fillim të prezantimit tuaj, që janë drejt përmirësimit. Sigurisht, uji është një burim natyror shumë i rëndësishëm, që ndikon në jetën e të gjithë qytetarëve, ndaj mirëkuptojini pyetjet e të gjithë deputetëve që përfaqësojnë zona të ndryshme të Shqipërisë.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg173">Faleminderit dhe punë të mbarë!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg174">Ndërkohë, komisionet do të vijojnë me aprovimin e rezolutës. Të tre relatorët kanë bashkëpunuar me departamentin e monitorimit në Kuvend dhe kanë përgatitur tri materiale, të cilat janë dorëzuar në komision. Kush është dakord në parim?</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg175">Fillojmë me secilën prej tyre. Dua të theksoj se, nëse do të ketë nevojë për shtesa, përveç aprovimit në parim, mund të realizohen edhe gjatë ditës së nesërme, pra nëse duhet të shtohet ndonjë detaj teknik.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg176">Kush është dakord me projektrezolutën “Për vlerësimin e veprimtarisë vjetore të Entit Rregullator të Ujit për vitin 2024”? Kundër? Abstenim?</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg177">Miratohet.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg178">Kush është dakord me projektrezolutën “Për vlerësimin e veprimtarisë vjetore të Entit Rregullator të Energjisë për vitin 2024”? Kundër? Abstenim?</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg179">Miratohet.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg180">Kush është dakord me projektrezolutën “Për vlerësimin e veprimtarisë së Entit Rregullator të Komunikimeve Elektronike dhe Postare për vitin 2024”? Kundër? Abstenim?</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg181">Miratohet.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg182">Atëherë, të tria projektrezolutat u miratuan në parim.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg183">Ju falënderoj për ditën e sotme dhe për të dyja ditët intensive që patëm! Ju uroj diskutime të mbara në seancë plenare të datës 9!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg184">Faleminderit dhe ditë të mbarë!</seg>
+        <u xml:id="ParlaMint-AL_2025-11-04-6.u42" ana="#chair" who="#AL_PERS_JoridaTabaku">
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg175">Faleminderit, zoti Kurti!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg176">Ne vendosëm që s'do të kemi diskutime. Unë dua vetëm që t'u kërkoj anëtarëve të komisionit që ne të ftojmë edhe kolegë të tjerë që mund të kenë dhënë kontribut, si zonja Zhupa, në këtë fushë dhe në këtë sektor; njëkohësisht kemi komentet që na kanë ardhur. Besoj se të gjithëve ju kanë ardhur disa komente. Kisha për ministrinë një sërë pyetjesh, të cilat do të preferoj më mirë që t'i bëj kur të vijë ministrja.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg177">Çështja kryesore e këtij projektligji është, së pari, se si mund ta mbajmë të ndaluar nga influencat politike dhe të mos përdoret, duke qenë edhe në një kontekst shumë të gjerë të përdorimit të administratës publike në proceset politike, kryesisht në zgjedhje?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg178">Së dyti, a ka llogaritur qeveria shqiptare një buxhet për vullnetarizmin, duke qenë se këtu bëhet fjalë për llogaritjen e ditëve të punës si vullnetar për punësim?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg179">Së treti, a ka menduar qeveria shqiptare për masa për të penguar që kjo të shërbejë edhe si një mënyrë për ta përdorur vullnetarizmin për forma punësimi? Si do ta monitorojë Inspektorati i Punës që vullnetarizmi të mos përdoret për arsye të tjera dhe të rrisë e të nxisë informalitetin?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg180">Së katërti, kam takuar gjatë aktivitetit politik shumë organizata të shoqërisë civile të cilat, por edhe vullnetarë, edhe në qytetin e Shkodrës, meqenëse zonja Bardeli mbulon atë zonë, të cilët e kanë pasur çështjen e vullnetarizmit kalë të tyre të betejës dhe kanë sjellë edhe kërkesa në Parlament. A i keni marrë parasysh kërkesat që ka pasur në vite për këtë çështje? Do t'i kërkoj edhe stafit të komisionit që të shohim se çfarë ka pasur në vite për çështjen e vullnetarizmit. A është diskutuar me grupet e interesit dhe me biznesin, sepse kjo sjell edhe implikime për bizneset, sjell edhe një klimë të re që duhet zbatuar nga bizneset? A është diskutuar kjo me grupet e interesit?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg181">Duke i ngritur këto pyetje thjesht sa për të nisur diskutimin, unë dua t'i falënderoj kolegët! Ky projektligj do të vazhdojë të diskutohet në vijim dhe do ta përfundojë diskutimin në të gjitha komisionet e tjera dhe do të vijë këtu në fund, ku do të kemi edhe konsultime me të gjithë ata që do të sjellin komente.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg182">Faleminderit për të gjitha diskutimet konstruktive të ditës së sotme!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-04-6.seg183">Ditë të mbarë!</seg>
           <note type="comment">MBYLLET MBLEDHJA</note>
         </u>
       </div>

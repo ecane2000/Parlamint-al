@@ -157,7 +157,7 @@ def build_root_corpus_tei(
         "Agjensia Kombëtare e Kërkimit Shkencor (AKKSHI)"
     )
     ET.SubElement(funder, q("orgName"), {xml_attr("lang"): "en"}).text = (
-        "Agjensia Kombëtare e Kërkimit Shkencor (AKKSHI)"
+        "National Agency for Scientific Research and Innovation(NASRI)"
     )
 
     # editionStmt

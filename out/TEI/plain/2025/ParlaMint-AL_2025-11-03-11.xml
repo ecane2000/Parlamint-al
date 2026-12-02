@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-11-03-11" xml:lang="sq" ana="#parla.sitting #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-11-03-11" xml:lang="sq" ana="#parla.committee.standing #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2025-11-03</title>
-        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2025-11-03</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Çështjet Ligjore dhe Administratën Publike, 2025-11-03</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Legal Affairs and Public Administration, 2025-11-03</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_CLAP" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -659,7 +659,7 @@
         <u xml:id="ParlaMint-AL_2025-11-03-11.u74" ana="#regular" who="#AL_PERS_AntonetaNjehrrena">
           <seg xml:id="ParlaMint-AL_2025-11-03-11.seg303">drejtoreshë Juridike</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-03-11.u75" ana="#regular" who="#AL_PERS_JonidaSeferi">
+        <u xml:id="ParlaMint-AL_2025-11-03-11.u75" ana="#guest" who="#AL_PERS_JonidaSeferi">
           <seg xml:id="ParlaMint-AL_2025-11-03-11.seg304">specialiste e shëndetit publik</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-11-03-11.u76" ana="#chair" who="#AL_PERS_UlsiManja">
@@ -930,7 +930,7 @@
         <u xml:id="ParlaMint-AL_2025-11-03-11.u111" ana="#regular" who="#AL_PERS_BesjanKadiu">
           <seg xml:id="ParlaMint-AL_2025-11-03-11.seg467">zëvendësministër i Infrastrukturës dhe Energjisë</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-03-11.u112" ana="#regular" who="#AL_PERS_DhoriDapi">
+        <u xml:id="ParlaMint-AL_2025-11-03-11.u112" ana="#guest" who="#AL_PERS_DhoriDapi">
           <seg xml:id="ParlaMint-AL_2025-11-03-11.seg468">drejtor i Programeve të Zhvillimit në Fushën e Minierave dhe Industrisë në Ministrinë e Infrastrukturës dhe Energjisë.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-11-03-11.u113" ana="#chair" who="#AL_PERS_UlsiManja">
@@ -938,7 +938,7 @@
           <seg xml:id="ParlaMint-AL_2025-11-03-11.seg470">Nga Ministria e Infrastrukturës dhe Energjisë kemi zotin Besian Kadiu, zëvendësministër i Infrastrukturës dhe Energjisë dhe zotin Dhori Dapi, drejtor i Programeve të Zhvillimit në Fushën e Minierave dhe Industrisë në Ministrinë e Infrastrukturës dhe Energjisë.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-03-11.seg471">Zoti Kadiu, kënaqësi t’ju kemi në komision. Fjala për ju, për të bërë një prezantim të përmbledhur ku konsistojnë këto ndryshime.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-03-11.u114" ana="#regular" who="#AL_PERS_BesianKadiu">
+        <u xml:id="ParlaMint-AL_2025-11-03-11.u114" ana="#regular" who="#AL_PERS_BesjanKadiu">
           <seg xml:id="ParlaMint-AL_2025-11-03-11.seg472">Shumë faleminderit, kryetar!</seg>
           <seg xml:id="ParlaMint-AL_2025-11-03-11.seg473">Të nderuar deputetë, do të mundohem të jem sa më përmbledhës. Qëllimi i ligjit, të cilin e propozojmë dhe e prezantojmë para jush sot, është ndryshimi i ligjit për sektorin minerar në Republikën e Shqipërisë, me qëllim përafrimin e parashikimeve të këtij ligji me disa nga çështjet të cilat janë evidentuar në zbatimin praktik të parashikimeve të ligjit aktual në fuqi. Amendimet legjislative të...</seg>
           <vocal type="interruption">
@@ -953,7 +953,7 @@
           </vocal>
           <seg xml:id="ParlaMint-AL_2025-11-03-11.seg476">Vetëm Saimiri lejohet të shkojë pasdite te zgjedhësit, sepse shkon dhe vjen në Lushnje.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-03-11.u116" ana="#regular" who="#AL_PERS_BesianKadiu">
+        <u xml:id="ParlaMint-AL_2025-11-03-11.u116" ana="#regular" who="#AL_PERS_BesjanKadiu">
           <seg xml:id="ParlaMint-AL_2025-11-03-11.seg477">Amendimet legjislative të përfshira në draftin e projektligjit përfshijnë një sërë shtesash përmirësimesh dhe riformulime të cilat synojnë përditësimin e tij me zhvillimet e reja në fushën e veprimtarisë minerare. Konkretisht, cilat janë ndryshimet e propozuara nëpërmjet projektligjit, me qëllim nxitjen dhe inkurajimin e veprimeve të kërkim-zbulimit? Shtohet në parashikimet e ligjit e drejta për të shpallur nëpërmjet procedurave të hapura konkurruese edhe zonat për të cilat nuk ka të dhëna dhe informacion gjeologjik, paralel me zona të cilat informacioni gjeologjik ekziston dhe procedura e kërkim-zbulimit synon një studim më të hollësishëm dhe rritjen e besueshmërisë së këtyre të dhënave.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-03-11.seg478">Ndryshimi tjetër, që është po aq i rëndësishëm, ka të bëjë me të drejtën e pezullimit. E drejta e pezullimit aktualisht në projektligj është e parregulluar me një afat të caktuar. Me projektligjin rregullohet duke mbajtur mbajtësi i pezullimit të drejtën vetëm për një vit dhe kjo e drejtë miratohet nga strukturat përkatëse në ministri.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-03-11.seg479">Ndryshim tjetër i rëndësishëm në zbatim edhe të parashikimeve të ligjit për pyjet, Fondin Pyjor Kombëtar dhe VKM-së përkatëse nr.888 e vitit 2022 për ndryshimin, pakësimin, zvogëlimin e volumit të fondeve pyjore kombëtare apo zgjerimin e tyre bëhet një përditësim në ligjin për minierat në Republikën e Shqipërisë ku rregullohet procedura, aktualisht dokumentare, pra me dorëzim letrash në ministri rregullohet nëpërmjet platformës e-Albania.</seg>
@@ -1013,7 +1013,7 @@
           <seg xml:id="ParlaMint-AL_2025-11-03-11.seg519">...rishtas, nga e para?</seg>
           <seg xml:id="ParlaMint-AL_2025-11-03-11.seg520">Pra, ju jeni ministria përgjegjëse. Në momentin kur merrni vendim për të shpallur një zonë minerare, pse subjekti nuk duhet ta mbyllë të gjithë ciklin te ministria juaj, përfshirë edhe me Ministrinë e Mjedisit apo ministri të tjera që përfshihen në këtë proces? Gjithsesi, nuk e di çfarë pune bëhet në fazën paraprake për këtë gjë. Shkon në të njëjtën linjë me njërën nga pyetjet që ngriti kolegu Ndoja lidhur me këtë, kështu që fjala është për ju, për të dhënë përgjigje për pyetjet.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-03-11.u124" ana="#regular" who="#AL_PERS_DhoriDapi">
+        <u xml:id="ParlaMint-AL_2025-11-03-11.u124" ana="#guest" who="#AL_PERS_DhoriDapi">
           <seg xml:id="ParlaMint-AL_2025-11-03-11.seg521">Shumë faleminderit!</seg>
           <seg xml:id="ParlaMint-AL_2025-11-03-11.seg522">Po i marr me radhë, nga e para, pa dashur të ndaloj te pyetja e fundit...</seg>
           <seg xml:id="ParlaMint-AL_2025-11-03-11.seg523">Sa i përket pyetjes: a jemi përpara një përafrimi, në fakt, nëpërmjet projektligjit ne nuk po synojmë përafrim të legjislacionit të asnjë rregulloreje të posaçme apo të asnjë acquis-je të Bashkimit Europian, pavarësisht se në frymë ne po bëjmë disa përafrime, sidomos në trajtimin e mbetjeve. Megjithatë, nuk jemi përpara një rregulloreje të posaçme.</seg>

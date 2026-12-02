@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2026-03-04-3" xml:lang="sq" ana="#parla.sitting #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2026-03-04-3" xml:lang="sq" ana="#parla.committee.standing #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2026-03-04</title>
-        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2026-03-04</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Ekonominë, Punësimin dhe Financat, 2026-03-04</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Economy, Employment and Finance, 2026-03-04</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_KEPF" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -39,7 +39,7 @@
       <sourceDesc>
         <bibl>
           <title type="main" xml:lang="sq">Procesverbal i Kuvendit të Shqipërisë</title>
-          <idno type="URI">https://kuvendiwebfiles.blob.core.windows.net/webfiles/202607240854511233Procesverbal KEPF - 4.3.2026.pdf</idno>
+          <idno type="URI">https://kuvendiwebfiles.blob.core.windows.net/webfiles/202607240856108153Procesverbal KEPF - 4.3.2026.pdf</idno>
           <date when="2026-03-04">2026-03-04</date>
         </bibl>
       </sourceDesc>
@@ -124,7 +124,7 @@
         <u xml:id="ParlaMint-AL_2026-03-04-3.u2" ana="#regular" who="#AL_PERS_IgliCara">
           <seg xml:id="ParlaMint-AL_2026-03-04-3.seg35">Kam një pyetje, për sqarim më tepër: a mund të ma shpjegoni se cila është ideja e futjes së strukturës së përzier të taksimit, përveç akcizës? Vetëm një sqarim.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-03-04-3.u3" ana="#regular" who="#AL_PERS_FrancTerihati">
+        <u xml:id="ParlaMint-AL_2026-03-04-3.u3" ana="#guest" who="#AL_PERS_FrancTerihati">
           <seg xml:id="ParlaMint-AL_2026-03-04-3.seg36">Aktualisht është një komponent, që nuk zbatohet, pra tarifa fikse për shitje.</seg>
           <seg xml:id="ParlaMint-AL_2026-03-04-3.seg37">Ndërkohë, direktiva 2011/64/KE parashikon që duhet të ketë një strukturë të përzier, prandaj...</seg>
           <vocal type="interruption">
@@ -145,7 +145,7 @@
             <desc>Ndërhyrje pa mikrofon.</desc>
           </vocal>
         </u>
-        <u xml:id="ParlaMint-AL_2026-03-04-3.u5" ana="#regular" who="#AL_PERS_FrancTerihati">
+        <u xml:id="ParlaMint-AL_2026-03-04-3.u5" ana="#guest" who="#AL_PERS_FrancTerihati">
           <seg xml:id="ParlaMint-AL_2026-03-04-3.seg41">Një ndër çështjet ka qenë mungesa e subvencionimeve dhe prandaj, në përputhje me këtë gjetje, është edhe rekomandimi përkatës.</seg>
           <vocal type="interruption">
             <desc>Ndërhyrje pa mikrofon.</desc>
@@ -216,7 +216,7 @@
           <seg xml:id="ParlaMint-AL_2026-03-04-3.seg64">Ne do të vazhdojmë sipas kalendarit të metodologjisë dhe do t'ju vëmë në dijeni për çdo gjë tjetër. Ndërkohë, do të kemi mundësi të bëjmë edhe një takim tjetër në të ardhmen.</seg>
           <seg xml:id="ParlaMint-AL_2026-03-04-3.seg65">Faleminderit shumë!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-03-04-3.u16" ana="#regular" who="#AL_PERS_FrancTerihati">
+        <u xml:id="ParlaMint-AL_2026-03-04-3.u16" ana="#guest" who="#AL_PERS_FrancTerihati">
           <seg xml:id="ParlaMint-AL_2026-03-04-3.seg66">Dua ta falënderoj edhe unë veçanërisht Ervinën, sepse ka dhënë një kontribut thelbësor, duke pasur parasysh edhe natyrën specifike të PLS-së në këtë rast.</seg>
           <vocal type="interruption">
             <desc>Ndërhyrje pa mikrofon.</desc>

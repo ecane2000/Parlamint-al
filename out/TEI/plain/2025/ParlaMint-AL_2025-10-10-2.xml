@@ -1,0 +1,880 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-10-10-2" xml:lang="sq" ana="#parla.committee.standing #reference">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Çështjet Ligjore dhe Administratën Publike / Komisioni për Nismat Qytetare, Bashkëpunimin dhe Mbikëqyrjen Institucionale, 2025-10-10</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Legal Affairs and Public Administration / Committee on Civic Initiatives, Cooperation and Institutional Oversight, 2025-10-10</title>
+        <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_CLAP #AL_ORG_PARL_COM_NQBM" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
+        <respStmt>
+          <resp xml:lang="sq">Përgatitur nga</resp>
+          <resp xml:lang="en">Prepared by</resp>
+          <name>ParlaMint-AL</name>
+        </respStmt>
+        <funder>
+          <orgName xml:lang="sq">CLARIN ERIC</orgName>
+          <orgName xml:lang="en">CLARIN ERIC</orgName>
+        </funder>
+      </titleStmt>
+      <editionStmt>
+        <edition>5.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="115" xml:lang="sq">115 fjalime</measure>
+        <measure unit="speeches" quantity="115" xml:lang="en">115 speeches</measure>
+        <measure unit="words" quantity="16010" xml:lang="sq">16010 fjalë</measure>
+        <measure unit="words" quantity="16010" xml:lang="en">16010 words</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>Kuvendi i Shqipërisë; CLARIN ERIC</publisher>
+        <idno type="URI" subtype="handle">http://hdl.handle.net/11356/2004</idno>
+        <availability status="free">
+          <licence>https://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="sq">Ky punim publikohet nën licencën Creative Commons Attribution 4.0 International License (CC BY 4.0).</p>
+          <p xml:lang="en">This work is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).</p>
+        </availability>
+        <date when="2026-08-28">2026-08-28</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title type="main" xml:lang="sq">Procesverbal i Kuvendit të Shqipërisë</title>
+          <idno type="URI">https://kuvendiwebfiles.blob.core.windows.net/webfiles/20251104104706650810.10.2025 Mbledhje e perbashket ILDKPI%2C Rezoluta KQZ dhe AIDSSH.pdf</idno>
+          <date when="2025-10-10">2025-10-10</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="sq">ParlaMint-AL: korpus i krahasueshëm i seancave parlamentare, i përputhshëm me ParlaMint v5.</p>
+        <p xml:lang="en">ParlaMint-AL: comparable parliamentary corpus of Albania, conforming to ParlaMint v5.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="text" occurs="1" />
+          <tagUsage gi="body" occurs="1" />
+          <tagUsage gi="div" occurs="1" />
+          <tagUsage gi="note" occurs="1" />
+          <tagUsage gi="u" occurs="115" />
+          <tagUsage gi="seg" occurs="381" />
+          <tagUsage gi="vocal" occurs="60" />
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="address">Kuvendi i Shqipërisë</name>
+          <name type="city">Tiranë</name>
+          <name type="country" key="AL">Albania</name>
+          <date when="2025-10-10">2025-10-10</date>
+        </setting>
+      </settingDesc>
+      <langUsage>
+        <language ident="sq" xml:lang="sq">shqip</language>
+        <language ident="en" xml:lang="en">English</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-08-28">: Initial conversion to ParlaMint 5.0 TEI XML.<name>ParlaMint-AL</name></change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#reference">
+    <body>
+      <div type="debateSection">
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u1" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg1">Përshëndetje!</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg2">Fillojmë mbledhjen e përbashkët të Komisionit për Çështjet Ligjore dhe Administratën Publike dhe Komisionit për Nismat Qytetare, Bashkëpunimin dhe Mbikëqyrjen Institucionale.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg3">Kuorumi i nevojshëm për të vazhduar diskutimet për pikat që kemi në rendin e ditës është i pranishëm. Sot kemi 3 çështje për diskutim: shqyrtimi i projektrezolutës për vlerësimin e Komisionit Qendror të Zgjedhjeve për vitin 2024, me bashkërelatorë zotin Gjiknuri dhe zonjën Bylykbashi; shqyrtimi i projektrezolutës për vlerësimin e Autoritetit të Dosjeve të ish-Sigurimit të Shtetit për vitin 2024, me bashkërelatorë zotin Pacaj dhe zotin Bejleri; seancë dëgjimore për raportimin vjetor të Inspektoratit të Lartë të Deklarimit dhe Kontrollit të Pasurive dhe Konfliktit të Interesave për vitin 2024.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg4">Në dakordësi me zotin Xhafaj dhe me nënkryetarët e komisionit, propozoj që dy pikat e para të rendit të ditës të spostohen dhe të fillojmë me seancën dëgjimore, pasi për dy projektrezolutat që u janë shpërndarë kolegëve deputetë është kërkuar të ketë edhe diskutime.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg5">Kështu që, me dakordësi, pikën e tretë, seancë dëgjimore për raportimin vjetor të Inspektoratit të Lartë të Deklarimit dhe Kontrollit të Pasurive dhe Konfliktit të Interesave për vitin 2024, e kalojmë pikë të parë. Relator për këtë seancë dëgjimore në emër të komisioneve tona do të jetë kolegia Erjona Ismaili, e cila është anëtare e përhershme në Komisionin e Ligjeve dhe në Komisionin për Nismat Qytetare. Sot kemi prezentë zonjën Evgjeni Bashari, kryeinspektore, dhe zotin Arbër Basholli, sekretar i Përgjithshëm.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg6">Zonja Bashari, ne e kemi marrë raportin e veprimtarisë për vitin 2024 të institucionit që ju drejtoni, por edhe nga shërbimet e Kuvendit na është vënë në dispozicion edhe një material përmbledhës për veprimtarinë tuaj gjatë vitit 2024, ndaj unë do jua kaloj fjalën për të bërë një prezantim të shkurtër të veprimtarisë së institucionit tuaj për vitin 2024 për kolegët e të dy komisioneve.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg7">Fjala është për ju.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u2" ana="#guest" who="#AL_PERS_EvgjeniBashari">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg8">Faleminderit, zoti kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg9">I nderuar zoti kryetar,</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg10">Të nderuara zonja dhe zotërinj deputetë,</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg11">Anëtarë të komisionit, Në përmbushje të kompetencave të parashikuara nga kuadri ligjor në fuqi, më lejoni t’ju prezantoj raportin vjetor të Inspektoratit të Lartë për Deklarimin dhe Kontrollin e Pasurisë dhe Konfliktit të Interesave për vitin 2024. Raporti vjetor sjell një analizë të plotë të përmbushjes së rekomandimeve të Kuvendit të Shqipërisë për realizimin e reformave të lidhura me procesin e anëtarësimit në Bashkimin Europian, mbështetjen e sistemit të drejtësisë, ushtrimin e kompetencave ligjore për kontrollin e interesave private të të zgjedhurve dhe të disa nëpunësve publikë, si dhe zbatimin e ligjit për sinjalizimin.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg12">Kuvendi i Shqipërisë në rezolutën për vitin 2024 adresoi ndaj institucionit gjashtë rekomandime, të cilat fokusoheshin kryesisht në vazhdimin e bashkëpunimit me Ministrinë e Drejtësisë, me qëllim përafrimin e kuadrit ligjor për sinjalizimin dhe mbrojtjen e sinjalizuesve me acquis communautaire; garantimin e zbatimit të mekanizmit të sinjalizimit, duke përfshirë rritjen e ndërgjegjësimit për rëndësinë e këtij instrumenti; vazhdimin e dhënies së kontributit nga Inspektorati i Lartë në zbatimin e reformës në drejtësi; bashkërendimin e punës me Agjencinë e Mbikëqyrjes Policore, me qëllim avancimin më tej të vlerësimit kalimtar të punonjësve të Policisë së Shtetit, si dhe forcimin e marrëdhënieve ndër-institucionale në kuadër të luftës kundër korrupsionit dhe krimit ekonomik.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg13">Në këtë kuadër, Inspektorati i Lartë ndërmori masat e nevojshme dhe organizoi aktivitetin institucional, duke garantuar përmbushjen e plotë të të gjitha rekomandimeve të dhëna nga Kuvendi, kryesisht në zbatim të skemës së kontrollit të plotë të interesave private dhe manaxhimin e sistemit elektronik; mbështetjen e procese dypalëshe për harmonizimin e legjislacionit kombëtar me acquis communautaire; nënshkrimin e marrëveshjeve të reja të bashkëpunimit dhe intensifikimin e shkëmbimit të të dhënave me organet ligjzbatuese, si dhe monitorimin e vazhdueshëm të njësive përgjegjëse dhe hetimin e rasteve të sinjalizimit, duke përfshirë rritjen e ndërgjegjësimit për rëndësinë e sinjalizimit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg14">Konkreteisht, Inspektorati i Lartë ka vijuar mbështetjen e procesit të reformimit të sistemit të drejtësisë, duke përmbushur kompetencat jo vetëm në drejtim të bashkëpunimit me organet e rivlerësimit, por edhe në verifikimin paraprak të kandidatëve, të cilët keshit shprehur interes për të qenë pjesë e organeve të sistemit të drejtësisë. Gjatë periudhës raportuese, në përfundim të procesit të rivlerësimit kalimtar, janë trajtuar në total 23 kërkesa për dhënien e informacioni dhe dokumentacione shtesë, 4 kërkesa ardhur nga Operacioni Ndërkombëtar i Monitorimit, si dhe janë verifikuar në një kohë sa më të shkurtër 211 kandidatë, të cilët kanë shprehur interes për të qenë pjesë e sistemit të drejtësisë. Kryesisht kandidatët lidheshin me Gjykatën e Posaçme të Apelit për Korrupsion dhe Krimin e Organizuar, gjykatat e apelit, drejtues prokurorish, si dhe magjistratë në Shkollën e Magjistraturës.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg15">Në përfundim të të gjitha proceseve verifikuese, dosjet, së bashku me aktet përkatëse janë përcjellë për vendimmarrje të mëtejshme pranë Këshillit të Lartë Gjyqësor, Këshillit të Lartë të Prokurorisë dhe organeve të tjera të emërtesës.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg16">Gjithashtu, gjatë periudhës raportuese Inspektorati i Lartë u angazhua në koordinimin e marrëdhënieve institucionale me Ministrinë e Brendshme dhe Agjencinë e Mbikëqyrjes Policore, me qëllim vijimin e procesit të hetimit administrativ për rivlerësimin kalimtar që u bëhet policëve të Republikës së Shqipërisë. Për periudhën raportuese kanë përfunduar aktet për 35 subjekte dhe vazhdon procesi i verifikimit për pjesën e mbetur të subjekteve, të cilat janë përcjellë për verifikim të mëtejshëm nga Agjencia e Mbikëqyrjes Policore.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg17">Inspektorati i Lartë, duke synuar forcimin e regjimit të deklarimit dhe kontrollit të interesave private, parandalimin e konfliktit të interesave, si dhe rritjen e transparencës institucionale, është angazhuar për të garantuar qëndrueshmërinë e sistemit elektronik në drejtim të shtimit të masave për të rritur sigurinë kibernetike dhe për të zvogëluar sulmet ndaj këtij sistemi dhe në kuadër janë marrë një sërë masash për të riorganizuar infrastrukturën e teknologjisë së informacionit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg18">Vetë ky sistem është vlerësuar pozitivisht dhe në raportin e fundit OECD-ja vlerëson ushtrimin e kompetencave, me qëllim parandalimin e korrupsionit nga Inspektorati i Lartë, duke theksuar raportet vjetore me një aktivitet të gjerë në fushën e kompetencës. Kështu, numri i deklaratave të interesave private të administruara gjatë periudhës së raportimit ka qenë rreth 4322, për të cilat Inspektorati i Lartë mori të gjitha masat për të bërë verifikim e dorëzimit në mënyrë elektronike dhe në mënyrë shkresore, si dhe për të bërë të gjithë procesin e përpunimit paraprak të të dhënave të paraqitura në këto deklarata.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg19">Në zbatim të skemës së kontrollit të parashikuar nga kuadri ligjor, iu nënshtruan kontrollit të plotë 817 subjekte, si për shkak funksioni, ashtu bazuar edhe në informacionet e ardhura nga burime të ligjshme. Konkretisht, gjatë vitit raportues në fokus kanë qenë verifikimi i deklaratave të subjekteve në funksion si deputet, kryetar bashkie, këshilltar ligjor, anëtar bordi, titullarë institucionesh, prokurorë, gjyqtarë, si dhe nëpunës të nivelit të lartë të administratës publike.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg20">Në përfundim të procedurave administrative, janë referuar pranë organeve ligjzbatuese 23 raste, si dhe janë aplikuar rreth 101 masa administrative me gjobë. Në mbështetje të rekomandimit të Kuvendit, i cili i kërkonte Inspektoratit për t’u angazhuar në bashkëpunimin edhe me shoqërinë civile për rritjen e ndërgjegjësimit publik veçanërisht tek të rinjtë për rëndësinë e sinjalizimit, gjatë kësaj periudhe ka vijuar edhe mbajtja e kontakteve të ngushta me njësitë përgjegjëse në sektorin publik dhe në sektorin privat.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg21">Aktualisht, për vitin raportues janë ngritur dhe funksionojnë 194 njësi në sektorin publik dhe 540 njësi në sektorin privat. Në përmbushje të detyrimit ligjor, këto njësi kanë raportuar brenda datës 15 janar pranë Inspektoratit dhe, në këtë kuadër, janë administruar rreth 182 raporte nga sektori publik, ku rezulton që vetëm në dy njësi ka pasur raste sinjalizimi dhe janë trajtuar nga këto njësi.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg22">Në lidhje me sektorin privat, janë administruar 258 raporte, ku nga analizimi që u është bërë raporteve, vetëm një njësi pranë sektorit privat ka raportuar që ka pasur dhe ka trajtuar një rast sinjalizimi.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg23">Për sa i përket punës së Inspektoratit të Lartë si mekanizëm i jashtëm raportimi, gjatë vitit raportues janë trajtuar gjashtë raste sinjalizimi dhe dy kërkesa për mbrojtjen ndaj hakmarrjes. Në analizim të rasteve të paraqitura, kryesisht sinjalizimet kanë ardhur kundrejt bashkive, universiteteve, institucioneve të pavarura dhe fokusi kanë qenë kryesisht procedurat e prokurimeve publike, procedurat e rekrutimit apo raste të dyshuara të konfliktit të interesave. Për të gjitha këto raste, Inspektorati i Lartë ka zbatuar afatet ligjore, ka regjistruar dhe hetuar rastet e sinjalizimit, duke marrë edhe masat përkatëse në zbatim të vetë kuadrit ligjor.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg24">Në zbatim të rekomandimit të Kuvendit, ku është kërkuar për të vazhduar kontributi në lidhje me procesin e integrimit europian, vlen për t’u theksuar angazhimi i institucionit, në bashkëpunim me Ministrinë e Drejtësisë, në proceset e raportimit pranë Komisionit Europian, në hartimin dhe finalizimin e strategjisë ndërsektoriale të drejtësisë, si dhe në proceset e rishikimit të kuadrit ligjor për sinjalizimin dhe parandalimin e konfliktit të interesave, si kërkesa të domosdoshme të ardhura nga procesi i integrimit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg25">Një pikë tjetër e rëndësishme e rekomandimit të dhënë nga Kuvendi për vitin raportues ka qenë intensifikimi i bashkëpunimit me organet ligjzbatuese në drejtim të garantimit të sigurisë dhe efikasitetit të kontrolleve. Në këtë drejtim vlen të theksohet vijimi i bashkëpunimit me Strukturën e Posaçme kundër Korrupsionit, SPAK-un, Ministrinë e Drejtësisë, Agjencinë e Inteligjencës Financiare, Kontrollin e Lartë të Shtetit, Drejtorinë e Përgjithshme të Tatimeve, Agjencinë e Prokurimit Publik, si dhe institucione të tjera ligjzbatuese.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg26">Në lidhje me bashkëpunimin e vazhdueshëm që institucioni ka me Strukturën e Posaçme, SPAK-un, vlen të theksohen tri momente kryesore që ne mbështesim punën e këtij institucioni. E para, është verifikimi i të gjithë personelit ose stafit që do të punësohet nga Struktura e Posaçme, duke u bërë të gjitha verifikimet paraprake të deklaratave të interesave private dhe dorëzimi pranë komisionit të posaçëm të të gjitha akteve të verifikimit. Së dyti, kanë qenë 30 raste kur SPAK-u ka kërkuar informacion nga institucioni dhe në bazë të kërkesës së SPAK-ut janë trajtuar për atë pjesë të subjekteve që janë në kompetencë të Inspektoratit të Lartë, është vënë në dispozicion i gjithë informacioni i kërkuar, si dhe aktualisht është përfunduar procesi për verifikimin e kandidatëve që kanë shprehur interes për të qenë drejtues të Byrosë Kombëtare të Hetimit. Është përfunduar procesi dhe janë dorëzuar aktet përkatëse pranë komisionit të posaçëm. Në lidhje me bashkëpunimin ndërkombëtar, vlen për t’u theksuar jo vetëm angazhimi që ka pasur institucioni në rrjetin ndërkombëtar për integritetin, por edhe vijimi i lidhjes së kontakteve kryesisht me agjenci homologe, ku vlen për t’u përmendur angazhimi gjatë vitit raportues me Agjencinë e Parandalimit Kundër Korrupsionit të Kosovës. Falë këtij bashkëpunimi, ne kemi arritur të organizojmë workshop-e të përbashkëta, me qëllim për të shkëmbyer eksperiencat dhe praktikat më të mira në fushën e kompetencës të secilit institucion.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg27">Inspektorati i Lartë, në përmbushje të rekomandimit për të forcuar bashkëpunimin me shoqërinë civile, medien, ka trajtuar me përparësi rreth 48 kërkesa për informacion dhe vënien në dispozicion të deklaratave të interesave private, ku për vitin raportues janë publikuar rreth 9 mijë deklarata të subjekteve që mbartin detyrimin për deklarim.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg28">Duke dashur ta përmbyll, meqenëse ju të gjithë e keni materialin dhe për t’u lënë vend diskutimeve, së pari dëshiroj të falënderoj Kuvendin e Republikës së Shqipërisë për të gjithë mbështetjen e dhënë Inspektoratit, si dhe dëshiroj të theksoj se mbeten prioritet për vitin në vijim garantimi i vijueshmërisë së reformës së sistemit të drejtësisë, ndjekja dhe implementimi i skemës së kontrollit të deklaratës së interesave private, zbatimi i ligjit për sinjalizimin, vijimi i procesit të rivlerësimit për Policinë e Shtetit, si dhe angazhimi në pjesën e të gjitha proceseve që lidhen me Bashkimin Europian.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg29">Faleminderit për vëmendjen!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u3" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg30">Faleminderit, zonja Bashari!</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg31">Fjalën e ka kolegia Erjona Ismaili Në emër të dy komisioneve.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u4" ana="#regular" who="#AL_PERS_ErjonaIsmaili">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg32">Faleminderit, i nderuar kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg33">Të nderuar kolegë,</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg34">Për sa i përket raportit vjetor të Shërbimit të Monitorimit për veprimtarinë e Inspektoratit të Lartë të Deklarimit dhe Kontrollit të Pasurive dhe Konfliktit të Interesave për vitin 2024, së pari dua të ndalem në faktin që ky raport pasqyron në vija të përgjithshme të gjithë aktivitetin e institucionit, arritjet, problematikat e konstatuara, rekomandimet ligjore, analizën e punës për vitin 2024, si dhe objektivat për vitin 2025.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg35">Për sa i përket përmbushjes së rezolutës për vlerësimin e punës së Inspektoratit të Lartë të Deklarimit dhe Kontrollit të Pasurive dhe Konfliktit të Interesave për vitin 2023, referuar informacionit të paraqitur në raportin vjetor dhe informacioneve të mëparshme të paraqitura nga Inspektorati me kërkesë të Kuvendit, rezulton se janë përmbushur plotësisht të gjashta rekomandimet e lëna në rezolutën e një viti më parë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg36">Në përmbushjen e rekomandimeve të progres-raportit të BE-së dhe instrumenteve ndërkombëtare, ku Shqipëria është shtet anëtar, vlen për t’u theksuar se në luftën kundër korrupsionit Shqipëria qëndron midis të pasurit përgatitje të mjaftueshme dhe përgatitje mesatare dhe ka treguar disi progres. Vazhdimi i zbatimit të procesit të rivlerësimit kalimtar ka ndikuar pozitivisht në luftën kundër korrupsionit në gjyqësor kryesisht. Përfundimi i rivlerësimit kalimtar i të gjithë gjyqtarëve dhe prokurorëve në shkallën e parë është afërsisht 794 çështje të mbyllura nga 805, pra 98% e totalit. Një tjetër rezultat i drejtpërdrejt i rivlerësimit kalimtar u regjistrua në shtator të vitit 2024, pasi KPK-ja referoi 19 çështje të rivlerësimit kalimtar me elementë kriminalë në prokurori për hetime të mëtejshme, duke ndjekur kështu një rekomandim kyç të Bashkimit Europian.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg37">Struktura e Posaçme kundër Korrupsionit dhe Krimit të Organizuar, SPAK, ka vazhduar të japë rezultate të mira, duke avancuar më tej në ndjekjen penale dhe hetimin e çështjeve komplekse antikorrupsion, përfshirë ato që implikojnë politikanë dhe zyrtar të nivelit të lartë, si dhe çështje që përfshijnë mbrojtjen e interesave financiare të Bashkimit Europian. Në përgjithësi, korrupsioni mbetet një shqetësim serioz dhe përpjekjet parandaluese kanë pasur ndikim të kufizuar. Miratimi i një ligji të gjerë për amnisti penale bëri që 40 persona të dënuar nga gjykatat dhe SPAK të falen plotësisht dhe për 65 të tjerë të ulet dënimi, gjë që ka ngritur shqetësim.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg38">Rekomandimet e komisionit nga viti i kaluar janë zbatuar pjesërisht dhe mbeten kryesisht të vlefshme. Vitin e ardhshëm Shqipëria duhet veçanërisht të forcojë hetimin, ndjekjen penale, gjykimin dhe dënimin përfundimtar të rasteve të korrupsionit, veçanërisht në nivel të lartë; duhet, gjithashtu, rrisë referimet proaktive të institucioneve shtetërore përkatëse dhe agjencive ligjzbatuese pranë SPAK-ut; duhet të miratojë dhe zbatojë në mënyrë efektive strategjinë kundër korrupsionit dhe planet shoqëruese të veprimit dhe t’i bëjë kontrollet dhe deklarimet e pasurive më efikase, duke rishikuar kufijtë administrativë të mandatit të ILDKPKI-së dhe duke u siguruar që të gjitha deklaratat e pasurisë të publikohen online.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg39">Për sa i përket funksionimit të gjyqësorit, këshillat, ILD-ja dhe të Inspektorati i Lartë i Deklarimit dhe Kontrollit të Pasurive dhe Konfliktit të Interesave, duhet të bëjnë përpjekje të mëtejshme për kryerjen e kontrolleve të plota të pasurisë dhe, sipas rastit, kontrolle të figurës së magjistratëve dhe kandidatëve magjistratë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg40">Efikasiteti i ILDKPKI-së për sa i përket kuadrit institucional mbetet i kufizuar. Verifikimi i plotë i pasurive, veçanërisht ato në pronësi të subjekteve private ose të fshehura nëpërmjet marrëveshjeve të prokurimit, pengohet nga kufijtë administrativë të mandatit të ILDKPKI-së, i cili kufizon aktet hetimore dhe përjashton hetimet proaktive.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg41">Ndërsa në raportin e OECD-së, “Ballkani Perëndimor, Perspektiva e Konkurrueshmërisë 2024: Shqipëria”, vlerësohet puna e ILDKPKI-së në ushtrimin e kompetencave, me qëllim parandalimin e korrupsionit. Gjithashtu, në këtë raport konstatohet se Shqipëria ka bërë përparime të rëndësishme që nga viti 2021, duke përparuar pozitivisht në 14 nga 15 dimensionet e politikave.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u5" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg42">Ja se mbaroi.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u6" ana="#regular" who="#AL_PERS_ErjonaIsmaili">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg43">Sa u përket rezultateve të Shqipërisë për politikën kundër korrupsionit në nëndimensionin “Politika kundër korrupsionit dhe vlerësimit të rrezikut”, Shqipëria renditet me 2,8 pikë nga mesatarja 2,4; “Parandalimi i korrupsionit” me 3,5 pikë nga mesatarja 2,9; “Integritetit i biznesit dhe përgjegjësia e korporatës” 2 pikë nga 1,9; “Hetimi dhe ndjekja penale” 3,8 pikë nga 2,4 që është mesatarja.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg44">Në gjetjet kryesore Shqipëria ka krijuar disa institucione kundër korrupsionit me burime njerëzore, financiare në rritje. Në vitin 2022 u krijua një sistem i ri digjital për deklarimin e pasurive dhe interesave nga zyrtarë politikë. Ligji “Për sinjalizimin dhe mbrojtjen e sinjalizuesve” mbron sinjalizuesit në sektorin publik dhe privat, por devijon dukshëm nga direktiva përkatëse e BE-së. Ligji përcakton përgjegjësinë e personave juridikë për të gjitha veprat penale, por përgjegjësia e organizatës nuk është qartësisht autonome, si dhe kufiri i sipërm i gjobave për disa vepra të korrupsionit të ulët.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg45">Unë do të doja të kaloja te vlerësimi i performancës së institucionit nga këndvështrimi i Shërbimit të Monitorimit, ku duket se veprimtaria e Inspektoratit gjatë vitit 2024 është zhvilluar në përputhje të plotë me përcaktimet ligjore.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg46">Së fundi, është për t’u vlerësuar veprimtaria e punës së Inspektoratit për sa u përket drejtimeve të: garantimit të funksionalitetit të plotë të sistemit elektronik të deklarimit të interesave privatë; angazhimit në përmbushje të detyrimeve të ndërmarra në kuadër të procesit të anëtarësimit në Bashkimin Europian; angazhimit të kapaciteteve administrative në dhënien e asistencës së nevojshme, përfshirë edhe udhëzimeve specifike; administrimit brenda afateve ligjore të të gjitha raporteve të autoriteteve përgjegjëse; forcimit të bashkëpunimit me Strukturën e Posaçme Kundër Korrupsionit dhe Krimit të Organizuar; konsolidimit të përpjekjeve të përbashkëta ndaj luftës kundër pastrimit të parave, financimit të terrorizmit, si dhe korrupsionit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg47">Janë një sërë problematikash të dala nga monitorimi vjetor dhe periodik, që lidhen me faktin se, pavarësisht progresit, zbatimi në praktikë i ligjit për parandalimin e konfliktit të interesit, në mënyrë të veçantë, i ligjit për mbrojtjen e sinjalizuesve, kërkon angazhim më efektiv. Një boshllëk për sa i përket kuadrit të transparencës dhe llogaridhënies publike në fushën e parandalimit të konfliktit të interesit, një nga problematikat kryesore që vazhdon të pengojë zbatimin efektiv të ligjit “Për sinjalizimin dhe mbrojtjen e sinjalizuesve”, lidhet me numrin e ulët të denoncimeve të dorëzuara nga individë të caktuar. Ka një rënie të numrit të rasteve të referimeve penale gjatë dy viteve të fundit, me përkatësisht 57% dhe 38% krahasuar me të dhënat e vitit 2022.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg48">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u7" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg49">Faleminderit, zonja Ismaili!</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg50">Në fakt, ishte një raport i miksuar edhe i veprimtarisë së ILDKPKI-së, por edhe i organeve të sistemit të ndjekjes penale. Besoj se raporti është parë në korrelacion të bashkëpunimit të këtij institucioni edhe me organet e tjera të sistemit të drejtësisë, sa u takon referimeve, pra ai është një raport i zgjeruar. Gjithsesi, sipas Rregullores, kolegët e kanë fjalën për pyetje. Unë mendoj të vendosim një radhë te pyetjet. Radha është e përcaktuar, në fakt, në Rregullore, një këtej e një andej, por meqenëse e ka kërkuar fjalën për pyetje zonja Çaushi, ta respektojmë, dhe pastaj kalojmë këtej.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg51">Jo, nga krahu jonë, ajo e ngriti dorën.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u8" ana="#regular" who="#AL_PERS_ZegjineÇaushi">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg52">Faleminderit, zoti kryetar!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg53">Saimir, po e pate me aq shumë dëshirë dhe nuk pret dot, mund të të lejoj ta bësh.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u9" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg54">Mirë ia bërë, se e meritonte këtë!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u10" ana="#regular" who="#AL_PERS_ZegjineÇaushi">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg55">Faleminderit për mirëkuptimin thuaj!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u11" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg56">Mund të vazhdoni, zonja Çaushi!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u12" ana="#regular" who="#AL_PERS_ZegjineÇaushi">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg57">Shumë faleminderit për prezencën tuaj sot dhe përgëzime për punën që keni bërë! Kjo duket qartë nga raporti. Raporti i paraqitur tregon një performancë të lartë dhe të qëndrueshme të institucionit tuaj, në përmbushje të plotë të rekomandimeve të Kuvendit dhe vlerësime të përsëritura nga GRECO dhe OECD-ja. Kjo pasqyron jo vetëm përparimin në efikasitetin e brendshëm të institucionit, por edhe rritjen e besueshmërisë së tij te qytetarët dhe tek aktorët ndërkombëtarë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg58">Tani, për publikun, që të jemi edhe më të qartë, unë do të doja të na sqaronit, cilat kanë qenë praktikat më efektive dhe masat konkrete që kanë kontribuar në këtë rezultat kaq të mirë që ka realizuar institucioni juaj? Si kanë ndikuar ato në forcimin e integritetit institucional, transparencës dhe besimit të gjerë të publikut?</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg59">Shumë faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u13" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg60">Po, zonja Bashari.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u14" ana="#regular" who="#AL_PERS_ZegjineÇaushi">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg61">Pra, shumë shkurt, cilat kanë qenë masat konkrete që kanë ndikuar te performanca juaj në institucion, te kjo performancë e lartë dhe e qëndrueshme?</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg62">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u15" ana="#guest" who="#AL_PERS_EvgjeniBashari">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg63">Të falënderoj shumë për fjalët dhe për adresimin e pyetjes!</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg64">Në fakt, institucioni tashmë ka 23 vjet eksperiencë dhe në këta 23 vjet janë marrë një sërë masash konkrete për të çuar më tej të gjithë organizimin, funksionimin dhe mandatin e këtij institucionit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg65">Çdo fillim viti ne vendosim prioritetet tona, por, gjithashtu, vlerësojmë edhe çfarë rekomandimesh lihen nga Kuvendi i Shqipërisë dhe, në bazë të këtyre rekomandimeve, organizohen edhe proceset e brendshme të punës.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg66">Në lidhje me këtë pjesë, së pari, prioritet ngelet zbatimi i skemës së kontrollit, sepse është një detyrim ligjor dhe, për këtë arsye, çdo fillim viti, pasi përfundon procesi i deklarimit nga janari në mars i të gjitha subjekteve deklaruese dhe bëhen të gjitha verifikimet paraprake, fillon zbatimi i skemës së kontrollit. Kjo praktikë dhe këto standarde janë të mirëpërcaktuara dhe zbatohen vit pas viti.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg67">Përveç zbatimit të skemës së kontrollit, prioritet ngelen edhe hetimet administrative që kryejmë. Këtu gjej rastin për të ndaluar pak te fakti se pse ka më pak referime nga viti në vit. Fakti është që ky është një institucion në fushën e parandalimit dhe është një organ administrativ. Duke qenë një organ administrativ, vetë Kuvendi, në zbatim të kuadrit ligjor, e ka mandatuar që, si prioritet, të konstatojë ato që janë shkelje administrative në procesin e deklarimit. Për këtë arsye, ne kemi prioritet të shikojmë gjatë procesit të kontrollit se cilat janë ato gjëra që subjektet nuk i kanë përmbushur në deklaratat e interesave privatë, dhe po të vihet re masat administrative kanë pasur njëfarë qëndrueshmërie nga viti në vit. Përjashtimisht, kur institucioni konstaton se mund ketë elemente të dyshuara të ndonjë vepre penale, i referon çështjet pranë organeve ligjzbatuese, që jo detyrimisht mund të jenë organet e ndjekjes penale, sepse mund ketë dyshime për evazion fiskal, dhe për këto arsye ne i referojmë rastet pranë Drejtorisë së Tatimeve, si organ i specializuar për të hetuar më tej pjesën e evazionit fiskal. Mund kemi dyshime për transaksione të dyshimta, pastrim parash, dhe për këto arsye i referojmë rastet pranë Agjencisë së Inteligjencës Financiare, dhe ata me ekspertizën që kanë vijojnë më tej për të parë proceset. Në këtë aspekt, qasja jonë e referimeve është që të mos kemi sasi, por të kemi cilësi dhe, duke pasur cilësi, të referojmë pranë organeve kompetente, që të vijojnë më tej hetimin penal ose dyshimin e një vepre penale.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg68">Përpos ligjit të deklarimit të interesave privatë, masa konkrete, sidomos nga viti 2016 e në vijim, janë marrë për zbatimin e ligjit “Për sinjalizimin dhe mbrojtjen e sinjalizuesve”. Patjetër që ka rezerva për këtë ligj, por rezervat nuk janë vetëm për Republikën e Shqipërisë. Rezervat për zbatimin e këtij mekanizmi janë edhe në vendet e Bashkimit Europian, edhe në rajon, sepse, së pari, është qasja kulturore që ne kemi dhe konotacionet negative që ndërlidhen me këtë instrument, dhe është e vështirë të marrësh përsipër të jesh një sinjalizues. Megjithatë, përtej përpjekjeve (tashmë prej gati 9 vjetësh ne e zbatojmë këtë ligj), kemi arritur të kemi një databazë shumë të mirë të njësive përgjegjëse në sektorin publik dhe privat. Gjithashtu, ne, si institucion, gati në 90 raste kemi trajtuar në të gjithë këtë periudhë, si mekanizma të jashtëm, hetime administrative, por për ta çuar më tej dhe për ta forcuar më tej, kjo edhe si rrjedhojë e rekomandimeve të lëna nga Bashkimi Europian, aktualisht jemi në proces për ta rishikuar dhe për ta përqasur më tepër me direktivën e Bashkimit Europian. E njëjta gjë vlen edhe për ligjin për parandalimin e konfliktit të interesave.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg69">Nga viti në vit, për shkak edhe të ndërgjegjësimit (kjo ka qenë qasja, sidomos 5 vjetët e fundit, pra ndërgjegjësimi, këshillimi dhe adresimi i të gjitha kërkesave që kanë zyrtarët për dyshime të mundshme të konfliktit të interesave, që institucioni t’i adresojë, t’i trajnojë, t’i ndërgjegjësojë, prandaj quhet ligj për të parandaluar, sepse në momentin kur fakti ka ndodhur, vetë instrumenti ka dështuar), nga statistikat që ne kemi, ka një rritje dhe konstatojmë se zyrtarët janë më të ndërgjegjësuar për këtë ligj dhe adresojnë në mënyrë më të shpeshtë qasje ndaj institucionit për të marrë këshillime të mundshme.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg70">Megjithatë, edhe për këtë ligj, në kuadër të faktit që ka qenë një ligj pak kompleks, edhe në gjuhën e shkruar, edhe në mënyrën e zbatimit, aktualisht jemi në proces për ta rishikuar; është depozituar një draftligj për parandalimin e konfliktit të interesave dhe aktualisht është në proces konsultimi pranë Parlamentit. Pikërisht kjo është qasja për ta forcuar dhe për ta çuar më tej këtë instrument.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u16" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg71">Po, faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg72">Zoti Gjoni e ka kërkuar fjalën për pyetje.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u17" ana="#regular" who="#AL_PERS_GjinGjoni">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg73">Faleminderit, zoti kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg74">Faleminderit, zonja kryeinspektore!</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg75">Pyetjet e mia në përgjithësi janë të karakterit informues sesa të karakterit ndëshkues, në kuptimin e mirë të fjalës.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg76">Në radhë të parë, të falënderoj për informacionin e dhënë!</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg77">Pyetja ime e parë ka të bëjë me raportin e DASH-it. Po t’i referohesh raportit të fundit, thuhet se niveli i korrupsionit në administratën shtetërore dhe në gjyqësor është rritur në mënyrë galopante. Cili është qëndrimi juaj në lidhje me këtë?</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg78">Mund t’i bëj pyetjet një nga një, zoti Manja, apo t’ia drejtoj të gjitha?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u18" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg79">Jo, bëji të gjitha pyetjet, ata t’i mbajnë shënim dhe të japin përgjigje për secilën nga pyetjet.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u19" ana="#regular" who="#AL_PERS_GjinGjoni">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg80">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg81">Pyetja e dytë ka të bëjë me legjislacionin. Po t’i referohesh ligjit nr. 9049, të datës 10.4.2003, dhe ndryshimeve të mëvonshme që kanë ndodhur deri në vitin 2019, në nenin 3/1, thuhet mes të tjerave: kandidatët për kryetarë të gjykatave ose prokurorive, sipas parashikimeve që rregullohen me statusin e gjyqtarëve dhe të prokurorëve. A mendoni që është nonsens kjo, duke qenë se, që të shkosh kryetar gjykate dhe prokuror i një njësie, i një prokurorie, duhet patjetër të kesh një kohëzgjatje pune dhe ke bërë një deklarim? Ç’të veçantë ka kryetari i gjykatës nga gjyqtari i thjeshtë në deklarim, në rastin konkret? Sepse që të bëhesh kryetar gjykate duhet të jesh gjyqtar i asaj gjykate dhe mundësisht të kesh 3 vjet gjyqtar ose prokuror në të njëjtën gjykatë dhe të kesh bërë deklarimin periodik, siç e kërkon ligji. A mos është një mbingarkesë e panevojshme për institucionin tuaj? E ka ligji, prandaj po e them këtë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg82">Në pikëpamjen e ligjit, por edhe tuajën si inspektore e Përgjithshme, sepse keni një periudhë kohore të gjatë që punoni, cili është kufiri ndarës midis një kundërvajtjeje administrative dhe një vepre penale? Është lënë në diskrecionin e kryeinspektorit dhe inspektorëve apo është e përcaktuar shprehimisht në ligj? Qëllimi i organit në vetvete është parandalimi apo është ndëshkimi? Sepse në çdo vend të botës demokratike, edhe në Gjermani, apo shtete që bëjnë sot deklarime (jo të kësaj natyre siç e bëjmë ne, të jemi realistë, se kaq të stërholluar nuk e ka asnjë vend në botë), kanë një marzh gabimi. A e merr institucioni juaj në konsideratë këtë? Edhe kur shkon para tatimeve, një firmë, në qoftë se ka një marzh gabimi, ky marzh gabimi nuk konsiderohet në fushën e veprimit. A mund të konsiderohet fshehje ose mosdeklarim, në kuptimin e ligjit, kur një person, një pronë e ka të regjistruar në hipotekë ose një numër llogarie e ka në bankë...? Dhe këto janë institucione publike, se, po të futesh në e-Albania, kjo pasuri në vetvete ekziston aty, sepse shteti e mban mënyrën e administrimit. Pra, mosplotësimi në vetvete konsiderohet refuzim, konsiderohet mosdeklarim, në ç’kuptim e shihni ju? A ka vend për interpretim këtu?</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg83">Në vazhdim të kësaj, personi që konsiderohet “person i lidhur”, në rastin konkret, në Shqipëri sot kemi raste të natyrës që personat e lidhur mund të jenë në konflikt edhe me familjarin kryesor. A duhet të ndahet, në kuptimin e procedimit ose të marrjes së masave administrative? Po marr një rast, për shembull, personi iks ka konflikt me gruan dhe gruaja është në proces ndarjeje, nuk do të deklarojë disa pasuri që i ka më vete, supozojmë për një moment dhe, po t’i referohesh ligjit, përgjegjësinë në rastin konkret e ka edhe personi që është i ngarkuar për shkak të detyrës, por edhe personi që është i lidhur, sepse firmosin të dy autorizim, dhe ndoshta duhet...</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg84">Të gjitha pyetjet i bëj në aspektin e rregullimit të ligjit, jo për të qenë ndëshkues me këto pyetje për institucionin.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u20" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg85">A mbarove, zoti Gjoni?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u21" ana="#regular" who="#AL_PERS_GjinGjoni">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg86">Jo, akoma.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg87">Të kërkoj ndjesë!</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg88">Të marrim sistemin që ju keni sot, që nuk ka qenë më parë dhe, të them të drejtën, më bën shumë përshtypje, sepse në çdo vend të botës, për mënyrën e deklarimit të pasurive duhet të jetë një sistem i thjeshtë, i qartë dhe i kuptueshëm. I gjithë ligji në vetvete është që të jetë jo vetëm i kuptueshëm për zyrtarët, të cilët kanë një formim të përgjithshëm më të mirë sesa qytetarët, por edhe për qytetarët e thjeshtë, se ky është qëllimi i tij. A mendoni se sistemi sot, i cili ju është ofruar juve, edhe për ju vetë, por edhe për zyrtarët që e plotësojnë, është i komplikuar? A mund të sigurohet një sistem tjetër sot, i ndryshëm nga ky, që të jetë më i thjeshtë edhe për adaptim, edhe për aplikim?</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg89">Në kuptimin e nenit 5 të ligjit, cili është kufiri ndarës midis vonesës në deklarim dhe refuzimit të deklarimit? Është pak pyetje teorike, por...</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg90">Kam edhe një pyetje të fundit: nisur nga ligji për mbrojtjen e të drejtave dhe të dhënave personave, a mendoni se dalja në media e deklaratave të zyrtarëve, të punonjësve të tjerë apo edhe njerëzve që ushtrojnë funksione për shkak të ligjit, në vetvete përbën cenim të të dhënave personale? A duhet të ndërhyjë komisioneri për mbrojtjen e këtyre të dhënave në rastet konkrete?</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg91">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u22" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg92">Zonja Bashari.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u23" ana="#guest" who="#AL_PERS_EvgjeniBashari">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg93">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg94">Ndoshta pyetjet ishin përtej qëllimit pse jemi mbledhur sot, raportimit vjetor të veprimtarisë së Inspektoratit të Lartë, megjithatë...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u24" ana="#regular" who="#AL_PERS_GjinGjoni">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg95">Rezolutat në vetvete nuk kanë asnjë lloj efekti (se edhe për dy muaj ose as një muaj që ka Komisionerja aty ose çdo komision...), unë e kuptoj se janë aty për shkak të ligjit, por janë fiktivitet, për arsye se periudha për zbatimin e rezolutave është tmerrësisht e ngushtë. Unë e kuptoj se ka qenë detyrë e këtij Parlamenti për t’i realizuar ose e komisioneve, por në vetvete e kanë humbur aktualitetin, që të jemi realistë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg96">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u25" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg97">Kanë punuar duke u nisur nga rezoluta tjetër, e kanë pasur një bazë...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg98">Fjala për ju, zonja Bashari.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u26" ana="#guest" who="#AL_PERS_EvgjeniBashari">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg99">Atëherë, siç e thashë, të gjitha pyetjet e parashtruara nuk lidhen me prezencën këtu sot, për raportimin rreth veprimtarisë së institucionit përgjatë vitit 2024.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg100">Megjithatë, do t’i adresoj në mënyrë të përmbledhur.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg101">Në lidhje me raportin e DASH-it dhe qëndrimin, Inspektorati i Lartë është një institucion ligjzbatues, ka për mision dhe për funksion të zbatojë atë çfarë ky Kuvend i ka ngarkuar për të zbatuar, dhe në këtë aspekt, si institucion, mund të them se marrim të gjitha masat për të qenë (dhe këtu vij te pyetja tjetër juaja) në sferën e parandalimit: inspektorati nuk është një institucion ndëshkues dhe kjo nuk buron vetëm nga legjislacioni ynë, por edhe nga vetë Konventa e Kombeve të Bashkuara Kundër Korrupsionit, që kërkon një instrument të tillë për të gjitha vendet që e kanë ratifikuar. Duke qenë te pjesa e parandalimit, prioriteti ynë si institucion është zbatimi i mekanizmave që na janë ngarkuar, si: deklarimi i interesave privatë, parandalimi i konfliktit të interesave, sinjalizimi dhe mbrojtja e sinjalizuesve. Siç e thashë, ne jemi të detyruar ta zbatojmë legjislacionin dhe, duke e zbatuar, kemi nxjerrë edhe të gjitha aktet tona nënligjore. Madje, një pjesë e pyetjeve që ju parashtruat janë të përcaktuara në aktet tona nënligjore. Ka një udhëzim të nxjerrë nga inspektori i Përgjithshëm, ku përcaktohen cilat janë shkeljet e tjera administrative, përveç atyre që ka parashikuar ligji, dhe ne...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg102">...pikërisht akteve nënligjore që kanë dalë për bazë dhe për zbatim të tij u referohemi.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg103">Krahas kësaj, edhe gjykatat kanë një praktikë të konsoliduar tashmë, sepse një pjesë e masave administrative janë referuar në gjykata, dhe gjykatat kanë mbajtur qëndrimet e tyre, se në përfundim gjykata është ajo që e interpreton përfundimisht ligjin, dhe ne ato vendime i shohim së brendshmi... Për shembull, në rastet kur një subjekt nuk ka deklaruar llogarinë e pagës, por ka deklaruar pagën, nëse ne përpara e konsideronim kundërvajtje administrative pasaktësinë në deklarim, gjykatat kanë mbajtur qëndrimin se nuk është pasaktësi, sepse, për sa kohë që llogariten aty dhe subjekti nuk ka pasur qëllim për ta fshehur, por ka dhënë pjesën e pagës... Domethënë, procesi është dinamik dhe kjo lidhet përsëri me atë që diskutuam, se nuk jemi aty për të ndëshkuar çdo zyrtar, por për të verifikuar çfarë pasaktësish mund të ketë në deklarim dhe për të ndërgjegjësuar zyrtarët lidhur me detyrimin për deklarim. Dhe këtu mund të them se ka një progres institucioni, sepse, nëse më përpara rastet e mosdeklarimeve ishin gati 80%, sot ne kemi arritur që përqindja të jetë nën 1% të zyrtarëve që nuk deklarojnë afat pa shkak, por, pasi marrin masën administrative, dhe këtu kthehemi te refuzimi për deklarim, referimi në prokurori vjen pas masës.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg104">Masa zbatohet në 99% të rasteve dhe vetëm një përqindje shumë e vogël mund të shkojë për referim në prokurori.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg105">Në lidhje me sistemin e deklarimit, sistemi i deklarimit online është një instrument inovativ, ka përkthyer në procese elektronike të gjitha proceset e punës së bërë nga Inspektorati për plotësimin e deklaratës, administrimin dhe hetimin. Ka qenë një instrument fillimisht i vështirë për t’u pranuar nga zyrtarët për vetë faktin se ka qenë një eksperiencë e gjatë, 2003-2021, të mësuar kryesisht me letër, në format Word-i. Dhe këtu institucioni ka marrë masa që të ketë sa më shumë qasje trajnuese, ndërgjegjësuese, për ta bërë këtë instrument sa më të thjeshtë për t’u kuptuar dhe zbatuar nga zyrtarët. Është fakt që trajnimet kanë qenë të shumta. Madje, falë bashkëpunimit që kemi me Kuvendin, çdo legjislaturë të re, mbi kërkesën e Kuvendit, japim asistencë, ndërgjegjësim për deputetët, qoftë të vjetër, qoftë të rinj, për ligjin e deklarimit dhe parandalimit të konfliktit të interesave.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg106">Megjithatë, unë ju ftoj, nëse keni sugjerime konkrete se si ne mund ta bëjmë këtë sistem më të thjeshtë dhe më miqësor për t’u përdorur nga zyrtarët, t’ia adresoni institucionit zyrtarisht kërkesat dhe ne të shikojmë mundësinë e përshtatjes dhe përkthimit në proceset e punës.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg107">Faleminderit!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg108">Në lidhje me nenin 5, që flet për...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg109">Jo, është neni 3/1.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg110">Neni 3/1 është një risi, që është futur nga Reforma në Drejtësi, me synimin që të gjithë personat që duan të jenë pjesë e sistemit të drejtësisë ose personat që janë në sistem, por kërkojnë të promovohen, t’i nënshtrohen një filtri paraprak të verifikimit të deklarimit të pasurisë, që e bën Inspektorati i Lartë, por organet e emërtesës, si KLGJ-ja, KLP-ja shkojnë përtej, sepse kanë edhe verifikimin profesional dhe etik.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u27" ana="#regular" who="#AL_PERS_GjinGjoni">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg111">Dakord, sepse ligji ka disa elemente të nenit 3/1, por unë e them specifikisht për kryetarët e gjykatave dhe prokurorët, të cilët janë brenda kësaj gjykate dhe duhet të kenë një afat pune 5-vjeçar, nga të cilat 3 në të njëjtën gjykatë, që të emërohen... Në këtë pikëpamje e them.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u28" ana="#guest" who="#AL_PERS_EvgjeniBashari">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg112">Kjo është çështje e ligjvënësit, pra nëse vlerëson se këto afate nuk duhet të jenë të tilla, të ndryshohen. Ajo që institucioni bën është që kandidatët... ka një deklaratë të dedikuar të kandidatëve për sistemin e drejtësisë. Prej vitit 2016 e në vijim, ka një praktikë të konsoliduar se si kandidatët verifikohen nga institucioni dhe se si aktet e dosjet përkatëse u përcillen organeve të emërtesës, sepse, në kuadër të nenit 3/1, përsëri inspektorati luan rolin e organit ndihmës, nuk është organ vendimmarrës për emërtesat, rritjet, promovimet apo emërimet në sistemin e drejtësisë. Kështu që, në këtë aspekt, si organ ndihmës, ne u përgjigjemi të gjitha shkresave dhe të gjitha kërkesave që vijnë nga KLGJ-ja dhe KLP-ja për këtë proces.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u29" ana="#regular" who="#AL_PERS_GjinGjoni">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg113">Më falni!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u30" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg114">Edhe një ndërhyrje, zoti Gjoni, sepse ajo duhet të përgjigjet për pyetjet.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u31" ana="#regular" who="#AL_PERS_GjinGjoni">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg115">Absolutisht.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg116">Ulsi Manja –Nuk e bëjmë dot kështu, që pas çdo përgjigjeje të ketë ndërhyrje.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u32" ana="#regular" who="#AL_PERS_GjinGjoni">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg117">Unë jam dakord në pikëpamjen ligjore, që ata që futen rishtazi dhe ata që promovohen për të shkuar te SPAK-u apo te Gjykata Speciale mund të kenë një filtër shumë të madh për efekt të ligjit, por ata që janë në sistem, edhe për kandidatin, por edhe për ju, si institucion, është një ngarkesë dyfishe e punës, që, në pikëpamjen time, nuk është normale.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg118">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u33" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg119">Keni përgjigje? Jo për këtë. A ka pyetje të tjera që nuk kanë marrë përgjigje?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u34" ana="#guest" who="#AL_PERS_EvgjeniBashari">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg120">I ezaurova.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u35" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg121">Në rregull.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u36" ana="#guest" who="#AL_PERS_EvgjeniBashari">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg122">Sa i përket publikimit të deklaratave, publikimi i deklaratave të interesave privatë është një detyrim ligjor nga Inspektorati. Në nenin 34 të ligjit, nëse nuk gaboj, kërkohet publikimi i deklaratave të interesave privatë në përputhje me ligjin “Për të drejtën e informimit” dhe atë “Për mbrojtjen e të dhënave personale”. Dhe këtë proces kryen Inspektorati i Lartë. Në momentin kur vijnë kërkesat për publikim të deklaratave të interesave privatë, të gjitha të dhënat, të cilat janë të dhëna personale dhe mbrohen nga ligji “Për mbrojtjen e dhënave personale” (për shembull, adresa konkrete, numër ID-je, numër llogarie bankare), pra të dhëna vërtet sensitive në deklaratë, nuk bëhen publike. Të gjitha këto të dhëna redaktohen nga institucioni, kjo edhe në zbatim të vetë vendimit të Gjykatës Kushtetuese, që ka interpretuar gjithë kuadrin ligjor, madje Gjykata Kushtetuese është shprehur se duhet të vihet në dispozicion të publikut ajo çka është e nevojshme për të bërë transparencë dhe llogaridhënie.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg123">Informacioni që vihet në dispozicion është i redaktuar për t’i dhënë publikut atë çka është e nevojshme për t’u kuptuar në lidhje me interesat privatë të një zyrtari. Nuk vihet në dispozicion e gjithë deklarata e interesave privatë, se, në vetvete, veç të dhënave personale, ka edhe fletë konfidenciale. Pra, e gjithë puna e institucionit për publikimin bëhet brenda këtij kuadri ligjor.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u37" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg124">Tani, meqenëse është mbledhje e përbashkët, dua të di paraprakisht, edhe nga ky krahu këtej dhe nga krahu tjetër, kush ka pyetje, që të përcaktoj edhe radhën pastaj?</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg125">Për ju e di.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg126">Dy veta?</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg127">Atëherë, fjalën për pyetje e ka zoti Kaso.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u38" ana="#regular" who="#AL_PERS_IviKaso">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg128">Faleminderit!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u39" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg129">Na takon që t’ua lëmë radhën përpara, Saimir!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u40" ana="#regular" who="#AL_PERS_IviKaso">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg130">Faleminderit, zoti kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg131">Nuk do të zgjatem në pyetje, pasi raportimi ishte i përmbledhur dhe i mbulonte të gjitha sferat e veprimtarisë së institucionit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg132">Faleminderit që jeni këtu, zonja Bashari!</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg133">Kam vetëm dy momente që ndoshta nuk i takojnë strikt periudhës 2024, ndoshta më shumë kompetencave të institucionit dhe si ndiheni ju në raport me ato kompetenca që ju ka dhënë ligji, në mënyrë që ta ezauroni me efektivitet atë që është mision i institucionit tuaj.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg134">Në radhë të parë, për këtë vit, për shkak të ndryshimeve ligjore që ndodhën në Kodin Zgjedhor të vitit kaluar, risia dhe detyrimi kalon për subjektet që kandidojnë në listat e partive politike, një pjesë e të cilëve bëhen zyrtarë që mbartin më pas të drejtën dhe detyrimin për deklarim, por edhe për ata që janë në vazhdim, pra që e kanë këtë detyrim vazhdues, u lind detyrimi të raportojnë në mënyrë të drejtpërdrejtë për pjesën e shpenzimeve të fushatës. Institucioni përgjegjës është Komisioni Qendror i Zgjedhjeve. Pra, unë dhe shumë kolegë të tjerë, krahas kësaj periudhe, kur kemi detyrimin për deklarim pranë institucionit tuaj, bartim edhe detyrimin për të deklaruar pranë KQZ-së për shpenzimet e fushatës. A e vështirëson ky regjim i shpërndarë deklarimi ose, më saktë, i rregullimit të financimit në këtë radhë të zyrtarëve politikë, pjesën e kontrollit nga ana juaj? Po sjell për analogji atë çfarë ka ndodhur me ligjin “Për financimin e partive politike”, që ka pasur një regjim të shpërndarë deklarimi: pra, subjekti politik në periudhë jozgjedhore deklaronte sipas një ligji të caktuar, më pas në periudhë zgjedhore deklaronte sipas një ligji tjetër, dhe ka vite në të cilat ka dy momente deklarimi. Në këndvështrimin tim, ju ende e keni pak më të komplikuar, sepse ka dy regjime deklarimi që mbulohen nga dy institucione të ndryshme: nga ju për sa i përket të gjithë vitit dhe nga KQZ-ja sa u përket vetëm shpenzimeve zgjedhore.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg135">Për ta fokusuar pyetjen: a e pengon kjo, e vështirëson kjo punën tuaj për një monitorim efektiv të të zgjedhurve, në këtë rast të subjekteve që mbartin detyrim për deklarim? Në qoftë se po, a mendoni se mund të keni një rol më proaktiv në këtë çështje? A mendoni se është e udhës që edhe ky deklarim të bëhet pranë institucionit tuaj ose t’ju shtohet një fushë kompetence, që ta mbulojë edhe këtë pjesë, apo jo? Besoj se ishte e qartë si pyetje.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg136">Pyetja tjetër dhe e fundit ka të bëjë me bashkëveprimin tuaj me institucionet ligjzbatuese të huaja, veçanërisht, dhe hapësirën që ju jep ligji për hetimet, do t’i quaja, “administrative proaktive”. Pra, kemi raste flagrante, të cilat, sigurisht, nuk mundet vetëm institucioni juaj t’i hetojë ose t’i parandalojë, siç u tha më përpara, por janë raste flagrante, që përbëjnë shqetësim për opinionin publik, përbëjnë shqetësim për institucionet e këtij shteti, përderisa kemi raporte të agjencive të huaja ligjzbatuese, ku del qartë se zyrtarë të lartë të shtetit shqiptar, jo vetëm fshehin të ardhura, por arrijnë deri aty sa të korruptojnë zyrtarë të lartë të agjencive ligjzbatuese të huaja.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg137">Kemi raporte tashmë të Departamentit Amerikan të Shtetit, të Departamentit Amerikan të Drejtësisë, që e vënë theksin mbi tentativat e zyrtarëve më të lartë të këtij shteti, duke filluar nga Kryeministri dhe një zyrtar tjetër, që në atë kohë mbante detyrimin për deklarim, që kanë korruptuar ose të paktën kanë tentuar të korruptojnë zyrtarë të huaj. Në këtë rast, a keni ju mundësi të nisni hetime proaktive në zbatim të atij çka mund të jetë bashkëveprim institucional, në këtë rast i institucioneve ligjzbatuese të huaja, duke kaluar përmes kanaleve zyrtare, me institucionin tuaj?</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg138">Dhe në qoftë se nuk e keni këtë kompetencë, a e ndieni në përditshmërinë tuaj nevojën që të shtohet kjo fushë kompetence?</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg139">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u41" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg140">Faleminderit, zoti Kaso!</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg141">Zonja Bashari, fjala për ju.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg142">Dhe nuk do të bësh më pyetje të tjera.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg143">Në rregull.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u42" ana="#regular" who="#AL_PERS_BelindKëlliçi">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg144">Zonja Bashari, duke qenë se unë kisha planifikuar t’ju pyesja, shtuar kësaj që referoi zoti Kaso, a keni ju një njësi tuajën administrative, ose a keni një sektor apo drejtori të caktuar, që ndiqni dhe merrni informacion nga burime të hapura për raste që mund të denoncohen dhe ju i ndiqni? Pra, a e keni si praktikë pune tuajën? Sepse shpeshherë një pjesë e madhe e informacioneve bëhen publike në media, jodomosdoshmërish, pa diskutim nuk është e thënë të qëndrojnë, por ju vetë a bëni këqyrje, a keni një ekip tuajin që e bën këtë punë? Nëse jo, a keni nevojë, si institucion, që të ngrini apo të shtoni stafin dhe personelin për këtë qëllim?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u43" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg145">Faleminderit, për pyetjen!</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg146">Fjalën e ka zonja Bashari për pyetjen e parë të zotit Kaso, për të cilën edhe unë jam i interesuar. Do të kem radhën edhe unë të bëj pyetjet e mia, por për pyetjen e parë jam i interesuar që ta dëgjojnë Damiani me Oerdin, sepse prej këtyre të dyve e kemi edhe këtë pjesën e deklarimit te KQZ-ja.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u44" ana="#guest" who="#AL_PERS_EvgjeniBashari">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg147">Këto dy deklarime janë të ndryshme, nuk janë deklarime që mbivendosen ose kanë të njëjtin qëllim. Shpenzimet që bëhen gjatë fushatës dhe financimi i partive politike hetohet, shqyrtohet nga KQZ-ja për të parë fushën e vet të kompetencës. Në lidhje me shpenzimet që deklarohen në institucionin, në kuadër të deklaratës së interesave private, janë shpenzime personale të zyrtarit dhe kanë njëfarë vlere mbi të cilën duhet të deklarohet. Nuk vlerësoj që kjo pjesë duhet t’i kalojë Inspektoratit, mendoj se kjo duhet të vazhdojë të mbetet pjesë e KQZ-së për sa kohë është institucioni përgjegjës, që merret komplet me të gjithë procesin zgjedhor dhe mbikëqyr subjektet politike, sepse Inspektorati i Lartë nuk mbikëqyr subjektet politike, por zyrtarin publik që shkon përtej deputetëve dhe të zgjedhurve. Mund të ketë një bashkëpunim ndërmjet KQZ-së dhe Inspektoratit për të shkëmbyer informacion në kuadër të një hetimi, që mund të ketë nisur KQZ-ja për të kërkuar informacion ndaj Inspektoratit për deklarim shpenzimesh për të parë proceset e tyre të punës ose e kundërta.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg148">Në lidhje me çështjen e agjencive të huaja, të proceseve penale apo të hetimeve penale, ashtu siç jua thashë edhe në fillim, ky është një organ administrativ, me mandat të mirëpërcaktuar hetim administrativ dhe nuk mund të shkojë përtej në një ndjekje penale. E kundërta ndodh, ashtu siç e kam parashtruar edhe në raportin vjetor, organet e ndjekjes penale kërkojnë informacion pranë institucionit për atë kategori që janë subjekte deklaruese në lidhje jo vetëm me deklaratat e interesave private, por me të gjitha dosjet që ne administrojmë gjatë hetimeve për subjektet. Mund t’ju them se falë këtij mekanizmi që ne kemi në zbatim dhe efikasitetit të tij, informacioni që merret i shërben organit të prokurorisë për më tej, për të konstatuar fshehjet, për të konstatuar personat e tretë tek të cilët mund të jenë fshehur pasuritë e zyrtarëve. Është një indicie shumë e vlefshme për organin e prokurorisë për t’i zbatuar dhe për t’i çuar më tej proceset hetimore.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg149">Në lidhje me çështjen nëse ne monitorojmë mediet apo çfarë denoncohet në lidhje me zyrtarët, patjetër që kemi medien e shkruar, medien vizive, të cilën ne në mënyrë konstante e monitorojmë në bazë ditore për të parë nëse ka denoncime në lidhje me një zyrtar për diçka të fshehur ose jo, e marrim informacionin dhe bëjmë një vlerësim paraprak. Nëse rezulton që ka bazë apo ka dyshim për diçka, nxjerrim urdhrin e kontrollit të plotë, sepse shpeshherë është ajo që lidhet me publikimin e deklaratave. Deklaratat nuk janë të plota, nuk publikohen të plota, ka të dhëna konfidenciale të hequra, ka të dhëna sensitive të hequra dhe mesazhi që përcillet mund të mos jetë i saktë. Për këtë arsye, nëse dikush thotë që kjo gjë nuk është thënë, por praktikisht del që është thënë në deklaratë, ky informacion vendoset në dosje, por nuk kalon për hetim të mëtejshëm.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg150">Pra, ne patjetër që i monitorojmë, patjetër që i kemi në vëmendje proceset e denoncimeve dhe në varësi se sa të bazuara janë apo sa vlerë mund të kenë për një hetim, i vijojmë më tej proceset. Kemi pasur raste kur zyrtarisht mediet investigative i janë drejtuar institucionit për të kryer hetim dhe patjetër që ajo kërkesë është marrë në shqyrtim, madje ka raste kur janë bërë edhe referime përkatëse penale si rrjedhojë e një denoncimi të mirëstrukturuar dhe të paraqitur zyrtarisht pranë institucionit.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u45" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg151">Faleminderit, zonja Bashari!</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg152">Fjalën për pyetje e ka zoti Bylykbashi.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u46" ana="#regular" who="#AL_PERS_OerdBylykbashi">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg153">Faleminderit, kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg154">Zonja Bashari, faleminderit për raportimin!</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg155">Unë kam dy pyetje, por kryesorja është kjo: a keni ju pengesa, qoftë në praktikë apo qoftë në aspektin e legjislacionit, në lidhje me aksesin tek informacioni që ju duhet juve për të bërë hetimin? Pra, ju komunikoni me institucionet shtetërore apo edhe me ato private, siç mund të jenë bankat, për shembull?</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg156">A ka praktika që ju pengojnë dhe duhet që ne të ndërhyjmë me ligj që ta zbërthejmë apo mendoni se nga praktika e punës së deritanishme duhen shtuar instrumente të tjerë, të cilët jua rrisin juve gamën e hetimit, pavarësisht me çka thënë, në raport me çka deklaruar zyrtari, sepse aty do të dalë eventualisht shkelja? A e shihni ju nevojën për t’i forcuar kompetencat ligjore që të keni akoma më shumë akses? Sepse në fund të fundit unë besoj më shumë se çfarë deklaron një zyrtar është ajo që ju do të shkoni të gjeni atje, ajo do ta nxjerrë më pas zbuluar apo do të vërtetojë çfarë ka thënë zyrtari. Kjo ishte e para që doja të dija.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg157">E dyta, cili është niveli i bashkëpunimit me prokurorinë? Ju bëni referime, eventualisht keni bërë edhe kallëzime, më pas merret prokuroria: a keni ju një informacion për vijimësinë apo suksesin e këtyre çështjeve?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u47" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg158">Po, zonja Bashari.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u48" ana="#guest" who="#AL_PERS_EvgjeniBashari">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg159">Në lidhje me aksesin në databazat shtetërore ose private, aktualisht ligji e parashikon detyrimin që institucionet shtetërore dhe private të japin informacion, dhe sot ne nuk kemi asnjë pengesë nga institucionet shtetërore. Janë diku 40 entite ku ne kërkojmë informacion për zyrtarin. Jo vetëm që institucionet publike japin informacion, por mund t’ju them se një sukses i sistemit dhe i bashkëpunimit tonë është sektori privat ku të gjitha bankat, jo vetëm Banka e Shqipërisë, por të gjitha bankat e nivelit të dytë dhe institucionet financiare apo jofinanciare mbi kërkesën e institucionit japin informacionin e kërkuar të shtrirë në kohë, krahasuar kjo edhe me praktikat e rajonit dhe më gjerë ku në përgjithësi haset shumë vështirësi për të shkuar në sistemin bankar për shkak të sekretit bankar. Aktualisht ne nuk e kemi këtë pengesë. Informacioni që vjen është i plotë, e ardhmja mund të jetë... Kjo ka qenë një ndër prioritetet tona për shkak edhe të sulmeve kibernetike dhe të të gjithë sigurisë së përgjithshme, sepse një nga modulet e sistemit është ndërveprimi me sistemin bankar, që bankat të sjellin në mënyrë elektronike të dhënat që ne të kemi mundësi t’i përpunojmë në mënyrën më të shpejtë. Për shkak të situatës që është krijuar aktualisht ky modul ka ngelur pak në pritje, sepse është skepticizmi i sektorit bankar për të ndërvepruar tashmë me sektorin publik. Megjithatë në formë shkresore i gjithë informacioni vjen.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg160">Vonesat kanë dy javë kohë. Mund të ketë vonesa jo të konsiderueshme për shkak se janë një sërë procesesh që verifikohen paralelisht. Ka qenë procesi i vetingut, ka qenë procesi i kandidatëve, ka qenë procesi i prokurorive ku të gjitha këto informacione për...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg161">E bankave.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg162">Megjithatë, ne kemi pika kontakti në çdo bankë dhe në momentin që shikojmë se mund të ketë një vonesë nga një bankë e nivelit të dytë i adresojmë në mënyrë të drejtpërdrejtë për ta përshpejtuar procesin.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg163">Gjithashtu, digjitalizimi i proceseve të sektorit publik na ka ndihmuar për të pasur akses në disa databaza të institucioneve publike, të gjitha këto për të lehtësuar proceset e mbledhjes dhe të përpunimit të të dhënave. Është ajo që thatë ju, nuk është thjesht për të parë se çfarë është thënë në deklaratë, por është thjesht për të parë çfarë është thënë në deklaratë, çfarë rezulton në institucionet publike dhe private dhe përtej kësaj për ta thirrur subjektin për të dhënë shpjegime të mëtejshme apo për të paraqitur dokumentacione të mëtejshme shtesë në lidhje me procesin e deklarimit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg164">Në lidhje me bashkëpunimin e organeve të prokurorisë është një bashkëpunim që nga viti në vit është forcuar dhe përmirësuar. Proceset hetimore kërkojnë kohën e tyre dhe nuk janë të lehta për t’u përmbyllur, por ndërveprimi dhe shkëmbimi i të dhënave nga viti në vit është përmirësuar.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u49" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg165">Faleminderit, zonja Bashari!</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg166">Zoti Blushi, keni dy pyetje?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u50" ana="#regular" who="#AL_PERS_TediBlushi">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg167">Së pari, çfarë ndihme kërkoni nga Kuvendi si institucion, përmirësimin e legjislacionit ose mbajtjen e një qëndrimi të caktuar?</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg168">Së dyti, në kushtet e një inflacioni akuzash dhe kundërakuzash politike, cili është kriteri që ju ndiqni në verifikimin e tyre? Fjala vjen, opozita akuzon iks zyrtar, iks zyrtar akuzon iks deputet të opozitës. Çfarë kriteri ndiqni ju në verifikimin e këtyre akuzave, që shpeshherë ndoshta rezultojnë edhe të pavërteta? Këtë e kam në raport me opozitën.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u51" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg169">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg170">Zonja Bashari.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u52" ana="#guest" who="#AL_PERS_EvgjeniBashari">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg171">Sa i takon ndihmës dhe bashkëpunimit me Kuvendin ky institucion për shkak të rëndësisë që ka pasur, si dhe të të gjitha angazhimeve në kuadër të procesit të integrimit dhe të vlerësimeve të organizatave ndërkombëtare, gjithmonë ka gjetur mbështetjen e Kuvendit të Republikës së Shqipërisë qoftë në rishikimin e legjislacioneve, qoftë në mbështetjen buxhetore ose në rishikimin e strukturës dhe rritjen e kapaciteteve të institucionit. Kërkesat e adresuara pranë Kuvendit gjithmonë kanë gjetur, le të themi, një derë të hapur për t’u adresuar dhe për t’u mbështetur nga vetë Kuvendi.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg172">Megjithatë, ashtu siç edhe ju e dini, aktualisht ne jemi në procesin e rishikimit të dy ligjeve kryesore të funksionimit të Inspektoratit, ligjit për parandalimin e konfliktit të interesave dhe ligjit për sinjalizuesit. Për këtë arsye mbështetja do të jetë që ta çojmë më tej këtë proces, t’i miratojmë këto akte ligjore dhe më tej të gjitha kërkesat që do të vijnë qoftë për rishikim strukture, qoftë për rritje kapacitetesh apo mbështetje të buxhetit, kërkesa që mund të ketë institucioni.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg173">Në lidhje me pyetjen e fundit, ky është një institucion i pavarur, ka një kuadër të mirëpërcaktuar ligjor mbi të cilat duhet të ushtrojë kompetencat e tij, ka një skemë kontrolli të mirëpërcaktuar së bashku me aktet nënligjore dhe procedurat hetimore që kryhen. Dhe ky institucion u qëndron strikt këtyre procedurave.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u53" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg174">Faleminderit, zonja Bashari!</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg175">A ka pyetje të tjera?</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg176">Fjalën e ka zoti Korreshi.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u54" ana="#regular" who="#AL_PERS_SaimirKorreshi">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg177">E nderuar, kam vetëm një pyetje në lidhje me konfliktin e interesit, pasi pyetjet e tjera u ezauruan. Si e trajtoni në rast se ju konstatoni një konflikt interesi të një zyrtari, ministër apo drejtor drejtorie, i cili i jep grante apo fonde bashkëshortit të vet apo familjarëve të tyre? Po ju marr një shembull kot, pa përcaktuar emra, ajo e AZHBR-së apo ministri i japin 500 mijë euro bashkëshortit apo një familjari dhe dënohen me gjobë 3 milionë lekë. Kjo ishte kazus.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg178">Si trajtohen, nga ana juaj, raste të tilla? Pra, në rast se konstatohet konflikt interesi kur një drejtues i një institucioni të lartë i jep bashkëshortit apo bashkëshortes, kushëririt të parë, apo në raste të tjera kur marrin kryetarë bashkish apo të tjerë, që kanë një pozicion, si trajtohen nga ana juaj?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u55" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg179">Zonja Bashari.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u56" ana="#guest" who="#AL_PERS_EvgjeniBashari">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg180">Raste konkrete nuk do të dëshiroja t’i komentoja, sepse nuk...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg181">Po, në përgjithësi, këtu doja të kisha qasjen, që konflikti i interesave hetohet si një procedurë administrative. Mund të dalë nga deklaratat, mund të dalë nga një denoncim i ardhur, por në momentin që regjistrohet për t’u hetuar, bëhet e gjithë praktika: urdhër hetimi, kërkesë korrespondence me institucionet që mund të jenë...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg182">Mendoj se që të arrijmë në përfundim duhet të kemi një proces paraprak.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg183">Jo, por përfundimi është rrjedhojë e një procesi. Pasi bëhen të gjitha korrespondencat dhe mblidhen të gjitha të dhënat, thirren subjektet e përfshira për të dhënë qëndrimet dhe shpjegimet, edhe vetë institucionet për të dhënë shpjegimet, arsyet apo qëndrimet e tyre dhe në përfundim i gjithë ky material analizohet në përputhje me kuadrin ligjor për parandalimin e konfliktit të interesave dhe me kuadrin ligjor të posaçëm për të cilin është ngritur çështja dhe në përfundim dilet ose me një masë administrative, këtu kthehemi te pjesa e sanksioneve që mund të duken të ulëta, por ky është ligji aktualisht. Prandaj edhe te rishikimi i ligjit një nga pikat është rritja e sanksioneve të mëtejshme me referim, me kërkesë për zgjidhje të rastit konflikt interesi nga institucionet përkatëse ose, nëse nuk ka rast konflikti interesash, me përfundim të hetimit administrativ.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u57" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg184">Faleminderit, zoti Korreshi!</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg185">A ka pyetje të tjera?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg186">Po pyes nëse ka pyetje, jo për sqarime.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg187">Fjalën për pyetje e ka zonja Mara.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u58" ana="#regular" who="#AL_PERS_AuroraMara">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg188">Më shumë dua ta marr fjalën për t’u sqaruar të gjithë, sepse nuk u sqaruam qartësisht.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg189">Zoti Gjoni bëri pyetjen, por nuk jemi shumë të qartë. Në momentin që burri dhe gruaja janë në proces ndarjeje, sipas ligjit, gruaja është e detyruar që të deklarojë, sepse nuk është ndarja akoma, por në momentin që ata nuk bashkëveprojnë apo nuk bashkëpunojnë me njëri-tjetrin, a ka një lloj procedure, ose parashikimi se si mund të merren vesh me njëri-tjetrin, sepse ka raste, për shembull, që janë në proces ndarjeje dhe nuk bashkëpunojnë me njëri-tjetrin? Domethënë, është e pamundur që ajo të deklarojë.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg190">S’po e them me qëllim, por mund të themi që nuk ka dëshirë të deklarojë partneri tjetër, si mund të zgjidhet në këtë rast?</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg191">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u59" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg192">Me sa kuptoj, ka filluar procesi i divorcit, por ende nuk ka një vendim dhe bashkëshortët nuk bashkëpunojnë, por edhe mund të bëjnë ndonjë gjë tjetër, kapin edhe gjëra të tjera, si mendoni ju si institucion se mund ta zgjidhim këtë situatë?</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg193">Ju lutem, një sugjerim më tepër!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u60" ana="#guest" who="#AL_PERS_EvgjeniBashari">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg194">Në momentin që është kontrolli, ose në momentin që një zyrtar e shpreh këtë si shqetësim dhe është një shkak i arsyeshëm, duhet ta provojë, duhet të sjellë një dokument, për shembull, që ka depozituar kërkesëpadinë, ose të sjellë një konflikt të mundshëm. Ne nuk jemi aty si institucion për të ndëshkuar patjetër çdo zyrtar, sepse mund të ketë shkaqe të arsyeshme që dikush nuk e përmbush dot këtë deklarim, por duhet ta provojë. Pastaj kthehemi te pjesa që vijon procesi i hetimit të zyrtarit për të parë pjesën e tij të deklarimit dhe të gjithë pjesës së pasurisë dhe më tej lihet në monitorim për të parë nëse nuk përfundon në zgjidhje martese dhe rikthehemi përsëri te pjesa e këtij detyrimi.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u61" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg195">Shumë faleminderit, zonja Bashari, për përgjigjen!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg196">Ju lutem, Saimir!</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg197">Shiko, këto janë tema sociale delikate, kështu që më mirë që u sqarua kjo gjë, sepse janë raste që kanë ndodhur.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg198">Dakord. A mund të vendosim pak qetësi?</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg199">Kolegë, a mund të vendosim pak qetësi, ju lutem, sepse kemi edhe dy pika të tjera në rend dite...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg200">Miratimi i rezolutave.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg201">Dy rezoluta janë, sepse janë dy çështje më vete.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg202">Unë mendoj se problemet dolën. Edhe nga raporti që është depozituar, edhe nga memoja që relatoi zonja Ismaili në emër të të dyja komisioneve, por edhe nga pyetjet dhe përgjigjet mendoj se problemet në lidhje me veprimtarinë e institucionit të ILDKPKI-së për vitin 2004 dolën.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg203">Sigurisht, në Parlament, në dijeninë time, është ligji i ri për konfliktin e interesit, ku ne do të kemi mundësinë që shumë nga problematikat, që janë hasur gjatë këtyre viteve në zbatimin e këtij ligji, t’i adresojmë në momentin e diskutimit të atij ligji, sepse ajo është puna jona dhe e kemi përpara atë punë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg204">Kështu që, unë mendoj që, në emër të të dyja komisioneve, edhe në emër të kolegut Xhafaj, por edhe të kolegëve të të dyja komisioneve, ta falënderojmë zonjën Bashari për prezencën sot në komision, së bashku me sekretarin e Përgjithshme, por edhe kolegët deputetë për impenjimin e tyre në sqarimin e atyre pikave që ishin me interes jo vetëm për ne, por edhe për opinionin publik!</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg205">Ta falënderojmë zonjën Bashari dhe ta lëmë të lirë që të vazhdojmë me dy pikat e tjera të rendit të ditës.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg206">Projektrezolutën për këtë institucion për vitin 2024 do ta kemi në mbledhjen tjetër, pasi t’u jetë shpërndarë kolegëve për të dhënë...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg207">Sekretaria e komisionit ua ka shpërndarë, kështu që në mbledhjen tjetër...</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg208">Zonja Bashari, shumë faleminderit dhe ditë të mbarë!</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg209">REPUBLIKA E SHQIPËRISË</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg210">KUVENDI</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg211">Komisioni për Çështjet Ligjore dhe Administratën Publike Komisioni për Nismat Qytetare, Bashkëpunimin dhe Mbikëqyrjen Institucionale</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg212">PROCESVERBAL</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg213">Tiranë, më 13.10.2025, ora 11:30</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg214">Drejton mbledhjen:</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u62" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg215">kryetar i Komisionit</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg216">Rendi i ditës:</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg217">Shqyrtimi i projektrezolutës “Për vlerësimin e veprimtarisë së Komisionit Qendror të Zgjedhjeve për vitin 2024”.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg218">Marrin pjesë:</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg219">Ulsi Manja, Fatmir Xhafaj, Oerd Bylykbashi, Ivi Kaso, Damian Gjiknuri, Aurora Mara, Ermal Pacaj, Olsi Komici, Zegjine Çaushi, Erjona Ismaili, Aulona Bylykbashi, Gent Strazimiri, Saimir Korreshi, Arian Ndoja, Tedi Blushi, Tedi Mula, Bledi Çomo, Erjo Mile, Onid Bejleri, Belind Këlliçi, Elda Hoti, Gjin Gjoni dhe Erion Malaj.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u63" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg220">Kalojmë te pika tjetër: shqyrtimi i projektrezolutës “Për veprimtarinë e Komisionit Qendror të Zgjedhjeve për vitin 2024”.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg221">Projektrezolutën e keni marrë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg222">Zoti Gjiknuri, për projektrezolutën, ju lutem, shumë shkurt!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u64" ana="#regular" who="#AL_PERS_SaimirKorreshi">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg223">I nderuar kryetar, në mbledhjen e kaluar, ku është trajtuar edhe KQZ-ja, keni lënë detyrë për administratën juridike: a kemi një përgjigje në lidhje me Këshillin Rregullator, në mënyrë që t’ia vëmë në dispozicion edhe komisionit?</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg224">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u65" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg225">Kam të njëjtën përgjigje që kemi deklaruar publikisht si komision: në bazë të nenit 111 të Rregullores së Kuvendit të Shqipërisë, pika 7, Komisioni Rregullator qëndron në detyrë, duke respektuar pikë për pikë parimin e vijimësisë institucionale, deri kur Kuvendi i Shqipërisë të plotësojë vakancat, që tashmë janë hapur nga Kuvendi i Shqipërisë. Pika 7 e nenit 111 të Rregullores (unë e lexova edhe atë ditë) është shteruese kur thotë: “Kuvendi shqyrton propozimin dhe kryen votimin për kandidatët në seancë plenare brenda një jave nga paraqitja e raportit të komisionit përkatës dhe jo më vonë se 30 ditë nga mbarimi i mandatit ose data e shkarkimit.” E kemi sqaruar që mbarimi i mandatit është në datën 5 tetor, por kjo pikë e Rregullores i vendos detyrimin Kuvendit që deri në datën 5 nëntor të plotësojë vakancën, gjë që do të thotë se brenda këtij gap-i 30-ditor, Rregullatori vazhdon të ushtrojë funksionet që i ka ngarkuar Kodi Zgjedhor. Kuvendi tashmë e ka hapur procedurën për plotësimin e vakancave dhe, në përfundim të afatit 20-ditor, ne do të kemi edhe plotësimin.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg226">Për veprimtarinë e Komisionit Qendror të Zgjedhjeve fjalën e ka relatori, zoti Gjiknuri.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg227">Zoti Gjiknuri e merr fjalën në emër të të dyja komisioneve.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u66" ana="#regular" who="#AL_PERS_DamianGjiknuri">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg228">Në lidhje me rezolutën, kemi përgatitur një tekst rezolute, i cili u është shpërndarë, prandaj unë më shumë po fokusohem te pikat që kanë të bëjnë me transparencën.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg229">Të përmirësohet zbatimi i programit të transparencës, duke garantuar përmbajtje të plotë, përditësim periodik të rubrikave mbi prokurimet publike, konsultimet, rekrutimet dhe dokumentet institucionale.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg230">Të hartohet një strategji që duhet miratuar deri në muajin dhjetor të vitit 2025 në lidhje me informacionet dhe teknologjinë (gjithmonë ka të bëjë me sistemet digjitale që operon KQZ-ja).</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg231">Të rishikohet mënyra e raportimit. Në fakt, ky është edhe një rol i Kuvendit, sepse unë e kam thënë që duhet një manual ose një format i standardizuar i raportimit për të gjitha institucionet, pasi shpesh institucionet sjellin një vandak, ose një informacion shumë të zgjeruar, që ndoshta nuk është aq me vlerë për komisionin sesa një strukturë raportimi në lidhje me ato që kemi lënë detyrë dhe çfarë raportohet nga organet që raportojnë në Kuvend.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg232">Të rishikohet struktura e raportit vjetor, pra ajo që thamë në lidhje me manualin, edhe kjo pjesë e monitorimit vjetor periodik të Kuvendit, ku të bëhet një raport paszgjedhor për zgjedhjet e 11 majit 2025, pra raportimi sipas KQZ-së, pavarësisht dokumenteve që vijnë nga OSBE/ODIHR-i, por kjo është një çështje tjetër.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg233">Të bëhet auditimi i financave të partive politike, ku të ndërmerren masa për funksionimin e mekanizmit të auditimit të financave me regjistra të përditësuar, planifikim të audituesve dhe kontroll efektiv, gjë që gjithmonë ka dalë si problematike në punën e vazhdueshme të KQZ-së.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg234">Të bëhet qartësimi i veprimtarive publike gjatë fushatës, ku të qartësohen me akte nënligjore kategoritë e veprimtarive publike gjatë fushatës zgjedhore, duke përcaktuar qartë se cilat janë ato të ndaluara dhe cilat përjashtohen.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg235">Të garantohet një akses i pavarur për personat me aftësi të kufizuara në procesin zgjedhor përmes verifikimit të qendrave të votimit dhe hartimit të një plani për përshtatjen graduale të infrastrukturës, në bashkëpunim me njësitë e qeverisjes vendore për proceset zgjedhore në vazhdim.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg236">Nga ana tjetër, është edhe një pikë tjetër, që unë mendoj se është e nevojshme dhe është përfshirë: të bëhet edhe trajnim nga ana e KQZ-së, sidomos për punonjësit e administratës shtetërore, për ta qartësuar më mirë rolin e tyre në neutralitetin, pra detyrimet që vijnë nga ligji për fushatat zgjedhore dhe mënyrën e raportimit për aktivitetet e ndaluara ose jo. Pra, edhe zyrtarët duhet të kenë një trajnim më të mirë, sepse shpesh ka dalë si problem gjatë zbatimit dhe ka pasur ankesa të qena ose të paqena nga subjektet politike. Ky ishte materiali që kemi përgatitur së bashku me zonjën Aulona dhe unë po ia propozoj komisionit ta miratojmë si rezolutë.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u67" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg237">Zoti Gjoni!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u68" ana="#regular" who="#AL_PERS_GjinGjoni">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg238">Faleminderit, zoti kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg239">Dy momente, të cilat, në pikëpamjen time, duhet të përfshihen janë: e para, raportimi i Komisionit Qendror të Zgjedhjeve nuk mund të bëhet para se të dalë raporti përfundimtar i organizmave ndërkombëtarë, sepse duhet patjetër të përfshihet edhe ai, dhe kjo është normale, por në momentin aktual nuk kemi ende një raport të vëzhguesve ndërkombëtarë; së dyti, monitorimi i zgjedhjeve, sepse në qarkun që unë mbuloj dhe zonën elektorale nga e cila vij është një problem (e kam fjalën për monitorimin elektronik), sepse nga verifikimi i pamjeve, që kanë ardhur nga KQZ-ja, rezulton se në disa qendra votimi, që unë i disponoj, nuk funksionojnë fare mjetet e monitorimit, ose janë kthyer në dysheme, ose janë vendosur me pamje nga muri. Kërkoj që kjo të kihet parasysh, në mënyrë që i gjithë procesi të pasqyrohet sa më mirë, sepse qëllimi është që nesër, pasnesër, secili prej nesh të jetë egzigjent për atë që ndodh dhe kundërshtimet në hava të jenë sa më të vogla në numër.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg240">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u69" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg241">Unë besoj se është përfshirë në këtë rezolutë një strategji për teknologjinë e informacionit, gjithsesi, unë mendoj se mirëmbajtja dhe siguria e sistemeve digjitale dhe teknologjia e monitorimit janë në rezolutë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg242">Zoti Bylykbashi e ka kërkuar fjalën.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u70" ana="#regular" who="#AL_PERS_OerdBylykbashi">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg243">Të nderuar kolegë,</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg244">Zgjedhjet e 11 majit në cilësi dhe në standard mund të barazohen me ato të vitit 2001, konkurrojnë me to, pra janë ndër zgjedhjet më të këqija që kanë ndodhur në Shqipëri. Sigurisht që kjo reflekton qëndrimin e mazhorancës, e cila nuk është histori rezultati, por histori përfshirjeje.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg245">Për sa kohë që raporti i ndërmjetëm ka thënë që shteti është i njëjtë me partinë dhe duhet ndarë, sigurisht që problemet e ardhura në zgjedhje, kanë ardhur kryesisht nga shteti. Administrata zgjedhore, duke filluar nga KQZ-ja e poshtë, ka problemet e veta, pa diskutim, por problemi kryesor ka ardhur nga jashtë procesit zgjedhor. Pra, pavarësisht se çfarë mund të jetë përpjekur të bëjë administrata zgjedhore në të gjitha nivelet e veta, edhe aty ku ka balancim politik, nuk e ka përballuar dot volumin e jashtëzakonshëm të paligjshmërisë. Por, gjithsesi, edhe Komisioni Qendror i Zgjedhjeve nuk shmanget nga përgjegjësitë, sepse ka detyra të qarta, të përcaktuara me ligj. Ne mund t’i bëjmë gjithmonë më të forta, por, në qoftë se Komisioni Qendror i Zgjedhjeve zgjedh të mos veprojë, atëherë, sigurisht që edhe ato dispozita që ne miratojmë, me konsensus apo pa konsensus, nuk ka pikën e rëndësisë, pasi janë ligje me 3/5-t, i zhbën me deklaratë të thjeshtë dhe nuk vepron; bëhen ankesa dhe rrëzohen me formalitete minimale, atëherë praktikisht Komisioni Qendror i Zgjedhjeve jo thjesht e zhbën ligjin, por bëhet palë në këtë situatë. Dhe kjo ka ndodhur. Pra, ne nuk kemi prova që Komisioni Qendror i Zgjedhjeve të ketë bërë një betejë për të thënë: unë i shfrytëzova të gjitha instrumentet, por e shpërtheu digën qeveria si i donte qejfi, e la portën hapur. Kështu që, unë besoj se rezoluta nuk i reflekton problemet reale. Është e drejtë ajo që tha zoti Gjoni që kjo rezolutë vjen para se të dalë raporti përfundimtar dhe nuk reflekton atë që kanë parë, por e kanë thënë me piktore te pjesa e parë, por do të dal më pas tek ajo çështje. Pra, ne kemi situata të tilla.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg246">Është hera e parë, dhe jo e rastësishme, pse procesi ankimor shkoi kaq gjatë. Kishte prova të dokumentuara përpara Komisionit Qendror të Zgjedhjeve për shkelje, të cilat nuk ishin të nivelit të numërimit, por ishin të pavlefshmërisë së zgjedhjeve. Ju sjell në vëmendje gjëra që Komisioni Qendror i Zgjedhjeve i ka bërë në të shkuarën: në vitin 2001, në vitin 2003, deri në 2005 të paktën, ka pasur pavlefshmëri zgjedhjesh, por kësaj here Komisioni Qendror i Zgjedhjeve ka bërë “ekonomi” dhe thotë: jo, nuk i pashë shkeljet. Me të njëjtat prova dhe me më pak se aq, në vitin 2003 është shpallur e pavlefshme 1/3-a e qendrave të votimit të Tiranës, por kësaj radhe vendosi të mos i trajtonte fare, sikur nuk ishin, i dorëzon aty, pra garanti nuk e ka bërë detyrën e tij. Kështu që, unë gjykoj se kjo rezolutë nuk i reflekton. Sigurisht që ka detyra, të cilat do të përmirësojnë elemente të caktuara, por ato nuk janë problemet kryesore në raport me këtë. Minimalisht, unë gjykoj se duhet të ketë edhe një element tjetër, që ne nuk e kemi, sepse bëhen zgjedhje, ka shkelës të ligjit në nivel administrativ apo penal dhe kemi një KQZ, e cila nuk bën kallëzime penale. Pasi është bërë çfarë është bërë, nuk kemi dijeni çfarë po ndodh; si ka ecur prokuroria: në çfarë faze të hetimit apo të gjykimit është dhe çfarë masash janë marrë. Prokuroria mund të mos na i vërë kurrë në dispozicion, por Komisioni Qendror i Zgjedhjeve mund të na japë të dhëna, të paktën një bazë të dhënash për të gjitha shkeljet që ndodhin dhe për masat që po merren. Megjithatë, kjo është një gjë e vogël, se mund të shtohen të tilla plot, por gjykimi i përgjithshëm është se kjo rezolutë nuk përfaqëson absolutisht atë realitet të një farse zgjedhore, e cila është cinizëm, në raport jo vetëm me zbatimin e ligjit, por me atë që shikojnë njerëzit dhe ai është konkluzioni më pas që prodhon këtë Parlament.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u71" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg247">Faleminderit, zoti Bylykbashi!</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg248">Zoti Gjiknuri e ka fjalën, më pas do të kalojmë në votim.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u72" ana="#regular" who="#AL_PERS_DamianGjiknuri">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg249">Zoti kryetar, në lidhje me ato që u ngritën këtu, ne nuk po bëjmë gjykimin politik të KQZ-së. Raporti i ODIHR-it nuk është për funksionimin e KQZ-së, por është për zgjedhjet në tërësi, që nga përgatitja, si u zhvillua gara dhe shumë elemente të tjera, që kanë të bëjnë me KQZ-në.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg250">Mendoj se raporti paraprak i ODIHR-it për vitin 2025, megjithëse këtu kemi raportin e vitin 2024, të mos e ngatërrojmë, e ka dhënë gjykimin në aspektin profesional për KQZ-në, kur ka thënë që administrata zgjedhore përgjithësisht veproi në mënyrë profesionale, të pavarur, gjithëpërfshirëse dhe me procedura të rregullta administrative. Domethënë, nga ana teknike zgjedhjet në Shqipëri nuk kanë pasur asnjë problem. Mund të kenë pasur probleme logjistike, sepse është e natyrshme, sidomos votimi i diasporës, që ishte për herë të parë, por përgjithësisht nuk kanë pasur probleme. Kështu që, ne nuk jemi këtu për të bërë gjykim politik.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg251">Zoti Bylykbashi dhe të tjerë, a doni të shtoni ndonjë paragraf se çfarë mund të bëjë më mirë KQZ-ja, nisur nga shqetësimet që keni ju?! Bujrëm, propozojeni! Por unë nuk do të bëj gjykim politik për KQZ-në, sepse, natyrisht, gjithmonë humbësi do të thotë se KQZ-ja nuk e ka bërë punën mirë dhe fituesi do të thotë se KQZ-ja e ka bërë punën shumë mirë.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg252">Në rregull, unë them se ky është një qëndrim politik dhe ne nuk kemi pse t’i hyjmë dhe, në fund të fundit, janë në të drejtën e tyre të mbajnë qëndrim politik.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u73" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg253">Tani duket sikur është faji ynë pse OSBE-ODIHR-i nuk ka sjellë raportin përfundimtar.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg254">Ne nuk e kemi fuqinë t’i themi OSBE-ODIHR-it: sill raportin përfundimtar, se na duhet neve në Komisionin e Ligjeve.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg255">Zoti Strazimiri, një ndërhyrje të fundit, që më pas të kalojmë në votim.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u74" ana="#regular" who="#AL_PERS_GentStrazimiri">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg256">Për sa i përket argumentimit të zotit Gjiknuri, unë besoj se zoti Bylykbashi ishte krejtësisht i qartë. Ju e ndani vlerësimin politik nga vlerësimi teknik. KQZ-ja nuk është linjë transporti që çon kutitë nga andej këtej. Sipas ligjit “Për Komisionin Qendror të Zgjedhjeve” është detyrë e saj (ajo që e quani element politik) të sigurojë dhe të vlerësojë zgjedhje të lira dhe të ndershme. Në momentin kur kjo nuk është realizuar, nuk është realizuar qëllimi i saj, të gjitha elementet teknike janë instrumente në dorë të saj për të realizuar qëllimin: për të pasur zgjedhje të lira dhe të ndershme. Kështu që, në qoftë se mendoni se në këtë rezolutë mund t’i ndani dy gjërat, e keni gabim, nuk ndahen. Funksioni që ka KQZ-ja, është që në këtë vend të krijojë besimin e qytetarëve që zgjedhjet bëhen të lira dhe të ndershme. Instrumentet që ka në dorë, janë kutitë e votimit, buxheti i shtetit, që jepet për këtë punë, vendosja e kësaj e kësaj, pra të gjitha këto janë instrumente, qëllimi është ky. Qëllimi nuk është përmbushur. Ne nuk kemi nevojë të presim raportin përfundimtar për ta parë. E ka thënë qartë raporti paraprak, i cili është një ditë pas zgjedhjeve.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg257">Elementi i dytë, që doja të merrej parasysh te rezoluta, që nuk ka për të qenë, se ju thatë që nuk bëhet fjalë për vitin 2025, bëhet fjalë për vitin 2024, viti 2024 është më i rëndësishëm se viti 2025, sepse atëherë kanë filluar përgatitjet për vitin 2025, nga çdo pikëpamje. Kështu që, mendoj se në asnjërin prej elementeve që përmendët, nuk jeni atje ku duhet të fokusohet rezoluta, të cilën duhet ta miratojmë sot.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg258">Së fundi, këto dokumente mbeten. Në qoftë se miratojmë një rezolutë, që nuk e ka hiç në funksion, bazuar në këtë arsyetim që bëni, sepse me gjasë është gjysmë elementi politik i vlerësimit të KQZ-së, ku nuk merret parasysh fare fakti që ka dalë një raport i OSBE/ODIHR-it, qoftë edhe paraprak, për shkeljet dhe problemet që kanë pasur zgjedhjet e 11 majit, kjo është një gjë për të cilën nesër apo pasnesër do të skuqemi. Më kuptoni?! Është një dokument parlamentar që mbetet, pra do të lexohet sot, por do të lexohet edhe pas 15 vjetësh.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg259">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u75" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg260">Faleminderit!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg261">Të bëjë një ndërhyrje edhe zoti Gjoni, që t’u japësh një përgjigje të gjithëve.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg262">Po, një përgjigje të shkurtër.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u76" ana="#regular" who="#AL_PERS_GjinGjoni">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg263">Po t’i referohemi rezolutës që kemi përpara, një nga pikat...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u77" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg264">Si propozues i draftit, edhe në emër të koleges tjetër, relatores, zonjës Bylykbashi, ka fjalën e fundit, para se të shkojmë në votim.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u78" ana="#regular" who="#AL_PERS_GjinGjoni">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg265">Këtu po themi që është raportim i vitit 2024, por, në fakt, këtu në një nga pikat është raportimi paszgjedhor për zgjedhjet e 11 majit, dhe është vendosur si pjesë e deklaratës.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg266">Po, pra, për këtë them unë, për të ardhmen. Një nga pikat kryesore, që me të drejtë zoti Gjiknuri e përmendi, është edhe problemi i votimit të diasporës.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg267">Nga kolegët tanë të Komisionit të Ligjeve është shtruar një pyetje, që me të drejtë qëndron dhe ka efekt kushtetues: a ka qenë procesi zgjedhor në diasporë në kushtet e një procesi të lirë dhe jo të ndikuar? Në këtë pikëpamje, zoti Ndoja ngriti me të drejtë në tavolinë votimin e familjarëve, a është një e drejtë kushtetuese që është shkelur dhe a duhet pasqyrohet në këtë raportim? Ju aty keni thënë: “Raporti paszgjedhor për zgjedhjet” (duke keni dhënë elementet); “Raportimi për vitin 2025”, “Një raport i detajuar mbi zgjedhjet e vitit 2025”, duke analizuar procesin e identifikimit elektronik, performancën dhe funksionimin e infrastrukturës së përdorur, por nuk e thoni elementin e diasporës.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg268">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u79" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg269">Ju lutem!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg270">Edhe unë për detajin e kam fjalën, sepse nuk i shikoni vetëm ju detajet, i shikojmë edhe ne.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg271">Edhe zoti Gjiknuri ka një sugjerim.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg272">Unë i falënderoj të dy relatorët që i kanë përfshirë si pikë të rezolutës për raportin paszgjedhor për zgjedhjet e 11 majit të vitit 2025. Ka një sugjerim që të shtohen edhe fjalët “funksionale të infrastrukturës së përdorur”, pra të shtohet edhe vota e diasporës. Edhe pse raporti për zgjedhjet e viti 2025 e përfshin edhe diasporën, pa diskutim.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg273">Po, zoti Bylykbashi.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u80" ana="#regular" who="#AL_PERS_OerdBylykbashi">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg274">Zoti kryetar, ne e kemi kërkuar publikisht, meqenëse vota e diasporës është një komponent kaq i madh që ndikon në rezultatin e zgjedhjeve, është e nevojshme që të bëhet një audit i pavarur për gjithçka që ka ndodhur, pra jo vetëm procedurat e regjistrimit, të dërgimit, por edhe të dorëzimit të fletëve të votimit, të materialit zgjedhor, të marrjes së tij, ardhjes në kohë. Një raport nga KQZ-ja nuk thotë asnjë gjë. Do të vijë të thotë se ishte i shkëlqyer.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u81" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg275">Faleminderit, zoti Bylykbashi!</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg276">Zoti Gjiknuri, në emër të relatorëve, fjalën e fundit, para se të kalojmë në votim.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u82" ana="#regular" who="#AL_PERS_DamianGjiknuri">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg277">Në lidhje me këto që u sugjeruan këtu, e thashë edhe në fillim: jam shumë dakord që raporti i ODIHR-it një nga komponentët e tij ka edhe vlerësimin e punës së KQZ-së. Ky raport nuk ka dalë akoma, por raporti i ODIHR-it, kur flet për zgjedhjet në tërësi flet për polarizim politik, për rolin e partive politike, për masa të tjera. Pra, nuk mund të shërbejë në thelb raporti i ODIHR-it për të gjykuar vetëm organin e KQZ-së. Kështu që, në këtë pikëpamje, po t’i referoheni edhe raportit paraprak, e vlerëson KQZ-në si një organ që ka kryer punën në përputhje me ligjin, i mirorganizuar nga ana administrative, me procedura transparente dhe gjithëpërfshirëse.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg278">Të lutem, çështjet e interpretimit të ligjit janë proces i rishikimit ligjor, nuk më takon mua si deputet që, për shkak të gjykimit tim politik, të them nëse e ka bërë mirë apo keq punën KQZ-ja.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg279">Jua thashë që në fillim se jemi në rezolutën për punën e një institucioni. A keni ndonjë sugjerim? Nëse është e mundur, jepeni me shkrim, ose propozojeni që të fokusohemi te ndonjë gjë e veçantë. Për shembull, kur themi zgjedhjet e vitit 2005, presupozoj edhe votën e diasporës, por, nëse doni një fjali që mund të jetë parazitare, por që kënaq ndonjë oreks politik apo ndonjë shqetësim, unë them e futim, megjithëse unë do ta quaja parazitare. Kur themi “raport për vitin 2025”, ky raport do t’i vijë Kuvendit dhe patjetër që do të jetë pjesë e diskutimit politik dhe mendoj se e realizon qëllimin.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg280">Shtesat e tjera unë nuk mendoj se janë me vend. Zotin Celibashi e kishit këtu. Unë mund t’ju jap përgjigje edhe për 2-3 shqetësime që u ngritën këtu.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg281">Kjo është më shumë për publikun, se nuk ka nevojë, e tha edhe zoti Celibashi, por po e them edhe unë: vota në distancë me postë është votë e hapur në familje. Diskrecioni, për aq kohë sa posta shkon në mënyrë private, ruhet, sepse zgjedhjet zhvillohen në mjedise të pakontrolluara.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg282">Këtë e kemi zgjedhur vetë. Nëse nuk jemi dakord, hajde ta diskutojmë në Komisionin e Reformës Zgjedhore si mund ta bëjmë më mirë.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg283">Kështu që, për ta përmbyllur, mendoj se jemi në përputhje me atë që ka synim edhe ky Komision, që përmbledh edhe zgjedhjet e vitit 2025, duke përfshirë edhe votën e diasporës.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u83" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg284">Pra, relatori zoti Gjiknuri, edhe në emër të bashkërelatores zonjës Bylykbashi, sugjeron që projektrezoluta është e plotë, merr në konsideratë të gjitha shqetësimet që kjo mbledhje e përbashkët e të dyja komisioneve tona ka për këtë institucion, ndaj e hedhim në votim tekstin e projektrezolutës me përmbajtjen që prezantoi relatori.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg285">Kush është dakord me tekstin e projektrezolutës? 14 pro. Kundër? 5 kundër.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg286">Miratohet projektrezoluta “Për vlerësimin e veprimtarisë së Komisionit Qendror të Zgjedhjeve për vitin 2024”.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg287">Në emër të të dyja komisioneve, të dy relatorët do të përgatisin raportin bashkë me tekstin e projektrezolutës për seancën më të afërt të Kuvendit të Shqipërisë, pra për t’u futur në rendin e ditës së punimeve të Kuvendit të Shqipërisë. Pra, të jetë gati raporti bashkë me rezolutën për në seancë plenare.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg288">REPUBLIKA E SHQIPËRISË</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg289">KUVENDI</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg290">Komisioni për Çështjet Ligjore dhe Administratën Publike Komisioni për Nismat Qytetare, Bashkëpunimin dhe Mbikëqyrjen Institucionale</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg291">PROCESVERBAL</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg292">Tiranë, më 10.10.2025, ora 12:00 Drejtojnë mbledhjen:</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u84" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg293">kryetar i Komisionit</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg294">Rendi i ditës:</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg295">Shqyrtimi i projektrezolutës “Për vlerësimin e veprimtarisë së Autoritetit të Dosjeve të ish-Sigurimit të Shtetit për vitin 2024”</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg296">Marrin pjesë:</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg297">Ulsi Manja, Fatmir Xhafaj, Oerd Bylykbashi, Ivi Kaso, Damian Gjiknuri, Aurora Mara, Ermal Pacaj, Olsi Komici, Zegjine Çaushi, Erjona Ismaili, Aulona Bylykbashi, Gent Strazimiri, Saimir Korreshi, Arian Ndoja, Tedi Blushi, Tedi Mula, Bledi Çomo, Erjo Mile, Onid Bejleri, Belind Këlliçi, Elda Hoti, Gjin Gjoni dhe Erion Malaj.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u85" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg298">Kalojmë te pika tjetër e rendit të ditës, dhe e fundit për sot: projektrezoluta “Për vlerësimin e veprimtarisë së Autoritetit të Dosjeve të ish-Sigurimit të Shtetit për vitin 2024”.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg299">Bashkërelatorë janë zoti Pacaj dhe zoti Bejleri.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg300">Në fakt, për unifikim termash, nuk mund të shkojmë te njëra me “projektrezolutë” dhe tek tjetra me “draftrezolutë.” Biem dakord që do të jetë projektrezolutë. Kështu që, ta keni në konsideratë për ta rregulluar, pasi ta miratojmë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg301">Edhe tekstin e projektrezolutës “Për veprimtarinë e Autoritetit për Informimin mbi Dokumentet e ish-Sigurimit të Shtetit për vitin 2024” kolegët e kanë marrë, e kanë të gjithë në dispozicion dhe besoj se e kanë lexuar.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg302">Kështu që, zoti Pacaj, shumë shkurt rekomandimet.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u86" ana="#regular" who="#AL_PERS_ErmalPacaj">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg303">Faleminderit, zoti kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg304">Të nderuar kolegë,</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg305">Nga raportimi që u bë nga Autoriteti, por edhe nga diskutimet që u zhvilluan në këtë sallë për sa i përket raportimit të AIDSSH-së, bashkë me kolegun Bejleri, kemi paraqitur një projektrezolutë, të cilën e keni të gjithë përpara.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg306">Para se të kalojmë te pikat, shumë shkurt dua të theksoj dy vlerësime që parashikon kjo projektrezolutë, në bazë të asaj që është raportuar, pra kryesisht zbatimi i rekomandimeve të lëna nga raporti i herës së kaluar për sa i përket hartimit të projektvendimit për përcaktimin e autoriteteve përgjegjëse për gjetjen dhe identifikimin (nuk po e lexoj të gjithën për efekt kohe) për periudhën nëntor ‘44 deri në korrik’91. Normalisht e vlerësojmë intensifikimin e punës ndërgjegjësuese me pushtetin vendor, me qëllim zbatimin korrekt të ligjit për kryerjen e procesit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg307">Dua të theksoj se për sa i përket kësaj pike, Autoriteti ka kthyer në kohë dhe në masën 100% të gjitha kërkesat që i janë bërë nga pushteti vendor, por këtu është problem i pushtetit vendor, i cili ka detyrimin ligjor që, në bazë të ligjit nr. 45/2015, nenit 29, për çdo rast, kur ka për të bërë qoftë emërtime të rrugëve, të shesheve apo të shkollave duhet të marrë mendim, por është realizuar vetëm në masën 26%. Pavarësisht se Autoriteti është shumë korrekt në kthimin e përgjigjeve, pushteti vendor nuk e zbaton ligjin, nuk e respekton.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg308">Detyrat e lëna nga Kuvendi për Autoritetin Të angazhohet për digjitalizimin e plotë të fondit arkivor për garantimin dhe ruajtjen afatgjatë dhe aksesin publik të dokumenteve.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg309">Të vijojë angazhimin për përfshirjen e pushtetit lokal në njohjen e rezultateve të verifikimeve administrative lidhur me gjetjen e vendvarrimeve të dyshuara dhe kujdesin për vendvarrimet e identifikuara.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg310">Të vijojë angazhimin për krijimin e një baze të vetme të dhënash për personat e zhdukur dhe ta bëjë atë publike dhe të aksesueshme për publikun.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg311">Të intensifikojë bashkëpunimin me institucionet publike për marrjen e materialeve arkivore të ish-Sigurimit të Shtetit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg312">Të konkretizojë marrëveshjen e bashkëpunimit me Ministrinë e Shtetit për Pushtetin Vendor, me qëllim zbatimin korrekt të ligjit për kryerjen e procesit të verifikimit të figurës së personave që propozohen për dekorim, tituj nderi apo propozime për emërimin e hapësirave publike me emra personalitetesh. Në kuadër të edukimit qytetar, të angazhohet në bërjen funksionale të mediatikës, që është edhe platforma e arkivës së shtetit për dosjet e ish-sigurimit, me qëllim promovimin e materialeve arkivore dhe të dokumenteve historike, për të lehtësuar studimin dhe informimin për periudhën e diktaturës në Shqipëri, si dhe rritjen e aksesit në dokumente nga ana e institucioneve arsimore.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg313">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u87" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg314">Faleminderit, zoti Pacaj!</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg315">Zoti Strazimiri e ka kërkuar fjalën dhe më pas zoti Gjoni.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u88" ana="#regular" who="#AL_PERS_GentStrazimiri">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg316">Në vijim të pyetje-përgjigjeve që pata me kryetaren e Autoritetit për Informim mbi Dokumentet e ish-Sigurimit, do të doja të shtoja dy elemente, si pikë më vete apo si vazhdim, pak rëndësi ka kjo. Në pikën 5 të rezolutës është përmendur: të konkretizohet marrëveshja për bashkëpunim me Ministrinë e Pushtetit Lokal e të tjera. Do të doja të shtohej: marrëveshje me Ministrinë e Arsimit, që gjetjet e Autoritetit për Informim mbi Dokumentet e ish-Sigurimit të Shtetit të përfshihen në kurrikulat e shkollës, me qëllim që brezi i ri të informohet brenda programit shkollor, jo thjesht në aktivitete passhkollore, ku mund të kenë apo jo dëshirë të marrin pjesë dhe, e dyta, detyrimin apo inkurajimin e Autoritetit për Informim mbi Dokumentet e ish-Sigurimit të Shtetit që të reagojë jo vetëm kur pyetet nga pushteti lokal, sepse mund të ndodhë të mos pyetet, mund të ndodhë, siç ndodh masivisht, të nderohen figurat e kriminelëve tashmë të njohur zyrtarisht nga ky shtet përmes dy institucioneve, Institutit i Studimeve për Krimet e Komunizmit dhe Autoritetit të Dosjeve, me publikime shtetërore zyrtare, që vazhdojnë të mbeten emra rrugësh, emra parqesh, emra godinash apo sallash e të tjera. Pra, të reagojë dhe të mos presë të pyetet nga pushteti lokal, sepse kjo mund të mos ndodhë kurrë, kur bëhet fjalë për persona të certifikuar nga ky shtet, me dokumente dhe prova, që janë kriminelë dhe jo njerëz për t’u nderuar.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg317">Të reagojë dhe të kërkohet ndërhyrje e menjëhershme, për të mbrojtur, në fakt, edhe rezultatet e punës së vet, jo vetëm thjesht këtë element të sqarimit të historisë kombëtare të shqiptarëve.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg318">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u89" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg319">Po, zoti Gjoni.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u90" ana="#regular" who="#AL_PERS_GjinGjoni">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg320">Faleminderit, zoti kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg321">Unë dua të bëj dy saktësime të vogla, të dala edhe nga debatet dhe nga pyetje-përgjigjet që u bënë. Në mënyrën e funksionimit të pushtetit lokal dhe të nivelit të bashkisë janë përcaktuar dy elemente kryesore, por unë do ta çoja akoma më tej, në lidhje me moslejimin e ndërtimeve apo të piketimit të vendvarrimeve, ku pretendohet për kufoma të pagjetura. Duhet të përfshihen, sepse në momentin kur nuk ka një marrëveshje mes këtij Autoriteti dhe pushtetit lokal mund të jepen leje ndërtimi pikërisht në ato vendvarrosje të kufomave të komunizmit, sepse ata kishin identifikuar, sipas informacionit, 26 të tilla (nuk jam i sigurt për numrin, të them të drejtën).</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg322">Çështja e dytë ka të bëjë me muzetë, që ata e ngritën me të drejtë, si Spaçi, Qafë Bari, Tepelena. Pra, të bëhet inkurajimi i institucioneve shtetërore për të realizuar dhe për të ndikuar në financimin dhe në lejimin e kthimit të këtyre burgjeve në muze të diktaturës.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg323">Këto janë dy elementet, të cilat janë shumë të nevojshme të përfshihen. Nuk besoj se ka kundërshtime në këtë pikëpamje. Çështja e formulimit do të jetë çështje e relatorëve dhe e atyre që kanë marrë përsipër rezolutat.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg324">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u91" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg325">Faleminderit, zoti Gjoni!</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg326">Po e nis nga propozimi juaj i fundit, lidhur me detyrimin e pushtetit lokal...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg327">Më fal!</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg328">Në fakt, për këtë çështje jam kujdesur personalisht, sepse nuk janë 6 vendvarrime të dyshuara, por janë 120 vendvarrime të dyshuara, të shpërndara në territor. Në marrëveshjen që ky Autoritet ka me pushtetin vendor është përfshirë që në asnjë rast pushteti vendor nuk disponon për zhvillim të këtyre territoreve të shpallura si vendvarrime të dyshuara, pa marrë paraprakisht mendimin e Autoritetit të Dosjeve. Është në marrëveshjen që kanë nënshkruar me pushtetin vendor për këtë çështje dhe për këtë jam shumë i qartë, sepse kam qenë vetë personi që ka këmbëngulur në këtë pikë. Kjo pikë ka marrë shkas nga një rast praktik ku në një nga njësitë e pushtetit vendor, në qërmim e sipër për një leje që ishte dhënë për një ndërtesë publike, u dyshua për eshtra të personave të paidentifikuar. Kjo ishte fill pas ndryshimeve që iu bënë ligjit për Autoritetin. Në marrëveshjen që u nënshkrua me pushtetin vendor u la që, aty ku Autoriteti ka piketuar me shirit të kuq dhe janë vizuar vendvarrime të dyshuara nga dëshmitë që ka marrë nga persona të gjallë, pushteti vendor nuk disponon më për asnjë lloj investimi, pa pasur një proces qërmimi në atë vend apo, nëse do të ketë, ato do të kryhen nën mbikëqyrjen e organeve kompetente, sa i takon gjetjes së eshtrave.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u92" ana="#regular" who="#AL_PERS_GjinGjoni">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg329">Unë të mirëkuptoj dhe të falënderoj për ngritjen e problemit, por duhet të vijojë angazhimin për përfshirjen e pushtetit lokal. Pra, duhet theksuar disi ndryshe në formulimin e kësaj, sepse “angazhimi” është një term i përgjithshëm, në këtë pikëpamje e kam, zoti Manja.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u93" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg330">Unë them se pika 2 e zgjidh këtë, por, nëse do të gjendet një formulim që e lidh me 120 vendvarrimet e dyshuara që u raportuan këtu...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u94" ana="#regular" who="#AL_PERS_GjinGjoni">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg331">Jo, të gjendet një formulim më i fortë, pra draftimi të jetë i tillë që të krijojë efekte, sepse na u tha që një pjesë e madhe e institucioneve të pushtetit lokal nuk binden.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg332">Ndërkohë, në lidhje me muzetë, përsëri mund të shtohet një pikë, për aq sa është e mundur.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg333">Dakord.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u95" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg334">Ju lutem, zoti Pacaj!</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg335">Ka edhe një propozim tjetër. Për vijimin e angazhimit të pushtetit vendor, mund të gjendet një riformulim...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u96" ana="#regular" who="#AL_PERS_ErmalPecaj">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg336">Pushteti vendor ka detyrim ligjor, në bazë të ligjit nr.45/2015, që sa herë të marrin iniciativë për të bërë ndryshime emrash rrugësh apo për të vendosur...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg337">Ndjesë!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u97" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg338">Nuk po flasim për pikën 5 të rezolutës, sepse te pika 5 e rezolutës ka edhe një propozim konkret të zotit Strazimiri. Po flasim për vendvarrimet, të cilat lidhen me pikën 2 të kësaj projektrezolute: të vijojë angazhimin për përfshirjen e pushtetit lokal në njohjen e rezultateve të verifikimeve administrative, lidhur me gjetjet e vendvarrimeve të dyshuara dhe kujdesin për vendvarrimet e identifikuara. Pra, këtu u raportua, unë jam në dijeni të këtij fakti, që janë 120 vendvarrime të identifikuara nga Autoriteti, më marrëveshje me pushtetin vendor. Pra, pushteti vendor e di se ku janë këto vendvarrime të dyshuara. Ndërkohë, këtu te pjesa “dhe kujdesin për vendvarrimet e identifikuara” mund të shihet një formulim më i drejtpërdrejtë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg339">E dyta...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u98" ana="#regular" who="#AL_PERS_GentStrazimiri">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg340">Si e siguron ministri i Pushtetit Vendor, në bazë të kësaj marrveshjeje, që kryetari i bashkisë iks nuk jep leje ndërtimi te një vendvarrim? Çfarë instrumenti ka?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u99" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg341">Këto 120 vendvarrime të dyshuara (këtë informacion e kam nga komunikimi që unë kam me Autoritetin e Dosjeve, edhe për shkak të punës), të cilat janë të shpërndara në territor, aktualisht janë shpallur si zona të kuqe.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg342">Jo vetëm nga Instituti, sepse nga ndryshimet që i bëmë ligjit nr. 45 të vitit 2015, për Ministrinë e Brendshme, për Ministrinë e Pushtetit Vendor, për Autoritetin e Dosjeve dhe për agjencitë e zbatimit të ligjit ka një marrëveshje të nënshkruar nga Autoriteti dhe, në atë moment ku ka dëshmi për këtë gjë, lind detyrimi që të mos preket kjo pjesë e territorit, nëse në momentin që do të jepet një leje, sepse do të jepet një leje, autoritetet, sipas ligjit nr. 45 i vitit 2015, nuk janë prezente në fillimin e punimeve të çdo lloj natyre, publike apo private, sepse gjatë punimeve mund të dalin (pasi ka të dhëna), por aty duhet të jenë ekspertët mjeko-ligjorë, përfaqësuesit e Ministrisë së Brendshme, përfaqësuesit e prokurorisë vendore. Pra, nëse do të disponohet në këto vendvarrime, edhe për qëllime të interesit publik, këta patjetër duhet të jenë prezentë, por në të gjitha rastet është lënë që, pa pasur një qërmim të këtyre vendvarrimeve, për qëllime të këtij ligji, për të gjetur eshtrat e personave të zhdukur, nuk mund të disponohet në asnjë lloj forme, qoftë për interesa publike, qoftë për interesa private.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u100" ana="#regular" who="#AL_PERS_GjinGjoni">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg343">Problemi është faza parandaluese, sepse po u dha leja dhe po shkuam te qërmimet, mori fund.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u101" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg344">Zoti Gjoni, këto 120 vendvarrime të garantoj që janë vizuar.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u102" ana="#regular" who="#AL_PERS_GjinGjoni">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg345">Nuk e vë në dyshim atë që thoni ju, por problemi është që në draftrezolutë të vendosim një frazë parandaluese, një efekt i cili të shkojë te pushteti lokal që të jenë të vetëdijshëm në lidhje me këtë, sepse do t’u shpërndahet edhe institucioneve të pushtetit lokal dhe nesër apo pasnesër Autoriteti do t’ua çojë vetë bashkive, duke iu thënë që kjo është një rezolutë e Kuvendit të Shqipërisë.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u103" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg346">Dakord, dakord.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg347">Kjo lidhet me pikën 2, zoti Strazimiri, sepse ka të bëjë me vendvarrimet e identifikuara.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg348">Te pika 5 unë mendoj, ky është edhe mendimi i kryetarit të Komisionit, zotit Xhafaj, që propozimi i zotit Strazimiri, i cili ka të bëjë me adresimin në kurrikula, të shihet si mundësi brenda kuadrit ligjor, të lihet në rezolutë. Pra, të ezaurohen hapësirat ligjore.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg349">Pikërisht, ne të nxisim Autoritetin dhe aty ku është Ministria e Shtetit për Pushtetin Vendor të shtohet edhe Ministria e Arsimit. Pra, ta nxisim edhe Ministrinë e Arsimit, që, në bashkëpunim me Autoritetin, të shihet mundësia që kjo çështje të adresohet brenda hapësirave ligjore.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg350">Po, zoti Bylykbashi.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u104" ana="#regular" who="#AL_PERS_OerdBylykbashi">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg351">Në seancën dëgjimore të raportimit, që patëm më herët, unë shtrova çështjen që Autoriteti duhet të marrë masa që faktet e padiskutueshme, të cilat kanë dalë tashmë, të përfshihen në kurrikula, pra jo vetëm verifikimi i figurave, por edhe të dhënat në lidhje me atë që ka ndodhur me persekutimin komunist. Ata thanë që duhet të bëjmë studime e të tjera, por jo, faktet janë fakte, kurse studimet janë gjë tjetër. Faktet e grupuara duhet të jenë pjesë e kësaj.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg352">Ndonjëherë njerëzit, më shumë sesa të stërhollojnë, kur përballen me fakte konkrete, të cilat kanë ndodhur në atë periudhë, janë ata që alienohen.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg353">Pra, jo vetëm për verifikimin e të dhënave, por edhe për përfshirjen e fakteve.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg354">Po këtu, te pika 5, kam edhe diçka tjetër, që unë e ngrita si çështje edhe atë ditë apo ndoshta e diskutova më pas me drejtuesin e institucionit. Institucionit mund t’ i kërkojmë të dhëna, me rekomandim, që të marrë nga të gjitha bashkitë emrat e rrugëve dhe të institucioneve publike, me listë. Ata t’i kalojnë në sitë dhe të nxjerrin konkluzione, sipas rastit. Pra, është një veprim ku bashkia e ka ushtruar kompetencën e vet. Ata e marrin dhe thonë: filan person ka këtë gjë, ky tjetri ka këtë. Më pas merren vendimet nga këshillat bashkiakë, por ata të nxiten me rekomandim që t’ua kërkojnë bashkive dhe të bëjnë këtë lloj kontrolli, ex post.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg355">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u105" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg356">Më informojnë nga sekretaria e Komisionit se kjo që ka të bëjë me kurrikulat, që ka propozuar zoti Strazimiri, është përfshirë në projektrezolutën që ka miratuar komisioni tjetër, ku ka raportuar Instituti i Studimeve të Krimeve kundër Komunizmit, për të cilin mendoja se do të raportonte këtu. Këtu bëhet fjalë për Autoritetin e Dosjeve, kurse tek Instituti është përfshirë në tekstin e projektrezolutës. Unë nuk e kam lexuar tekstin e projektrezolutës, por më njoftuan tani që është përfshirë atje.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u106" ana="#regular" who="#AL_PERS_GentStrazimiri">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg357">Kam një ndërhyrje. Ju e patë edhe kur ishte këtu kryetarja e Autoritetit dhe unë e pyeta nëse kanë edhe funksion edukimi qytetar, për brezin e ri e të tjera me radhë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg358">Përderisa e kanë këtë funksion, përderisa paguhen nga buxheti i shtetit për këtë funksion, bëjnë botime e të tjera, kanë të njëjtat funksione, në një farë mënyre, me ato që ka Instituti i Studimeve të Krimeve kundër Komunizmit, dhe përderisa ia kanë njohur vetes këtë element dhe buxhetohen për këtë element, nuk ka ndonjë dëm që edhe në rezolutën e tyre të vendoset rekomandim inkurajimi dhe nxitja. Pra, këtë element, këtë dimension të ri, që kanë në edukimin qytetar e të tjera ta bëjnë edhe përmes këtyre kanaleve. Nëse kemi një model nga rezoluta e Institutit të Studimeve të Krimeve kundër Komunizmit, absolutisht atë model e adoptojmë, edhe si formulim për këta, dhe ta kenë të dyja institucionet këtë nxitje.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u107" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg359">Këtë detyrë.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u108" ana="#regular" who="#AL_PERS_GentStrazimiri">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg360">Këtë nxitje, sepse detyra ne nuk u vendosim dot.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u109" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg361">Atëherë, zoti Malaj, meqenëse jeni te komisioni atje, si është parashikuar në projektrezolutë kjo që propozon zoti Strazimiri?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u110" ana="#regular" who="#AL_PERS_ErionMalaj">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg362">Faleminderit, për fjalën, zoti kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg363">Të nderuar kolegë,</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg364">Në cilësinë e zëvendëskryetarit të Komisionit, ku ka raportuar ky Institut, po ju citoj një pjesë të projektrezolutës, e cila, në fakt, pak orë më parë na ka ardhur edhe neve. Zonja Zhupa, kolegia juaj, është edhe kryetare e këtij komisioni.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg365">Në pikën 2, për shembull, po citoj: të angazhohet në hartimin e udhëzuesit praktik për mësuesit, në bashkëpunim me ekspertë të historisë dhe didaktikë, dhe të marrë nisma për integrimin e këtij materiali, si pjesë mbështetëse në tekstet mësimore.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg366">Pika 3: të zgjerojë fushën gjeografike të veprimtarive edukuese dhe të përfshijë edhe arsimin universitar përmes leksioneve të hapura, bashkëpunimeve me departamente historie, përmes projekteve të përbashkëta kërkimore e studimore.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg367">Për pika të tjera apo për çdo lloj sugjerimi tjetër mund të komunikoni.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u111" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg368">Po, zoti Strazimiri.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u112" ana="#regular" who="#AL_PERS_GentStrazimiri">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg369">Unë e kuptoj që Instituti i Studimeve të Krimeve kundër Komunizmit ka tjetër mision, është krijuar për tjetër qëllim dhe, për mendimin tim, sigurisht më kënaq mënyra e zgjedhjes. Jam i qartë që Autoriteti i Dosjeve nuk ka fiks misionin e Institutit të Studimeve të Krimeve kundër Komunizmit, por, duke qenë se ka një element si edukimi qytetar, ne e nxisim dhe e inkurajojmë që praktikën që kanë me Ministrinë e Pushtetit Vendor ta kenë edhe me Ministrinë e Arsimit, sigurisht në bashkëpunim me Institutin e Studimeve të Krimeve kundër Komunizmit.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u113" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg370">Zoti Strazimiri, teksti i rezolutës që do të votojmë merr në konsideratë 2 gjëra: te pika 2 të shihet mundësia të bëhet më me bold pjesa e vendvarrimeve dhe, e dyta, zoti Malaj, së bashku me relatorët, të merret parasysh ajo që është te rezoluta atje, siç e propozoi zoti Strazimir: të nxisim dhe të inkurajojmë.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u114" ana="#regular" who="#AL_PERS_GentStrazimiri">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg371">E kuptoj që nuk ka vend. Nga mënyra se si është formuluar te rezoluta e Institutit të Studimeve të Krimeve kundër Komunizmit nuk ka vend te Autoriteti i Dosjeve, por një element i saj mund të merret. Unë mendoj se do të ishte e mjaftueshme një fjali, te pika 2 apo edhe te pika 6 mund të jetë: nxisim bashkëpunimin me Ministrinë e Arsimit për të parë mundësinë e përfshirjes në kurrikula e të tjera me radhë.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg372">Nuk ka rëndësi, një fjali në njërën nga pikat. Më fal, kush është relatori? Nxisim...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-10-10-2.u115" ana="#chair" who="#AL_PERS_UlsiManja">
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg373">Ju lutem! Që ta mbyllim, uluni për zbardhjen e tekstit të projektrezolutës, ta votojmë projektrezolutën me këto...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg374">Ju lutem, me 2 sugjerimet që u bënë, për vendvarrimet dhe për këtë që tha zoti Strazimiri...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg375">Dakord, po do të vijnë përsëri për 3 muaj.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg376">Është rekomandim për një muaj. Kjo është për vitin 2025.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg377">Kush është dakord me tekstin e projektrezolutës, që zoti Strazimiri dhe zoti Gjoni të ulen me Erion Malajn, me Ermal Pacajn dhe me Onidin dhe në zbardhje të gjejnë vend në pikat përkatëse këto që u dakordësuan?</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg378">Kush është pro? 19 pro. Asnjë kundër. Asnjë abstenim.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg379">Në zbardhje të tekstit të projektrezolutës të gjejnë vend këto që dakortësuam dhe, së bashku me raportin, teksti përfundimtar i rezolutës t’i kalojë seancës plenare të radhës të Kuvendit të Shqipërisë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg380">Shumë faleminderit, edhe në emër të zotit Xhafaj, për mbledhjen e sotme! Ishte një mbledhje shumë konstruktive. Mbledhja e radhës dhe dëgjesa e radhës do t’ju njoftohen nga sekretaria e Komisionit, së bashku me rendin e ditës.</seg>
+          <seg xml:id="ParlaMint-AL_2025-10-10-2.seg381">Shumë faleminderit!</seg>
+          <note type="comment">MBYLLET MBLEDHJA</note>
+        </u>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-11-11-11" xml:lang="sq" ana="#parla.sitting #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-11-11-11" xml:lang="sq" ana="#parla.committee.standing #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2025-11-11</title>
-        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2025-11-11</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Çështjet Ligjore dhe Administratën Publike, 2025-11-11</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Legal Affairs and Public Administration, 2025-11-11</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_CLAP" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -156,7 +156,7 @@
           <seg xml:id="ParlaMint-AL_2025-11-11-11.seg48">Ne synojmë që zbatimin ta fillojmë më 1 janar 2026 dhe besoj kjo adreson në tërësi edhe kërkesën tuaj.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-11-11.seg49">Faleminderit!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-11-11.u9" ana="#regular" who="#AL_PERS_UlisiManja">
+        <u xml:id="ParlaMint-AL_2025-11-11-11.u9" ana="#chair" who="#AL_PERS_UlsiManja">
           <seg xml:id="ParlaMint-AL_2025-11-11-11.seg50">Faleminderit, zoti Kadiu!</seg>
           <seg xml:id="ParlaMint-AL_2025-11-11-11.seg51">Ka pyetje të tjera për marrëveshjen?</seg>
           <seg xml:id="ParlaMint-AL_2025-11-11-11.seg52">Fjala për zonjën Çaushi.</seg>

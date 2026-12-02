@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2026-07-20-2" xml:lang="sq" ana="#parla.sitting #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2026-07-20-2" xml:lang="sq" ana="#parla.committee.standing #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2026-07-20</title>
-        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2026-07-20</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Evropën dhe Punët e Jashtme, 2026-07-20</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Europe and Foreign Affairs, 2026-07-20</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_KEPJ" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -518,13 +518,13 @@
         <u xml:id="ParlaMint-AL_2026-07-20-2.u60" ana="#regular" who="#AL_PERS_EneaBeqiri">
           <seg xml:id="ParlaMint-AL_2026-07-20-2.seg231">këshilltar në Ministrinë e Ekonomisë dhe Inovacionit</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-07-20-2.u61" ana="#regular" who="#AL_PERS_MilenaMemsuri">
+        <u xml:id="ParlaMint-AL_2026-07-20-2.u61" ana="#guest" who="#AL_PERS_MilenaMemsuri">
           <seg xml:id="ParlaMint-AL_2026-07-20-2.seg232">përgjegjëse e Sektorit të Shërbimeve Mbështetëse, në Drejtorinë e Përgjithshme të Pronësisë Industriale</seg>
         </u>
         <u xml:id="ParlaMint-AL_2026-07-20-2.u62" ana="#regular" who="#AL_PERS_LinedaArapaj">
           <seg xml:id="ParlaMint-AL_2026-07-20-2.seg233">përgjegjëse e Sektorit të Markave Tregtare dhe Treguesve Gjeografikë, në Drejtorinë e Përgjithshme të Pronësisë Industriale</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-07-20-2.u63" ana="#regular" who="#AL_PERS_HegaIsmaili">
+        <u xml:id="ParlaMint-AL_2026-07-20-2.u63" ana="#guest" who="#AL_PERS_HegaIsmaili">
           <seg xml:id="ParlaMint-AL_2026-07-20-2.seg234">specialiste në Ministrinë e Ekonomisë dhe Inovacionit</seg>
         </u>
         <u xml:id="ParlaMint-AL_2026-07-20-2.u64" ana="#chair" who="#AL_PERS_IgliHasani">
@@ -619,13 +619,13 @@
         <u xml:id="ParlaMint-AL_2026-07-20-2.u73" ana="#regular" who="#AL_PERS_EneaBeqiri">
           <seg xml:id="ParlaMint-AL_2026-07-20-2.seg306">këshilltar në Ministrinë e Ekonomisë dhe Inovacionit</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-07-20-2.u74" ana="#regular" who="#AL_PERS_MilenaMemsuri">
+        <u xml:id="ParlaMint-AL_2026-07-20-2.u74" ana="#guest" who="#AL_PERS_MilenaMemsuri">
           <seg xml:id="ParlaMint-AL_2026-07-20-2.seg307">përgjegjëse e Sektorit të Shërbimeve Mbështetëse, në Drejtorinë e Përgjithshme të Pronësisë Industriale</seg>
         </u>
         <u xml:id="ParlaMint-AL_2026-07-20-2.u75" ana="#regular" who="#AL_PERS_LinedaArapaj">
           <seg xml:id="ParlaMint-AL_2026-07-20-2.seg308">përgjegjëse e Sektorit të Markave Tregtare dhe Treguesve Gjeografikë, në Drejtorinë e Përgjithshme të Pronësisë Industriale</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-07-20-2.u76" ana="#regular" who="#AL_PERS_HegaIsmaili">
+        <u xml:id="ParlaMint-AL_2026-07-20-2.u76" ana="#guest" who="#AL_PERS_HegaIsmaili">
           <seg xml:id="ParlaMint-AL_2026-07-20-2.seg309">specialiste në Ministrinë e Ekonomisë dhe Inovacionit</seg>
         </u>
         <u xml:id="ParlaMint-AL_2026-07-20-2.u77" ana="#chair" who="#AL_PERS_IgliHasani">
@@ -715,13 +715,13 @@
         <u xml:id="ParlaMint-AL_2026-07-20-2.u86" ana="#regular" who="#AL_PERS_EneaBeqiri">
           <seg xml:id="ParlaMint-AL_2026-07-20-2.seg376">këshilltar në Ministrinë e Ekonomisë dhe Inovacionit</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-07-20-2.u87" ana="#regular" who="#AL_PERS_MilenaMemsuri">
+        <u xml:id="ParlaMint-AL_2026-07-20-2.u87" ana="#guest" who="#AL_PERS_MilenaMemsuri">
           <seg xml:id="ParlaMint-AL_2026-07-20-2.seg377">përgjegjëse e Sektorit të Shërbimeve Mbështetëse, në Drejtorinë e Përgjithshme të Pronësisë Industriale</seg>
         </u>
         <u xml:id="ParlaMint-AL_2026-07-20-2.u88" ana="#regular" who="#AL_PERS_LinedaArapaj">
           <seg xml:id="ParlaMint-AL_2026-07-20-2.seg378">përgjegjëse e Sektorit të Markave Tregtare dhe Treguesve Gjeografikë, në Drejtorinë e Përgjithshme të Pronësisë Industriale</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-07-20-2.u89" ana="#regular" who="#AL_PERS_HegaIsmaili">
+        <u xml:id="ParlaMint-AL_2026-07-20-2.u89" ana="#guest" who="#AL_PERS_HegaIsmaili">
           <seg xml:id="ParlaMint-AL_2026-07-20-2.seg379">specialiste në Ministrinë e Ekonomisë dhe Inovacionit</seg>
         </u>
         <u xml:id="ParlaMint-AL_2026-07-20-2.u90" ana="#chair" who="#AL_PERS_IgliHasani">

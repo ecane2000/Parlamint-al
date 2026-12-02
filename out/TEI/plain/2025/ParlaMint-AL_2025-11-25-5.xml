@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-11-25-5" xml:lang="sq" ana="#parla.sitting #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-11-25-5" xml:lang="sq" ana="#parla.committee.standing #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2025-11-25</title>
-        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2025-11-25</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Çështjet e Brendshme dhe të Mbrojtjes, 2025-11-25</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Internal Affairs and Defence, 2025-11-25</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_KCBM" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -567,19 +567,19 @@
         <u xml:id="ParlaMint-AL_2025-11-25-5.u55" ana="#regular" who="#AL_PERS_KlediaNgjela">
           <seg xml:id="ParlaMint-AL_2025-11-25-5.seg309">sekretare e Përgjithshme në Ministrinë e Brendshme</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-25-5.u56" ana="#regular" who="#AL_PERS_ViktorHysja">
+        <u xml:id="ParlaMint-AL_2025-11-25-5.u56" ana="#guest" who="#AL_PERS_ViktorHysja">
           <seg xml:id="ParlaMint-AL_2025-11-25-5.seg310">drejtor i Buxhetit dhe Menaxhimit Financiar në Ministrinë e Brendshme</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-11-25-5.u57" ana="#regular" who="#AL_PERS_AldiDekavelli">
           <seg xml:id="ParlaMint-AL_2025-11-25-5.seg311">drejtor i Programimit, Standardizimit dhe Harmonizimit të Kuadrit Rregullator në Ministrinë e Brendshme</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-25-5.u58" ana="#regular" who="#AL_PERS_MonikaPlasa">
+        <u xml:id="ParlaMint-AL_2025-11-25-5.u58" ana="#guest" who="#AL_PERS_MonikaPlasa">
           <seg xml:id="ParlaMint-AL_2025-11-25-5.seg312">drejtore e Departamentit të Shërbimeve Mbështetëse në SHISH</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-25-5.u59" ana="#regular" who="#AL_PERS_RominaPeçi">
+        <u xml:id="ParlaMint-AL_2025-11-25-5.u59" ana="#guest" who="#AL_PERS_RominaPeçi">
           <seg xml:id="ParlaMint-AL_2025-11-25-5.seg313">drejtore e Drejtorisë së Financës dhe Buxhetit në SHISH</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-25-5.u60" ana="#regular" who="#AL_PERS_EnkelejdiJoti">
+        <u xml:id="ParlaMint-AL_2025-11-25-5.u60" ana="#regular" who="#AL_PERS_EnkelejdJoti">
           <seg xml:id="ParlaMint-AL_2025-11-25-5.seg314">zëvendësministër i Mbrojtjes</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-11-25-5.u61" ana="#regular" who="#AL_PERS_AleksMarku">
@@ -591,7 +591,7 @@
         <u xml:id="ParlaMint-AL_2025-11-25-5.u63" ana="#regular" who="#AL_PERS_IldaDega">
           <seg xml:id="ParlaMint-AL_2025-11-25-5.seg317">këshilltare e ministrit të Mbrojtjes Gjeneral Brigade Ardian Lilo – drejtor i Shtabit në Shtabin e Përgjithshëm të Forcave të Armatosura</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-25-5.u64" ana="#regular" who="#AL_PERS_ArtanAjazi">
+        <u xml:id="ParlaMint-AL_2025-11-25-5.u64" ana="#guest" who="#AL_PERS_ArtanAjazi">
           <seg xml:id="ParlaMint-AL_2025-11-25-5.seg318">drejtor i Drejtorisë së Miradministrimit të Burimeve Njerëzore dhe Shërbimeve</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-11-25-5.u65" ana="#chair" who="#AL_PERS_BledarÇuçi">

@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2026-06-02-2" xml:lang="sq" ana="#parla.sitting #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2026-06-02-2" xml:lang="sq" ana="#parla.committee.standing #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2026-06-02</title>
-        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2026-06-02</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Çështjet Ligjore dhe Administratën Publike, 2026-06-02</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Legal Affairs and Public Administration, 2026-06-02</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_CLAP" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -107,7 +107,7 @@
           <seg xml:id="ParlaMint-AL_2026-06-02-2.seg20">Mungojnë: Gent Strazimiri, Saimir Korreshi, Tedi Mula</seg>
           <seg xml:id="ParlaMint-AL_2026-06-02-2.seg21">Të ftuar:</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-06-02-2.u3" ana="#regular" who="#AL_PERS_TanaKika">
+        <u xml:id="ParlaMint-AL_2026-06-02-2.u3" ana="#guest" who="#AL_PERS_TanaKika">
           <seg xml:id="ParlaMint-AL_2026-06-02-2.seg22">zëvendësministre e Bujqësisë dhe Zhvillimit Rural</seg>
         </u>
         <u xml:id="ParlaMint-AL_2026-06-02-2.u4" ana="#regular" who="#AL_PERS_MatildaXhepa">
@@ -122,7 +122,7 @@
           <seg xml:id="ParlaMint-AL_2026-06-02-2.seg27">Urime për detyrën!</seg>
           <seg xml:id="ParlaMint-AL_2026-06-02-2.seg28">Besoj se është hera e parë që vini në komisionin tonë.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-06-02-2.u7" ana="#regular" who="#AL_PERS_TanaKika">
+        <u xml:id="ParlaMint-AL_2026-06-02-2.u7" ana="#guest" who="#AL_PERS_TanaKika">
           <seg xml:id="ParlaMint-AL_2026-06-02-2.seg29">Faleminderit!</seg>
         </u>
         <u xml:id="ParlaMint-AL_2026-06-02-2.u8" ana="#chair" who="#AL_PERS_UlsiManja">
@@ -131,7 +131,7 @@
           <seg xml:id="ParlaMint-AL_2026-06-02-2.seg32">Kemi bërë diskutimin në parim për projektligjin “Për nënproduktet me origjinë shtazore” dhe sot do ta shqyrtojmë dhe miratojmë nen për nen atë.</seg>
           <seg xml:id="ParlaMint-AL_2026-06-02-2.seg33">Keni diçka për të shtuar përpara se të fillojmë, apo të kalojmë direkt në votimin nen për nen të këtij projektligji?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-06-02-2.u9" ana="#regular" who="#AL_PERS_TanaKika">
+        <u xml:id="ParlaMint-AL_2026-06-02-2.u9" ana="#guest" who="#AL_PERS_TanaKika">
           <seg xml:id="ParlaMint-AL_2026-06-02-2.seg34">Zoti kryetar, dua të them se ky projektligj nuk është vetëm një ligj veterinar, por është një reformë e plotë për një sistem veterinar modern, për ruajtjen e mjedisit, po kështu edhe shëndetit të kafshëve, dhe është në përputhje të plotë me politikat e Bashkimit Evropian, Rregulloren nr. 1069/2019, të cilin e kemi prezantuar në Komisionin Evropian dhe nuk kemi marrë asnjë kundërshtim. Pra, është një përafrim i plotë me dispozitat e Bashkimit Evropian</seg>
         </u>
         <u xml:id="ParlaMint-AL_2026-06-02-2.u10" ana="#chair" who="#AL_PERS_UlsiManja">
@@ -242,7 +242,7 @@
           <seg xml:id="ParlaMint-AL_2026-06-02-2.seg98">Kështu që, na bie barra ne si komision që ta sqarojmë dhe të dalë diku tjetër.</seg>
           <seg xml:id="ParlaMint-AL_2026-06-02-2.seg99">Faleminderit!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-06-02-2.u22" ana="#regular" who="#AL_PERS_TanaKika">
+        <u xml:id="ParlaMint-AL_2026-06-02-2.u22" ana="#guest" who="#AL_PERS_TanaKika">
           <seg xml:id="ParlaMint-AL_2026-06-02-2.seg100">Zoti kryetar, mund të marr fjalën?</seg>
           <seg xml:id="ParlaMint-AL_2026-06-02-2.seg101">Faleminderit shumë për ndërhyrjet!</seg>
           <seg xml:id="ParlaMint-AL_2026-06-02-2.seg102">Më duhet të theksoj që fusha operacionale e këtij ligji tashmë ekziston në Shqipëri, nuk është e re. Ne kemi stabilimente, operatorë ekonomikë që e ushtrojnë këtë aktivitet, të cilët veprojnë pjesërisht në disa nene të caktuara të ligjit të shërbimit veterinar, nr.10465, nene të cilat do të shfuqizohen me hyrjen në fuqi të këtij ligji.</seg>
@@ -271,7 +271,7 @@
           <seg xml:id="ParlaMint-AL_2026-06-02-2.seg123">Ditë të mbarë!</seg>
           <seg xml:id="ParlaMint-AL_2026-06-02-2.seg124">Ne do të vazhdojmë me pikën tjetër.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-06-02-2.u24" ana="#regular" who="#AL_PERS_TanaKika">
+        <u xml:id="ParlaMint-AL_2026-06-02-2.u24" ana="#guest" who="#AL_PERS_TanaKika">
           <seg xml:id="ParlaMint-AL_2026-06-02-2.seg125">Ju faleminderit!</seg>
         </u>
         <u xml:id="ParlaMint-AL_2026-06-02-2.u25" ana="#chair" who="#AL_PERS_UlsiManja">

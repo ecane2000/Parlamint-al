@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-01-27-3" xml:lang="sq" ana="#parla.sitting #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-01-27-3" xml:lang="sq" ana="#parla.committee.standing #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2025-01-27</title>
-        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2025-01-27</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Çështjet Ligjore dhe Administratën Publike / Komisioni për të Drejtat e Njeriut dhe Mjetet e Informimit Publik, 2025-01-27</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Legal Affairs and Public Administration / Committee on Human Rights and Public Information Media, 2025-01-27</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_CLAP #AL_ORG_PARL_COM_DNJM" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -601,10 +601,10 @@
         <u xml:id="ParlaMint-AL_2025-01-27-3.u65" ana="#regular" who="#AL_PERS_NasipNaço">
           <seg xml:id="ParlaMint-AL_2025-01-27-3.seg257">deputet</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-01-27-3.u66" ana="#regular" who="#AL_PERS_FemiSufaj">
+        <u xml:id="ParlaMint-AL_2025-01-27-3.u66" ana="#guest" who="#AL_PERS_FemiSufaj">
           <seg xml:id="ParlaMint-AL_2025-01-27-3.seg258">zëvendësdrejtor i Përgjithshëm i Burgjeve</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-01-27-3.u67" ana="#regular" who="#AL_PERS_ElsonidaRama">
+        <u xml:id="ParlaMint-AL_2025-01-27-3.u67" ana="#guest" who="#AL_PERS_ElsonidaRama">
           <seg xml:id="ParlaMint-AL_2025-01-27-3.seg259">drejtore e Përgjithshme në Drejtorinë e Kodifikimit dhe Harmonizimit të Legjislacionit në Ministrinë e Drejtësisë</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-01-27-3.u68" ana="#chair" who="#AL_PERS_EduardNdreca">
@@ -961,7 +961,7 @@
           <seg xml:id="ParlaMint-AL_2025-01-27-3.seg478">Faleminderit, zoti Naço!</seg>
           <seg xml:id="ParlaMint-AL_2025-01-27-3.seg479">A ka ndonjë koment nga përfaqësuesit e Ministrisë së Drejtësisë?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-01-27-3.u102" ana="#regular" who="#AL_PERS_ElsonidaRama">
+        <u xml:id="ParlaMint-AL_2025-01-27-3.u102" ana="#guest" who="#AL_PERS_ElsonidaRama">
           <seg xml:id="ParlaMint-AL_2025-01-27-3.seg480">Faktikisht më herët na u bë një pyetje nëse Ministria e Drejtësisë kishte dijeni që kjo nismë është në përputhje me aktet ligjore në fuqi. Sigurisht, ne e kemi parë dhe jemi njohur me ndryshimet që kërkohen të bëhen dhe, gjithashtu, kemi paraqitur komentet tona për sa i përket përmbajtjes së projektligjit, me qëllim që të jetë në përputhje si me Kodin Penal, ashtu edhe me Kodin e Procedurës Penale. Kështu që, Ministria e Drejtësisë është shprehur nëpërmjet shkresës së saj, duke mbajtur një qëndrim koherent dhe të saktë, sigurisht duke pasur parasysh edhe të quajturën drejtësi restauruese, që e kemi tashmë detyrim të gjithë për ta mbajtur në vëmendje gjatë ndryshimeve ligjore që do të mund të bëjmë në këtë fushë. Gjithashtu, kam edhe një thirrje për komisionet, që kjo nismë të jetë në përputhje me rregullat e sjelljes së institucioneve publike në zgjedhje, sipas vendimit nr.9 të KQZ-së. Ky është pak a shumë qëndrimi i Ministrisë së Drejtësisë, të cilin dëshiroja ta theksoja.</seg>
           <seg xml:id="ParlaMint-AL_2025-01-27-3.seg481">Faleminderit!</seg>
         </u>
@@ -969,7 +969,7 @@
           <seg xml:id="ParlaMint-AL_2025-01-27-3.seg482">Faleminderit!</seg>
           <seg xml:id="ParlaMint-AL_2025-01-27-3.seg483">Po, urdhëroni!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-01-27-3.u104" ana="#regular" who="#AL_PERS_FemiSufaj">
+        <u xml:id="ParlaMint-AL_2025-01-27-3.u104" ana="#guest" who="#AL_PERS_FemiSufaj">
           <seg xml:id="ParlaMint-AL_2025-01-27-3.seg484">Atëherë, unë jam zëvendësdrejtori i Përgjithshëm i Burgjeve.</seg>
           <seg xml:id="ParlaMint-AL_2025-01-27-3.seg485">Tani, dua të flas shkurt lidhur me pozitën time, por edhe me situatën...</seg>
           <vocal type="interruption">
@@ -979,7 +979,7 @@
         <u xml:id="ParlaMint-AL_2025-01-27-3.u105" ana="#chair" who="#AL_PERS_EduardNdreca">
           <seg xml:id="ParlaMint-AL_2025-01-27-3.seg486">Ju lutem, kolegë!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-01-27-3.u106" ana="#regular" who="#AL_PERS_FemiSufaj">
+        <u xml:id="ParlaMint-AL_2025-01-27-3.u106" ana="#guest" who="#AL_PERS_FemiSufaj">
           <seg xml:id="ParlaMint-AL_2025-01-27-3.seg487">Në emër të Drejtorisë së Përgjithshme të Burgjeve unë mendoj se kjo është një nismë jashtëzakonisht pozitive, që e zhbllokon komplet procesin, vetëm se, sipas mendimit tim personal, është pak e vonuar. Në vitin 2017, unë nuk e di se kush ka qenë këtu në Kuvend në Komisionin e Ligjve dhe Komisionin e Sigurisë, ne e kemi ridiskutuar edhe një herë draftin, pasi kërkohej të bëhej një ndryshim, gjithashtu, është ridiskutuar edhe në vitin 2020. Ne kemi pasur atje ekspertë të huaj si Këshillin e Europës, OSBE-në, ka qenë një ekspert britanik, zoti Smith, ku është kërkuar që përcaktimi i regjimit, përcaktimi i sigurisë të jetë në diskrecionin e stafit të burgjeve dhe jo të gjykatave, ndërkohë tani e shikoj si një lajm shumë pozitiv dhe si një mbështetje të madhe këtë gjë.</seg>
           <seg xml:id="ParlaMint-AL_2025-01-27-3.seg488">Unë nuk po flas drejtpërdrejt si një njeri këtu, por po flas me përgjegjësi, dhe po të isha në Komisionin e Sigurisë ose Avokati i Popullit, nuk do të shkoja të shikoja thjesht nëse kanë apo nuk kanë lagështi muret, por do t’i shkoja ministrit të Drejtësisë, pastaj drejtorit të Përgjithshëm, duke u thënë: pse nuk e zbatoni dhe nuk e aplikoni burgun e hapur, sepse është qysh në vitin 1998?</seg>
           <seg xml:id="ParlaMint-AL_2025-01-27-3.seg489">Pra, pikërisht se kanë munguar këto mekanizma.</seg>
@@ -1015,7 +1015,7 @@
           <seg xml:id="ParlaMint-AL_2025-01-27-3.seg504">Faleminderit, zoti Alibeaj!</seg>
           <seg xml:id="ParlaMint-AL_2025-01-27-3.seg505">Fjala për ju, zoti Sufaj.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-01-27-3.u110" ana="#regular" who="#AL_PERS_FemiSufaj">
+        <u xml:id="ParlaMint-AL_2025-01-27-3.u110" ana="#guest" who="#AL_PERS_FemiSufaj">
           <seg xml:id="ParlaMint-AL_2025-01-27-3.seg506">Kam interes të përgjigjem vetëm për pyetjen e parë. Unë i kam 32 vjet vetëm në sistemin e burgjeve, edhe kur ju keni qenë ministër, jam edhe akademik në universitet, i doktoruar, madje jap vlerësimin e rrezikshmërisë, që nuk besoj se e ka ndonjë fakultet tjetër këtë lëndë. Duke e ndierë këtë gjë vazhdimisht kam këmbëngulur te stafet drejtuese, te menaxherët e mi dhe të ministri. Po ju them edhe diçka të fundit...</seg>
           <vocal type="interruption">
             <desc>Ndërhyrje pa mikrofon</desc>

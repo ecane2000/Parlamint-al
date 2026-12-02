@@ -1,0 +1,865 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-11-03-1" xml:lang="sq" ana="#parla.committee.standing #reference">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Ekonominë, Punësimin dhe Financat, 2025-11-03</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Economy, Employment and Finance, 2025-11-03</title>
+        <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_KEPF" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
+        <respStmt>
+          <resp xml:lang="sq">Përgatitur nga</resp>
+          <resp xml:lang="en">Prepared by</resp>
+          <name>ParlaMint-AL</name>
+        </respStmt>
+        <funder>
+          <orgName xml:lang="sq">CLARIN ERIC</orgName>
+          <orgName xml:lang="en">CLARIN ERIC</orgName>
+        </funder>
+      </titleStmt>
+      <editionStmt>
+        <edition>5.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="96" xml:lang="sq">96 fjalime</measure>
+        <measure unit="speeches" quantity="96" xml:lang="en">96 speeches</measure>
+        <measure unit="words" quantity="20471" xml:lang="sq">20471 fjalë</measure>
+        <measure unit="words" quantity="20471" xml:lang="en">20471 words</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>Kuvendi i Shqipërisë; CLARIN ERIC</publisher>
+        <idno type="URI" subtype="handle">http://hdl.handle.net/11356/2004</idno>
+        <availability status="free">
+          <licence>https://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="sq">Ky punim publikohet nën licencën Creative Commons Attribution 4.0 International License (CC BY 4.0).</p>
+          <p xml:lang="en">This work is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).</p>
+        </availability>
+        <date when="2026-08-28">2026-08-28</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title type="main" xml:lang="sq">Procesverbal i Kuvendit të Shqipërisë</title>
+          <idno type="URI">https://kuvendiwebfiles.blob.core.windows.net/webfiles/202511201507276288Procesverbal KEPF - 3.11.2025.pdf</idno>
+          <date when="2025-11-03">2025-11-03</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="sq">ParlaMint-AL: korpus i krahasueshëm i seancave parlamentare, i përputhshëm me ParlaMint v5.</p>
+        <p xml:lang="en">ParlaMint-AL: comparable parliamentary corpus of Albania, conforming to ParlaMint v5.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="text" occurs="1" />
+          <tagUsage gi="body" occurs="1" />
+          <tagUsage gi="div" occurs="1" />
+          <tagUsage gi="note" occurs="1" />
+          <tagUsage gi="u" occurs="96" />
+          <tagUsage gi="seg" occurs="488" />
+          <tagUsage gi="vocal" occurs="32" />
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="address">Kuvendi i Shqipërisë</name>
+          <name type="city">Tiranë</name>
+          <name type="country" key="AL">Albania</name>
+          <date when="2025-11-03">2025-11-03</date>
+        </setting>
+      </settingDesc>
+      <langUsage>
+        <language ident="sq" xml:lang="sq">shqip</language>
+        <language ident="en" xml:lang="en">English</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-08-28">: Initial conversion to ParlaMint 5.0 TEI XML.<name>ParlaMint-AL</name></change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#reference">
+    <body>
+      <div type="debateSection">
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u1" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg1">Mirëdita!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg2">Fillojmë mbledhjen e Komisionit për Ekonominë, Punësimin dhe Financat.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg3">Siç e keni marrë në formë elektronike, sot në rendi i ditës kemi tri akte normative: aktin normativ nr. 7, datë 1.10. 2025 “Për disa ndryshime dhe shtesa në ligjin nr. 8402, datë 10.9.1998 “Për kontrollin dhe disiplinimin e punimeve të ndërtimit””, i ndryshuar; aktin normativ nr. 9, datë 1.10.2025 “Për disa shtesa dhe ndryshime në ligjin nr. 9780, datë 16.7.2007 “Për inspektimin dhe mbrojtjen e territorit nga ndërtimet e kundërligjshme””, i ndryshuar”, si dhe aktin normativ nr. 10, datë 8.10.2025 “Për disa ndryshime dhe shtesa në ligjin nr.115/2024 “Për buxhetin e vitit 2025”, i ndryshuar”.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg4">Dy çështjet e para të rendit të ditës, që kanë të bëjnë më aktet normative nr. 7 dhe nr. 9, për të cilat jemi komisioni për dhënie mendimi, do t’i trajtojmë bashkërisht në mënyrë të përmbledhur, sepse çështja është e njëjtë për të dyja aktet normative, por do të miratohen veç e veç.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg5">Ndërkohë, për të bërë këtë diskutim kemi ftuar: zonjën Enkelejda Muçaj, zëvendësministre e Infrastrukturës dhe Energjisë; zonjën Anisa Gjondedaj, drejtoreshë e Programit të Standardizimit dhe Harmonizimit të Kuadrit Rregullator; zonjën Ledia Muraka, zëvendësdrejtoreshë e Përgjithshme e Agjencisë Kombëtare të Planifikimit të Territorit; zonjën Adelaida Rroka, drejtoreshë e Përgjithshme e Agjencisë së Zhvillimit të Territorit; zonjën Alisa Ramollari, drejtore Juridike e Agjencisë së Zhvillimit të Territorit, ndërsa nga Ministria e Financave kemi ftuar zotin Gentian Opre, drejtor i Analizës dhe i Programimit Buxhetor. Do të na bashkohen pak më vonë zoti Juljan Hodaj, zëvendësministër i Punëve të Brendshme, zoti Aldi Dekavelli, drejtor Juridik në Ministrinë e Punëve të Brendshme, dhe zonja Eliona Doçi, drejtoreshë Juridike në IKMT.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg6">Relator për të dyja këto çështje kemi zotin Adi Qose.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg7">Pas prezantimit të zonjës Enkelejda Muçaj, zoti Qose do të ketë fjalën dhe më pas do të kalojmë në pyetje dhe diskutime.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg8">Zonja Muçaj fjala për ju.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u2" ana="#regular" who="#AL_PERS_EnkelejdaMuçaj">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg9">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg10">E nderuar kryetare,</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg11">Të nderuar deputetë,</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg12">Faleminderit që na jepni mundësinë për të diskutuar aktin normativ nr. 7, datë 1.10.2025 “Për disa ndryshime dhe shtesa në ligjin nr. 8402, datë 10.9.1998 “Për kontrollin dhe disiplinimin e punimeve të ndërtimit””, i ndryshuar”.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg13">Ky akt është hartuar në kushtet e një situate, e cila ka vetëm një fenomenologji të zhvillimit të territorit, sidomos të aktivitetit që ka ndodhur në territorin e Republikës së Shqipërisë me intensitet të tillë, që ka cenuar, në këndvështrimin e qeverisë, në mënyrë të ndjeshme interesin publik, mjedisin urban dhe funksionimin normal të hapësirave të përbashkëta.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg14">Në këtë kuptim, ndërhyrja që ne kemi paraqitur sot është pjesë e një pakete jo vetëm për kontrollin dhe disiplinimin e punimeve të ndërtimit, por edhe masave të tjera, që janë marrë për të kontrolluar ndërhyrjen në hapësirën publike dhe harmonizuar interesat e subjekteve private që marrin përsipër, dhe, mbi bazën e lejeve ekzistuese, zhvillojnë, ndërtojnë pasuri të paluajtshme; apo të gjitha ato subjekte të tjera, të cilat, pa asnjë leje, pa asnjë autorizim, në mënyrë të hapur, ushtrojnë veprimtari ndërtimit, pra pa asnjë bazë ligjore. Pra, kjo ndërhyrje është bërë duke pasur parasysh interesin e publikut, qoftë të atyre që janë bashkëpronarë të ndërtesave ekzistuese sot, në të drejtën që ata kanë, pikërisht për të pasur një mundësi, certifikim dhe garantim nga ligji, në mënyrë që lejet e ndërtimit, të cilat jepen për hapësira, të cilat ata qëmtojnë t’i blejnë, pra ata qëmtojnë t’i kenë si pasuri nesër, të mund të jenë të përputhura me lejen e zhvillimit dhe ndërtimit të dhënë, sipas rastit, nga autoritetet qendrore apo vendore të urbanistikës, sidomos për mbrojtjen dhe harmonizimin ndërmjet këtyre dy interesave, në shërbim të parandalimit të kësaj veprimtarie të paligjshme, e cila sjell pasoja shumë të rënda nesër kundrejt palëve të cenuara, pra qoftë të subjektit privat, i cili ka investuar përtej lejeve apo pa leje, duke e bërë atë vlerë ekonomike null and void. Pra, kemi të bëjmë me vlera ekonomike të hedhura në territor, për shkak të një vullneti të cenuar nga subjektet private, të cilat e ushtrojnë këtë veprimtari në territor, duke sjellë një dëm ekonomik shumë të madh për ato subjekte, sidomos duke cenuar interesin e qytetarëve dhe shtetasve shqiptarë, të cilët, në mungesë të këtyre garancive shtetligjore, të cilat ne i kemi dhënë me aktin normativ, e kanë të pamundur të kurojnë vlefshmërinë dhe përputhshmërinë e akteve ligjore që ata lidhin për blerjen e njësive tregtare apo të banimit në ambientet që po ndërtohen, duke sjellë më pas mosmarrëveshje të pafundme para gjykatave, pra në rrugë administrative apo në gjyqësor, me pasoja të parikuperueshme për të gjitha palët në këtë proces.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg15">Këtu ndërhyn qeveria, e cila, pasi ka verifikuar një situatë, që ka ardhur me një intensitet shumë të lartë të paligjshmërisë në vetvete, por sidomos me qëllimin për të ndalur hemorragjinë që po ndodh çdo orë, çdo minutë, për shkak të një veprimtarie të pakontrolluar nga vetë subjektet ndërtuese, ka dhënë disa garanci shumë të rëndësishme për kontrollin e të gjitha fazave të ndërtimit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg16">Kemi një detajim të tri fazave kryesore të ndërtimit. Në këtë kuptim, përfshirjen e rolit të arkitektit në njësinë e grupit të mbikëqyrësve, pra, përveç mbikëqyrësit, i cili njihet si rol në legjislacionin aktual për kontrollin dhe disiplinimin e punimeve të ndërtimit, futet arkitekti, nëpërmjet ndërhyrjes së përcaktuar në nenin 10.1 “Fazat e kontrollit”. Gjithashtu, arkitekti do të duhet të hartojë raporte kontrolli të detajuara, të cilat u dërgohen autoriteteve që kanë lëshuar lejen e ndërtimit apo atyre që inspektojnë lejet e ndërtimit në njësinë vendore, por edhe pranë sekretariatit teknik të KKTU-së, duke koordinuar veprimet, në mënyrë që të kemi evitim dhe parandalim të kryerjes së veprimeve, të cilat janë cenuese.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg17">Gjithashtu, kemi një detyrim për lëshimin e një dokumenti të ri, që është certifikata e përdorimit. Pra, pas fazës së kolaudimit, kemi parashikimin e certifikatës së përdorimit, e cila, pasi janë mbaruar dhe janë kryer të gjitha njoftimet, janë lëshuar aktet e kontrollit, verifikuar ato nga njësitë e qeverisjes vendore, nëpërmjet autoritetit të inspektimit, vetëm atëherë mund të jepet certifikata e përdorimit të objektit, duke garantuar në këtë mënyrë një fazë tjetër: pamundësinë e lidhjes së energjisë dhe ujësjellës-kanalizimeve të të gjitha objekteve të ndërtimit në Republikën e Shqipërisë. Pra, nuk do të lëshohen dhe nënshkruhen kontratat e lidhjes me energjinë elektrike dhe të ujësjellës-kanalizimet pa u marrë certifikata e përdorimit, duke krijuar kështu një pengesë ekstra në të gjithë procesin e kontrollit dhe disiplinimit të punimeve.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg18">Të nderuar, do të kemi një bashkërendim dhe vendosje të një roli kontrollues edhe te sekretariati teknik i Agjencisë Shtetërore për Zhvillimin e Territorit, pra një rol inspektues, por më të fuqizuar, në lidhje me inspektimin dhe kontrollin për të gjitha lejet, të cilat janë lëshuar nga KKTU-ja, në koordinim me rolin që marrin njësitë e qeverisjes vendore, të cilat kanë detyrimin për të kontrolluar dhe për të raportuar në sistemin “e-Leje”, pra jo vetëm subjekti që ndërton apo zhvillon objektin, por nevoja për të ndërhyrë në të tria fazat e ndërtimit të projektit, dhe e para është faza e karabinasë, ose niveli zero. Që në këtë moment duhet të ketë një fazë kontrolli të detyruar, që regjistrohet, kontrollohet dhe depozitohet pranë AZHT-së. Po ashtu është faza e instalimeve elektrike, të telekomunikacionit, pra të gjitha utilitetet brenda ndërtesës, që shërbehet me një fazë kontrolli të dedikuar. Faza përfundimtare ka të bëjë me fasadën, e cila i njoftohet sekretariatit teknik të KKTU-së, në mënyrë që të bëhet kontrolli përpara se të lëshohet certifikata e përdorimit për çdo objekt.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg19">Siç e vëmë re në mënyrë të qartë, këto mjete janë për të mundësuar një ndërhyrje më të madhe të autoriteteve shtetërore gjatë të gjitha fazave të ndërtimit të një objekti, ku një rol shtesë është ai i arkitektit, i cili do të mundësojë raportet e përputhshmërisë ndërmjet projektit arkitektonik dhe atij që, në fakt, po zbatohet nga ndërtuesi, përveç rolit të mbikëqyrësit të punimeve, që e sheh nga pikëpamja civile ndërtimore. Mbi të gjitha, duhet një bashkërendim i rolit që ka sekretariati teknik i KKTU-së në kontrollin e të gjitha fazave të ndërtimit, duke mos mundësuar vajtjen në shkallën tjetër, pa pasur certifikimin e organeve të kontrollit. Kjo jep më tepër garanci për vetë subjektet private që ndërtojnë, por sidomos për përfituesit e fundit, që janë konsumatorët, blerësit e këtyre ndërtesave në këto objekte ndërtimi.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg20">Ky akt në vetvete nuk parashikon, nuk ka efekte financiare në buxhetin e shtetit, pasi strukturat sa i përket çështjes së kontrollit dhe inspektimit, qoftë në njësitë e qeverisjes vendore, qoftë dhe në nivel qendror pranë sekretariatit teknik janë tashmë të ndërtuara, përveç përmbushjes së kapaciteteve në përputhje me planet që do të kenë këto njësi, në mënyrë që për çdo leje ndërtimi të lëshuar të bëhet kontrolli përkatës për të gjitha fazat.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg21">Ndërkohë, nga ana tjetër, Ministria e Infrastrukturës dhe Energjisë e ka paraqitur këtë akt në rolin e ministrisë përgjegjëse për zhvillimin e territorit. Sigurisht, për zbatimin e këtij akti do të jenë të përfshira të gjitha ato organe që merren qoftë me planifikimin dhe zhvillimin e territorit, qoftë sa i përket çështjes së lëshimit të lejeve të zhvillimit dhe të ndërtimit, kontrollit dhe funksioneve të reja kontrolluese, që i jepen sekretariatit teknik të KKTU-së, dhe të gjitha atyre njësive, që kanë të bëjnë me inspektimin dhe kontrollin e territorit, duke përcaktuar detyra të sakta, të ndërvarura dhe të koordinuara, në mënyrë që të kemi një ekspoze dhe një aktivitet, i cili siguron që çdo fazë e procesit nuk tejkalon dhe nuk cenon parametra të autorizuara nga ligji. Kur ato janë totalisht në shkelje të këtyre parametrave të përcaktuara nga ligji, patjetër legjislacioni plotësues do të mund të sigurojë që të ketë një rregullim të pasojave të jashtëzakonshme që ndodhin në territorin e Republikës së Shqipërisë dhe, mbi të gjitha, krijimin e një balancimi ndërmjet interesave të subjekteve private, shtetasve shqiptarë dhe kërkesave që ka rregullimi urbanistik.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg22">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u3" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg23">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg24">Ne këtu në komision po bënim edhe një reflektim për këtë akt normativ, meqë nuk ka lidhje direkte me komisionin tonë, sepse nuk ka efekte financiare, pyetja ishte: pse erdhi tek ne?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg25">Unë besoj se akti nr. 9, me të cilin do të njihemi më pas, meqenëse aktet shqyrtohen së bashku, mund të ketë efekt financiare. Kështu që, kjo është arsyeja pse kemi për diskutim edhe aktin nr. 7.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg26">Ne kemi caktuar relator të kësaj çështjeje zotin Adi Qose.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg27">Kështu që, fjalën e ka relatori.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg28">Ministria e Brendshme do të na bashkohet pas pak minutash, sepse janë te Komisioni i Infrastrukturës dhe Burimeve Natyrore.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u4" ana="#regular" who="#AL_PERS_AdiQose">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg29">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg30">Falënderoj, zëvendësministren, për prezantimin e aktit normativ!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg31">Unë do të mundohem shkurt të përshkruaj qëllimin, përmbajtjen dhe efektet që ka ky akt normativ.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg32">Akti normativ nr. 7 vitit 2025 synon të përforcojë kontrollin dhe disiplinimin e punimeve ndërtimore, veçanërisht në parandalimin e ndërtimeve pa lej. Ky akt, në përputhje me nenin 101 të Kushtetutës, i është dërguar Kuvendit nga Këshilli i Ministrave për shqyrtim.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg33">Sipas relacionit zyrtar, ndryshimet e propozuara kanë karakter urgjent dhe të përkohshëm, si masë ndërhyrjeje e menjëhershme në rregullimin e territorit. Akti përcakton një kornizë të përkohshme ligjore, deri në miratimin e reformave më të gjera, duke siguruar zbatimin efektiv të masave për mbrojtjen e territorit dhe rritjen e përngjashmërisë së aktorëve ndërtimorë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg34">Dokumenti përmban edhe një relacion shoqërues zyrtar, sipas kërkesave të Rregullores së Kuvendit, që trajton bazën ligjore dhe arsyetimin publik të nismës. Akti përmban ndryshime të rëndësishme në legjislacionin ekzistues të ndërtimit, veçanërisht në ligjin nr. 8402 të vitit 1998 “Për kontrollin dhe disiplinimin e punimeve të ndërtimit”.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg35">Ndryshimet kryesore përfshijnë përshkallëzimin e gjobave financiare për ndërtimet pa leje, krijimin e mekanizmave të rinj inspektuese dhe komisioneve për monitorimin e zbatimit të planeve të zhvillimit, si dhe masat për pezullimin e lejeve për subjektet shkelëse. Ndërkohë, krijohet regjistri kombëtar i lejeve të zhvillimit të ndërtimit elektronik, ku do të regjistrohen të gjitha lejet e lëshuara për herë të parë, parashikohet edhe mundësia e përfshirjes në listën e zezë të bizneseve ose individëve, që shkelin rregullat e ndërtimit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg36">Gjithashtu, akti shfuqizon fuqinë pezulluese të ankimimit, duke përcaktuar se çfarëdo ankimi administrativ apo gjyqësor, nuk ndalon ekzekutimin e vendimeve të autoriteteve për shembjen apo konfiskimin e ndërtimeve të paligjshme.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg37">Të gjitha këto dispozita bëjnë pjesë në kuadrin e përpjekjes për të siguruar një zbatim më të rreptë të legjislacionit ekzistues në fushën e ndërtimit dhe zhvillimit urban. Nisma synon forcimin e sundimit të ligjit dhe mbarëvajtjen e procesit ndërtimor në interes publik, duke ashpërsuar dënime dhe duke hequr mundësinë e bllokimit të vendimeve përmes ankimimeve. Pritet të ulet niveli i ndërtimeve të paligjshme, të rritet mbrojtja e pronës publike dhe e ambientit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg38">Theksohet se masat e parashikuara janë strikte, por proporcionale, të orientuara nga interesi publik për siguri dhe rend urban.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg39">Nga vlerësimi i buxhetor, rezulton se ky akt nuk krijon detyrime të reja financiare për shtetin dhe nuk kërkon fonde shtesë në buxhetin e miratuar.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg40">Ndryshimet kanë karakter kryesisht organizativ dhe funksional, që synojnë përmirësimin e procedurave ekzistuese të ekspertimit dhe përdorimit më efikas të kapaciteteve administrative. Në këtë mënyrë efikasiteti i administratës vendore dhe qendrore në zonat urbane do të rritet, pa rritur shpenzimet shtetërore.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg41">Për qytetarët dhe komunitet ligji do të sjellë një mjedis ndërtimi më të qartë dhe më të ligjshëm. Banorët përfitojnë nga kthimi i hapësirave publike dhe siguria, që ndërtesat do të përmbushin standardet ligjore. Investitorët ligjorë përfitojnë nga krijimi i kushteve të garantuara për investime, pasi synimi është të shmangen abuzimet dhe korrupsioni në sektorin e ndërtimit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg42">Me heqjen e efektit pezullues të ankesave të ankesave, vendimet për prishje objektesh të paligjshme do të zbatohen pa vonesa, duke rritur efikasitetin administrativ. Në raportin e propozuar theksohet se ky akt do të përforcojë transparencën dhe llogaridhënien në sektorin e zhvillimit territorial, duke i ofruar publikut me shumë siguri juridike dhe sundim të drejtë të ligjit në fushën e veprimit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg43">Mendoj se ky akt është shumë i rëndësishëm dhe do t’u kërkoj kolegëve votimin e tij.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg44">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u5" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg45">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg46">Kalojmë te pyetjet dhe diskutimet.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg47">Kush e do fjalën?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg48">Zoti Bozdo, zoti Haxhinasto.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u6" ana="#regular" who="#AL_PERS_EnnoBozdo">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg49">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg50">Zonja zëvendësministre, së pari, po na sillni një akt normativ, sepse, sipas jush, jemi në kushtet e emergjencës. Çfarë emergjence është kjo: natyrore, tërmet, zjarr? Sepse nuk më rezulton ndonjëherë, asnjëherë statistikisht, që të kemi emergjencë të ndërtimeve pa leje. Nuk ka emergjencë të ndërtimeve pa leje. Nuk është forcë maxhore ndërtimi pa leje, që ju na sillni akt normativ tjetër. Nëse keni dështuar ju personalisht, institucioni që ju drejtoni dhe të gjitha institucionet e tjera në kontrollin e territorit, kjo është histori tjetër. Dhe ju keni dështuar.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg51">Fatkeqësia e kësaj situate është: ju keni dështuar jo sepse nuk keni pasur mundësi ta bëni dot punën tuaj, por keni dështuar sepse keni shkelur syrin për të gjitha ndërtimet pa leje në Republikën e Shqipërisë. Territori i Republikës së Shqipërisë është shkatërruar nga ndërtimet pa leje dhe jo vetëm nga ndërtimet pa leje, por nga ndërtime, të cilat ka pallate në mes të Tiranës, që mbijnë pa pritur dhe pa kujtuar, si ai që zbuloi pa dashje zëvendëskryeministrja juaj dy vjet më parë, në të gjitha zonat bregdetare apo turistike keni shtesa. Kjo nuk është emergjencë kombëtare.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg52">Kjo nuk ka lidhje fare me emergjencën kombëtare. Ky është një dështim i programuar. Keni mbyllur sytë në këmbim të votave dhe tani jeni në situatën që nuk keni se çfarë t’i bëni.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg53">Vini këtu me akt normativ, që nuk ka absolutisht, sepse, që ka 30 ditë, në mos gaboj, që është firmosur, pra efektin pothuajse e ka kryer, duke mos lejuar ndryshimin e ligjit dhe të një debati shumë të rëndësishëm, që duhet të jetë debat parlamentar, që ka lidhje me kontrollin e Parlamentit, por ka lidhje edhe me atë që në thelb është kjo: rrëmbimi i kompetencave të pushtetit vendor, centralizmi i tyre, drejt zyrës së Kryeministrit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg54">Pra, çfarë është kjo histori e aktit normativ? Çfarë emergjence kaq të madhe kemi? Dëmi është bërë. I zgjidhni kollaj ju. I fusni buldozerin, siç ndodhi në Theth, që kapi të thatin dhe të nomin bashkë, apo ndërhyni me këto historitë e tjera.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg55">Strukturat e pushtetit vendor kanë mbyllur sytë, kanë shkelur sytë, u kanë dhënë fjalën njerëzve të ndërtojnë në këmbim të votave, njerëzit kanë ndërtuar në këmbim të votave dhe pas zgjedhjeve vini këtu me akt normativ për të rikthyer moscenueshmërinë e territorit. Nuk shkon, është totalisht e papranueshme.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg56">Nëse do të ishte një emergjencë natyrore, e kuptoj, por emergjencë nga ndërtimet pa leje?!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg57">Nuk ka ndodhur ndonjëherë në histori kjo gjë. Kjo është një histori e puqjes bashkë të korrupsionit, neglizhencës, e çdo këmbimi për favore elektorale, të cilën doni ta sistemoni këtë gjë me akt normativ. Nuk qëndron akti normativ për çfarë ka ndodhur keq në këtë vend, nën qeverisjen edhe të institucionit që ju jeni.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg58">Kjo gjë ka nevojë për një debat të pastër, të mirëfilltë parlamentar. Kontrolli i territorit është shkatërruar. Institucionet përkatëse janë të korruptuara. Inspektoratet vendore janë të korruptuara, policia është e korruptuar, se ndryshe nuk ka mundësi të ndodhnin gjithë këto gjera.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg59">Korrupsioni nuk ka qenë vetëm për para, për fat të keq, ka qenë për këmbime dhe favore elektorale.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg60">Do të desha shumë të dëgjoja shpjegimin tuaj për emergjencën e tmerrshme të aktit normativ që propozoni këtë gjë.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u7" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg61">Zoti Haxhinasto, fjala për ju, pastaj ia kalojmë ministrisë.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u8" ana="#regular" who="#AL_PERS_EdmondHaxhinasto">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg62">Faleminderit, kryetare!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg63">Faleminderit ekipit për shpjegimin!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg64">Së pari, unë mendoj se ky komision është shumë relevant për të diskutuar një akt të tillë, sepse ne duhet ta shtrijmë vëmendjen dhe ndjeshmërinë tonë, përtej faktit nëse ka impakt në buxhetin e shtetit apo jo, pra ka kosto shtesë. Në qoftë se një akt ka kosto shtesë mbi biznesin, dhe ky është rasti, sepse do të punësohen njerëz të tjerë për të përgatitur dhe për të monitoruar ndërtimin, mendoj se duhet të jetë objekt i punës së këtij komisioni.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg65">Së dyti, u bashkohem vlerësimeve të kolegut Bozdo për mungesën e emergjencës për këtë akt normativ, sepse, në qoftë se do të shtrihemi pak në kohë, do të shohim se çështja e ndërtimeve pa leje është diçka pandemike në Shqipëri dhe, fatkeqësisht, nuk ka qenë vullneti i duhur për ta dekurajuar këtë fenomen. Në qoftë se do të shohim edhe historinë e ligjeve për legalizimet, ka qenë një absurd i madh (ju e dini shumë mirë, se duhet ta keni parë historikun), se, në momentin kur është bërë zgjatja e veprimit të ligjit për legalizimet, janë dyfishuar ndërtimet pa leje. Pra, ne kemi krijuar hapësira vazhdimisht ose dyer për ndërtimet pa leje. Kështu që arsyet e vërteta janë pikërisht ato.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg66">Unë mendoj se arsyeja kryesore është që i gjithë sistemi i monitorimit të territorit, i kontrollit të territorit, i zhvillimit të tij ka probleme dhe mangësi shumë serioze, dhe kjo nuk zgjidhet aspak me një mënyrë reaktive, siç është kjo, por mendoj se mënyrat se si duhet vepruar duhet të jenë proaktive.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg67">Tashmë, pas një eksperience shumë të gjatë në këtë sektor, ju duhet ta dini se cilat metoda funksionojnë dhe cilat nuk funksionojë, dhe këto duhet të sanksionohen në ligj, nuk mund të jenë me veprim të përkohshëm 40 apo 45 ditë, siç i kanë aktet normative. Mendoj se këtu duhet të fokusohemi, se cilat janë ato metoda që dekurajojnë ndërtimet pa leje dhe cilat janë ato metoda që detyrojnë kompanitë, operatorët, ndërtuesit, zhvilluesit që t’u përshtaten, t’u përmbahen lejeve përkatëse.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg68">Ajo që ndodhi me ndërtimet... zoti Bozdo përmendi Thethin, por ndodhën edhe në mes të Tiranës shkatërrime që kishin vlera të jashtëzakonshme monetare. Patjetër që hapësirat publike janë tepër të rëndësishme, por nuk duhej të ishin lejuar që të bëheshin, sepse e dinin shumë mirë mekanizmin si funksiononte. Unë mendoj se vëmendja duhet të jetë te këta mekanizma, te përgjegjësia e atyre që kanë shkelur detyrën, që u kanë krijuar hapësirë operatorëve privatë dhe bizneseve për të ndërtuar, dhe pastaj jo vetëm që ua shkatërrojnë investimin, por edhe i penalizojnë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg69">Për mendimin tim, ky akt është i panevojshëm, duhet të jetë më serioz, duhet bërë ndryshimi përkatës ligjor. Ju vetë duhet të jeni më të qartë, më transparentë dhe më efikasë sa u takon mënyrave dhe elementeve që dekurajojnë ndërtimet pa leje në Shqipëri.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg70">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u9" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg71">Faleminderit, zoti Haxhinasto!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg72">Para se t’ua jap fjalën përfaqësuesve të ministrisë për të na bërë shpjegimet, dua të shtoj se pjesa e filozofisë së kësaj qeverie dhe e qeverisjes është: një shtet më funksional dhe një territor më i kontrolluar. Nga pikëpamja e aktit normativ, nëse mund ta vendosim në kontekst politik, kjo është një shprehje e qeverisjes së përgjegjshme dhe rendit institucional, sepse tregon se qeveria nuk e sheh territorin si hapësirë pa zot, por si hapësirë publike që duhet ruajtur dhe administruar me kujdes dhe ligjshmëri.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg73">Në këtë këndvështrim, edhe aktet normative që vijnë për këtë çështje (janë tri dhe lidhen me tri ligje të ndryshme), kanë ardhur si paketë dhe diskutohen në komisionet përgjegjëse. Unë kam detyrë kryesore të tregoj se përgjegjshmëria e qeverisë është që të ketë një kontroll më të mirë të territorit dhe të lejojë zhvillimin e hapësirave publike mbi bazën e ëndrrës mbi të cilën ne votuam: Shqipëria në 2030-n në BE.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg74">Zonja Muçaj, fjala për ju, në lidhje me këto diskutime.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u10" ana="#regular" who="#AL_PERS_EnkelejdaMuçaj">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg75">Faleminderit, kryetare!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg76">Faleminderit, zoti Bozdo dhe zoti Haxhinasto për pyetjet tuaja!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg77">Në fakt, çështja kryesore që ju ngrini, ka të bëjë me çështjen e emergjencës. Në mënyrë të qartë, për çfarë ka ndodhur dhe po ndodh në territorin e Republikës së Shqipërisë, qeveria ka konsideruar se, për shkak të intensitetit dhe verifikimeve që janë bërë në lidhje vetëm me lejet e ndërtimit, të cilat janë lëshuar nga organet qendrore, pra në nivel qendror dhe vendor në territor, për një periudhë shumë të shkurtër kohe, vetëm gjatë verës së këtij viti, ka pasur një rritje të intensitetit të kësaj veprimtarie të paligjshme në terren, e cila ndërkohë, pikërisht në emër të... Do të doja të ritheksoja atë që kryetarja e tha me shumë elokuencë: përgjegjshmërinë që ka qeveria shqiptare për të mos vendosur të dyja grupet e interesit, shumë të mëdha, që preken nga kjo histori, që janë subjektet private, individë apo subjekte juridike, të cilat ndërmarrin veprime për ndërtime totalisht të paligjshme apo në shkelje të lejeve të ndërtimit për t’jua përdorur dhe vendosur përpara si një barrierë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg78">Në fakt, në ligjin “Për kontrollin dhe disiplinimin e punimeve të ndërtimit” ne kemi vendosur pikërisht mekanizmin (do të doja ta theksoja këtë gjë), pra qeveria ka marrë përsipër të thotë: ky është mekanizmi i kontrollit në faza dhe i njoftimeve që duhet të bësh jo vetëm pranë autoriteteve vendore, por këtë herë edhe pranë sekretariatit teknik të KKTU-së, që në këtë rast kompleton dhe përcakton në lidhje me lejet e veta të gjithë këtë veprimtari të kontrollit të detajuar për çdo fazë tashmë. Pra, nuk do të ketë kalim në faza të tjera të miratimit pa u kontrolluar përputhshmëria e akteve të lëshuara me zbatimin.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg79">Në këtë kuptim, të nderuar, mekanizmi dhe emergjenca janë evidente. Madje, deputeti Haxhinasto, me të drejtë, tha se kemi të bëjmë me një situatë pandemike, e cila ndërkohë, në momentet kur në 3 muaj të fundit është intensifikuar në një mënyrë e cila është e pakontrollueshme, për më tepër, do të mund të sjellë pasoja që po provohen të jenë shumë të rënda për vetë subjektet private.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg80">Pra, një subjekt, i cili ndërton në mënyrë të paligjshme në Republikën e Shqipërisë, tashmë edhe me mekanizmin e cilësuar dhe të përforcuar në këto akte normative, do të duhet të dijë prej tani se, çfarëdolloj veprimtarie që do të kryejë, është në cenim të interesit publik. Po flasim për cenim të parametrave kushtetues. E drejta e veprimtarisë private në Republikën e Shqipërisë nuk ka limit, ajo limitohet nga interesi publik i atyre që fitojnë interesa, por edhe zhvillimi urbanistik në territor, pasi qytetarët kanë të drejtë të jetojnë në një ambient të rregulluar dhe të orientuar mbi bazën e lejeve të dhëna dhe të certifikuara nga autoritetet kompetente në Shqipëri.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg81">Pra, ky është momenti në të cilin emergjenca u bë pikërisht për të ndaluar hemorragjinë në raport me pasojën, të nderuar. Emergjenca e ndërhyrjes ishte për të ndaluar dhe për t’u thënë të gjithëve: nëse do të vijoni, mbi bazën e këtyre kritereve, ta ushtroni këtë veprimtari, po jua themi...</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg82">Unë shpresoj se kjo do të sjellë një lloj pengese, një parandalim, pra është për të parandaluar veprimtarinë e paligjshme dhe për të kufizuar pasojat që mund të lindin për entitete private, të cilat, pa pasur një informacion, pa qenë të detyruara të dinë se si është organizuar legjislacioni në Republikën e Shqipërisë, shkojnë dhe blejnë mbi bazën e një letre, mbi bazën e një fjale, hedhin para për t’i blerë këto njësi, të cilat nesër mund të jenë pjesë e sanksioneve. Në këtë kuptim, kemi të bëjmë me një ndërhyrje, që provon përgjegjshmërinë në raport me të gjitha këto palë, duke pasur parasysh se legjislacioni dhe mekanizmi ekzistues, i cili ndërkohë është në fuqi (kemi një legjislacion ekzistues, i cili është përmirësuar herë pas here), nuk po funksionon. Patjetër, në lidhje me kriteret e këtij ligji që ne po vendosim, për të cilat nuk e di se për çfarë mund të debatohet, për faktin që ne duam edhe një arkitekt që të na japë përputhshmërinë me projektin e tij gjatë ndërtimit, mund të debatojmë, por mendoj se të gjithë janë dakord që arkitekti duhet të jetë pjesë e kontrollit dhe të japë në informacion më shumë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg83">Çfarë mund të ishte pjesë e debatit, në qoftë se ne themi se do të kemi faza kontrolli të raportuara dhe të njoftuara,, për të cilat njësitë e qeverisjes vendore dhe pjesa e sekretariatit teknik në KKTU të marrë rolin e vet të përforcuar kontrollues? Çfarë do të ishte, nëse unë do të them në mënyrë shumë të shpejtë se nuk ka lidhje të kontratave për utilitete, nuk ka lidhje të kontratave të njësive, të cilat ndërkohë cenojnë këto parime të përcaktuara në këtë akt, që të gjithë ndërtuesve t’u bëhet e pamundur futja në marrëdhënie tregtare me qytetarët, duke u dhënë atyre idenë, vizionin se ata mund ta përdorin një njësi nesër, pra duke mbyllur çfarëdolloj shtegu, në leximin tonë më të mirë, që të ketë mundësi deterrence?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg84">Pra, parandalimi, që po ta lëmë apo po ta linim në një procedurë normale legjislative, në këndvështrimin tonë, se mund të mos jemi dy mijë për mijë dakord në lidhje me faktin se mund të kishim qenë pjesë... Ne mendojmë se është në interes të qytetarëve dhe të subjekteve juridike të Republikës së Shqipërisë, të ndalojnë dhe, nëpërmjet këtyre instrumenteve, t’i bëjmë ata ta mendojnë 3 herë, në qoftë se e kanë menduar 1 herë, përpara se të vënë një tullë apo të bëjnë një investim shtesë, i cili do të bëhet automatikisht dëm për ta, pasi ose do të konfiskohet, ose do të prishet.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg85">Në këtë kuptim, ne kemi përgjegjësi edhe ndaj shkelësve, nëse mund ta themi kështu. Pra, po veprojmë në një mënyrë, e cila mund të na cenojë dhe të na japë një kosto paraprake në raport me procesin legjislativ normal, por na jep një vlerë në raport me qytetarët shqiptarë, investitorë ose përfitues të ndërtimeve, që nesër mund të jetë katastrofë për të dyja palët në vetvete. Ky është qëndrimi ynë, pra mendimi më i mirë që kemi konceptuar për t’i thënë “stop” këtij procesi të pasojës, duke dashur ta reflektojmë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg86">Pra, emergjenca ka të bëjë me evitimin, kurimin dhe mitigimin në kohë të pasojave, që më pas do të futen në rendin administrativ të zakonshëm, të cilat, nga pjesa administrative, do të shkojnë në gjyqësore dhe do të kemi shumë më tepër kërkesa para gjykatave, para administratës shqiptare, të cilat sot do të bëhen shumë të vështira në kohë, minimalisht, për t’u trajtuar me pasoja të parikuperueshme ndoshta për palët që kanë qenë të përfshira në këto transaksione.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg87">Ky është një akt kthjelltësie, qartësie, ndërhyrjeje në një kohë të tillë, për ta ndaluar, në njëfarë mënyre, atë që mund të jetë pritshmëria se “unë një ditë edhe mund të legalizoj ndonjë gjë”. Pra, në aktin normativ për të cilin jemi duke diskutuar sot, përcaktohet se nuk do të ketë më një fazë të mendimit të dytë ose të tretë, por do të ketë faza kontrolli për të cilat çdo shkelës do të dijë përpara dhe çdo përdorues do të jetë i informuar. Jemi shumë të interesuar që për shtetasit shqiptarë ky akt të jetë i mirënjohur, që ata ta dinë se nuk mund të hyjnë në marrëdhënie të cilat janë të pacertifikuara paraprakisht nga organet shtetërore dhe të mund të informohen, duke evituar problematika dhe mosmarrëveshje shumë të rënda në territor.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg88">Shumë faleminderit për vëmendjen tuaj!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u11" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg89">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg90">Fjalën e ka zoti Kadeli.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg91">Më pas zoti Bozdo.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u12" ana="#regular" who="#AL_PERS_AdmirKadeli">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg92">Faleminderit, kryetare!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg93">Te ky akt normativ nuk arrita të kuptoj: a ka përgjegjësi zhvilluesi për dëmtimin e pronës publike? Ajo që dua të them është se, gjatë zhvillimit të aktivitetit të tij, shumë rrugë apo trotuare zhvilluesi i prish dhe, në fakt, ato ribëhen përsëri me lekët e taksapaguesve dhe zhvilluesi nuk mban përgjegjësi.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg94">Gjithashtu, do të doja të kisha një shpjegim edhe për ndryshimin e pjesshëm të projektit pas miratimit të lejes. Këtë e kam më shumë për entet publike, të cilat gjatë miratimit të lejes mund të kenë nevojë për ndryshime për shkak të vendndodhjes. Kam parasysh këtu veprat e artit, urat e të tjera, pasi gjatë zbatimit të projektit lindin nevoja për ndryshime të pjesshme, që nuk e ndryshojnë strukturën. Ndoshta ky akt normativ duhet ta shpjegojë, për të mos e penguar zhvillimin e ecurisë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg95">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u13" ana="#regular" who="#AL_PERS_EnkelejdaMuçaj">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg96">I nderuar deputet, shumë faleminderit për pyetjen!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg97">Në fakt, ky akt jo vetëm që nuk e ndalon këtë proces, por mundëson, mbi bazë fazash, njoftimin e sekretariatit teknik apo të seksionit të urbanistikës, pra të njësive përkatëse që kanë dhënë lejet, në mënyrë që, në çdo fazë të zhvillimit të projektit, ai që është zhvilluesi dhe investitori, të mund të vijë me informacionin shtesë për shkak të ndryshimeve që mund të kenë ndodhur, siç mund të jenë ato gjeologjike, për shkak të nevojave të reja, për shkak të faktit se është vendosur në kushtet që mund të ndërtohet një objekt, i cili mund të kërkojë edhe ndryshimin e lejes. Nuk preket dinamika e atyre lloj qasjeve për lëshimin apo ndryshimin e lejeve të ndërtimit nëpërmjet aktit normativ, preket vetëm se duhet të ketë fazë njoftimi, kontroll për çdo fazë dhe plotësim, përforcim të mbikëqyrjes, pra se si e ka bërë punën mbikëqyrësi i punimeve që paguhet nga zhvilluesi apo si qëndron dokumentacioni në letër me terrenin; i është shtuar arkitekti, i cili ndërkohë do të certifikojë, se është figurë ligjore dhe do të ketë përgjegjësi, nëse projekti që është miratuar në krye të herës nuk përputhet me projektin e zbatimit, në kuptimin arkitektonik të fjalës.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg98">Do të ketë një fazim dhe kontroll të detyrueshëm të paktën në 3 apo 4 faza, të cilat jua përmenda, pra që nga niveli zero, karabina, të gjitha investimet e brendshme në ndërtim, plus çështjen e fasadave, të cilat do të shënojnë fazën finale të ndërtimit, për ta çuar në kolaudim dhe më pas në certifikatë përdorimi, për ta plotësuar dhe për t’i detajuar të gjitha fazat në mënyrë të tillë që të ketë më vëmendje nga e gjithë trupa e zhvilluesit dhe ndërtuesit në raport me përputhshmërinë e aktit me realitetin.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg99">Pra, ky instrument nuk ndikon, sepse çështja e ndryshimeve mund të lindë për rrethana të zakonshme apo të jashtëzakonshme, dhe për këtë gjë sekretariatet teknike që kanë lëshuar lejet, i marrin ato sipas konsideratave dhe rrethanave, të cilat mund të jenë të pranueshme ose jo; nuk është thënë se do të pranohen ndryshimet, qoftë ky edhe autoriteti publik, nëse autoriteti i lëshimit të lejes nuk e konsideron të përputhur me atë interes që do të realizohet nga zhvilluesi dhe objektivin e tij parësor.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg100">Nuk e di nëse e ezaurova pyetjen.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg101">Sa i përket çështjes së prishjes, është një akt për të cilin është ndërhyrë në mënyrë shumë të qartë, në mënyrë që hapësirat publike të marrin më në fund një status...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg102">Civile, ndjesë!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg103">Faleminderit, deputet!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg104">Si çdo palë civile, pra si çdo palë që ka dëmtuar, organi, i cili ndërkohë është pronar i sipërfaqes së prishur, ka të drejtë, mbi bazë të Kodit Civil, të shkojë dhe të bëjë kërkesë për ndalim dhe për shpërblim.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg105">Për cilin trotuar?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u14" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg106">A mund të jepni një përgjigje më shumë për këtë çështje?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u15" ana="#guest" who="#AL_PERS_AdelajdaRokaj">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg107">Po.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg108">Të paktën për lejet dua t’u referohem, së pari, kompetencave. Në asnjë moment nuk kemi mbivendosje midis pushtetit vendor dhe pushtetit qendror. Ajo çfarë është mirësanksionuar në këtë ligj është ndarja specifikisht, që sekretariati të ketë mundësi të ketë një sy në lejet e veta, pra në lejet që jep Këshilli Kombëtar i Territorit dhe Ujit, kjo për shkak se aktkontrollet kryhen dhe realizohen nga pushteti vendor. Ekzaktësisht, një nga rastet më flagrante (për t’iu përgjigjur zotit Braçe me shumë dashamirësi) është në Vlorë, ku trotuari ka qenë totalisht i dëmtuar dhe i prishur.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg109">Sekretariati, në certifikatën e përdorimit, nuk pranoi të bënte certifikatën e përdorimit të subjektit, bëri refuzimin, pasi në gjendjen fillestare trotuari ka qenë i plotë, i bërë, i saktë, pa dëme, pa gropa dhe pa puseta. Iu kthye përgjigjja për dëmtimin përreth, iu referua materiali IMT-së së Bashkisë së Vlorës, dhe vetëm pasi erdhi përmirësimi me foto i trotuarit, ne rifilluam. Ndaj edhe është kërkuar specifikisht në ligj, që, ndoshta jo në rol aktiv, të hartojmë aktkontrollet, por sekretariati të ketë sy në hartimin e aktkontrolleve për lejet që jep sekretariati.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg110">Kjo është evidente. Në kontrollet që kemi bërë, të paktën gjatë verës, është konstatuar se, kur bëhet rrethimi i kantiereve, dëmtohen trotuaret, rrugët, janë dëmtuar edhe tubacione uji.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg111">Megjithatë, ne kemi marrë në konsideratë ligjin që është në fuqi dhe i kemi referuar, pasi është mirëfillti e pastër në Kodin Penal, bazuar edhe në ndryshimet që ne kemi propozuar. Paketa prek një sërë ligjesh, ndaj është reflektuar gjetja e zgjidhjes pikërisht për raste të tilla, kur kemi dëmtim të pronës publike dhe jo më të hapësirave, pasi trotuaret, rrugëkalimet e të tjera janë pronë publike.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg112">Për t’ju dhënë përgjigje: po, është marrë në konsideratë dhe do t’i ngarkohet ndërtuesit që bën punime të bëjë edhe riparimet, sepse në të kundërt nuk do të ketë certifikim edhe për ndërtuesin.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u16" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg113">A ka pyetje të tjera?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg114">Po, zoti Bozdo.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u17" ana="#regular" who="#AL_PERS_EnnoBozdo">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg115">Faleminderit, zonja kryetare!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg116">Unë nuk mora përgjigje për çështjet e emergjencës, sepse vetëm emergjencë nuk ka këtu.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg117">Këtu është një situatë e dalë jashtë kontrollit, por emergjencë nuk ka. Ndërtimet pa leje kanë dalë jashtë kontrollit jo për çështje të mundësisë së kontrollit të tyre. Pushteti vendor është i aftë mjaftueshmërisht për atë që do, që, kur ngre një tendë, të vijë menjëherë Policia Bashkiake, siç ndodh në Tiranë, por kur ndërtohet një pallat nga dikush që është afër me pushtetin bën sikur nuk e shikon fare, aq më tepër pastaj kur bëhen premtime dhe mbyllje sysh në fushatë elektorale.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg118">Normale është ajo që thoni ju, se ka ndodhur një “pandemi” gjatë verës, patjetër që ndodhi një pandemi, se ishin të gjitha premtimet e dhëna në fushatë elektorale për të ndërtuar në të gjitha format dhe në të gjitha mënyrat, në këmbim të votave.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg119">Që të ishit seriozë në prezantimin tuaj, meqenëse pretendoni se është një “pandemi”, duhet të vinit këtu e të na thoshit se ku është verifikuar “pandemia”. Më thoni: në cilat territore është verifikuar “pandemia”? Në cilat territore është zhvilluar? Cilat janë masat që keni marrë ju për këtë gjë? Sa individë, përfaqësues të pushtetit vendor keni dërguar për ndjekje penale? Sa? Sa kryetarë bashkish kanë vajtur për ndjekje penale? Këto janë masa. Sa drejtues të policive bashkiake dhe jobashkiake kanë vajtur për ndjekje penale?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg120">Dhe meqenëse keni “hallin” e daljes jashtë kontrollit të ndërtimeve pa leje. Po në lidhje me çështjen tjetër, se shfrytëzoj rastin që këtu është drejtoresha e Agjencisë së Zhvillimit të Territorit, zonja Rokaj, kur jepen leje ndërtimi në kundërshtim me konventat ndërkombëtare, në kundërshtim me angazhimet e Shqipërisë për mbrojtjen e trashëgimisë kulturore? Po flas për rastin e Pogradecit, zonjë. Ju keni dhënë leje ndërtimi në Tushemisht, gjë që po rrezikon daljen e Pogradecit nga UNESCO. Gjithashtu, ju po programoni të jepni një leje tjetër ndërtimi në breg të liqenit, ta betonizoni liqenin e Pogradecit, që do të jetë turp dhe skandal për Pogradecin dhe për Shqipërinë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg121">Ju lutem, përgjigjuni!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u18" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg122">Kush do ta marrë fjalën, zonja Muçaj apo zonja Rokaj?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u19" ana="#guest" who="#AL_PERS_AdelajdaRokaj">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg123">Atëherë, edhe pse është jashtë kontekstit të këtij diskutimi, unë i jam përgjigjur me shkrim gjithkujt që ka kërkuar informacion. Institucioni që unë drejtoj nuk e ka dhënë atë leje. Nuk e di se nga e keni marrë burimin e informacionit, por e keni të gabuar. Leja në Tushemisht nuk është dhënë. Nuk e di se cilës i referoheni, por mund t’i drejtoheni institucionit dhe, sigurisht, do ta merrni përgjigjen me shkrim. Unë di që për një leje e cila qarkullon ne medie dhe në portale të gjitha institucionet kanë marrë përgjigje zyrtare që nuk është lëshuar leje.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg124">Qarkullon një projekt, i hedhur në faqen e investitorit...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg125">Patjetër, edhe unë për në Tushemisht po ju them.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg126">Zotëri, nuk kam dhënë...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg127">Ne nuk kemi një miratim të tillë. Drejtoju institucionit, më kërko informacion dhe unë, patjetër, do t’ju përgjigjem!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg128">Pikërisht, zotëri, kjo është arsyeja pse unë po ju bëj me dije që ndryshimet në ligj, nëse do t’i lexoni me shumë kujdes, kanë të bëjnë me informacionin në kohë reale që sekretariati merr. Po ju shpjegoj se deri tani të gjitha aktkontrollet e punimeve, edhe për leje të dhëna nga sekretariati në vite, bëhen nga bashkitë dhe merren të mirëqena, pa pasur asnjë të drejtë kontrolli. Në muajin maj kemi miratuar të drejtën e sekretariatit për të hedhur një sy në territor. Pikërisht, në vijim të këtij tagri të ri ligjor që iu shtua sekretariatit, ku nuk pranoi më dhe refuzoi konformitetet që vinin ashtu siç vinin nga të gjitha bashkitë e Republikës së Shqipërisë dhe jo vetëm për një vit, 2 vjet, 5 apo 10 vjet, por në të gjithë kohëzgjatjen e tyre, ne kemi ngritur një grup i cili gjatë periudhës së verës bëri disa hapa dhe verifikoi disa leje në të gjithë Republikën e Shqipërisë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg129">Mund t’ju them që janë më shumë se 42 procese ligjore të cilat ne i kemi referuar, janë bërë shumë aktkontrolle dhe, meqë po flasim për urgjencën, në këto aktkontrolle kanë rezultuar kate shtesë të quajtura “dublekse” apo në forma të ndryshme. Ishte i vetmi moment, pasi iu dha e drejta sekretariatit t’i konstatonte, sepse, në mungesë të bazës ligjore për ta bërë këtë gjë, nuk mund ta bënte. Emergjenca lidhet, pikërisht, me pasojën, nuk lidhet as me kompetencat e sekretariatit, as me kompetencat e marra apo të munguara të pushtetit vendor, sepse aty i kanë pasur, por lidhet me ata qytetarë të cilët prej kohësh sillnin mesazhe, ku thoshin që dy persona kishin të njëjtin apartament. Pikërisht, këtu ka lindur nevoja, kur në këto aktkontrolle kërkesat e qytetarëve kanë rezultuar të mbështetura, janë konstatuar disa objekte të cilat kanë qenë duke e hedhur dhe të gjitha rastet, të paktën ato që u ndoqën nga sekretariati, u janë referuar institucioneve ligjzbatuese në vend. Tani kemi të bëjmë me faktin se çfarë do të ndodhë me ata qytetarë të Republikës së Shqipërisë të cilët kanë blerë një apartament, kanë porositur një apartament, dhe ky apartament nuk ekziston fare ose, edhe nëse do të vijojë të ndërtohet, do të konfiskohet nga shteti, sepse është përtej lejes së lëshuar nga institucionet ligjzbatuese.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u20" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg130">A ka dikush tjetër pyetje apo sqarime?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg131">Ke për të shtuar diçka?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u21" ana="#regular" who="#AL_PERS_EltonKorreshi">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg132">Në fakt, zonja kryetare, mendoj se është e kotë të zgjatemi, për sa kohë e diskutuam qysh në fillim që ky akt normativ nuk përfshin çështje ekonomike dhe nuk ka ndikim ekonomik, që ne ta trajtojmë. Pastaj për pjesën politike le të vazhdojmë...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg133">Nuk e ka të drejtpërdrejtë, që të mund ta trajtojmë ne, kështu që është e kotë të vazhdojmë të bëjmë deklarata politike dhe të vazhdojmë diskutimet që lidhen me ndërtimin, për sa kohë ky akt përmirëson kuadrin ligjor, ndihmon të gjitha inspektoratet ndërtimore në zbatimin e detyrës, si dhe ndihmon të gjithë investitorët të zbatojnë lejet e ndërtimit sipas procedurave ligjore, kështu që rekomandoj ta kalojmë për votim dhe të vazhdojmë me aktin tjetër normativ.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg134">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u22" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg135">A ka dikush tjetër pyetje?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg136">Rikualifikimin e Tushemishtit...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u23" ana="#regular" who="#AL_PERS_EnnoBozdo">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg137">Në hyrje të qytetit të Pogradecit, tek ish-godina e Oktapodit, që ka qenë një godinë e viteve ‘80, toka është private, investitori ka filluar shpimet për të bërë matjet gjeologjike dhe aty, sipas projektit që qarkullon vërtet në media, do të betonizohet e gjithë ajo pjesë e liqenit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg138">Është jo vetëm shkatërrim i Pogradecit (po bëhet për qëllime të pastra lukrative), por është edhe shkelje e marrëveshjes me UNESCO-n, shkelje e marrëveshjes dypalëshe mes Shqipërisë dhe Maqedonisë për mbrojtjen e bregut dhe me të drejtë institucionet maqedonase kanë vënë edhe alarmin, sepse po t’i shtohet Tushemishtit dhe do t’i shtohet Tushemishtit, përfundimisht, Pogradeci dhe liqeni i Ohrit përballë përjashtohen nga trashëgimia kulturore e UNESCO-s. Tani, po të mundeni, më jepni një shpjegim për këtë, sepse situata është që aty kjo gjë konsiderohet si punë e mbyllur. Sigurisht, deri sa të mbyllet, ne do të luftojmë me të gjitha mënyrat që diçka e tillë të mos ndodhë. Po shfrytëzoj rastin që ju kemi këtu dhe po kërkoj një sqarim.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg139">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u24" ana="#guest" who="#AL_PERS_AdelajdaRokaj">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg140">Kjo është një pyetje jashtë rendit të ditës, megjithatë, patjetër, gjithçka që ju përmendët vlen vëmendje, por gjatë artikulimit tuaj ju thatë “do të vijë”.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg141">Atëherë, ju siguroj vetëm për një gjë. Të paktën, sekretariati që unë drejtoj në asnjë rast, në asnjë moment, nuk mund të pranojë të shkelë bazën ligjore dhe ju garantoj që, edhe nëse është një pronë private, sigurisht do të ruhet, do të respektohen të gjitha parashikimet ligjore dhe procedura do t’u kalohet të gjitha organeve që kanë nevojë të domosdoshme, të parashikuar nga ligji, për të dhënë dakordësinë, miratimin ose sugjerimet e tyre për një projekt, qoftë për këtë projekt, qoftë për projekte të tjera që mund të jenë në qytetin e Pogradecit. Për këtë, edhe fakti që institucioni ka një jurist në krye, më mjafton për t’ju thënë se baza ligjore nuk shmanget, të paktën, për asnjë projekt që është në proces.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg142">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u25" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg143">Faleminderit shumë, zonja Rokaj!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg144">Faleminderit shumë, zonja Muçaj, për të gjitha shpjegimet që bëtë!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg145">Kalojmë në procesin e votimit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg146">Kush është dakord me aktin normativ nr.7, “Për disa ndryshime dhe shtesa në ligjin nr.8 402, datë 10.9.1998, “Për kontrollin dhe disiplinimin e punimeve të ndërtimit”, të ndryshuar”?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg147">Kush është dakord? Kundër? Besoj se janë 2 kundër. Abstenime nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg148">Pra, ky akt normativ miratohet me shumicë votash.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg149">Faleminderit për shpjegimin! Besoj se me këto rregullime që bëmë territori do të jetë pjesë e përgjegjshmërisë qeverisëse, edhe për të realizuar ëndrrën që ne kemi për një Shqipëri më të bukur dhe më të rregullt.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg150">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg151">Sekretare e Komisionit Zamira Sinaj Përgjegjësja e Sektorit të Redaktorëve Euzheni Pengili Koordinator i Komisionit Elvi Prifti</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg152">REPUBLIKA E SHQIPËRISË</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg153">KUVENDI</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg154">Komisioni për Ekonominë, Punësimin dhe Financat</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg155">PROCESVERBAL</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg156">Tiranë, më 3.11.2025, ora 11:00 Drejton mbledhjen</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u26" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg157">kryetare e Komisionit</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg158">Rendi i ditës:</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg159">Shqyrtimi në cilësinë e komisionit për dhënie mendimi i aktit normativ nr.9, datë 1.10.2025, “Për disa shtesa dhe ndryshime në ligjin nr.9 780, datë 16.7.2007, “Për inspektimin dhe mbrojtjen e territorit nga ndërtimet e kundërligjshme”, të ndryshuar”.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg160">Marrin pjesë:</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg161">Milva Ekonomi; Erion Braçe; Enno Bozdo; Zamira Sinaj; Antoneta Dhima; Admir Kadeli;</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg162">Adi Qose; Elton Korreshi; Ledina Alolli; Igli Cara; Besart Xhaferi; Ermal Pacaj; Edmond Haxhinasto Mungouan:</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg163">Bujar Leskaj; Zamira Sinaj Të ftuar:</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u27" ana="#regular" who="#AL_PERS_JulianHodaj">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg164">zëvendësministër i Punëve të Brendshme</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u28" ana="#regular" who="#AL_PERS_AldiDekavelli">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg165">drejtor Juridik në Ministrinë e Punëve të Brendshme</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u29" ana="#guest" who="#AL_PERS_EljonaDoçi">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg166">drejtore Juridike në IKMT në Ministrinë e Punëve të Brendshme</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u30" ana="#regular" who="#AL_PERS_GentianOpre">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg167">drejtor i Analizës dhe Programimit Buxhetor në Ministrinë e Financave</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u31" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg168">Kalojmë në çështjen e dytë të rendit të ditës, që ka të bëjë me shqyrtimin në cilësinë e komisionit për dhënie mendimi të aktit normativ nr.9, datë 1.10.2025, “Për disa shtesa dhe ndryshime në ligjin nr.9 780, datë 16.7.2007, “Për inspektimin dhe mbrojtjen e territorit nga ndërtimet e kundërligjshme”, të ndryshuar”.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg169">Siç e thashë në krye të herës, kemi tri akte normative që rregullojnë kontrollin mbi territorin. Komisioni ynë është përgjegjës për dy prej tyre, me ndikim jo të drejtpërdrejtë në buxhet, por me ndikim në ekonomi. Edhe këtu keni disa çështje që kanë një dimension ekonomik, sa i takon këtij projektakti. Këto projektakte në seancën plenare do të konsiderohen si një i tëri, ndërkohë miratimi për to do të jetë në mënyrë individuale.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg170">Të ftuar kemi zotin Julian Hodaj, zëvendësministër në Ministrinë e Punëve të Brendshme, zotin Aldi Dekavelli, drejtor Juridik në Ministrinë e Punëve të Brendshme, zonjën Eljona Doçi, drejtore Juridike në IKMT.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg171">Relator për këtë çështje kemi caktuar zotin Adi Qose.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg172">Fjala është për ju, zoti Hodaj.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg173">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u32" ana="#regular" who="#AL_PERS_JulianHodaj">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg174">Shumë faleminderit, zonja kryetare!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg175">Të nderuar deputetë, mirëdita!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg176">Ju e përmendët që akti, të cilin e keni përpara, është pjesë e një pakete dhe një paketë e tillë synon, pikërisht, rritjen e efektivitetit dhe eficiencës së punës së të gjitha institucioneve të ngarkuara me planifikimin, monitorimin apo inspektimin e territorit; të sigurojë mundësisht një transparencë më të madhe në vendimmarrjet administrative, duke ulur edhe diskrecionin; si dhe të rrisë përgjegjësinë dhe përgjegjshmërinë në vendimmarrje nga ana e nëpunësve të ngarkuar me këtë detyrë. Unë besoj se edhe tek akti normativ që kishit në rendin e ditës përpara nesh e ezauruat faktin për mënyrën se si vjen. Ky vjen si akt normativ, sepse është gjykuar dhe është në bindjen e Këshillit të Ministrave që ka një nevojë, që është forcimi i kontrollit në territor dhe ky forcim i kontrollit në territor ka një urgjencë, sepse çdo ditë e humbur, praktikisht, është kosto ekonomike e sociale për qytetarët, por edhe për buxhetin e shtetit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg177">Në lidhje me aktin normativ nr.9, me lejen tuaj, unë do të doja të ilustroja shkurtimisht vetëm pikat kryesore që parashikon ky akt, i cili ndërhyn në ligjin “Për inspektimin dhe mbrojtjen e territorit nga ndërtimet e kundërligjshme”.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg178">Çështja e parë është që mundohet të rrisë bashkëpunimin dhe bashkërendimin mes institucioneve dhe kjo vihet re te roli i shtuar që i jepet Agjencisë për Zhvillimin e Territorit, e cila sot është një sekretariat teknik i Këshillit Kombëtar të Territorit dhe të Ujit, por ky ligj i jep disa kompetenca ose i mundëson që të marrë pjesë nëpër inspektime, si dhe të propozojë sanksione, në rastet kur inspektohen lejet e ndërtimit, të lëshuara pikërisht nga KKTU-ja.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg179">Risia e dytë është një angazhim i dedikuar. Kjo do të thotë se njësitë e qeverisjes vendore do të jenë të detyruara, në bazë të këtij akti që keni përpara, të caktojnë një inspektor përgjegjës për çdo leje ndërtimi. Kjo nuk do të thotë që çdo leje të ketë inspektorin e vet, por një inspektor duhet të jetë përgjegjës për një leje ndërtimi të caktuar, në mënyrë që të rritet përgjegjësia dhe përgjegjshmëria e inspektimeve në territor.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg180">Në risinë e tretë janë afatet për marrjen e një vendimi në bazë të inspektimit. Duke qenë se çështja është e ndjeshme dhe ka nevojë për ndërhyrje të menjëhershme, parashikohet që afati për marrjen e vendimit nga ana e trupës inspektuese të mos jetë më shumë se 10 ditë. Pra, trupa inspektuese që kryen inspektimin duhet të marrë një vendim brenda 10 ditësh. Në asnjë mënyrë, kjo nuk përjashton atë që ekziston sot në ligj, që është marrja e vendimit në mënyrë të menjëhershme në rastet e flagrancës.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg181">Nga ana tjetër, disiplinohet më mirë paralajmërimi, si masë kryesore. Pra, paralajmërimi, nuk do të mund të përdoret më si masë kryesore në vijim të inspektimit, sa i përket ndërtimeve në zona bregdetare apo në zona me interes arkeologjik ose kulturor.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg182">E fundit, por jo më pak e rëndësishme, është disiplinimi i vetë strukturës inspektuese. Pra, krahas gjobave të parashikuara në ligjin ekzistues, për inspektorët shtohet edhe largimi i menjëhershëm nga puna për të gjithë ata që, me veprime ose mosveprime të kundërligjshme, i lejojnë ndërtimet e paligjshme në territor apo edhe detyrimi për kallëzimin penal të menjëhershëm nga ana e titullarit të strukturës inspektuese apo të kryeinspektorit në rastet e këtyre shkeljeve.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg183">Me lejen tuaj, unë do të ndaloj këtu dhe së bashku me kolegët jemi në dispozicion për sqarime apo pyetje, nëse keni.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg184">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u33" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg185">Faleminderit, zoti Hodaj!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg186">Fjala është për zotin Qose.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u34" ana="#regular" who="#AL_PERS_AdiQose">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg187">Faleminderit, zonja kryetare!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg188">Të nderuar përfaqësues të institucioneve,</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg189">Të nderuar kolegë,</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg190">Si relator i aktit normativ nr.9, datë 1.10.2025, dua t’ju njoh me qëllimin dhe me ndryshimet kryesore që sjell në ligjin nr.9 780, datë 16.7.2007, “Për inspektimin dhe mbrojtjen e territorit nga ndërtimet e kundërligjshme”. Ky akt i ri ka në thelb forcimin e kontrollit dhe sanksioneve ndaj ndërtimeve pa leje, me qëllim mbrojtjen e qytetarisë dhe rendin urban, si dhe përmirësimin e sigurisë në hapat tona publike.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg191">Do të rendis disa nga pikat që unë besoj se janë qëllimi dhe përmbajtja kryesore të këtij akti dhe më pas mund ta diskutojmë bashkë me kolegët.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg192">Konfiskimi i punimeve të ndërtimeve pa leje: në rastet kur konstatohet punim pa leje ose tejkalim mbi 2% të sipërfaqes së lejes dhe nuk mund të bëhet prishja teknike, pjesët e paligjshme konfiskohen për interes publik ose strehim social. Kur tejkalimi është mbi 10%, konfiskohet i gjithë objekti apo pritet prishja e tij.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg193">Lista e zezë e shkelësve: krijohet një listë e zezë kombëtare me individët dhe subjektet që kryejnë shkelje të rënda, ndërtime pa leje, tejkalime të mëdha, ndërtime në zonat e mbrojtura. Të regjistruarit në këtë listë përjashtohen nga e drejta për të marrë leje ndërtimi për 5 vjet. Ky mekanizëm ndëshkon shtetasit dhe kompanitë që abuzojnë me ligjet e ndërtimit, duke siguruar që ata nuk mund ta vazhdojnë veprimtarinë e paligjshme.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg194">Rritja e gjobave dhe sanksioneve është një pikë tjetër e rëndësishme. Vendosen gjoba më të larta për ndërtimet pa leje. Ligji parashikon gjobën më minimale prej 5 mijë lekësh për metër katror për ndërtimet pa leje me qëllim fitimin, plus gjoba shtesë, të cilat në disa raste mund të jenë 10% të vlerës së preventivit. Për shkelje në zonat e mbrojtura, bregdetare apo pranë monumenteve, autoritetet vendore që jepnin leje pa verifikim ndëshkohen me gjobë deri në 2 milionë lekë dhe zyrtarët publikë të përfshirë në ndërtimet e paligjshme ndëshkohen deri në 7 vjet largim nga puna shtetërore.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg195">Regjistrimi i hapësirave publike: akti detyron regjistrimin pranë Agjencisë së Kadastrës të hapësirave publike që lindin nga lejet e ndërtimit, edhe kur ato janë brenda pronave private, deri në përfundimin e objektit. Njësitë vendore janë përgjegjëse për mirëmbajtjen e këtyre hapësirave dhe ndalohet përdorimi pa leje i tyre. Kjo siguri administrative bën që çdo zonë e shfrytëzuar për komunitetin të jetë e mbrojtur ligjërisht dhe e pastër.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg196">Përforcimi i inspektimit: ligji imponon që për çdo leje ndërtimi të caktohet të paktën një inspektor përgjegjës që monitoron rregullsinë e punimeve nga fillimi i projektit deri në kolaudim.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg197">Gjithashtu, krijohet sekretariati teknik pranë KKTU-së, me Agjencinë e Zhvillimit të Territorit, që koordinon proceset e kontrollit për lejet që janë në kompetencë të qeverisjes qendrore. Kështu sigurohet bashkëpunimi i ngushtë ndërmjet strukturave vendore dhe qendrore të inspektimit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg198">Disiplinimi i inspektorëve: veprimet ose mosveprimet e inspektorëve që çojnë në shmangien e ligjit, për shembull, në moszbatim apo shtrembërim të rezultateve të kontrolleve, do të dënohen me gjoba të konsiderueshme. Kjo pikë rrit përgjegjësinë e funksioneve të inspektorit, duke garantuar integritet dhe seriozitet në zbatimin e ligjeve.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg199">I ftoj të gjithë kolegët ta votojmë këtë akt normativ, siç votuam edhe aktin nr.7, sepse ka një ndikim shumë pozitiv në situatën që jemi.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg200">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u35" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg201">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg202">Kalojmë në proces votimi, nëse nuk ka pyetje ose komente.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg203">Kush është dakord për të miratuar aktin...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg204">Dakord. Nëse keni komente, zoti Bozdo, mund t’i bëni dhe pastaj do të kalojmë në proces votimi.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u36" ana="#regular" who="#AL_PERS_EnnoBozdo">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg205">Zoti zëvendësministër, kam të njëjtën pyetje që u bë edhe më parë. Cila është emergjenca e këtij akti? Pra, ç’ lloj emergjence ju shtyn ju të vini me një akt normativ këtu, përpara nesh. Çfarë emergjence reale ka kjo gjë?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u37" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg206">Mund të përgjigjeni, zoti Hodaj.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u38" ana="#regular" who="#AL_PERS_JulianHodaj">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg207">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg208">Unë u mundova ta shpjegoja edhe në hyrje të prezantimit, i cili, në fakt, ishte i shkurtër.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg209">Ne nuk kemi folur ndonjëherë për emergjencë. Ne flasim për urgjencë dhe nevojë, që janë pikërisht ato që kërkon Kushtetuta, sipas nenit 101, janë edhe ato nocione që i ka shtjelluar edhe Gjykata Kushtetuese, qoftë me vendimet e vitit 2006, qoftë të vitit 2014 e të tjera. Ne mendojmë se ka një nevojë për të forcuar kontrollin në territor dhe këtë nevojë na e tregoi më së miri edhe eksperienca e fundit që patëm me lirimin e hapësirave publike, me portalin “Hapësira ime publike”, ku, edhe duke analizuar punën e inspektoratit të monitorimit të territorit, të kontrollit të territorit, u arrit në konkluzionin që kishte nevojë për disa ndërhyrje jo vetëm te ky ligj specifik që është për inspektimin, por edhe tek ai për planifikimin apo tek ai për disiplinimin e punimeve të ndërtimit, sepse edhe ky akt normativ që keni përpara është pjesë e një pakete. Pra, nevoja është forcimi i kontrollit të territorit. Kjo nevojë është urgjente, sepse, në gjykimin tonë, çdo ditë e humbur shkakton kosto ekonomike dhe sociale për qytetarët, por edhe për buxhetin e shtetit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg210">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u39" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg211">E shpjegoi edhe në hyrje.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg212">Atëherë, kalojmë në proces votimi?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg213">Kush është dakord me aktin normativ nr.9 “Për disa shtesa dhe ndryshime në ligjin nr.9 780, datë 16.7.2007, “Për inspektimin dhe mbrojtjen e territorit nga ndërtimet e kundërligjshme”, të ndryshuar”?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg214">Pro? 6 pro. Kundër? Kush është kundër këtij akti normativ? 2 kundër. Abstenime nuk kemi.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg215">Kalohet me shumicë votash.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg216">Faleminderit shumë, zoti Hodaj!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg217">Faleminderit shumë, përfaqësues të Ministrisë së Brendshme dhe të IKMT-së!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg218">Sekretare e Komisionit Zamira Sinaj Përgjegjësja e Sektorit të Redaktorëve Euzheni Pengili Koordinator i Komisionit Elvi Prifti</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg219">REPUBLIKA E SHQIPËRISË</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg220">KUVENDI</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg221">Komisioni për Ekonominë, Punësimin dhe Financat</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg222">PROCESVERBAL</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg223">Tiranë, më 3.11.2025, ora 11:00 Drejton mbledhjen</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u40" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg224">kryetare e Komisionit</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg225">Rendi i ditës:</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg226">Shqyrtimi në cilësinë e komisionit përgjegjës i aktit normativ nr.10, datë 8.10.2025 “Për disa ndryshime dhe shtesa në ligjin nr.115/2024,“Për Buxhetin e vitit 2025”, të ndryshuar”.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg227">Marrin pjesë:</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg228">Milva Ekonomi; Erion Braçe; Enno Bozdo; Zamira Sinaj; Antoneta Dhima; Admir Kadeli; Adi Qose; Elton Korreshi; Ledina Alolli; Igli Cara; Besart Xhaferi; Ermal Pacaj; Edmond Haxhinasto Mungouan:</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg229">Bujar Leskaj; Zamira Sinaj Të ftuar:</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u41" ana="#regular" who="#AL_PERS_PetritMalaj">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg230">ministër i Financave</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u42" ana="#regular" who="#AL_PERS_BesmirBeja">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg231">sekretar i Përgjithshëm</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u43" ana="#regular" who="#AL_PERS_MimozaDhëmbi">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg232">drejtore e Përgjithshme e Buxhetit</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u44" ana="#regular" who="#AL_PERS_ArjanaDyrmishi">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg233">drejtore e Përgjithshme e Politikave Tatimore</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u45" ana="#regular" who="#AL_PERS_EndritLami">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg234">drejtor i Përgjithshëm i Programimit Makroekonomik dhe Fiskal</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u46" ana="#regular" who="#AL_PERS_KesjanaHalili">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg235">drejtore e Përgjithshme e Borxhit Publik</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u47" ana="#regular" who="#AL_PERS_XhoanaAgolli">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg236">drejtore e Menaxhimit të Buxhetit</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u48" ana="#guest" who="#AL_PERS_FranBrahimi">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg237">drejtor i Financave Vendore</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u49" ana="#regular" who="#AL_PERS_RenaldPetriti">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg238">drejtor i Menaxhimit të Investimeve Publike</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u50" ana="#regular" who="#AL_PERS_ElonaBedalli">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg239">këshilltare për Median</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u51" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg240">Mirëdita, sërish!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg241">Fillojmë mbledhjen e Komisionit për Ekonominë, Punësimin dhe Financat. Siç ju bëra me dije në fillim të mbledhjes, kemi çështjen e tretë të rendit të ditës që është shqyrtimi në cilësinë e komisionit përgjegjës i aktit normativ nr.10, datë 8.10.2025 “Për disa ndryshime dhe shtesa në ligjin nr.115/2024, “Për Buxhetin e vitit 2025”, të ndryshuar”.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg242">Për këtë çështje të rendit të ditës kemi të ftuar zotin Petrit Malaj, ministër i Financave, zotin Besmir Beja, sekretar i Përgjithshëm, zonjën Mimoza Dhëmbi, drejtore e Përgjithshme e Buxhetit, zonjën Arjana Dyrmishi, drejtore e Përgjithshme e Politikave Tatimore, zotin Endrit Lami, drejtor i Përgjithshëm i Programimit Makroekonomik dhe Fiskal, zonjën Kesjana Halili, drejtore e Përgjithshme e Borxhit Publik, zonjën Xhoana Agolli, drejtore e Menaxhimit të Buxhetit, zotin Fran Brahimi, drejtor i Financave Vendore, zotin Renald Petriti, drejtor i Menaxhimit të Investimeve Publike dhe zonjën Elona Bedalli, këshilltare për Median.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg243">Mirë se erdhët, zoti ministër!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg244">Zoti Malaj, fjala është për ju. Relatore për këtë akt normativ jam caktuar unë, kështu që pas jush do ta kem fjalën unë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg245">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u52" ana="#regular" who="#AL_PERS_PetritMalaj">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg246">Ju falënderoj!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg247">E nderuar kryetare e komisionit,</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg248">Të nderuar anëtarë,</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg249">Sot në këtë komision kemi sjellë për diskutim dhe miratim aktin normativ “Për disa ndryshime dhe shtesa në ligjin nr.115/2024, “Për buxhetin e vitit 2025”.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg250">Këshilli i Ministrave, bazuar në nenin 101 të Kushtetutës, ka miratuar këtë akt normativ në kushtet e nevojës dhe urgjencës.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg251">Sikundër jeni në dijeni, mandati i qeverisë së re, dalë nga zgjedhjet e përgjithshme të 11 majit të vitit 2025, solli një riformatim të strukturës së Këshillit të Ministrave dhe, si rrjedhim, lindi nevoja e reflektimit të ndryshimeve për fushat e përgjegjësisë në disa ministri të linjës, si: Ministria e Turizmit, Kulturës dhe Sportit, Ministria e Mjedisit, Ministria e Ekonomisë dhe Inovacionit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg252">Ministria e Financave, e ndodhur në këto kushte, nisi punën për realizimin e rishikimit të menjëhershëm të ligjit të buxhetit për vitin 2025, në mënyrë që fondet buxhetore të reflektonin organizimin e ri të qeverisë dhe të mundësohej një administrim sa më efikas i fondeve publike për pjesën e mbetur të vitit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg253">Që në krye të herës, më lejoni të theksoj se ky akt normativ ka një karakter tërësisht teknik dhe funksional, me qëllim që, krahas materializimit të fushave të reja të përgjegjësisë funksionale, të bëjë të mundur rivlerësimin e disa parametrave buxhetorë, si dhe harmonizimin e tyre sipas ecurisë së zbatimit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg254">Ministria e Financave ndërmori një analizë të plotë të performancës 9-mujore të zbatimit të buxhetit dhe hartoi një skenar realist e të qëndrueshëm, me qëllim që, duke ruajtur ekuilibrat makroekonomikë dhe fiskalë, të krijoheshin hapësira për reflektimin e disa nevojave shtesë shumë të rëndësishme.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg255">Nëpërmjet këtij akti normativ ne synojmë sigurimin e fondeve shtesë për bonusin e fundvitit për pensionistët, një politikë tashmë e qëndrueshme, që dëshmon konsolidimin e vijimësisë së mbështetjes së kësaj shtrese vulnerabël. Gjithashtu, nëpërmjet këtij akti normativ, ne synojmë rialokimin e kursimeve të evidentuara gjatë periudhës janar-shtator 2025 drejt programeve dhe projekteve me performancë më të lartë, si dhe një rishpërndarje të brendshme të fondeve, me efekt neutral në deficit, në funksion të rritjes së efikasitetit dhe përmirësimit të zbatimit të projekteve.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg256">Të nderuar anëtarë,</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg257">Në vijimësi më lejoni të paraqes një përmbledhje të treguesve kryesorë makroekonomikë dhe fiskalë, për të kuptuar më qartë edhe bazën nga e cila ne jemi nisur për të bërë këto ndryshime që po paraqesim.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg258">Ekonomia shqiptare po ecën në një trajektore të rritjes së qëndrueshme. Në vitin 2024 prodhimi i brendshëm bruto u rrit me rreth 4%, ndërsa gjatë gjashtëmujorit të parë të vitit 2025 rritja ishte 3,6%, e mbështetur kryesisht nga kërkesa e brendshme e konsumit dhe investimet.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg259">Borxhi publik në fund të vitit 2024 zbriti në nivelin 54,2% të PBB-së, duke regjistruar edhe nivelin më të ulët të tij që prej vitit 2010, ndërkohë që balanca primare u mbyll pozitive në masën 1,4% të PBB-së. Sipas vlerësimeve dhe parashikimeve tona më të fundit, borxhi pritet të jetë në nivelin 54,1% ndaj produktit të brendshëm bruto deri në fund të vitit 2025. Ky vlerësim paraprak reflekton të gjitha statistikat dhe projeksionet më të fundit të lëvizjeve të huamarrjeve neto të pritshme për këtë vit, të cilat janë përditësuar që nga momenti i dorëzimit të këtij projektakti në fillim të muajit tetor.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg260">Huamarrja e brendshme vijon të mbetet e njëjtë si në planin fillestar të projektbuxhetit, në nivelin prej 50 miliardë lekë. Te shpenzimet e parashikuara për interesa vlerësohet të ketë një kursim në vlerën 6,93 miliardë lekë, ku 4,62 miliardë lekë si rezultat i kursimit nga interesat në borxhin e huaj dhe 2,31 miliardë lekë janë interesa të kursyer nga borxhi i brendshëm. Kryesisht këto vijnë si rezultat i rënies së normave të interesit, por edhe si rezultat i efektit të kursit të këmbimit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg261">Ndryshimet e propozuara në këtë akt normativ garantojnë trajektoren rënëse të nivelit të borxhit në raport me PBB-në, në përputhje me ligjin tonë organik të buxhetit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg262">Nga ana tjetër, të ardhurat e përgjithshme patën një ecuri të kënaqshme përgjatë periudhës janar-gusht 2025, ku vlen të përmendet se të ardhurat nga tatimet dhe doganat u realizuan në masën 704 milionë lekë më shumë sesa plani. Nëse do të bëjmë një krahasim me periudhë 8-mujore të vitit të mëparshëm, kemi arkëtuar 267 milionë euro më shumë se 8-mujori i vitit 2024.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg263">Të ardhurat nga kontributet e sigurimeve shoqërore e shëndetësore u realizuan rreth 4 miliardë lekë mbi planin e periudhës, duke u rritur. Kështu, edhe në raport me vitin 2024, kemi një rritje me rreth 132 milionë euro më shumë sesa e njëjta periudhë e vitit të kaluar. Pra, në total të ardhurat nga tatimet, doganat dhe kontributet u mblodhën në masën 449,7 miliardë lekë, duke e tejkaluar planin e periudhës me 4,7 miliardë lekë ose 47 milionë euro, thënë ndryshe 1,1% më shumë sesa plani.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg264">Si konkluzion mund të themi se, bazuar në ecurinë e periudhës 8-mujore dhe vlerësimin për pjesën e fundit të vitit buxhetor 2025, trendi rritës i të ardhurave do të vazhdojë, kjo në përputhje me angazhimet e marra si rezultat i strategjisë afatmesme të të ardhurave dhe planit të veprimit për vitin 2025.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg265">Janë pikërisht këta tregues, që pasqyrojnë stabilitetin e financave publike dhe përforcojnë besueshmërinë ndaj politikave tona fiskale, që na lejojnë të bëjmë ndërhyrje të kujdesshme, por edhe me përgjegjësi për të optimizuar përdorimin e fondeve publike.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg266">Ndaj, në këtë kontekst, ndryshimet që propozojmë në buxhet synojnë rritjen e të ardhurave të përgjithshme me 12,1 miliardë lekë, bazuar në realizimet e deritanishme të tatimeve, doganave, si dhe kontributet e sigurimeve shoqërore; rritjen e shpenzimeve të përgjithshme me 5,7 miliardë lekë, për të akomoduar disa kërkesa prioritare, pa cenuar disiplinën fiskale. Gjithashtu, kemi mundësuar uljen e deficitit buxhetor në 61,6 miliardë lekë ose nga 2,6% të PBB-së në 2,4%. Vlen të theksoj se kjo ulje e deficitit buxhetor është realizuar kryesisht nga kursimet që kemi pasur nga interesat në borxh Sa u takon specifikisht parametrave të tjerë të borxhit publik, ky akt nuk sjell asnjë ndryshim, përkundrazi kemi një forcim të qëndrueshmërisë fiskale dhe një vijim të konsolidimit buxhetor.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg267">Në kahun e shpenzimeve korrente dëshiroj të nënvizoj disa alokime të rëndësishme:</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg268">Së pari, është skema e pensioneve, që do të përfitojë rreth 7,6 miliardë lekë shtesë, nga këto 1,7 miliardë shkojnë në llogarinë sociale të pensioneve dhe 5,9 miliardë lekë rrisin fondin e dedikuar për bonusin e fundvitit për rreth 756 mijë pensionistë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg269">Kjo shtesë, e cila buron thuajse tërësisht nga rritja e kontributeve të skemës, e çon në 9,7 miliardë lekë nivelin e fondeve në dispozicion për bonusin e fundvitit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg270">Po ashtu AKSHI do të mbështetet me 1,2 miliardë lekë shtesë për mirëmbajtjen e sistemeve digjitale dhe integrimin e platformave të inteligjencës artificiale.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg271">Ministria e Mbrojtjes do të rishpërndajë rreth 1,5 miliardë lekë për nevoja të personelit dhe operacionale, në mbështetje të Forcave të Armatosura.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg272">Policia e Shtetit, Garda e Republikës dhe Gjendja Civile do të përfitojnë rreth 650 milionë lekë shtesë në buxhet, kryesisht për mbulimin e orëve jashtë orarit, në kuadër të angazhimit të forcave policore përgjatë sezonit turistik, si dhe për nevoja të tjera shtesë që kanë karakter operativ dhe të sigurisë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg273">Ministria e Arsimit do të përfitojë 329 milionë lekë shtesë për pagat e mësuesve, si dhe do të mundësohet financimi i teksteve falas.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg274">Sa u takon shpenzimeve kapitale, prioritet u është dhënë sektorëve strategjikë, si: infrastruktura, energjia, teknologjia dhe fusha të tjera me rëndësi për zhvillimin ekonomik të vendit. Gjithashtu, në këtë akt është materializuar edhe rishpërndarja e fondeve nga projektet me performancë më të ngadaltë drejt atyre me ecuri më të shpejtë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg275">Më lejoni të nënvijëzoj disa nga shpenzimet kapitale më të rëndësishme.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg276">E para ka të bëjë me Ministrinë e Infrastrukturës dhe Energjisë, i cila është financuar me rreth 6 miliardë lekë shtesë, nga të cilat 2,4 miliardë lekë shkojnë për transportin rrugor dhe 3 miliardë lekë shkojnë si mbështetje buxhetore për Albkontrollin, për shkak të vështirësive të krijuara pas bllokimit të llogarive bankare.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg277">AKSHI është financuar me rreth 1,6 miliardë lekë shtesë për zhvillimin e sistemeve kompjuterike dhe digjitalizimit për shërbimet publike, në kuadër të bashkëpunimit me Bankën Botërore dhe kompaninë e mirënjohur “Oracle”.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg278">Ministrisë së Punëve të Brendshme i alokohen 468 milionë lekë, kryesisht për nevojat e Policisë së Shtetit dhe Gardës së Republikës.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg279">Ministrisë së Drejtësisë i shtohen rreth 400 milionë lekë për projektin e godinës së institutit të të miturve.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg280">Ministrisë së Bujqësisë dhe Zhvillimit Rural i alokohen 300 milionë lekë shtesë për avancimin e projekteve të ujitjes dhe kullimit për bashkitë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg281">Sa i takon buxhetit të njësive të qeverisjes vendore, ky akt sjell disa ndryshime, konkretisht: 200 milionë lekë shtesë në taksat e ndara, që i transferohen buxhetit vendor, si rrjedhojë e realizimit të lartë të tatimit mbi të ardhurat personale. Njësitë e qeverisje vendore do të marrin edhe 154,6 milionë lekë shtesë për shpërblimin e punonjësve zjarrfikëses në 16 bashkitë e prekura nga rënia e zjarreve. Tek ato bashki ku ka pasur intensitet të lartë dhe kohëzgjatje të zjarreve, janë akorduar fonde për dy paga shpërblim, kurse për bashkitë e tjera janë akorduar fonde për një pagë shpërblim.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg282">Të nderuar anëtarë,</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg283">Në përfundim të fjalës sime, dëshiroj të theksoj se ky akt normativ nuk është thjesht një instrument teknik i menaxhimit buxhetor, por një akt përgjegjshmërie politike dhe qeverisjeje që ruan ekuilibrat fiskalë, forcon konsolidimin buxhetor dhe garanton stabilitetin makroekonomik të vendit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg284">Me karakter të përkohshëm dhe në përputhje të plotë me Kushtetutën dhe ligjin organik të buxhetit, akti është një masë e domosdoshme, për të siguruar funksionimin e pandërprerë të institucioneve, vijimin e projekteve zhvillimore, si dhe përmbushjen e angazhimeve sociale që kemi ndaj qytetarëve.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg285">Ju falënderoj për vëmendjen!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg286">Mbetem i hapur për pyetje apo komente në lidhje me këtë akt normativ.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u53" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg287">Faleminderit shumë, zoti Ministër!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg288">Unë doja të shtoja që, edhe ne në komision, kur e morëm këtë akt normativ, së pari, pamë kriteret që përcakton neni 101 i Kushtetutës, analizuam vendimin nr. 24 të datës 10.11.2006 dhe vendimin nr. 23, datë 16.04.2014 të Gjykatës Kushtetuese dhe, sipas këtij neni dhe këtyre vendimeve të Gjykatës Kushtetuese, ky akt normativ i plotëson të tria kërkesat e tij, pra plotëson nevojën, urgjencën dhe përkohshmërinë e masave, që përmban akti normativ deri në miratimin e tij nga Kuvendi me ligjin e posaçëm.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg289">Nevoja për këtë akt normativ, sikurse e thatë edhe ju, lindi për dy arsye kryesore: e para, kabineti qeveritar u rikonfigurua, për këtë arsye ka nevojë që, me kalimin e fushës së përgjegjësisë të disa ministrive apo krijimin e ministrive të reja, të rishpërndahen dhe të riorganizohen të gjitha fondet buxhetore.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg290">Së dyti, për të riparë disa tregues të buxhetit, me qëllim harmonizimin e tyre me pritshmëritë dhe me zbatimin e buxhetit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg291">Nga ana tjetër, për ne ishte shumë e rëndësishme urgjenca e këtij akti normativ, sepse buxheti i shtetit të vitit 2025 është drejt përfundimit, ndaj mendojmë se rialokimet që ju parashikoni këtu dhe ndryshimet që kërkoni të bëni, është mirë të bëhen sa më shpejt, për të siguruar përdorimin me efikasitet të fondeve buxhetore.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg292">Përkohshmëria qëndron në faktin se ky akt normativ vepron me fuqinë e ligjit për një periudhe maksimalisht 45-ditore, deri në miratimin e tij me një ligj të posaçëm nga Kuvendi.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg293">Nga diskutimet që kemi pasur në komision, edhe kur Guvernatori i Bankës së Shqipërisë erdhi për të raportuar, vumë re me kënaqësi se ekonomia e Shqipërisë ka një trajektore pozitive dhe përveç rritjes, së qëndrueshme dhe të stabilizuar, gjë që nuk e thotë vetëm Banka e Shqipërisë, por edhe institucionet ndërkombëtare, si Banka Botërore apo FMN-ja, ecuria e Shqipërisë pritet të jetë e qëndrueshme dhe niveli i prodhimit të brendshëm bruto të mbahet në normën 3,6%. Ndërsa inflacioni, siç e diskutuam këtu në komision, shihet me kujdes nga Banka Qendrore dhe mendohet që niveli 3% të jetë një nivel i garantuar për vitin që vjen.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg294">Ajo që është e rëndësishme dhe që kërkohet të shihet me vëmendje nga të gjithë anëtarët e komisionit është menaxhimi i kujdesshëm fiskal që ne bëjmë me rastin e rialokimit dhe shpërndarjes së brendshme të zërave buxhetorë, që kanë të bëjë me borxhin dhe deficitin.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg295">Siç e theksuat edhe ju, borxhi dhe deficiti nuk janë fare pjesë e ndërhyrjes në këtë projektbuxhet, por vetëm përpiqet me shumë kujdes që t’i mbajë në parametra të shëndetshëm, siç kanë qenë deri tani, që treguan një trajektore zbritëse dhe një qëndrueshmëri të deficitit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg296">Ajo që sillet në vëmendjen tonë është rialokimi i shpenzimeve, që ka të bëjë kryesisht me vëmendjen tuaj ndaj shtresave të ndryshme sociale, si bonusi i fundvitit për rreth 761 mijë pensionistë, si dhe përfundimi i disa prej punëve infrastrukturore, që lidhen me zhvillimin e mëtejshëm ekonomik të vendit. Përveç kësaj, në disa nga këto punë të infrastrukturës është shumë e rëndësishme që Shqipëria të avancojë me të gjitha angazhimet që ka marrë për growth plan, por edhe për arsye të tjera. Growth plan është një proces diskutimi mes nesh dhe Bashkimit Europian, i cili ka nevojë të jetë i adaptuar mes vendeve përfituese dhe vetë Bashkimit Europian. Ju i keni parë me shumë vëmendje të gjitha projektet që lidhen me këtë pjesë të paketës dhe nevojën për të avancuar në disa nga projektet e rëndësishme të infrastrukturës.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg297">Për ne është e rëndësishme që ju keni në qendër të vëmendjes zhvillimet e infrastrukturës digjitale në Shqipëri, si dhe merrni në konsideratë mësuesit dhe tekstet falas për të gjithë nxënësit që përfitojnë në Republikën e Shqipërisë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg298">Ne e kemi lexuar me shumë vëmendje aktin që ju keni sjellë dhe kemi parë që u është kushtuar vëmendje emergjencave civile. Periudha e verës tregoi që ne duhet të përforcojmë më shumë mbrojtjen tonë civile, sepse ndryshimet klimatike janë objektive dhe ne duhet të përshtatemi me to, nuk kemi aftësi të ndryshojmë fatet që na vijnë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg299">Tek e gjithë kjo vëmendje ndaj projektbuxhetit të ndryshuar, ne vumë re me kënaqësi që rritja e të ardhurave do të jetë 12,1 miliardë, si rezultat i performancës më të mirë të administratës tatimore dhe doganore; rritja e shpenzimeve do të jetë me 5,7 miliardë për të mbështetur programet sociale, investimet kapitale dhe për të përballuar detyrimet e prapambetura; do të ketë rialokime fondesh nëpërmjet institucioneve, për të reflektuar çështjen e vijimit të punëve të ministrive të reja dhe për të siguruar funksionimin efikas të strukturës së re qeveritare, por, mbi të gjitha, ju garantoni ruajtjen e parametrave makrofiskalë, pa asnjë devijim nga objektivat e deficitit dhe të borxhit publik.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg300">Prandaj edhe unë i bashkohem mendimit tuaj që në këtë akt normativ flitet për stabilitet, seriozitet në menaxhim dhe përkushtim ndaj prioriteteve sociale dhe zhvillimore. Në vend që të ketë ndarje të reja pa mbulesë, qeveria ka zgjedhur të veprojë me kujdes, të shpenzojë atje ku ka më shumë efekt dhe të garantojë që çdo lek i buxhetit të shtetit të shkojë për shërbime të mira për qytetarët. Ndaj, unë mendoj se, pas pyetjeve që do t’ju drejtojnë të gjithë anëtarët e komisionit për shkak të leximit të kujdesshëm që i kanë bërë aktit normativ, Komisioni i Ekonomisë do të japë mbështetjen e plotë për të treguar se ky është shembull i një fleksibiliteti fiskal, që është në funksion të një ekonomie më të qëndrueshme dhe të një përgjegjësie publike që vjen nga qeveria, por dhe nga ju, si ministër i Financave.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg301">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg302">Ftoj të gjithë anëtarët e komisionit të bëjnë pyetje, nëse kanë, në adresë të ministrit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg303">Zoti Bozdo keni fjalën.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u54" ana="#regular" who="#AL_PERS_EnnoBozdo">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg304">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg305">Zoti ministër, kam disa komente për aktin normativ dhe disa shqetësime që dua të ngre për këtë çështje.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg306">Së pari, vëmë re dy të dhëna shqetësuese për ne për çështjen e ecurisë ekonomike. Ju keni programuar rreth 101 milionë euro të pambledhura nga TVSH-ja këtë vit, dhe tatimfitimi me -54 milionë euro (nga plani), që tregon se motori i ekonomisë nuk është dhe aq i shëndetshëm sa ju raportuat. Veçanërisht ulja e të dhënave të TVSH-së është shqetësuese për çështjen e shëndetit të ekonomisë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg307">Praktikisht të ardhurat janë rritur vetëm nga TAP-i dhe akciza. Këto të dyja mbajnë në këmbë të ardhurat në arkën e shtetit, në një kohë kur TVSH-ja, e cila është indikatori kryesor për shëndetin e ekonomisë, është në një rënie të ndjeshme, me -101 milionë euro ose -4,3%. E njëjta gjë është edhe për çështjen e tatimfitimit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg308">Po i marr me radhë disa nga çështjet që dua të ngre.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg309">E para është çështja e bonusit për pensionistët. Keni programuar rreth 60 milionë euro bonus vjetor për pensionistët, por problemi është se ne duam të shohim një politikë afatgjatë dhe të qëndrueshme të indeksimit të vazhdueshëm të pensioneve që janë në nivelin e varfërisë. Pse e them këtë? Bonusi nuk zgjidh asgjë, sigurisht i ndihmon pensionistët, por nuk është kjo ajo që duam të shohim. Ne duam të shohim një rritje të qëndrueshme dhe shumë herë më të shpejtë sa u përket pensioneve, sepse edhe me indeksimin që keni bërë dhe që e shpallët para një muaji, praktikisht një pensionist, sipas pensionit mesatar në qytet, merr vetëm 4 700 lekë të vjetër në muaj më shumë, ndërkohë që një pensionist në fshat merr vetëm 2 mijë e 200 lekë të vjetra në muaj, dhe kur kostot e jetesës janë rritur në mënyrë të ndjeshme, kjo gjë nuk qëndron. Pse e them: në mënyrë të ndjeshme? Sipas të dhënave të INSTAT-it, nga viti 2013 shtrenjtësia e shportës ushqimore që mat INSTAT-i është rritur me 42 %, në një kohë që indeksimi i pensioneve, duke përfshirë edhe inflacionin e pritshëm të këtij viti, është vetëm 23 %. Praktikisht, një pensionist në vitin 2013 kishte fuqi blerëse më të madhe ndaj shportës, se sa sot. Kjo është diçka vërtet alarmante për 750 mijë pensionistët, që jetojnë në Shqipëri në kushte vërtet të vështira.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg310">Duke iu referuar përsëri INSTAT-t, në anketimin e INSTAT-it, ajo që i duhet një çifti pensionistësh për të jetuar në mënyrë normale në Shqipëri, është – po e them me shifra të vjetra, që të mos ngatërrohemi – 460 mijë e 400 lekë, në një kohë që mesatarisht merr 320 mijë e 464 lekë. Janë 140 mijë lekë të vjetra që u mungojnë, që vijnë nga ndihmat dhe nga remitancat.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg311">E pra, në këto çaste, sa i takon bonusit, dakord, por edhe pse ju flisni për ekonomi të qëndrueshme e të ardhura surplus, nuk shohim një politikë për të adresuar atë që është problemi kryesor: cilësia e jetesës së pensionistëve.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg312">Po ju them edhe dy të dhëna të tjera.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg313">E para, INSTAT-i ka një përllogaritje tjetër për sa i përket çështjes së indeksit të çmimeve për shportën e çmimeve, sepse të tjera mallra konsumojnë pensionistët, të tjera mallra konsumojnë ata që nuk janë pensionistë në Shqipëri. INSTAT-i ka vite që e mat këtë indeks, por nuk e shpall asnjëherë. E para kjo.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg314">E dyta, edhe sipas gjetjes së raportit të KLSH-së për buxhetin faktik, indeksimi që ju keni bërë, është bërë me hile. E keni matur indeksimin deri në muajin mars, në një kohë që indeksimi duhet bërë në muajt që kanë shtrenjtësinë më të madhe, pra deri në shtator. Pra, duhen matur ato muaj. Në të vërtetë janë matur muajt që kanë inflacionin më të ulët, por jo muajt ky futet inflacioni më i lartë. Kjo është pjesë e raportit të KLSH-së, në buxhetin e këtij viti. Pra, janë dy të dhëna që nuk merren. Ndërsa flasim për indeksimin, këto dy të dhëna duhet të merren parasysh. Indeksimi prej 2, 5 %, që ju keni bërë, nuk thotë absolutisht asgjë për çështjen e varfërisë. Është e patolerueshme që dymbëdhjetë vjet më parë, në vitin 2013, fuqia e tyre blerëse ka qenë 15 % apo 20 % më e lartë nga sa është sot. Kjo nuk është politikë sociale dhe nuk i shpërndan në drejtimin e duhur të ardhurat, qoftë edhe ato surplus që ajo ka.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg315">E treta, shoh që keni rritur shpenzimet operative të qeverisjes qendrore me 17 milionë euro.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg316">Në material mungon një detajim se ku janë këto shpenzime të rritura. Praktikisht, këto përkthehen në luks qeverie, në asgjë tjetër. Për çfarë janë këto 17 milionë euro? Pse janë të rritura, ku shkojnë, pse nuk shkojnë te pensionistët, pse nuk shkojnë tek ish-të përndjekurit politikë, te dëmshpërblimi i tyre? Ju keni vite që jepni vetëm 14 – 15 milionë euro dëmshpërblim për të përndjekurit politikë, në një kohë që nevojat e tyre janë të paktën dy herë më të mëdha. Me këtë ritëm do të vazhdojmë edhe dy dekada të tjera, e prapë të mos jetë mbyllur procesi i dëmshpërblimit të ish-të përndjekurve politikë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg317">Më lejoni t’ju kujtoj se në vitin 2013, qeveria e asaj kohe vendosi në buxhetin e saj 30 milionë euro dëmshpërblim për të përndjekurit politikë. Pa diskutim që edhe ne duhej të kishim bërë më shumë, por të ardhurat surplus mund t’i çojmë në këtë drejtim, dhe kemi bërë diçka vërtet dinjitoze për historinë e këtij vendi.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg318">Kam edhe gjëra të tjera, por po e mbyll këtu, sepse besoj se do t’i ngrenë kolegët e mi.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u55" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg319">Në rregull!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg320">Atëherë, le të biem dakord që të merrni edhe një pyetje tjetër?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg321">Në rregull! Vazhdoni, se e zgjidhëm, zoti Ministër!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u56" ana="#regular" who="#AL_PERS_PetritMalaj">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg322">I nderuari deputet, ju falënderoj për pyetjet!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg323">Po fillojmë me çështjen e pensioneve.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg324">Në fakt, indeksimi është një detyrim ligjor i qeverisë, dhe nuk ka lidhje me shpërblimin apo me bonusin që ne i alokojmë pensionistëve. Vlera që ne kemi alokuar për bonusin e fundvitit është përafërsisht 97 milionë euro, dhe përkon me të njëjtën masë shpërblimi që morën pensionistët vitin e kaluar. Kjo do të thotë se të gjithë ata pensionistë që kanë një pension deri në 20 mijë lekë apo 200 mijë lekë të vjetra, do të përfitojnë një shpërblim prej 15 mijë lekësh apo 150 mijë lekësh të vjetra. Pensionistët që kanë një pension mujor mbi 20 mijë lekë, ose mbi 200 mijë lekë të vjetra, do të përfitojnë një bonus prej 10 mijë lekësh të reja ose 100 mijë lekësh të vjetra.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg325">Sa i përket politikës së kësaj qeverie në lidhje me pensionet, kjo qeveri ka marrë angazhimin, që deri në fund të mandatit të saj të rrisë pensionin minimal mesatar në rreth 200 euro, ndërsa pensionin mesatar në rreth 400 euro. Natyrisht, ky është një akt normativ, dhe politika që kjo qeveri do të ndërmarrë në lidhje me pensionet do të reflektohet në buxhetet e viteve 2026, 2027, 2028. Natyrisht, në këtë akt normativ ne nuk mund të reflektojmë politikat për pensionistët që do të jenë gjatë trevjeçarit të ardhshëm. Kjo ishte sa i përket çështjes së pensioneve.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg326">Po i kthehem pyetjes në lidhje me ish-të përndjekurit politikë dhe fondet që ne kemi vendosur në dispozicion. Do të doja t’ju jepja një informacion më të përgjithshëm. Në total numri i dosjeve të ish-të përndjekurve politikë është 13 mijë e 500 dosje, nga të cilat 3100 dosje janë totalisht të paguara. Mbeten 10. 400 dosje, të cilat janë ende në proces. Më duhet të theksoj se totali i 13 mijë e 500 dosjeve ka një faturë financiare prej 520 milionë eurosh, ose 52 miliardë lekë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg327">Çfarë do të thotë kjo? Kjo do të thotë se nga këto 52 miliardë lekë, të cilat ne i kemi në dispozicion, 25 miliardë lekë, ose 250 milionë euro janë paguar tashmë te ish-të përndjekurit politikë, dhe lidhen kryesish me 3100 dosjet që janë paguar. Sa u përket dosjeve të mbetura, dua t’ju bëj me dije se nga totali i fundit që kemi vendosur në dispozicion për vitin 2025, që është 14 milionë euro apo 1, 4 miliardë lekë, deri në muajin shtator, fondet që e përdorura ose të paguara janë 42 %. Kjo për vetë faktin se praktikat kanë problematika ose mungesë dokumentacioni.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg328">Në lidhje me këtë çështje dua të them edhe diçka tjetër: që Ministria e Financave është duke vlerësuar aktualisht ligjin në fuqi, sepse duam të propozojmë ndryshime të caktuara ligjore, që do të rrisin kohën e përshpejtimit të trajtimit të këtyre dosjeve. Pra, kjo për sa i përket ish-të përndjekurve politikë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg329">Nuk besoj se kishte pyetje tjetër, zonja kryetare!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u57" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg330">Kemi të regjistruar zonjën Ledina, zotin Braçe, zotin Haxhinasto. Është ndokush tjetër që dëshiron të bëjë pyetje?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u58" ana="#regular" who="#AL_PERS_ErionBraçe">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg331">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg332">Së pari, kam një vërejtje nga pikëpamja formale. Minimalisht, akti normativ duhej të kishte, për nevojë të transparencës, jo vetëm këtë tabelën fiskale, por edhe atë krahasimore në raport me buxhetin e fillimit të vitit dhe atë që është zbatuar deri në fund të muajit shtator. Këtë ne përsërisim për të disatën herë në këtë komision, ose më mirë të themi sa herë që vijnë akte normative, po përsëri nuk plotësohet ky standard transparence.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg333">Ndërkohë, do të doja të bëja disa pyetje.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg334">Në gjithë relacionin që shoqëron aktin, ju flisni për kursim, pra për kursim të parave publike. Normalisht, kursimi i parave publike është bërë edhe arsyeja kryesore për të sjellë këtë akt normativ. A mund të më thoni sa parà janë kursyer deri në fund të muajit shtator, që pastaj të materializohen të gjitha ndryshimet e tjera që janë bërë në këtë akt?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg335">Pyetja e dytë: shoh që shkurtohet deficiti buxhetor me 0. 2 përqindje. Ajo që do të doja të dija është: sa është deficiti deri në fund të muajit shtator?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg336">Pyetja e tretë lidhet me bonusin për pensionistët. A keni në plan të shikoni nivelin ndarës që ju keni vendosur për pagesat 10 mijë e 15 mijë lekë? Me sa dëgjova deri tani nga shpjegimet tuaja, ky nivel do të vazhdojë të rrijë 20 mijë lekë. A keni në plan ta ndryshoni këtë nivel, apo ky do të jetë niveli që do të vazhdojë të ekzistojë sa i takon politikës së bonusit për pensionistët?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg337">Pyetja e katër lidhet me një kategori, që me thënë të drejtën nuk ka përfituar nga bonusi i pranverës së këtij viti, e që natyrisht ka krijuar një shqetësim, pasi janë pothuajse të njëjtët njerëz, po për shkak se një pjesë paguhen nga Instituti i Sigurimeve Shoqërore, ndërsa një pjesë paguhen nga Shërbimi Social Shtetëror, këta të dytët nuk kanë përfituar bonus pranvere. Pra, bëhet fjalë për invalidë të lindur të tillë, apo të bërë invalidë gjatë periudhës së jetës së tyre, që përbëjnë një numër të konsiderueshëm prej 50 mijë- 60 mijë njerëz, të cilët nuk kanë përfituar bonus pranvere.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg338">Pyetja është e drejtpërdrejtë: çfarë do të ndodhë me këtë bonusin që do të paguajmë në dimër?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg339">Pyetja e pestë: ne kemi një skemë të mbështetjes së disa programeve të bujqësisë. Do të doja të dija: deri në fund të shtatorit sa parà janë paguar nga ajo skemë?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg340">Pyetja e gjashtë dhe e fundit: ne kemi një politikë të mbështetjes së të moshuarve kryesisht, por edhe më shumë se ata, që ka të bëjë me listën e barnave të rimbursueshme. A mund të më thoni se sa parà janë shpenzuar për listën e barnave të rimbursueshme deri në fund të muajit shtator?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg341">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u59" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg342">Doni të merrni edhe pyetje të tjera, apo doni t’u përgjigjeni këtyre?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg343">Në rregull!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u60" ana="#regular" who="#AL_PERS_PetritMalaj">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg344">Për sa u përket dy pyetjeve të fundit, se sa parà kemi konsumuar apo paguar nga skema e fermerëve, dhe sa parà janë paguar nga skema e listës së barnave të rimbursueshme, këtë informacion do t’jua përcjellim sapo ta nxjerrim nga të dhënat e Ministrisë së Financave.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg345">Po i kthehem çështjes së bonusit të pensionistëve. Ashtu sikundër e përmenda më parë, çështja e bonusit lidhet me të gjithë ata pensionistë, të cilët janë pjesë e skemës së sigurimeve shoqërore e shëndetësore. Këtu përfshihen pensione urbane, pensione rurale, pensionet familjare dhe pensionet e invaliditetit. Këto kategori përfshihen brenda strukturës së Institutit të Sigurimeve Shoqërore. Për të gjitha kategoritë e tjera, natyrisht që kjo kërkon një lloj vendimmarrjeje. Duhet që kërkesa të na vijë nga institucionet relevante, e më pas, në varësi edhe të mundësive financiare që kemi, patjetër që do të konsiderohen për të marrë një bonus. Megjithatë, vlen të theksohet se në fund të vitit të kaluar kjo kategori, që nuk ishte pjesë e skemës së sigurimeve shoqërore, ka marrë një bonus në fund të vitit, duke bërë edhe vlerësimin e ecurisë së ekonomisë deri në atë moment.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg346">Edhe për këtë vit do të veprohet në të njëjtën formë, ku do të shohim nëse ecuria ekonomike do të jetë sipas parashikimeve që kemi deri në fund të muajit dhjetor. Atëherë, bazuar edhe në kursimet që do të kemi, me një akt normativ do të vlerësojmë nëse edhe kjo kategori do të përfitojë një bonus në fund të këtij viti.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg347">Sa i përket pjesës së deficitit, aktualisht, deri në fund të muajit shtator, ashtu sikundër është e publikuar edhe në treguesit fiskalë, në uebsajtin e Ministrisë së Financave, ne kemi një suficit prej 45 miliardë lekësh, suficit i cili do të ezaurohet menjëherë dhe do të shkojë sipas planit, pas aplikimit të këtij akti normativ.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg348">Sa u përket materialeve që shoqërojnë aktin normativ, në dijeninë time Ministria e Financave përcjell setin e dokumenteve sipas kërkesave të Kuvendit. Këto janë dokumente standarde, që kanë një historik dhe vijnë sipas një formati. Në qoftë se propozohet të ketë një strukturë tjetër formati të dokumenteve që duhet të vijnë pranë këtij komisioni, patjetër që mund të na e përcillni si kërkesë. Ne do ta mbajmë në konsideratë, dhe me aktin normativ të ardhës do t’jua përcjellim sipas kërkesave që keni.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u61" ana="#regular" who="#AL_PERS_ErionBraçe">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg349">Pyetja që lidhet me bonusin e pensionistëve kishte të bënte me nivelin që keni vendosur të paguani apo të ndani bonusin në 15 mijë lekë dhe në 10 mijë lekë. Sot që flasim, kufiri ndarës është 20 mijë lekë. A do të ndryshojë ky kufi, apo do të vazhdojë të jetë 20 mijë lekë?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg350">Kjo ishte pyetja e parë, për të cilën nuk kam marrë përgjigje.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg351">Pyetja e dytë, për të cilën nuk kam marrë përgjigje, është:</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg352">Ju flisni për kursim në gjithë relacionin që shoqëron aktin normativ. A mund të më thoni sa parà janë kursyer deri në fund të muajit shtator?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u62" ana="#regular" who="#AL_PERS_PetritMalaj">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg353">Sa i takon pyetjes së dytë, kursimi që kemi pasur lidhet me çështjet e interesave nga borxhi që është rreth 62 milionë euro, që është njëri nga zërat. Siç ju thashë, mund t’jua përcjellim informacionin e detajuar edhe për zëra të tjerë, në të cilët kemi pasur kursime, por zëri i interesave, për shembull, zë një peshë relativisht të madhe.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg354">Për sa i përket çështjes së pensioneve dhe masës së bonusit të pensionistëve, aktualisht qeveria është duke vlerësuar skemën e pensioneve. Ashtu sikundër iu përgjigja edhe deputetit Bylykbashi, aktualisht jemi duke vlerësuar skemën e pensioneve, dhe besoj se politikat që do të ndjekim me pensionistët do të reflektohen në projektbuxhetin 2026-2028, që do t’i paraqitet këtij komisioni.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u63" ana="#regular" who="#AL_PERS_ErionBraçe">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg355">Pyetja që kam, është: niveli prej 20 mijë lekësh, për të marrë bonus 15 mijë lekë, për të marrë bonus 10 mijë lekë, do të mbetet 20 mijë lekë apo do të ndryshojë?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg356">Qartë! Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u64" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg357">Atëherë, janë regjistruar: zonja Ledina, zoti Qose, zoti Haxhinasto, zonja Dhima.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u65" ana="#regular" who="#AL_PERS_LedinaAlolli">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg358">Faleminderit, zonja kryetare!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg359">Zoti Ministër, në fjalën tuaj thatë se keni sjellë një akt normativ në kushtet e urgjencës dhe emergjencës. Unë kam një pyetje për ju: në kushtet kur Shqipëria po zbrazet për shkak të emigracionit masiv, në kushtet kur varfëria po thellohet, a nuk do të ishte emergjente sikur të sillnit një bonus për ndihmën ekonomike, qoftë edhe për persona të tjerë, të cilët i përkasin kësaj skeme?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg360">Ju thoni se ulet me 64 milionë euro masa e deficitit vjetor të buxhetit të shtetit, dhe se këto nuk ndryshojnë parashikimet mbi vlerën nominale të produktit të brendshëm bruto. Në fakt, ju e servirni këtë si sukses të madh, por unë do t’ju bëj disa pyetje;</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg361">A e pranoni se në pjesën më të madhe ky sukses është një lloj mashtrimi, që është sajuar pikërisht nga ulja e kursit të këmbimit? Pra, kjo është një pasqyrë e vërtetë e shëndetit të ekonomisë, apo thjesht një lojë shifrash, të cilat fshehin problemet strukturore dhe që na lënë të ekspozuar përballë goditjeve të ardhme ndaj ekonomisë? Cili është ndikimi real i kësaj uljeje të deficitit në jetën e qytetarëve, përtej atyre letrave e prezantimeve boshe?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg362">Një pyetje tjetër, e shoqëruar me koment: ky akt normativ parashikon një rritje prej 121 milionë eurosh të të ardhurave totale. Po ta thellojmë edhe pak më tej analizën, do të shohim një tablo shqetësuese. Parashikimet qeveritare mbi TVSH-në ulen me 101 milionë euro, ndërsa për tatim-fitimin me 54 milionë euro.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg363">Pyetja ime është: pse ulen parashikimet për TVSH-në e për tatim-fitimin? A është kjo një shenjë e ngadalësimit të ekonomisë reale dhe e vështirësive të bizneseve, apo një rënie e konsumit?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg364">Pyetje tjetër: a është kjo një dëshmi e faktit se ju po mbani në këmbë të ardhurat, duke rënduar peshën fiskale mbi pagat e qytetarëve? Këtu kam parasysh tatimin mbi të ardhurat personale, që rritet me 136 milionë lekë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg365">E përmendi pak edhe zoti Bozdo çështjen lidhur me shpenzimet operative të qeverisjes qendrore, të cilat rriten me 17 milionë lekë. Ju lutem, a mund të na jepni informacione më të detajuara, zë për zë, për çdo qindarkë, në lidhje me rritjen e këtyre shpenzimeve operative?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg366">Të gjithë kolegët i meshuan çështjes së bonusit që vendoset për pensionistët, i cili rritet me 60 milionë eurosh. Kur e dëgjon, të tingëllon si një lajm shumë i mirë, por që mendoj se e vërteta është krejt ndryshe. Unë e konsideroj këtë bonus si një kthim qesharak të asaj që qeveria u ka marrë pensionistëve në anën tjetër. Pse e them këtë? Sepse sot shumica e pensionistëve, për shkak të kushteve me të cilat përballen, në pjesën e tyre më të madhe jetojnë edhe me të ardhurat që u sjellin fëmijët e tyre nga emigracioni. Në kushtet kur kemi një ulje të euros apo të dollarit, çfarë përfitojnë në këtë rast pensionistët nga ky bonos?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg367">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u66" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg368">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg369">Zoti Malaj!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u67" ana="#regular" who="#AL_PERS_PetritMalaj">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg370">Po adresoj një herë pyetjen e parë, që lidhet me çështjen e TVSH-së, duke qenë se ishte pyetje që u bë edhe nga zoti Bozo. Dua të them se efekti kryesor i rënies së TVSH-së vjen si rezultat i importeve dhe si rezultat i kursit të këmbimit. Pra, në qoftë se ne vëllimin e mallrave e keni në rritje për të njëjtin 8-mujor, si rezultat i kursit të këmbimit, TVSH-ja që marrim në import, vjen në rënie. Ky është efekti negativ që qeveria ka si rezultat i kursit të këmbimit. Pra, kjo është ajo që zë peshën më të madhe.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg371">Ndërkohë, në qoftë se do t’u referohemi të dhënave të tatim taksave, totali i tatimeve është 0,6% mbi planin dhe, në qoftë se do të bëjmë një krahasim me periudhën 2024, pra janar-shtator 2024, është 230 milionë euro më shumë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg372">Për sa i përket rritjes së kontributeve të sigurimeve shoqërore dhe shëndetësore, në raport me planin, jemi rreth 55 milionë euro më shumë, ndërkohë që, në raport me vitin e kaluar, jemi rreth jemi rreth 145 milionë euro më shumë, në qoftë se do të bëjmë krahasimin janar-shtator 2024.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg373">Për sa i përket realizimit të planit në dogana, po themi që aty është realizimi negativ që kemi pasur dhe në krahasimin fakt-plan për periudhën 9-mujore, jemi rreth 2,7 miliardë lekë më pak ose 1,5% më pak. Megjithatë, po të bëjmë krahasimin e së njëjtës periudhë me vitin e kaluar, doganat kanë realizuar rreth 75 milionë euro më shumë sesa në të njëjtën periudhë. Kjo është për sa i përket çështjes së TVSH-së.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg374">Në lidhje me çështjen e TAP-it, patjetër që TAP-i vjen në rritje dhe kjo vjen si rezultat i formalizimit të pagave. Pra, TAP-i ka trend rritës, ashtu sikundër janë edhe kontributet e sigurimeve shoqërore dhe shëndetësore. E gjithë kjo rritje vjen si rezultat i formalizimit të pagave në tregun e punës.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg375">Për sa i përket çështjes së kursimeve dhe uljes së deficitit, patjetër që ulja e deficitit apo ulja e borxhit publik është një indikator shumë i rëndësishëm, dhe është shumë i rëndësishëm jo thjesht për kuadrin makroekonomik të Shqipërisë, por është shumë i rëndësishëm edhe në kuadër të vlerësimeve që marrim nga agjencitë ndërkombëtare të vlerësimit, siç janë Standard and Poors apo Moody’s. Kjo për sa i përket uljes së borxhit publik apo të deficitit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg376">Sikundër thashë, aktualisht jemi me suficit, pra nuk jemi me deficit, por ky suficit, në bazë edhe të planit, por edhe nëpërmjet këtij akti normativ, do të shkojë në trajektoren, siç e kemi planifikuar deri në fund të vitit.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u68" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg377">A keni nevojë të bëni të tjera sqarime?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg378">Zoti Qose.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u69" ana="#regular" who="#AL_PERS_AdiQose">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg379">Faleminderit, zonja kryetare!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg380">I nderuar zoti Ministër,</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg381">Së pari, dua të theksoj edhe një herë rëndësinë e këtij akti normativ që na keni sjellë sot.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg382">Në fakt, pyetjen e prekën edhe kolegët, por në të njëjtin drejtim e kam edhe unë: cilat janë masat që parashikohen për përmirësimin e mbledhjes së të ardhurave nga TVSH-ja, tatim fitimi, taksat nacionale, taksat doganore, pushteti vendor dhe dividendi, që rezultojnë me mosrealizim të planit në 9-mujorin e kaluar?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg383">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u70" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg384">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg385">Zoti Malaj.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u71" ana="#regular" who="#AL_PERS_PetritMalaj">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg386">Faleminderit për pyetjen, zoti deputet!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg387">Ashtu si kundër unë theksova, çështja e mosrealizimit të planit të TVSH-së vjen kryesisht nga doganat dhe vjen si rezultat i kursit të këmbimit. Pra, ky është faktori kryesor pse nuk është realizuar plani nga ana e Drejtorisë së Përgjithshme të Doganave. Në qoftë se do të bëjmë një krahasim të volumit të mallrave të së njëjtës periudhë të vitit të mëparshëm, volumi i mallrave dhe vlera kanë ardhur në rritje. Çështja qëndron në arkëtimin e TVSH-së, ku, si rezultat i kursit të këmbimit, kemi një rënie. Një nga pyetja e deputetes ishte edhe çështja e kursit të këmbimit. Kursi i këmbimit është një kurs, i cili është në treg të lirë, që përcaktohet nga kërkesa dhe oferta, dhe Ministria e Financave nuk mund të ndërhyjë. Është Banka e Shqipërisë që bën politikën monetare dhe ndërhyn si rregullator për kursin e këmbimit, por jo duke e diktuar atë. Kursi i këmbimit ka efekte negative, sikundër ka edhe efekte pozitive. Për shembull, mund të ketë efekte negative, siç ka në rastin tonë në arkëtimin e të ardhurave nga doganat, por, nga ana tjetër, i bën mallrat e importit më të lira për konsumatorët shqiptarë.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg388">I bën mallrat më lira për pensionistët.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u72" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg389">Marrim përsipër, siç e tha edhe ministri, që të bëjmë një skemë të re të pensioneve për të çuar përpara atë të që qeveria socialiste ka premtuar në programin e saj për rishikimin e skemës së pensioneve, një objektiv që e ka për vitin 2030. Kështu që, do ta shikojmë në buxhetin e vitit 2026 se me çfarë propozimi vjen qeveria, sepse tani nuk e diskutojmë dot.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg390">Fjalën e ka zoti Haxhinasto dhe më pas zonja Dhima.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u73" ana="#regular" who="#AL_PERS_EdmondHaxhinasto">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg391">Faleminderit, zonja kryetare!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg392">Faleminderit, zoti Ministër, për shpjegimet!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg393">Në fakt, nga ky akt normativ konfirmohet shqetësimi që nuk dallohet një model i qartë prioritetesh në sektorët e zhvillimit ekonomik të vendit, por axhustohet me ato para që dalin, bëhen disa pagesa pa ndonjë objektiv apo strategji të qartë, me përjashtim të pensioneve, që, me thënë të drejtën, në mënyrë absolute jemi me të dyja duart pro dhe jam plotësisht dakord me atë që ju thatë se është detyrim ligjor indeksimi i tyre dhe kjo duhet të bëhet në mënyrë të vazhdueshme dhe jo kur krijohet mundësia. Duke thënë këtë, unë do të kisha dashur të shikoja rialokim të një pjesë të parave në sektorë që krijojnë vlerë, krijojnë qarkullim ekonomik, e kam fjalën për prodhimin, e kam fjalën për bujqësinë, e kam fjalën për inovacionin, të cilët e rrisin vlerën që krijohet në vend dhe, sigurisht, rrisin qëndrueshmërinë ekonomike të vendit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg394">Për mua është shqetësuese, kryesisht çështja e familjeve të reja dhe për më tepër programet duhet ta adresojnë drejtpërdrejt këtë çështje për ta ndaluar shpopullimin e vendit. Sigurisht, ju jeni ministër i Financave dhe ka ministri përgjegjëse për këtë sektor, por, duke diskutuar për këtë akt, jam i detyruar të them që kemi disa prioritete të tjera shumë të rëndësishme, midis të cilave është edhe ajo e ndaljes së shpopullimit masiv.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg395">Për sa u takon çështjeve të shpenzimeve qeveritare, unë e kuptoj se një nga arsyet është ristrukturimi i qeverisë, por më duhet të them se 17 milionë euro në rast të një ristrukturimi të qeverisë, për çfarë shpenzohen konkretisht, që i keni shtesë? A janë shpenzime kapitale, janë zyra, janë makina, çfarë investimi është ky, çfarë efekti dhe çfarë kthimi ka në kuadër të ekonomisë?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg396">Një tjetër vërejtje që kam: në fakt, si çështje procedurale formale, ju thoni se do të rriten me 53 milionë investimet, të cilat kryesisht do të shkojnë për rrugët dhe projektet e Fondit Shqiptar të Zhvillimit, por do të ishte mirë që të na informonit edhe për projektet konkrete, që kanë performuar mirë dhe që do të financohen nga ky rialokim fondesh.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg397">Më tej, ka një pakësim të konsiderueshëm, rreth 13,5 milionë, në qoftë se nuk gaboj, të investimeve për programin e emergjencave civile. Duke qenë se çështja e kapaciteteve për emergjencat civile ka qenë një diskutim, një debat shumë i madh edhe në qeverinë tuaj, edhe në opinionin publik, në rastin e zjarreve kryesisht, a mos duhej të ishte mirë që një pjesë e këtyre parave të rialokoheshin për forcimin e kapaciteteve për këto emergjenca?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg398">Së fundi, ju flisni për financimin e radhës, për një transfertë kapitale tek Albkontrolli, rreth 30 milionë euro, për çfarë bëhet kjo, cili është qëllimi dhe pse Albkontrolli është me fatura të bllokuara? Nëse mund të ma sqaroni?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg399">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u74" ana="#regular" who="#AL_PERS_PetritMalaj">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg400">Faleminderit për pyetjen, i nderuar deputet!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg401">Po e filloj nga pyetja e fundit, e cila lidhet me Albkontrollin, ashtu sikundër e përmenda edhe në fjalën time. Vlera 3 miliardë lekë, e cila i alokohet Albkontrollit vjen si mbështetje buxhetore e këtij institucioni, për shkak të bllokimit të llogarive bankare të këtij institucioni për arsye të gjyqeve të arbitrazhit. Pra, është një mbështetje e vazhdueshme që i japim institucionit, i cili ka një rëndësi kritike dhe që normalisht gjendet në atë situatë për shkak të gjyqeve të arbitrazhit. Me përfundimin e gjyqeve të arbitrazhit, llogaritë e Albkontrollit do të zhbllokohen dhe të ardhurat, që janë grumbulluar në ato llogari, do t’i kthehen përsëri buxhetit të shtetit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg402">Për sa i përket pyetjes së dytë në lidhje me shpenzimet operative, unë i përmenda pak në fjalën time, por mund t’ju listoj që në llogarinë operative një pjesë të rëndësishme e zë AKSHI, i cili mbështetet me 1,2 miliardë lekë ose 12 milionë euro për mirëmbajtjen e sistemeve digjitale dhe integrimin e platformave të inteligjencës artificiale.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg403">Gjithashtu, shtesë ka marrë edhe Policia e Shtetit me rreth 650 milionë lekë apo Ministria e Arsimit rreth 329 milionë lekë. Pra, shpenzimet operative nuk shkojnë për qëllime të luksit apo për pagat, shpenzimet operative shkojnë për mbarëvajtjen e këtyre institucioneve.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg404">Për sa i përket pyetjes për pensionet, ashtu sikundër edhe përmendëm më herët, nëpërmjet këtij akti normativ ne kemi alokuar bonusin e fundvitit. Politikat në lidhje me pensionet do të reflektohen në buxhetin 2026-2028, i cili do të paraqitet në këtë komision, ku mund të bëni pyetje në lidhje me modelin që do të propozohet nga ana e qeverisë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg405">Për emergjencat civile ka pasur një rialokim të zërave tek emergjencat civile, megjithatë më duhet të përmend që për sa i përket çështjes së emergjencave civile ka pasur një VKM, që u ka dhënë shpërblim të gjithëve, qoftë Forcave të Armatosura, qoftë Policisë së Shtetit më herët.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg406">Njëkohësisht, edhe me këtë akt normativ do të shpërblehen të gjithë zjarrfikësit në ato zona ku ka pasur zjarre. Në ato zona ku ka pasur zjarre, të cilat kanë pasur një intensitet më të lartë apo një kohëzgjatje më të gjatë, janë parashikuar nëpërmjet këtij akti normativ dy paga shpërblim, ndërkohë që në ato bashki ku intensiteti i zjarrit ka qenë më i ulët, është parashikuar një pagë shpërblim.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg407">Faleminderit shumë!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u75" ana="#regular" who="#AL_PERS_EdmondHaxhinasto">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg408">Doja t’ju pyesja edhe për shpenzimet për mbrojtjen: a është ulur buxheti i Ministrisë së Mbrojtjes? Ka rënë nën 2%-shi kontributi ynë për NATO-n, nëse mund të jepni një koment për këtë, sepse është detyrim 2%-shi për NATO-n?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u76" ana="#regular" who="#AL_PERS_PetritMalaj">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg409">Ka pasur një lëvizje në zërin e Ministrisë së Mbrojtjes tek financimi i huaj.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg410">Megjithatë, ne jemi pranë limitit të 2%-shit dhe në projektbuxhetin e ardhshëm, që do të paraqitet për Ministrinë e Mbrojtjes, do të kemi një shtesë në buxhetin e Ministrisë së Mbrojtjes, edhe në kuadër të përmbushjes së detyrimit që kemi në raport me NATO-n, për të kapur 3,5%-shin deri në vitin 2035.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg411">Sot aktualisht duhet të jemi te 1,96%. Kam përshtypje. Megjithatë, shifrën e saktë nuk e kam tani përpara meje.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u77" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg412">Zonja Dhima, fjala është për ju.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u78" ana="#regular" who="#AL_PERS_AntonetaDhima">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg413">Faleminderit, zonja kryetare!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg414">Falënderoj ministrin për relatimin e këtij akti normativ, që nuk është një praktikë e re, pasi edhe më parë i kemi diskutuar aktet normative për ndryshimet në buxhetin. I vetmi fakt është që janë parashikuar fushat e përgjegjësisë funksionale të ministrive të linjës, të krijuara menjëherë pas zgjedhjeve të 11 maj 2025. Unë kam dy pyetje. Nëse ne do të shikojmë realizimin e shpenzimeve kapitale për 9-mujorin, ato janë të ulëta nëse do t’i krahasojmë me parashikimet e investimeve kapitale që ju keni për 3-mujorin e katërt 2025. Si e keni parashikuar realizimin e këtyre investimeve për këtë tremujor?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg415">Së dyti, nëse do t’i referohemi edhe relacionit, por njëkohësisht edhe aktit normativ, nga ana juaj janë parashikuar edhe shtesa fondesh në njësitë e vetëqeverisjes vendore, konkretisht 75 milionë lekë si transfertë e përgjithshme u akordohen bashkive ose njësive të vetëqeverisjes vendore, të cilat kanë të ardhura të ulëta. Cilat janë njësitë e vetëqeverisjes vendore, të cilat do të përfitojnë nga kjo transfertë e përgjithshme dhe cili është destinacioni i përdorimit të këtyre fondeve?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg416">Njëkohësisht, ju akordoni 44 milionë lekë për arsimin parashkollor dhe mbrojtjen nga zjarri. Po këtu, dua të di cilat janë njësitë e vetëqeverisjes vendore, të cilat kanë përfituar nga kjo mbështetje buxhetore për sa i përket arsimit parashkollor, njëkohësisht, mbrojtjes nga zjarri?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg417">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u79" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg418">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg419">Zoti Malaj, fjala është për ju.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg420">Po, pastaj i kemi bërë një nga një, prandaj po jua lë fjalën në fund.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg421">Zoti Malaj, fjala është për ju.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u80" ana="#regular" who="#AL_PERS_PetritMalaj">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg422">E nderuar deputete, ju falënderoj për pyetjet!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg423">Për sa i përket performancës së shpenzimeve buxhetore për vitin 2025, më lejoni t’ju informoj se në raport me planin, realizimi i përgjithshëm i shpenzimeve është në masën 96%.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg424">Për sa u përket shpenzimeve korrente, ato janë në masën 97,1%, ndërsa për sa u përket shpenzimeve kapitale, janë 87,8%. Kini parasysh që shpenzimet kapitale, pjesa më e madhe ndodh gjatë tremujorit të fundit të vitit. Kështu që, besojmë se deri në fund të vitit do të ecim sipas planit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg425">Edhe rregullimi që jemi duke bërë aktualisht me këtë akt normativ, do të na ndihmojë për ezaurimin e plotë, sipas planit, të shpenzimeve kapitale, siç janë planifikuar.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg426">Për sa i përket pyetjes së dytë se cilat janë bashkitë, të cilat kanë përfituar shtesë nga transferta e pakushtëzuar e përgjithshme, ato janë Bashkia Dibër, Bashkia Dropull, Bashkia Klos, Bashkia Konispol, Bashkia Librazhd, Bashkia Mirditë, Bashkia Peqin dhe Bashkia Pustec. Pra, janë bashkitë më të vogla, të cilat edhe në realizimin e të ardhurave janë relativisht më mbrapa sesa bashkitë e tjera.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u81" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg427">Fjalën për të drejtuar pyetjen e ka zonja Tabaku.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u82" ana="#regular" who="#AL_PERS_JoridaTabaku">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg428">Faleminderit, zonja kryetare!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg429">Së pari, shpreh vlerësime për drejtorët e Ministrisë së Financave. Na kishte marrë malli zonja Dhëmbi t’ju shihnim këtu në Parlament.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg430">Së dyti, qartësisht ky akt normativ nuk është emergjencë financiare.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg431">Personal.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg432">Si gjithmonë, memoria institucionale e ministrisë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg433">Ky akt normativ nuk është emergjencë financiare.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg434">Mos bëra ndonjë gabim, zoti Ministër?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u83" ana="#regular" who="#AL_PERS_PetritMalaj">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg435">Jo, pyeta pse drejtorët e tjerë nuk kanë vlerësim?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u84" ana="#regular" who="#AL_PERS_JoridaTabaku">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg436">Jo, patjetër, për të gjithë, për Xhoanën me radhë, i marr me radhë, po të doni, Kesin. Franin, se nuk e pashë Franin. Më fal, Fran!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg437">Ky akt nuk është një emergjencë financiare, të themi të drejtën, është ndoshta emergjencë morale e qeverisë suaj, por nuk më duket sikur akti normativ ka ardhur si rezultat i ndonjë emergjence. Është kthyer në normalitet akti normativ. Unë nuk bie dakord me kolegen time, zonjën Dhima. Ka ardhur edhe një akt tjetër normativ.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg438">Po.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg439">Pikërisht, këtë po them: nuk ka pse ta normalizojmë. Këtë shqetësim kam.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg440">Patjetër.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg441">Shqetësimi kryesor që shoh unë me këtë akt normativ, është ndryshimi i fondeve për Ministrinë e Infrastrukturës dhe Energjisë. Këtu ka një rritje të konsiderueshme fondesh, të paktën me 9%, nga buxheti fillestar, pothuajse një shifër shumë e madhe rialokimi, 6,1 miliardë lekë. A kemi një listë projektesh për këtë? Ku janë projektet kryesore që shkojnë këto fonde, duke pasur parasysh se në relacionin tuaj përmendet edhe mosrealizim të fondeve me projektet e huaja, projektet e donatorëve? Gjithashtu, ka një rialokim edhe për projektet e donatorëve, përveç rialokimit që ndodh me fondet e buxhetit të shtetit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg442">Pyetja e dytë: a përfshihen koncesionet? A ka një analizë të zbatimit të koncesioneve dhe a përfshihen koncesionet në rritjen e fondeve në këtë moment, apo kanë ecur sipas planit? A ka një raport të Drejtorisë së Monitorimit që ka Ministria e Financave për sa i përket zbatimit të kontratave koncesionare?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg443">Pyetja e tretë: ka disa procese gjyqësore, e nis edhe nga ajo që diskutuat me zotin Haxhinasto, dhe detyrime, që vijnë nga arbitrazhi, përveç detyrimit që qeveria shqiptare ka si rezultat i vendimit të arbitrazhit për çështjen “Beketi”, për të cilin ish-ministri i Financave tha që nuk do të paguhet asnjëherë nga buxheti i shtetit. A ka çështje të tjera, për të cilat presim vendimet?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg444">A do të reflektohet kjo në ndryshimin e buxhetit?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg445">Në relacion përmenden edhe fondet e IPA-s dhe paaftësia që ka qeveria shqiptare për të shfrytëzuar disa nga këto fonde, kryesisht me projektet e vitit 2020-2025. Në fakt, është tipike që këto shtyhen, se miratohet, nënshkruhet marrëveshja, sa fillon projekti. A ka një rrezikim të zbatimit të disa projekteve ose të djegies së disa fondeve, si rezultat i këtyre projekteve që nuk po realizohen akoma? A kemi ndonjë informacion për sa i përket, meqenëse e përshëndetëm edhe drejtorin, zotin Fran, që ka ardhur këtu, pushtetit vendor dhe centralizimit? Qeveria e ul me 600 milionë lekë fondin për zhvillimin e rajoneve, njëkohësisht, transfertat e pakushtëzuara për bashkitë. Në gjykimin tim, edhe të gjitha vendimet e tjera që ka marrë qeveria për sa i përket autonomisë së pushtetit lokal, sidomos për atë që po ndodh me prishjen e ndërtimeve (me leje pa leje, unë nuk e di, këtë e di qeveria që i ka lejuar, sepse është po e njëjta qeveri) cenojnë autonominë lokale dhe, nga ana tjetër, edhe autonominë financiare në këtë rast me prekjen e fondeve. Këto ishin disa nga shqetësimet që unë kisha, sepse i dëgjova kolegët që një pjesë të gjërave u ezauruan.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg446">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u85" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg447">I kërkoj ministrit të marrë edhe një pyetje të fundit nga zoti Braçe, pastaj të përgjigjet që të kalojmë në procesin e votimit.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u86" ana="#regular" who="#AL_PERS_ErionBraçe">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg448">E dëgjova me shumë vëmendje shpjegimin që jepni ju për këtë ulje të vlerës së TVSH-së dhe që ia referoni përgjithësisht efektit të kursit në dogana. A mund ta dimë se me çfarë kursi janë bërë parashikimet për këtë vit?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg449">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u87" ana="#regular" who="#AL_PERS_PetritMalaj">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg450">E nderuar deputete Tabaku në lidhje me pyetjen tuaj për sa u përket fondeve, të cilat i janë alokuar Ministrisë së Infrastrukturës dhe Energjisë, në vlerën rreth 6,1 miliardë lekë, ato janë të ndara 3 miliardë lekë kalojnë tek “Albkontrolli” dhe 2,4 miliardë lekë shkojnë për transportin rrugor, për të avancuar projekte, të cilat kanë pasur një performancë të mirë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg451">Tani unë kam një listë dhe po i kaloj dy-tri të parat, megjithatë, po të doni, mund të kaloj tek të gjitha.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg452">Patjetër që ka një listë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg453">Atëherë, kemi projektin për zgjerimin e rrugës Elbasan-Qafë Thanë, faza dy, tre dhe katër; kemi projektin për ndërtimin e unazës së jashtme Tiranë, loti i pestë; kemi projektin për Qendrën e Monitorimit të Trafikut, faza e parë; kemi projektin për sistemimin, asfaltimin e rrugës së Çereneçit, Peshkopi, loti i tretë; kemi projektin për sistemim, asfaltimin e rrugës Qafë Buallit, Martanesh; kemi projektin për plotësimin e punimeve në segmentin rrugor...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg454">Tani përderisa pyetet për listën...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u88" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg455">Në listën e investimeve ka qenë gjithmonë, sepse të paktën prej 6 vjetëve ka një listë.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u89" ana="#regular" who="#AL_PERS_PetritMalaj">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg456">Kemi projektin rrugor Elbasan-Papër, faza e dytë, e kështu me radhë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg457">Kështu që, nuk po lexo të gjithë listën, por kemi një listë në lidhje me këtë çështje.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg458">Për sa i përket analizës të koncesioneve, patjetër që ka një raport që ne e publikojmë rregullisht në lidhje me këtë çështje. Ecuria e pagesave po ecën në raport me planin. Ashtu sikundër ju e dini, pagesat në lidhje me koncesionet, që janë gjithsej 11 kontrata, nga të cilat vetëm 10 po kryhen pagesa, janë pagesa të cilat janë nën 5%-in që lejohet për t'u paguar. Megjithatë...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u90" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg459">Zoti Malaj, vazhdoni!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u91" ana="#regular" who="#AL_PERS_PetritMalaj">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg460">...të cilat janë në nivelin 2,12% dhe ky nivel pagesash do të vijë duke rënë edhe në vitin 2026, edhe në vitin 2027 e kështu me radhë. Pra, niveli i pagesave për koncesionet apo pesha që zënë koncesionet, në raport me prodhimin e brendshëm bruto, vjen duke rënë nga viti në vit dhe jemi brenda të gjithë kuadrit ligjor.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg461">Për sa u përket proceseve të arbitrazhit, unë nuk besoj se mund t'ju jap një informacion shumë të saktë në lidhje me këtë çështje. Kjo mbase është një pyetje që do të duhet t'ia kërkoni Avokatit të Shtetit. E di që janë diku te 10 procese në total në arbitrazh. Në këto procese të arbitrazhit dy ose tri çështje di që kanë të bëjnë me bllokimin e llogarisë së Albkontrollit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg462">Megjithatë, një informacion më të saktë dhe më zyrtar mund ta merrni nga Avokati i Shtetit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg463">Për sa u përket shpenzimeve të bashkive, kemi vetëm rialokime të brendshme dhe nuk kemi ulje të fondeve, përkundrazi, kemi shtesë, sepse kemi rritur me 200 milionë lekë pjesën e taksave që lidhen me TAP-in, sikundër kanë marrë edhe 154,5 milionë lekë shtesë si transfertë e pakushtëzuar për mbrojtjen nga zjarri. Kjo ishte pjesë e fjalës që unë mbajta, kështu që, për më shumë informacione, besoj mund t'i referoheni regjistrimit në fjalë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg464">Ju faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg465">Atëherë, për sa i përket informacionit në lidhje me kursin mesatar, me të cilin ne kemi bërë llogaritjet e planifikimit për importin, pra kursi i planifikuar në vitin 2025 për dollarin ka qenë 89,04, ndërkohë që për euron ka qenë mesatarja 98,56. Ndërkohë që për nëntëmujorin e 2025-ës, kemi një rritje të importeve me rreth 11%, krahasuar me vitin 2024, ndërkohë që vlera është rritur vetëm me 1%. Megjithatë, një informacion më të saktë mund t'jua përcjellim edhe në formë shkresore për analizat që kemi bërë dhe se sa është efekti real i kursit të këmbimit në TVSH-në në doganë.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u92" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg466">Faleminderit, shumë zoti Malaj, për të gjitha shpjegimet që na dhatë!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg467">Faleminderit shumë gjithë stafit të ministrisë që shoqëron këtë prezantim!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg468">Kalojmë në procesin e votimit. Kush është dakord me...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg469">Unë mendoj që të kalojmë në proces votimi, por ju doni të thoni diçka, kështu që mund ta thoni.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u93" ana="#regular" who="#AL_PERS_ErionBraçe">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg470">Tani, së pari, fare, kryetare, mua më vjen shumë keq që opozita në këtë komision largohet. Domethënë është, ku di unë...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u94" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg471">Mendojnë se mbledhja e tyre e partisë është e rëndësishme, prandaj kanë ikur.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u95" ana="#regular" who="#AL_PERS_ErionBraçe">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg472">Qartë, por këtu u bënë pyetje në respekt të qytetarëve dhe problemi është që asnjëri si dëgjoi përgjigjet. Ky është një problem shumë i madh për ta, jo për ne, se shihet se ku është fokusi te qytetarët apo te partia, e para.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg473">E dyta, për procedurë.: këto historitë që bëjnë pyetje dhe ikin, i lëshojnë këtu së bashku me komentet dhe ikin, minimalisht, është e padrejtë për të gjithë anëtarët e tjerë të komisionit që rrinë këtu, presin radhën, i respektojnë edhe ata kur bëjnë pyetje, i respektojnë përgjigjet e pyetjeve të tyre, kur ata nuk janë. Normalisht, kjo lloj praktike duhet të ndërpritet, sepse nuk ka më asnjë lloj sensi. Vjen, bën pyetjet, nuk dëgjon përgjigjet dhe ikën, çfarë kusuri kemi ne, sepse s'e kuptoj?!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg474">Këto ishin për anën formale të mbledhjes dhe të sjelljes së gjithkujt këtu.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg475">Po e filloj nga ajo, për të cilën e bëra pyetjen pak më herët, që lidhet me nivelin ndarës apo kufirin ndarës të bonusit të pensionistëve, pra të të moshuarve, ta themi më mirë siç është. Nuk bën më sens që të qëndrojë ky nivel edhe për vitin e ardhshëm. Pse nuk bën më sens?! Sepse në dy vjetët e fundit kemi pasur norma diku të moderuara të indeksimit të inflacionit dhe, praktikisht, të gjithë ata pensionistë, të moshuar, që kanë qenë në nivelin pranë 200 000-lekëshit apo 20 000-lekëshit, e kanë kaluar këtë limit dhe janë në nivelin 20 000 apo 204 000 lekë, 205 000 lekë, 206 000 lekë, 207 000 lekë, 210 000 lekë, penalizohen në momentin që e kalojnë këtë limit, sepse do të marrin 10 000 lekë, nuk do të marrin më 15 000 lekë. Unë mendoj që 1 000-lekëshi, 2 000-lekëshi, 3 000-lekëshi, 5 000-lekëshi, qoftë edhe 10 000-lekëshi nuk bën diferencë në masën e pensionit që ata marrin për t'u diferencuar sa i takon bonusit, sepse, për sa kohë që ne indeksojmë pensionet e tyre me normën e inflacionit, por indeksojmë edhe instrumentet e tjera që përdoren për pagesë, praktikisht duhet ta shohim që ta indeksojmë, ose të marrim përsipër të vendosim një nivel tjetër, ku ndahet bonusi. Po e përsëris edhe një herë: nuk bëjnë diferencë 1 000 lekë në pension, 2 000 lekë në pension, 3 000 lekë në pension poshtë apo sipër 20 000 lekëshit, por bëjnë dëm në momentin që ata nuk do të marrin më 15 000 lekë, por do të marrin vetëm 10 000 lekë. Kjo është e para.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg476">E dyta, që është po kaq e rëndësishme, po, është e vërtetë që vjet në muajin dhjetor e gjithë kategoria e invalidëve, që ndiqen, paguhen, apo pagesat e tyre ndiqen nga Shërbimi Social Shtetëror, ka marrë bonus. Kjo gjë është e vërtetë. Nuk ka ndodhur në muajin mars apo me bonusin e pranverës. Ndërkohë që e gjithë pjesa tjetër ka marrë bonus, pra invalidët, që paguhen nga Instituti i Sigurimeve Shoqërore, kanë marrë bonus. Normalisht janë të njëjtët persona, vetëm se ata i paguan Instituti i Sigurimeve Shoqërore, pra i ndjek Instituti i Sigurimeve Shoqërore, ndërkohë që këtë kategorinë tjetër e ndjek Shërbimi Social Shtetëror. Unë mendoj që, praktikisht, në qoftë se janë e njëjta kategori, pra janë invalidë të lindur apo të punës, krijuar e kështu me radhë, nuk mund të diferencohen në këtë mënyrë. Janë gati 50 000, 60 000 njerëz që shohin të ngjashmit e tyre që marrin bonus dhe për veten nuk marrin bonus. Kështu që, unë mendoj se mund të jetë një diskutim brenda qeverisë, edhe me Ministrinë e Shëndetësisë dhe Mbrojtjes Sociale, me qëllim që edhe këta njerëz të përfitojnë, sepse, po e përsëris edhe një herë, nuk bën sens që shkojnë të dy në të njëjtin vend për të marrë pagesat, njëri merr bonus, tjetri nuk merr bonus. Janë e njëjta kategori sociale apo kategori shëndetësore, ku një pjesë e quajnë “me aftësi ndryshe”, por janë praktikisht të nivelit. Kjo duhet parë, sepse ka krijuar një shqetësim që është sa social, por edhe emocional midis tyre.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg477">Të vijmë te shqetësimi që lidhet me problematikat, për të cilat fola edhe pak më herët.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg478">Shikoni, për herë të parë këtë vit, siç edhe ju na shpjeguat kur u diskutua akti tjetër pararendës i tij për ndryshimet në buxhet, deficiti buxhetor është vendosur në muajt e fundit të vitit. Pra, realizimi i deficitit buxhetor, sipas programimit që ju keni bërë, është vendosur në muajt e fundit të vitit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg479">Pra, është një bonus më tepër për mënyrën e administrimit të parasë publike dhe, mbi të gjitha, të shpenzimeve buxhetore. Shqetësimi mbetet po i njëjtë: ne kemi dalë nga muaji shtator dhe hymë në tetor me 45 miliardë lekë suficit, ndërkohë që, me ndryshimet e reja që ju bëni, kemi një deficit për të realizuar, që shkon në nivelin 62 miliardë. Janë shumë para për t'u përdorur. Ndërkohë, kemi edhe një detyrim ligjor, por kemi edhe një detyrim tjetër me akt nënligjor, me VKM të Këshillit të Ministrave, që pas datës 15 tetor ia ndalon buxhetit të marrë angazhime të reja për të paguar. Pra, është një shqetësim që vjen, nuk është juaji, ju jeni brenda të gjithë parametrave. Këta nuk ndenjen ta dëgjonin, por, praktikisht, numrat e buxhetit janë brenda të gjithë parametrave ligjorë për sa u takon të ardhurave, shpenzimeve, deficitit e kështu me radhë. Pra, buxheti nuk i është bërë barrë ekonomisë kombëtare. Kjo duhet thënë, sepse numrat janë shumë pozitivë. Ndërkohë që patjetër buxheti dhe ministritë e linjës do t'i bëhen barrë ekonomisë kombëtare, në qoftë se buxheti nuk realizohet, pra, në qoftë se secili në fushën e vet nuk i realizon shpenzimet. Praktikisht, e kam thënë edhe më herët, është një argument që e rrëzon të gjithë narrativen e bërë për këto zgjedhje, pra, për zgjedhjet që kishim më 11 maj. Të mos shpenzosh paratë publike dhe të akuzohesh se ke përdorur buxhetin për të fituar zgjedhjet, kjo është çmenduri, sepse numrat e tregojnë fare qartë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg480">Ky nuk është viti i parë me këtë aspekt, por ishte edhe viti paraelektoral në të tilla kushte, pra narrativa politike për zgjedhjet e atyre njerëzve që nuk mendojnë kur i nxjerrin nga goja, bie për ata, por për ne, për këtë palën tjetër këtej, për ju, për qeverinë, natyrisht që kjo narrativë na bën përgjegjës, sepse janë para që duheshin shpenzuar, duheshin materializuar në investime publike, në kantiere, në punë, mbi të gjitha, për ata njerëz andej matanë dhe kjo...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg481">Ma lër mua ta them, të them edhe ndonjë fjalë të mirë, që të mos dukem negativ deri në fund dhe të mos gjykohem si i tillë. Më lër mua ta them atë gjë. Pra, po them që në këtë aspekt, normalisht, duhet parë gjëja. U bë i disati vit rresht që ne jemi në të tillë parametra të realizimit të buxhetit në muajt e fundit të vitit dhe, normalisht, ministritë duhet të shkunden, të lëvizin, të shkunden dhe të përdorin paranë publike.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg482">Element tjetër që më është shqetëson, gjithashtu, është: janë dy sektorë që për disa tremujorë rresht, për të mos thënë për vite, janë me rënie. Natyrisht, ajo që verifikuam edhe me Guvernatorin e Bankës së Shqipërisë në seancën dëgjimore për veprimtarinë e Bankës së Shqipërisë është që jemi para faktit që po ndodh një ndryshim strukturor i ekonomisë kombëtare, po ikën nga sektorët e gjerë, që kanë edhe një punësim të gjerë, siç është bujqësia, po shkon në sektorë të rëndësishëm për ekonominë kombëtare, siç po bëhet turizmi apo sektorë të rëndësishëm për ekonominë kombëtare, siç është ndërtimi. Unë mendoj që në momentin që ne rialokojmë fonde është shumë e rëndësishme që të ruajmë një lloj balance. Në qoftë se ndërtimi ka një stimul shumë të fortë edhe nga sektori privat, për shkak edhe të kreditimit që ka vijuar të jetë në rritje për këtë sektor e kështu me radhë, paratë publike duhet të shkojnë në sektorët që janë verifikuar në rënie dhe ku mbështetja buxhetore për to apo mbështetja me shpenzime të parave publike është më e vogël. Normalisht që bujqësia duhet parë me një sy komplet tjetër. Për sa kohë që u bënë vite, ky sektor tashmë është me rënie; duhet të ndalemi për të bërë diçka dhe për të dërguar më shumë para sesa këto që po dërgojmë vit për vit atje. Edhe në këtë relacion thuhet që atje janë 14 miliardë lekë, por 14 miliardë lekë i gjithë buxheti i Ministrisë së Bujqësisë nuk është i adresuar drejtpërdrejt te prodhimi, sepse, po të ishte te prodhimi, të ishin 14 miliardë lekë të adresuara te prodhimi bujqësor, do të ishte një histori komplet tjetër, kjo edhe për bujqësinë, por edhe për balancat e vet buxhetit të shtetit në raport me dy sektorë që shënojnë rënie, edhe industrinë, edhe bujqësinë, praktikisht, prodhimin.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg483">Edhe rritjen ekonomike që kemi, tashmë e kemi të mbështetur shumë fort te shërbimet, kryesisht te shërbimi i turizmit, që ngelet një sektor lehtësisht i atakueshëm, sepse lidhet me cilësinë e shërbimit që ke; lidhet me interesat e atyre që duhet të vijnë, por lidhet edhe me faktin si shkojnë ekonomitë e tyre atje ku janë. Pothuajse e gjithë Europa ka një rritje ekonomike anemike, ndërkohë që, normat e interesit në Europë vazhdojnë të jenë ende të larta. Kështu që, sektori i turizmit vazhdon, ne vazhdojmë të rritemi në të, por duhet të marrim masa pikërisht për atë aspekt: kur vjen goditja në këtë sektor. Goditja mund të jetë edhe për arsye të brendshme, mund të jetë edhe për arsye të jashtme. Kështu që, ne të bëjmë atë që varet nga ne. Shumë mirë që vazhdojmë e ndihmojmë turizmin me infrastrukturë, pa më të voglin diskutim, kjo është e mirëpritur, por, në krahun tjetër, duhet të ndihmojmë edhe sektorë të tjerë, që janë të lidhur në ekonomi shkalle me turizmin, siç është bujqësia, se janë shumë të rëndësishme: bujqësia dhe ushqimi.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg484">E fundit gjë që dua them: patjetër që realizimi i të ardhurave është evident, është shumë i qartë. Edhe rritja e të ardhurave të arkëtuara në buxhetin e shtetit është evidente, është shumë e qartë kjo gjë dhe, natyrisht, të dyja administratat meritojnë falënderime pikërisht jo vetëm për realizimin e planit, por edhe tejkalimin e planit të të ardhurave e të tjera me radhë, por mua vazhdon të më shqetësojë TVSH-ja. Në momentin që rritet konsumi, edhe konsumi publik, edhe konsumi privat, në momentin që rritet investimi, që prapë ka impakt mbi tatimin mbi vlerën e shtuar, ne të mbetemi peng thjesht dhe vetëm i një efekti të kursit të monedhës, mbetet për t'u diskutuar apo për t’u debatuar kjo gjë, sepse, edhe siç thotë Banka e Shqipërisë, efekti i forcimit të monedhës kombëtare apo i zhvlerësimit të monedhave të tjera në raport me të, është ngadalësuar. Tani, ose nuk planifikojmë siç duhet, ose të mbështetemi për TVSH-në vetëm te ky argument, nuk shkon, duhet të shikojmë një element tjetër. Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-03-1.u96" ana="#chair" who="#AL_PERS_MilvaEkonomi">
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg485">Faleminderit shumë, zoti Braçe, edhe për të gjitha komentet që bëtë, edhe për kujdesin që duhet të bëjmë në komision lidhur me përfaqësuesit e opozitës që ndonjëherë bëjnë pyetje dhe largohen, por kjo do të zgjidhet në ditët në vijim. Duhet të kemi parasysh faktin që pjesa jonë, kjo pjesa e majtë, është gjithmonë e interesuar që gjërat, që kanë të bëjnë me zhvillimin ekonomik dhe social të vendit, të jenë në qendër të vëmendjes për t'u shërbyer më mirë qytetarëve, sidomos kur bëhet fjalë për buxhetin. Pa dyshim që kjo është një nga ato gjëra që lejon zbatimin e të gjitha projekteve zhvillimore në vend. Pikërisht për këtë arsye, që projektet zhvillimore të shkojnë përpara, për të cilat ky akt normativ vjen, ne diskutuam edhe para se të fillonte mbledhja e komisionit, ndërkohë që ju prisnim ju, zoti Malaj, që patët sot një ditë të gjatë parlamentare, duke e shpjeguar aktin normativ në çdo komision, dhe pamë me shumë vëmendje që ministritë e reja kanë nevojë që të marrin detyra; pamë me shumë vëmendje faktin që të gjithë ata, që janë pensionistë në territorin e vendit, duhet të shpërblehen dhe, gjithashtu, të gjitha projektet, që lidhen me lidhjen më të mirë territoriale të vendit apo me mundësinë e jetesës më të shëndetshme të institucioneve tona publike, të shkojnë përpara. Për këtë arsye, unë i bëj thirrje komisionit, pjesës socialiste të mbetur në komision, që të hedhim në votim aktin normativ nr. 10 “Për disa ndryshime dhe shtesa në ligjin nr. 115/2024 “Për buxhetin e vitit 2025”, i ndryshuar””.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg486">Kush është dakord me aktin normativ? Të gjithë ne jemi dakord, jemi vetëm 7 përfaqësues të Partisë Socialiste; nuk kemi asnjë nga opozita, nuk kemi as kundërshtime dhe as abstenime.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg487">Kush është kundër? Kush abstenon? Nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-03-1.seg488">Faleminderit! Ditë të mbarë!</seg>
+          <note type="comment">MBYLLET MBLEDHJA</note>
+        </u>
+      </div>
+    </body>
+  </text>
+</TEI>

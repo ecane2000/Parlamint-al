@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-01-22-3" xml:lang="sq" ana="#parla.sitting #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-01-22-3" xml:lang="sq" ana="#parla.committee.standing #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2025-01-22</title>
-        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2025-01-22</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Çështjet Ligjore dhe Administratën Publike / Komisioni për të Drejtat e Njeriut dhe Mjetet e Informimit Publik, 2025-01-22</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Legal Affairs and Public Administration / Committee on Human Rights and Public Information Media, 2025-01-22</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_CLAP #AL_ORG_PARL_COM_DNJM" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -539,13 +539,13 @@
           <seg xml:id="ParlaMint-AL_2025-01-22-3.seg264">Mungojnë:</seg>
           <seg xml:id="ParlaMint-AL_2025-01-22-3.seg265">Gledis Çeliku, Ermonela Felaj, Fatmir Mediu, Të ftuar:</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-01-22-3.u53" ana="#regular" who="#AL_PERS_EnkelejdaMuçaj">
+        <u xml:id="ParlaMint-AL_2025-01-22-3.u53" ana="#guest" who="#AL_PERS_EnkelejdaMuçaj">
           <seg xml:id="ParlaMint-AL_2025-01-22-3.seg266">zëvendësministre e Infrastrukturës</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-01-22-3.u54" ana="#regular" who="#AL_PERS_ErjolaMuka">
+        <u xml:id="ParlaMint-AL_2025-01-22-3.u54" ana="#guest" who="#AL_PERS_ErjolaMuka">
           <seg xml:id="ParlaMint-AL_2025-01-22-3.seg267">drejtor i Përgjithshëm i Politikave dhe Zhvillimit të Infrastrukturës dhe Territorit në Ministrinë e Infrastrukturës</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-01-22-3.u55" ana="#regular" who="#AL_PERS_ErgysVerdho">
+        <u xml:id="ParlaMint-AL_2025-01-22-3.u55" ana="#guest" who="#AL_PERS_ErgysVerdho">
           <seg xml:id="ParlaMint-AL_2025-01-22-3.seg268">administrator i Hekurudhës Shqiptare sh. a.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-01-22-3.u56" ana="#regular" who="#AL_PERS_IrenaMalolli">
@@ -564,7 +564,7 @@
           <seg xml:id="ParlaMint-AL_2025-01-22-3.seg279">Megjithatë, kur ta merrni fjalën, mund të prezantoheni vetë.</seg>
           <seg xml:id="ParlaMint-AL_2025-01-22-3.seg280">Mirë se erdhët, fjala për ju!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-01-22-3.u58" ana="#regular" who="#AL_PERS_EnkelejdaMuçaj">
+        <u xml:id="ParlaMint-AL_2025-01-22-3.u58" ana="#guest" who="#AL_PERS_EnkelejdaMuçaj">
           <seg xml:id="ParlaMint-AL_2025-01-22-3.seg281">E nderuara kryetare!</seg>
           <seg xml:id="ParlaMint-AL_2025-01-22-3.seg282">Të nderuar anëtarë të Komisionit të Ligjeve!</seg>
           <seg xml:id="ParlaMint-AL_2025-01-22-3.seg283">Ju uroj fillim të mirë dhe mbarëvajtje të punimeve të Kuvendit për këtë sesion.</seg>
@@ -640,7 +640,7 @@
           </vocal>
           <seg xml:id="ParlaMint-AL_2025-01-22-3.seg337">Po, le të prezantohet!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-01-22-3.u66" ana="#regular" who="#AL_PERS_ErgysVerdho">
+        <u xml:id="ParlaMint-AL_2025-01-22-3.u66" ana="#guest" who="#AL_PERS_ErgysVerdho">
           <seg xml:id="ParlaMint-AL_2025-01-22-3.seg338">Ergys Verdho, aktualisht drejtor i Hekurudhave Shqiptare.</seg>
           <seg xml:id="ParlaMint-AL_2025-01-22-3.seg339">Faleminderit për pyetjen!</seg>
           <seg xml:id="ParlaMint-AL_2025-01-22-3.seg340">E nderuara kryetare!</seg>
@@ -666,7 +666,7 @@
         <u xml:id="ParlaMint-AL_2025-01-22-3.u69" ana="#chair" who="#AL_PERS_KlotildaBushka">
           <seg xml:id="ParlaMint-AL_2025-01-22-3.seg355">Po, zoti Verdho.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-01-22-3.u70" ana="#regular" who="#AL_PERS_ErgysVerdho">
+        <u xml:id="ParlaMint-AL_2025-01-22-3.u70" ana="#guest" who="#AL_PERS_ErgysVerdho">
           <seg xml:id="ParlaMint-AL_2025-01-22-3.seg356">Kjo marrëveshje ka tre komponentë:</seg>
           <seg xml:id="ParlaMint-AL_2025-01-22-3.seg357">Komponenti i parë është rregullimi i çmimit, që është 29 milionë euro.</seg>
           <seg xml:id="ParlaMint-AL_2025-01-22-3.seg358">Komponenti i dytë është 10,5 milionë euro, që është ndërtimi i këtyre stacioneve, të cilat do të bëhen nga e para. Pra, do të prishen e do të ndërtohen nga e para.</seg>
@@ -677,7 +677,7 @@
           <seg xml:id="ParlaMint-AL_2025-01-22-3.seg361">Besoj se për çështjen e hekurudhave jemi të qartë.</seg>
           <seg xml:id="ParlaMint-AL_2025-01-22-3.seg362">Në lidhje me ratifikimin e marrëveshjes sa i takon aderimit të Republikës së Shqipërisë në Bashkimin e Përbotshëm Postar, a kemi kosto anëtarësimi?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-01-22-3.u72" ana="#regular" who="#AL_PERS_EnkelejdaMuçaj">
+        <u xml:id="ParlaMint-AL_2025-01-22-3.u72" ana="#guest" who="#AL_PERS_EnkelejdaMuçaj">
           <seg xml:id="ParlaMint-AL_2025-01-22-3.seg363">Po, e nderuar, ne kemi një tarifë vjetore të pjesëmarrjes në këtë institucion ndërkombëtar, ku siç e theksuam, jemi anëtarë që prej vitit 1922. Pra, është një nga institucionet, në të cilin Shqipëria është anëtare qysh në krye të herës, me t’u krijuar vetë si shtet. Kësisoj, kemi një tarifë vjetore të pjesëmarrjes, e cila është vendosur në raport e në proporcion me kritere teknike që lidhet me numrin e popullsisë së vendit. Është një tarifë që përballohet nga Republika e Shqipërisë, por jo për shkak të marrëveshjes. Pra, nuk kemi elementë të tjerë shtesë që lidhen për shkak të aderimit në këto akte.</seg>
           <seg xml:id="ParlaMint-AL_2025-01-22-3.seg364">Sigurisht, mbetemi në dispozicion për çdo pyetje tjetër.</seg>
           <seg xml:id="ParlaMint-AL_2025-01-22-3.seg365">Shumë faleminderit edhe një herë, e nderuar!</seg>
@@ -694,7 +694,7 @@
           <seg xml:id="ParlaMint-AL_2025-01-22-3.seg370">Faleminderit, zoti Pëllumbi!</seg>
           <seg xml:id="ParlaMint-AL_2025-01-22-3.seg371">Po, zoti Verdho.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-01-22-3.u76" ana="#regular" who="#AL_PERS_ErgysVerdho">
+        <u xml:id="ParlaMint-AL_2025-01-22-3.u76" ana="#guest" who="#AL_PERS_ErgysVerdho">
           <seg xml:id="ParlaMint-AL_2025-01-22-3.seg372">Si fillim, përfundimi i linjës Tiranë-Durrës-Kashar-Rinas është në fund të vitit. Nëpërmjet Bankës Europiane të Investimeve po bëhet një studim me anë të grupit Conecta, me një projekt se si do të jetë operimi i kësaj linje. Ndërkohë, flasim për operimin në tremujorin e parë, tremujorin e dytë 2027. Në këtë gjysmë viti të ardhshëm mund të ndodhë që linja Tiranë-Durrës të ketë trenat e saj, me një operues që do të operojë në këtë linjë.</seg>
           <seg xml:id="ParlaMint-AL_2025-01-22-3.seg373">Ndërkohë, flasim për Vorë-Hani i Hotit, që sapo kemi çelur fazën e parë të tenderit për punimet civile, i cili mbaron ën fund të shkurtit të këtij viti. Pastaj hapet faza e dytë në fund të shkurtit dhe mbaron në qershor. Respektivisht, kontrata mund të lidhet në fund të shkurtit dhe mbaron në qershor, e kjo do të vazhdojë për pesë vitet e ardhshme në lidhje me implementimin e kësaj linje. Këtu ishte lidhja e Shqipërisë me Malin e Zi. Në vijim, lidhja me Portin e Durrësit, me Porto Romanon do të jetë shumë e vlefshme për pjesën e operimit të mallrave, të cilat do të dalin jashtë kufijve tanë. Veç linjave Vorë-Hani i Hotit, siç e thamë, dhe asaj të Korridorit 8, ne kemi dy projekte shumë të rëndësishme, të cilat janë të qenësishme: linja e Durrës-Rrogozhinës, e cila mund të fillojë shumë shpejt për tenderim. Në vitin 2026 do të fillojë ndërtimi i kësaj linje. Është pjesa e parë e Korridorit 8.</seg>
           <vocal type="interruption">

@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-11-17-7" xml:lang="sq" ana="#parla.sitting #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-11-17-7" xml:lang="sq" ana="#parla.committee.standing #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2025-11-17</title>
-        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2025-11-17</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Ekonominë, Punësimin dhe Financat, 2025-11-17</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Economy, Employment and Finance, 2025-11-17</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_KEPF" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -91,7 +91,7 @@
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg6">Para se të fillojmë të bëjmë pyetje dhe diskutime për këtë pjesë të buxhetit, do t’i jap fjalën zonjës Evis Sala, ministres së Shëndetësisë dhe Mbrojtjes Sociale, për të bërë një shpjegim për projektbuxhetin e vitit 2026.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg7">Fjala për ju, zonja Sala.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-7.u2" ana="#regular" who="#AL_PERS_EvisSala">
+        <u xml:id="ParlaMint-AL_2025-11-17-7.u2" ana="#guest" who="#AL_PERS_EvisSala">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg8">Faleminderit!</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg9">E nderuar kryetare e komisionit,</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg10">Të nderuar anëtarë,</seg>
@@ -196,7 +196,7 @@
           </vocal>
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg98">Po, fjala për ju.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-7.u6" ana="#regular" who="#AL_PERS_EvisSala">
+        <u xml:id="ParlaMint-AL_2025-11-17-7.u6" ana="#guest" who="#AL_PERS_EvisSala">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg99">Po e filloj nga çështja e fundit, nga ankesa.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg100">Sigurisht, kam qenë në dijeni qëkur ndodhi dhe, në fakt, drejtorja e operatorit ka qenë menjëherë e përfshirë për të zgjidhur situatën. Kam njoftimin se situata është zgjidhur, është gjetur hapësira, një sallë që përdorej për kirurgjinë e përgjithshme, dikur dhe është bërë riorganizimi në mënyrë që të ketë kushte më të mira. U kërkua ndalimi i lëvizjeve të pajisjeve kirurgjikale në zonën obstetrike, siç po ndodhnin; të mos përdorej asnjë mjedis i maternitetit për aktivitet kirurgjikal; u kërkua përdorimi ekskluziv i sallës së vjetër të kirurgjisë... Se, tani, duke bërë gjëra të reja, është disi ngushtë, siç ndodh kur bëhen ndërtime në shtëpi (kur bëhen ndërtime në shtëpi, do të mundohesh të rregullohesh, sigurisht, pa prekur jetën, por për të arritur më mirë, kërkon pak siklet përpara); u vendos që Shërbimi i Kirurgjisë të përdorë vetëm sallën ekzistuese të kirurgjisë, që të mos ketë crossover të sallave, e cila nuk ndodhej brenda maternitetit, pra është një sallë jashtë tij, dhe kjo sallë të shërbejë për të gjitha rastet urgjente, duke shmangur çdo risk për zonën obstetrike. Të paktën dje në darkë, kur kam marrë njoftimin e fundit, duket sikur gjithçka është under control. Në qoftë se ju keni ndonjë sinjalizim tjetër këtë mëngjes...</seg>
           <vocal type="interruption">
@@ -221,7 +221,7 @@
         <u xml:id="ParlaMint-AL_2025-11-17-7.u8" ana="#regular" who="#AL_PERS_ErionBraçe">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg108">Vazhdojmë me përgjigjet e pyetjeve të tjera.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-7.u9" ana="#regular" who="#AL_PERS_EvisSala">
+        <u xml:id="ParlaMint-AL_2025-11-17-7.u9" ana="#guest" who="#AL_PERS_EvisSala">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg109">Atëherë, një nga shqetësimet e ngritura ishte se popullsia po maturohet.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg110">Sigurisht, ky nuk është një fenomen vetëm shqiptar, është pak a shumë edhe një fenomen europian. Kur ndodh kjo, sëmundjet kardiologjike, sëmundjet tumorale, duke përfshirë në grupin e sëmundjeve kardiologjike edhe diabetin, janë ato që dalin më në pah me rritjen e moshës. Kardiologjia dhe kardiokirurgjia kanë paketa të veçanta, që vazhdojnë të financohen.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg111">Ne po punojmë tani për riorganizimin edhe te “Shefqet Ndroqi”, që të ketë një shërbim po ashtu cilësor, edhe në spitalet rajonale, aty ku mundet, me këto paketat që janë dhe me dy paketa të tjera të kardiologjisë në spitalin e Fierit dhe të Shkodrës, që i përmenda. Por do të shikojmë mundësinë e një plani spitalor për hapjen, siç është në vendet e tjera të botës, të gjeriatrisë.</seg>
@@ -302,7 +302,7 @@
         <u xml:id="ParlaMint-AL_2025-11-17-7.u10" ana="#regular" who="#AL_PERS_EnnoBozdo">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg149">Zonja Ministre, mjafton të lexoni me vëmendje (dhe besoj keni për ta bërë) çfarë ka gjetur Kontrolli i Lartë i Shtetit për fondin dhe do të kuptoni se problemi kryesor që ai vë në dukje është korrupsioni. Sado që ju të rrisni buxhetimin apo të jepni zgjidhje të tjera, është thelbësore që ju të vini me një skemë shumë më tepër transparente. Nuk është çështje financimi, është çështje hajdutërie. Më falni, që e them kështu, por e tillë është situata, situata është e rëndë. Unë këtë shqetësim kam. Financimin ne mund ta rrisim çdo vit, por në qoftë se nuk zgjidhim korrupsionin, shërbimi nuk shkon te pacienti, por shkon në xhepat e atyre që e menaxhojnë fondin.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-7.u11" ana="#regular" who="#AL_PERS_EvisSala">
+        <u xml:id="ParlaMint-AL_2025-11-17-7.u11" ana="#guest" who="#AL_PERS_EvisSala">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg150">Ndjesë, sepse u mora me listën e barnave dhe e lidha me onkologjinë, prandaj! Atëherë, prioritet i fondit është shmangia dhe luftimi i rasteve të abuzimit në lidhje me rimbursimin e barnave. Për këtë po punojmë në disa drejtime:</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg151">Po punojmë për të ngritur sistemin e gjurmimit të barnave (Track and Trace) që nga importi deri te pacienti.</seg>
           <vocal type="interruption">
@@ -368,7 +368,7 @@
           </vocal>
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg184">Të marrim pyetje të tjera? Kam përshtypjen që u bënë shumë.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-7.u16" ana="#regular" who="#AL_PERS_EvisSala">
+        <u xml:id="ParlaMint-AL_2025-11-17-7.u16" ana="#guest" who="#AL_PERS_EvisSala">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg185">Po e filloj me koncesionet. Nuk po i marr radhë, sepse i kam grupuar pyetjet.</seg>
           <vocal type="interruption">
             <desc>Ndërhyrje pa mikrofon.</desc>
@@ -440,7 +440,7 @@
           </vocal>
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg226">Zonja ministre, anëtarët e komisionit bëjnë pyetjet, në qoftë se ju keni dhënë përgjigje, do të thoni: kësaj pyetjeje i jam përgjigjur, dhe nuk vihen anëtarët e komisionit në këtë lloj organizimi të kohës.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-7.u19" ana="#regular" who="#AL_PERS_EvisSala">
+        <u xml:id="ParlaMint-AL_2025-11-17-7.u19" ana="#guest" who="#AL_PERS_EvisSala">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg227">Po, ka planifikim në buxhet.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg228">Check up-i mbi moshën 70 vjeç të bëhet me referencë. Në muajin shtator mbaron check up-i dhe do të shohim si do të përafrohet politika.</seg>
           <vocal type="interruption">
@@ -461,7 +461,7 @@
         <u xml:id="ParlaMint-AL_2025-11-17-7.u20" ana="#regular" who="#AL_PERS_ErionBraçe">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg234">Jam përsëritës. Në grabitjen e skemës, a nuk ka ardhur momenti të dalin jashtë kësaj historie? Madje, unë jam më ekstrem, një kompani që vjedh një herë, vjedh dy herë, tri herë, një pronar kompanie që bën burg, pastaj shkon prapë në burg, pastaj shkon prapë në burg, nuk mund të jetë më...</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-7.u21" ana="#regular" who="#AL_PERS_EvisSala">
+        <u xml:id="ParlaMint-AL_2025-11-17-7.u21" ana="#guest" who="#AL_PERS_EvisSala">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg235">Atëherë, në bazë të punës që do të bëjë komisioni, Këshilli Administrativ i Fondit do ta shikojë edhe këtë mundësi.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg236">Në qoftë se më lejoni, duhanin dhe pjesën e autizmit, që janë...</seg>
           <vocal type="interruption">
@@ -483,7 +483,7 @@
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg242">Ishte një politikë, e cila adresoi invalidët e punës me të ardhura më të pakta, që kishin mundësi më pak, si dhe pensionistët. Ky ishte bonusi i marsit, ndërkohë që ne çdo vit i adresojmë bonuset e fundvitit për të gjithë personat, madje nga viti në vit i kemi shtuar. Nëse kemi përfshirë vetëm personat me aftësi të kufizuara, këtë vit kemi përfshirë të gjithë kujdestarët e tyre, në mënyrë që të bënim një paketë të plotë të shpërblimeve.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg243">Faleminderit!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-7.u23" ana="#regular" who="#AL_PERS_EvisSala">
+        <u xml:id="ParlaMint-AL_2025-11-17-7.u23" ana="#guest" who="#AL_PERS_EvisSala">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg244">Lidhur me duhanin, ne po punojmë me inspektoratin. Ky është shqetësim i drejtë, sepse as unë nuk e duroj dot, nuk e kam pirë duhanin.</seg>
           <vocal type="interruption">
             <desc>Diskutime pa mikrofon.</desc>
@@ -627,7 +627,7 @@
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg319">Faleminderit!</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg320">Zonja ministre, a mund t’i përgjigjeni të gjithë grupit të pyetjeve tani?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-7.u37" ana="#regular" who="#AL_PERS_EvisSala">
+        <u xml:id="ParlaMint-AL_2025-11-17-7.u37" ana="#guest" who="#AL_PERS_EvisSala">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg321">Në lidhje me pyetjen për ekspertin mjekësor ligjor, dua t’ju them se eksperti mjekësor ligjor varet nga Ministria e Drejtësisë, jo nga Ministria e Shëndetësisë, megjithatë ne e ofrojmë mbështetjen tonë për të bashkëpunuar nëse vërtetë ka nevojë, por është kompetencë e Ministrisë së Drejtësisë.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg322">Në lidhje me pyetjen për rritjen e personelit të mjekësisë në urgjenca, po punojmë që të shohim se si mund ta realizojmë akoma më mirë, që në kohën që ka një dyndje më të madhe për shkak të turizmit, të ketë edhe njëlloj planifikimi fluid për të përballuar kërkesat.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg323">Një grup i madh pyetjesh kanë marrë përgjigje, si: duhani, bonusi e bebes, lëvizja demografike, pjekuria e popullatës, pra i kemi adresuar.</seg>
@@ -685,7 +685,7 @@
         <u xml:id="ParlaMint-AL_2025-11-17-7.u42" ana="#regular" who="#AL_PERS_BujarLeskaj">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg357">Mos u fut tek e ardhmja, sepse futem edhe tek e shkuara unë, edhe tek e tashmja.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-7.u43" ana="#regular" who="#AL_PERS_EvisSala">
+        <u xml:id="ParlaMint-AL_2025-11-17-7.u43" ana="#guest" who="#AL_PERS_EvisSala">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg358">Politikat e ministrisë nuk janë të ministres, ne punojmë si skuadër e qeverisë, prandaj këtu po diskutojmë projektbuxhetin e vitit 2026.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-11-17-7.u44" ana="#chair" who="#AL_PERS_MilvaEkonomi">
@@ -704,14 +704,14 @@
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg369">Në një aspekt tjetër, ka një konsultore fëmijësh që ndodhet mes gomave dhe në krah të një gomisterie te stadiumi “Dinamo”. Të hyni atje është një tmerr, se si mund të priten foshnjat atje... Natyrisht, nuk jeni ju përgjegjëse, nuk kam si t’ju bëj përgjegjëse, por po them që duhet menduar për Tiranën në një këndvështrim komplet tjetër, e para, për t’i nxjerrë nga katet e para të pallateve, sepse është tmerr, dhe, e dyta, për t’iu përgjigjur disa zonave me poliklinika, që kanë një popullsi të dendur e që janë ende në zhvillim, pra që do të ketë akoma shtesë popullsia, sepse nuk mundet më. Nëna ime lëviz nga Komuna e Parisit për të shkuar te 21 Dhjetori për të takuar mjekun specialist, është e pamundur në atë moshë që janë.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg370">Faleminderit!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-7.u46" ana="#regular" who="#AL_PERS_EvisSala">
+        <u xml:id="ParlaMint-AL_2025-11-17-7.u46" ana="#guest" who="#AL_PERS_EvisSala">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg371">Do t’i shikojmë të gjitha këto, do t’i planifikojmë dhe do të shikojmë mënyrën e financimit dhe të investimit.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-11-17-7.u47" ana="#chair" who="#AL_PERS_MilvaEkonomi">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg372">Faleminderit, zonja Ministre!</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg373">Ju urojmë një ditë të mbarë dhe suksese te Komisioni për Shëndetësinë!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-7.u48" ana="#regular" who="#AL_PERS_EvisSala">
+        <u xml:id="ParlaMint-AL_2025-11-17-7.u48" ana="#guest" who="#AL_PERS_EvisSala">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg374">Faleminderit të gjithëve!</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg375">Sekretare e Komisionit Zamira Sinaj Euzheni Pengili Përgjegjësja e Sektorit të Redaktorëve Koordinator i Komisionit Elvi Prifti</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg376">REPUBLIKA E SHQIPËRISË</seg>
@@ -730,13 +730,13 @@
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg387">Besart Xhaferi.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg388">Të ftuar:</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-7.u50" ana="#regular" who="#AL_PERS_AndisSalla">
+        <u xml:id="ParlaMint-AL_2025-11-17-7.u50" ana="#guest" who="#AL_PERS_AndisSalla">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg389">ministër i Bujqësisë dhe Zhvillimit Rural</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-11-17-7.u51" ana="#regular" who="#AL_PERS_DhimitërKote">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg390">zëvendësministër i Bujqësisë dhe Zhvillimit Rural</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-7.u52" ana="#regular" who="#AL_PERS_DritanPalnikaj">
+        <u xml:id="ParlaMint-AL_2025-11-17-7.u52" ana="#guest" who="#AL_PERS_DritanPalnikaj">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg391">sekretar i Përgjithshëm në Ministrinë e Bujqësisë dhe Zhvillimit Rural</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-11-17-7.u53" ana="#regular" who="#AL_PERS_BlediMile">
@@ -745,10 +745,10 @@
         <u xml:id="ParlaMint-AL_2025-11-17-7.u54" ana="#regular" who="#AL_PERS_AlbanMësonjësi">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg393">drejtor Juridik në Ministrinë e Bujqësisë dhe Zhvillimit Rural</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-7.u55" ana="#regular" who="#AL_PERS_AgronVata">
+        <u xml:id="ParlaMint-AL_2025-11-17-7.u55" ana="#guest" who="#AL_PERS_AgronVata">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg394">drejtor i Financës në Ministrinë e Bujqësisë dhe Zhvillimit Rural</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-7.u56" ana="#regular" who="#AL_PERS_GejlaShehaj">
+        <u xml:id="ParlaMint-AL_2025-11-17-7.u56" ana="#guest" who="#AL_PERS_GejlaShehaj">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg395">këshilltare për Parlamentin dhe komisionet</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-11-17-7.u57" ana="#chair" who="#AL_PERS_MilvaEkonomi">
@@ -759,7 +759,7 @@
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg400">Zoti Salla, fjala është për ju, që të na bëni një pasqyrim të projektbuxhetit për vitin 2026, ku synohen ndërhyrjet kryesore të ministrisë suaj për këtë vit që po vjen.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg401">Faleminderit!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-7.u58" ana="#regular" who="#AL_PERS_AndisSalla">
+        <u xml:id="ParlaMint-AL_2025-11-17-7.u58" ana="#guest" who="#AL_PERS_AndisSalla">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg402">Faleminderit, zonja kryetare!</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg403">Të nderuar deputetë,</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg404">Sot para jush paraqesim një buxhet, që fuqizon bujqësinë shqiptare. Për vitin 2026 është akorduar shuma më e madhe e dhënë ndonjëherë, 16,3 miliardë lekë për këtë sektor prioritar.</seg>
@@ -846,7 +846,7 @@
           </vocal>
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg475">Dakord, përgjigjuni për këto pyetje dhe më pas vazhdojmë me pyetje të tjera.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-7.u63" ana="#regular" who="#AL_PERS_AndisSalla">
+        <u xml:id="ParlaMint-AL_2025-11-17-7.u63" ana="#guest" who="#AL_PERS_AndisSalla">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg476">Faleminderit për pyetjet!</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg477">Sa i përket çështjes së parë të zotit Bozdo, i cili tha: “Ju e dini që rënia e prodhimit prej më shumë se 5 vjetësh është e frikshme dhe ka dy elemente kryesore që ndikojnë, subvencionimi i pamjaftueshëm dhe emigrimi”, për ne, treguesi më i rëndësishëm është volumi i prodhimit bujqësor, pra sa prodhohet realisht në ara, në serra apo në ferma. Sipas shifrave zyrtare, prodhimi bujqësor është të paktën i qëndrueshëm dhe në shumë sektorë është në rritje.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg478">Në bujqësi mund të paraqitet një rënie, por kjo nuk do të thotë se bujqësia po tkurret, por tregon se sektorë të tjerë, si: industria, shërbimet, turizmi po rriten edhe më shpejt dhe po zënë peshë më të madhe në ekonomi. Pra, kemi të bëjmë me ndryshim strukture dhe me një zhvillim ekonomik më të gjerë, dhe jo më dobësim te bujqësia.</seg>
@@ -861,7 +861,7 @@
         <u xml:id="ParlaMint-AL_2025-11-17-7.u64" ana="#chair" who="#AL_PERS_MilvaEkonomi">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg486">E lamë që do t’i marrim pyetjet në blloqe dy e nga dy, që ju të keni mundësinë të përgjigjeni, zoti Ministër.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-7.u65" ana="#regular" who="#AL_PERS_AndisSalla">
+        <u xml:id="ParlaMint-AL_2025-11-17-7.u65" ana="#guest" who="#AL_PERS_AndisSalla">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg487">Ndërkohë që ne përgatisim materialin, marrim edhe pyetjet e tjera shënim, në mënyrë që të mos humbim kohë dhe të vazhdojmë me programin.</seg>
           <vocal type="interruption">
             <desc>Ndërhyrje pa mikrofon.</desc>
@@ -942,7 +942,7 @@
         <u xml:id="ParlaMint-AL_2025-11-17-7.u72" ana="#chair" who="#AL_PERS_MilvaEkonomi">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg533">Zoti ministër, a doni t’i përgjigjeni këtij grupi pyetjesh?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-7.u73" ana="#regular" who="#AL_PERS_AndisSalla">
+        <u xml:id="ParlaMint-AL_2025-11-17-7.u73" ana="#guest" who="#AL_PERS_AndisSalla">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg534">Atëherë, tani po përgjigjem për një pjesë të pyetjeve.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg535">Për sa i takon pyetjes së zotit Braçe se cilat janë të rejat për buxhetin e vitit 2026, unë ju them se risitë për vitin 2026 janë: më shumë siguri ushqimore, të rrisim investimet me 79,5%...</seg>
           <vocal type="interruption">
@@ -982,7 +982,7 @@
         <u xml:id="ParlaMint-AL_2025-11-17-7.u76" ana="#chair" who="#AL_PERS_MilvaEkonomi">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg550">Zoti ministër, unë do t’ju sugjeroja që për përgjigjet që nuk jeni gati mund të na i sillni me shkrim.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-7.u77" ana="#regular" who="#AL_PERS_AndisSalla">
+        <u xml:id="ParlaMint-AL_2025-11-17-7.u77" ana="#guest" who="#AL_PERS_AndisSalla">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg551">Patjetër, do të koordinohemi me Ministrinë e Financave për të gjitha pyetjet rreth 10%-shit të TVSH-së, por doja t’ju sqaroja që edhe sot çdo fermer që shkon në pikën e grumbullimit, patjetër, që merr autofaturën...</seg>
           <vocal type="interruption">
             <desc>Ndërhyrje pa mikrofon.</desc>
@@ -999,7 +999,7 @@
             <desc>Ndërhyrje pa mikrofon.</desc>
           </vocal>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-7.u79" ana="#regular" who="#AL_PERS_AndisSalla">
+        <u xml:id="ParlaMint-AL_2025-11-17-7.u79" ana="#guest" who="#AL_PERS_AndisSalla">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg555">Pra, qëllimi i 10%-shit është formalizmi i kontrollit, i faturimit të të gjitha produkteve bujqësore, sepse çdo fermer do të kërkojë autofaturën, do të marrë 10%-shin nga shteti.</seg>
           <vocal type="interruption">
             <desc>Ndërhyrje pa mikrofon.</desc>
@@ -1020,7 +1020,7 @@
         <u xml:id="ParlaMint-AL_2025-11-17-7.u80" ana="#chair" who="#AL_PERS_MilvaEkonomi">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg559">Një minutë, nëse do të vazhdojmë me këto pyetjet, unë mendoj se nuk do të sqarohemi plotësisht. Kështu që, i lëmë kohë vetes që të kuptojmë më mirë paketën pasdite, pastaj këto përgjigje, ministër, na i sillni me shkrim në komision.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-7.u81" ana="#regular" who="#AL_PERS_AndisSalla">
+        <u xml:id="ParlaMint-AL_2025-11-17-7.u81" ana="#guest" who="#AL_PERS_AndisSalla">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg560">Patjetër, se e kthyem në debat.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-11-17-7.u82" ana="#chair" who="#AL_PERS_MilvaEkonomi">
@@ -1031,7 +1031,7 @@
             <desc>Ndërhyrje pa mikrofon.</desc>
           </vocal>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-7.u83" ana="#regular" who="#AL_PERS_AndisSalla">
+        <u xml:id="ParlaMint-AL_2025-11-17-7.u83" ana="#guest" who="#AL_PERS_AndisSalla">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg564">Në lidhje me pyetjen për pagesat e këtij viti 2,2 miliardë, sigurojmë që mbështeten të gjithë fermerët, do ta vijojmë edhe me pagesat në vitin 2026. Pra, do të vazhdojnë pagesat për çdo fermer që ka përfituar gjatë vitit 2025, dhe gjatë vitit 2026, për ta përmbushur të gjithë procesin e përfitimit të tyre.</seg>
           <vocal type="interruption">
             <desc>Ndërhyrje pa mikrofon.</desc>
@@ -1042,7 +1042,7 @@
           </vocal>
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg566">Do të përgjigjet drejtori.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-7.u84" ana="#regular" who="#AL_PERS_AgronVata">
+        <u xml:id="ParlaMint-AL_2025-11-17-7.u84" ana="#guest" who="#AL_PERS_AgronVata">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg567">Për sa u përket subjekteve fituese të këtij viti, ne kemi 1,5 miliardë lekë, në mos gaboj te shifra se nuk e mbaj mend, që do të vazhdojmë pagesën e diferencave që mbeten për fituesit.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg568">Kemi fond buxhetor të planifikuar për vitin 2026 për vazhdimin e kësaj skeme...</seg>
           <vocal type="interruption">
@@ -1052,7 +1052,7 @@
         <u xml:id="ParlaMint-AL_2025-11-17-7.u85" ana="#regular" who="#AL_PERS_ErionBraçe">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg569">Këto numrat që po lexoj unë këtu, që janë të Ministrisë së Financave, jo të miat, sepse të them të drejtën jam i detyruar ta besoj këtë shifrën këtu, 2,2 miliardë janë pjesë e 4,3 miliardëve, që ishte buxheti i këtij viti për skemën e subvencionimit të fermerëve, jo të vitit 2026, por të këtij viti. Historia që i lëmë pa paguar tani, që vitin tjetër nga ato 5,3 miliardë t’ua japim këtyre të parëve, nuk funksionon, zotëri. Këto janë para për përfituesit e këtij viti dhe këto para duhet t’i marrin përfituesit e këtij viti, sepse ky është buxheti. Që ju të lini pa përdorur para për këtë vit dhe këto të shkojnë për shkurtim të deficitit buxhetor, kjo nuk ndodh: ose do të paguhen paratë, ose do të ikni ju, një nga të dyja.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-7.u86" ana="#regular" who="#AL_PERS_AgronVata">
+        <u xml:id="ParlaMint-AL_2025-11-17-7.u86" ana="#guest" who="#AL_PERS_AgronVata">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg570">Më falni, por për të gjithë fituesit do të jepen paratë. Paratë nuk digjen, por do të shkojnë për fermerët, të cilët janë te skema mbështetëse. Do të ndryshojnë masat me vlerat përkatëse dhe do t’u shkojnë fituesve të tjerë dhe këta fitues do të mbulohen me fondet e vitit tjetër. Pra, nuk do të digjen fondet.</seg>
           <vocal type="interruption">
             <desc>Ndërhyrje pa mikrofon.</desc>
@@ -1061,7 +1061,7 @@
         <u xml:id="ParlaMint-AL_2025-11-17-7.u87" ana="#regular" who="#AL_PERS_ErionBraçe">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg571">Drejtor, edhe një herë, këta që keni këtu janë fitues për këto 4,3 miliardë lekë. Ky ishte buxheti i skemave mbështetëse për këtë vit. Ju kanë ngelur në datën 15 nëntor pa përdorur 2,2 miliardë e 258 milionë lekë. I keni nga buxheti pa përdorur. Tani këto para do të paguhen brenda këtij viti buxhetor. Këto para nuk mund të paguhen për vitin tjetër, këto para paguhen brenda këtij viti sipas rregullave që ka buxheti. Po e përsëris edhe një herë, nëse ju nuk i paguani këto para për bujqit që, të them të drejtën, e kanë financuar prodhimin me lekët e tyre, në mirëbesim tonin, se do t’i marrin ato para, ikni ju kaq.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-7.u88" ana="#regular" who="#AL_PERS_AgronVata">
+        <u xml:id="ParlaMint-AL_2025-11-17-7.u88" ana="#guest" who="#AL_PERS_AgronVata">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg572">Zoti deputet, ndoshta nuk isha i qartë në sqarim: i gjithë fondi do të përdoret, sepse skema mbështetëse ka fazën e verifikimeve dhe në dhjetor, si çdo vit tjetër, janë bërë pagesat e skemës, sepse bëhet...</seg>
           <vocal type="interruption">
             <desc>Ndërhyrje pa mikrofon.</desc>
@@ -1175,7 +1175,7 @@
         <u xml:id="ParlaMint-AL_2025-11-17-7.u112" ana="#chair" who="#AL_PERS_MilvaEkonomi">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg623">Doni të marrim edhe disa pyetje të tjera apo do t’u përgjigjeni pyetjeve që janë bërë deri tani?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-7.u113" ana="#regular" who="#AL_PERS_AndisSalla">
+        <u xml:id="ParlaMint-AL_2025-11-17-7.u113" ana="#guest" who="#AL_PERS_AndisSalla">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg624">Mendoj t’u përgjigjem disa pyetjeve.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg625">Sa i takon pyetjes së zonjës Dhima se sa do të jetë mbështetja për bashkitë, si do të jepet ajo dhe cili do të jetë prioriteti i tyre, më duhet t’ju them se për këtë kemi hapur thirrje në të gjitha bashkitë e vendit, të cilat do të aplikojnë sipas kërkesave të përcaktuara nga ana e tyre, dhe prioritetet për këtë sektor, për vaditjen dhe të gjithë procesin do të jenë pjesë e këtij programi. Ne tashmë e kemi dërguar shkresën zyrtare që bashkitë të jenë të përfshira në buxhetin e Ministrisë së Bujqësisë dhe Zhvillimit Rural.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg626">Pyetja tjetër kishte të bënte me sigurinë ushqimore, nëse parashikohet rritje e buxhetit për AKU-në, frigoriferët dhe produktet shtazore. Siç jua përmenda, programi i sigurisë ushqimore ka një rritje të ndjeshme prej afërsisht 80%. Ky është një prioritet që qeveria dhe Ministria e Bujqësisë e ka për të gjithë sigurinë ushqimore, qoftë nga laboratorët, të cilët jua përmenda, por edhe të gjithë sistemin e sigurisë ushqimore, që nga pesticidet, kontrollet dhe gjithë zinxhirin që lidhet me sigurinë ushqimore dhe AKU-në.</seg>
@@ -1259,7 +1259,7 @@
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg678">Faleminderit!</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg679">Zoti Ministër, a jeni gati për përgjigjet?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-7.u121" ana="#regular" who="#AL_PERS_AndisSalla">
+        <u xml:id="ParlaMint-AL_2025-11-17-7.u121" ana="#guest" who="#AL_PERS_AndisSalla">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg680">Atëherë, lidhur me pyetjen e zotit Cara për projektet e mia, si ministër, dhe për atë çka do të bëj në këtë mandat, patjetër kjo është një pyetje me interes jo vetëm për ju, por edhe për opinionin publik. Së bashku me stafin kemi ndërmarrë një sërë iniciativash për të rishikuar skemën kombëtare. Ne do të jemi në 12 qarqet e Shqipërisë dhe ju ftoj edhe ju, si Komision, për të qenë pjesë e programit ku ne do të përfshijmë të gjithë aktorët që përfitojnë nga kjo skemë. Do të bëjmë dëgjesa me ta për të parë se çfarë është pozitive apo negative dhe çfarë duhet të ndryshojmë në skemën kombëtare të vitit 2026, pasi duhet të jemi sa më pranë fermerit me një skemë ku të përfitojnë ata që e punojnë tokën apo ata që duhet të jenë pjesë e kësaj skeme edhe në aplikimet e tyre. Pra, ju ftoj edhe ju të jeni në qarkun e Durrësit apo në çdo qark të Shqipërisë, si pjesë e dëgjesave që ne do të kryejmë së bashku me Ministrinë e Financave, në mënyrë që të kemi një skemë sa më të drejtpërdrejtë dhe sa më përfituese për fermerin shqiptar.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg681">Patjetër do të fokusohem shumë te siguria ushqimore, siç ju thashë, me ndërtimin e laboratorëve dhe pikave në dogana, për të cilat ne jemi në fazën e implementimit. Edhe në portin e Durrësit shumë shpejt do të fillojmë nga instalimi dhe ndërtimi i këtyre pikave, ku do të bëhet edhe kontrolli i tyre.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg682">Dua të theksoj se fokus të veçantë do të ketë edhe agropërpunimi dhe përpunimi i produkteve, ku bashkë me donatorët do të ndërtojmë disa pika të agropërpunimit në Shqipëri, një sektor ekonomik zinxhir për të gjithë aktorët dhe faktorët e bujqësisë shqiptare, me përfitues fermerin dhe këtë ekonomi zinxhir për të gjitha përpunimet, siç e kanë edhe vendet e bashkimit Europian. Kjo është një risi për agropërpunimin te ne dhe mendoj se së bashku me donatorët kemi gjetur edhe buxhetin, edhe mënyrën se si do të vijojmë me agropërpunimin, gjë që do ta fillojmë në vitin 2026. Kjo është shumë e rëndësishme për të gjithë ekonominë bujqësore shqiptare, e cila na vë në një ekonomi tjetër përfituese për fermerin shqiptar.</seg>
@@ -1280,7 +1280,7 @@
         <u xml:id="ParlaMint-AL_2025-11-17-7.u122" ana="#chair" who="#AL_PERS_MilvaEkonomi">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg687">Zoti Ministër, mendoj se për të gjitha pyetjet, që keni nevojë të konsultoheni me dokumente, mund t’i sillni me e-mail në komision; mos i sillni me shkresë, sepse është një praktikë që përdoret në Kuvend. Nëse nuk e keni informacionin me vete, mund të na e kaloni me shkrim.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-7.u123" ana="#regular" who="#AL_PERS_AndisSalla">
+        <u xml:id="ParlaMint-AL_2025-11-17-7.u123" ana="#guest" who="#AL_PERS_AndisSalla">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg688">Të garancia sovrane janë disbursuar 39 me vlerë 4,5 milionë euro, 36 janë në proces dhe rreth 4 milionë euro të tjera.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg689">Deri në 20 nëntor nuk është përmbyllur ende mënyra e aplikimit.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg690">Nuk është përfunduar ende.</seg>
@@ -1291,7 +1291,7 @@
         <u xml:id="ParlaMint-AL_2025-11-17-7.u124" ana="#chair" who="#AL_PERS_MilvaEkonomi">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg691">Mbyllet aplikimi më 20 nëntor.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-7.u125" ana="#regular" who="#AL_PERS_AndisSalla">
+        <u xml:id="ParlaMint-AL_2025-11-17-7.u125" ana="#guest" who="#AL_PERS_AndisSalla">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg692">Mbyllet më 20 nëntor. Nuk është mbyllur ende.</seg>
           <vocal type="interruption">
             <desc>Ndërhyrje pa mikrofon.</desc>
@@ -1300,19 +1300,19 @@
         <u xml:id="ParlaMint-AL_2025-11-17-7.u126" ana="#chair" who="#AL_PERS_MilvaEkonomi">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg693">Silleni me shkrim edhe këtë.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-7.u127" ana="#regular" who="#AL_PERS_AndisSalla">
+        <u xml:id="ParlaMint-AL_2025-11-17-7.u127" ana="#guest" who="#AL_PERS_AndisSalla">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg694">Nuk është përfunduar ende. Nuk kemi tani një shifër ekzakte. Në datën 20 nëntor përfundon aplikimi i thirrjes dhe, pasi të mbyllet aplikimi, do t’ju vëmë në dispozicion edhe numrin përkatës.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-11-17-7.u128" ana="#chair" who="#AL_PERS_MilvaEkonomi">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg695">Keni ndonjë përgjigje për zonjën Alolli?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-7.u129" ana="#regular" who="#AL_PERS_AndisSalla">
+        <u xml:id="ParlaMint-AL_2025-11-17-7.u129" ana="#guest" who="#AL_PERS_AndisSalla">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg696">Për të gjithë dëmshpërblimin e tyre kemi mbledhur të dhënat dhe do t’i rishikojmë me aktin e ri normativ.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-11-17-7.u130" ana="#chair" who="#AL_PERS_MilvaEkonomi">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg697">Zonja Alolli ju bëri disa pyetje.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-7.u131" ana="#regular" who="#AL_PERS_DritanPalnikaj">
+        <u xml:id="ParlaMint-AL_2025-11-17-7.u131" ana="#guest" who="#AL_PERS_DritanPalnikaj">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg698">A mund të bëj një sqarim për deputetin Cara?! Duke qenë se PPR-ja është një sëmundje që bie shumë rrallë (nga mënyra se si e strukturoni pyetjen u kuptua se jeni njohës i mirë i çështjes), për pasojë është e pamundur të parashikohet në buxhet se çfarë sëmundje do të bjerë dhe në çfarë mase do të bjerë. Kjo është e pamundur, sidomos për PPR-në. Që në momentin kur u konstatua si sëmundje, ngritëm qendrën e krizës, bllokuam tregjet, bllokuam hyrje-daljet kufitare e të tjera, sepse sëmundja, larg qoftë, mund të derivonte edhe në përmasa shumë herë më të mëdha sesa ndodhi. Shyqyr që nuk ndodhi! Por besoj se edhe ne bëmë menaxhimin e duhur. Që nga momenti kur u bë asgjësimi i këtyre kafshëve nga AKVMB-ja, institucioni përkatës, e para, të gjitha asgjësimet janë bërë me procesverbal, me praninë e veterinerëve përkatës dhe me nënshkrimin e pronarëve të kafshëve. Ky dokumentacion është paraqitur nga AKVMB-ja në ministri dhe më pas vjen buxhetimi që ne pretendojmë ta realizojmë me aktin e ardhshëm normativ. Është e pamundur që ta kishim bërë në janar. Këtë doja të thosha.</seg>
           <vocal type="interruption">
             <desc>Ndërhyrje pa mikrofon.</desc>
@@ -1326,7 +1326,7 @@
         <u xml:id="ParlaMint-AL_2025-11-17-7.u132" ana="#chair" who="#AL_PERS_MilvaEkonomi">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg701">Ka pyetje të tjera?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-7.u133" ana="#regular" who="#AL_PERS_AgronVata">
+        <u xml:id="ParlaMint-AL_2025-11-17-7.u133" ana="#guest" who="#AL_PERS_AgronVata">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg702">Në lidhje me pyetjen për dëmshpërblimet, Ministria e Bujqësisë nuk ka fond për dëmet në bujqësi nga fatkeqësitë natyrore, emergjencat civile janë të ngarkuara me ligj, dhe ata duhet të aplikojnë tek emergjencat civile, edhe të bashkia, se harrova!</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-11-17-7.u134" ana="#chair" who="#AL_PERS_MilvaEkonomi">
@@ -1452,7 +1452,7 @@
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg772">Ndaj, do t’ju lutesha shumë që për pyetjet e komisionit, për kërkesat që ka progresraporti dhe ato që keni vendosur në buxhet, të ndara sipas të gjitha fushave të mbështetjes që jep bujqësia, të na bënit një shpjegim për të gjithë anëtarët e komisionit në formë të shkruar. Nëse kjo jua lehtëson më shumë komunikimin me ne, do të ishte më mirë.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg773">A doni të shtoni ndonjë gjë tjetër?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-17-7.u145" ana="#regular" who="#AL_PERS_AndisSalla">
+        <u xml:id="ParlaMint-AL_2025-11-17-7.u145" ana="#guest" who="#AL_PERS_AndisSalla">
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg774">Ju falënderoj për të gjitha pyetjet dhe shqetësimet që lidhen me sektorin bujqësor!</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg775">Për të gjitha pyetjet që nuk kishim shifrat apo për pyetjet e shpejta, do t’ju kthejmë përgjigje në adresën zyrtare të komisionit, por edhe secilit prej deputetëve për pyetjet adresuan drejt nesh.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-17-7.seg776">Unë dua të theksoj se kemi një rritje të buxhetit. Pra, nga viti i kaluar në këtë vit, prej 5,3 milionë euro dhe 1,5 milionë, është minimumi që vjen ndaj skemës, por edhe 3 milionë që është garancia sovrane. Nuk janë vetëm 5,3 milionë, që lidhen vetëm me bujqësinë, por është një shifër e konsiderueshme ndaj të gjithë sektorit bujqësor dhe fermerëve për të përfituar nga Ministria e Bujqësisë dhe Zhvillimit Rural.</seg>

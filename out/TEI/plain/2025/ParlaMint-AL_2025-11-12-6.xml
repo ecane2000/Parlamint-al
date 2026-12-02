@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-11-12-6" xml:lang="sq" ana="#parla.sitting #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-11-12-6" xml:lang="sq" ana="#parla.committee.standing #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2025-11-12</title>
-        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2025-11-12</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për të Drejtat e Njeriut dhe Mjetet e Informimit Publik, 2025-11-12</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Human Rights and Public Information Media, 2025-11-12</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_DNJM" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -21,10 +21,10 @@
         <edition>5.0</edition>
       </editionStmt>
       <extent>
-        <measure unit="speeches" quantity="110" xml:lang="sq">110 fjalime</measure>
-        <measure unit="speeches" quantity="110" xml:lang="en">110 speeches</measure>
-        <measure unit="words" quantity="14594" xml:lang="sq">14594 fjalë</measure>
-        <measure unit="words" quantity="14594" xml:lang="en">14594 words</measure>
+        <measure unit="speeches" quantity="11" xml:lang="sq">11 fjalime</measure>
+        <measure unit="speeches" quantity="11" xml:lang="en">11 speeches</measure>
+        <measure unit="words" quantity="6474" xml:lang="sq">6474 fjalë</measure>
+        <measure unit="words" quantity="6474" xml:lang="en">6474 words</measure>
       </extent>
       <publicationStmt>
         <publisher>Kuvendi i Shqipërisë; CLARIN ERIC</publisher>
@@ -39,7 +39,7 @@
       <sourceDesc>
         <bibl>
           <title type="main" xml:lang="sq">Procesverbal i Kuvendit të Shqipërisë</title>
-          <idno type="URI">https://kuvendiwebfiles.blob.core.windows.net/webfiles/202601220823340655Komisioni per Çështjet e Brendshme   12.11.2025.pdf</idno>
+          <idno type="URI">https://kuvendiwebfiles.blob.core.windows.net/webfiles/202601261125261719Procesverbal%2C datë 12 .11.2025.pdf</idno>
           <date when="2025-11-12">2025-11-12</date>
         </bibl>
       </sourceDesc>
@@ -55,9 +55,9 @@
           <tagUsage gi="body" occurs="1" />
           <tagUsage gi="div" occurs="1" />
           <tagUsage gi="note" occurs="1" />
-          <tagUsage gi="u" occurs="110" />
-          <tagUsage gi="seg" occurs="340" />
-          <tagUsage gi="vocal" occurs="42" />
+          <tagUsage gi="u" occurs="11" />
+          <tagUsage gi="seg" occurs="121" />
+          <tagUsage gi="vocal" occurs="5" />
         </namespace>
       </tagsDecl>
     </encodingDesc>
@@ -82,691 +82,163 @@
   <text ana="#reference">
     <body>
       <div type="debateSection">
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u1" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg1">Mirëmëngjesi!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg2">Fillojmë mbledhjen e Komisionit. Sot kemi shqyrtimin e projektbuxhetit për vitin 2026 të Ministrisë së Mbrojtjes.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg3">Nga Ministria e Mbrojtjes kanë konfirmuar dhe kemi sot prezentë ministrin, zotin Pirro Vengu, të cilit i uroj mirëseardhjen, zotin Aleks Marku, sekretar i Përgjithshëm, zotin Gjergj Methoxha, drejtor i Drejtorisë së Përgjithshme të Politikave të Mbrojtjes, zonjën Ilda Dega, këshilltare e ministrit të Mbrojtjes, zotin Nuri Laknori, drejtor i Drejtorisë së Buxhetit dhe Menaxhimit Financiar, Gjeneral Brigade Ardian Lilon, drejtor i shtabit të Përgjithshëm në Shtabin e Përgjithshëm të Forcave të Armatosura, Kolonelin Dritor Papa, drejtor i Planifikimit të Mbrojtjes (J5/8) pranë Shtabit të Përgjithshëm të Forcave të Armatosura, zotin Haki Çako, drejtor i Përgjithshëm i Agjencisë Kombëtare të Mbrojtjes Civile, dhe zotin Tedi Deraj, këshilltar për median i ministrit të Mbrojtjes.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg4">Mirë se keni ardhur të gjithë!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg5">Atëherë, pa humbur kohë, sepse këto janë seanca dhe mbledhje në vazhdim me institucionet që mbulon Komisioni për Çështjet e Brendshme dhe të Mbrojtjes, po ia jap menjëherë fjalën ministrit zotit Pirro Vengu për të paraqitur projektbuxhetin për vitin 2026 për Ministrinë e Mbrojtjes.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg6">Zoti Ministër, fjala për ju.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg7">Faleminderit!</seg>
+        <u xml:id="ParlaMint-AL_2025-11-12-6.u1" ana="#chair" who="#AL_PERS_JoridaTabaku">
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg1">Të nderuar kolegë, përshëndetje!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg2">Bëhemi gati për të filluar mbledhjen e radhës së Komisionit për të Drejtat e Njeriut dhe Mjetet e Informimit Publik.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg3">Sot do të shqyrtojmë projektligjin “Për buxhetin e vitit 2026” - seancë dëgjimore me Komisionerin për të Drejtën e Informimit dhe Mbrojtjen e të Dhënave Personale.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg4">Është institucioni i dytë që raporton këtu, në këtë komision.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg5">Më pas do të kemi çështje të tjera të rendit të ditës.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg6">Besoj se duhet t’i japim dhjetë minuta kohë komisionerit, që të na bëjë një përmbledhje të shqetësimeve në lidhje me çfarë ka mbetur pa u akomoduar nga buxheti, si dhe me kërkesa të tjera buxhetore.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg7">Njëkohësisht, ju keni edhe një informacion për sa i përket procesit buxhetor që keni ndjekur, bashkëpunimi me Ministrinë e Financave, çfarë kërkesash paraprake kishin, çfarë u miratuan.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg8">Më pas do të ftojmë anëtarët e kolegët për pyetje dhe komente.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg9">Në fakt, ne kemi pasur një proces pak atipik, sepse ju sapo raportuat, dhe tani vini për buxhetin. Mbase kjo mund të na bëjë më mirë, pasi i kemi të freskëta diskutimet dhe nevojat që ju keni, por mbase mund të jetë pak si afër në kohë, duke pasur parasysh se duhej të kish pasur pak distancë, me qëllim që edhe ju të reflektonit mbi ato detyrime, e pastaj të shohim se si të akomodohen me buxhetin.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg10">Ia japim fjalën Komisionerit, i cili shoqërohet sot nga drejtorja e Kabinetit, zonja Besa Velaj dhe sekretarja e Përgjithshme, Blerta Nerguti.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg11">Ose njëra, ose tjetra, do të jetë zonja.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg12">Faleminderit!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u2" ana="#regular" who="#AL_PERS_PirroVengu">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg8">Faleminderit, i nderuar kryetar!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg9">Të nderuar kolegë deputetë,</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg10">Kam kënaqësi të paraqes sot para jush projektbuxhetin për Ministrinë e Mbrojtjes për vitin 2026, por, para se të hyj te detajet e planifikimit tonë buxhetor, e ndiej të nevojshme të theksoj sa e rëndësishme, sa themelore, është biseda që do të kemi dhe kjo për tri arsye.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg11">Së pari, sepse bëhet fjalë për një buxhet historik, jo vetëm për nga përmasat, por edhe për nga rëndësia e projekteve të financuara.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg12">Së dyti, sepse në kushtet kur qeveria paraqet një ambicie të re për mbrojtjen dhe sigurinë kombëtare është jo vetëm e nevojshme, por besoj edhe e dobishme që të mund të diskutojmë si ligjvënës për mënyrën se si buxhetet shumëvjeçare të mbrojtjes mund të zbatohen në mënyrë më eficiente dhe sa më ndikuese në forcimin e kapaciteteve ushtarake dhe civile kombëtare.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg13">Së treti, sepse rritja e buxheteve të mbrojtjes, në përputhje me nivelin e kërcënimeve të reja dhe të angazhimeve tona në Aleancë, krijon dilema apo pikëpyetje legjitime qoftë për ligjvënësit, qoftë për qytetarët, taksapaguesit, që ne të gjithë përfaqësojmë këtu. Nëse rrisim shpenzimet për mbrojtjen, a do të mund t’i financojmë të gjitha prioritetet e tjera po aq të rëndësishme, si arsimi, shëndetësia, bujqësia? Sigurisht, ka arsye objektive, qoftë në aspektin e rritjes së të ardhurave, qoftë në aspektin e zhvillimit të qëndrueshëm të ekonomisë së vendit.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg14">Për t’i dhënë një përgjigje pozitive kësaj pyetjeje, ministri i Financave ka folur në mënyrë shteruese besoj, por synimi im sot përmes këtij prezantimi është të dëshmoj se si ky projektbuxhet siguron jo vetëm një mbrojtje të mirëfinancuar, por është gjithashtu një buxhet që prodhon më shumë arsim, më shumë kërkim shkencor, më shumë inovacion, më shumë shëndetësi, një shoqëri më të sigurt dhe një vlerë të shtuar ekonomike, që besoj se vjen për herë të parë në mënyrë të matshme në këtë projektbuxhet. Pra, kjo është edhe esenca e këtij projektbuxheti, që më shumë se një instrument financiar praktikisht është një deklaratë besimi që Shqipëria ka ndërtuar gjithë këto vitet e fundit dhe një shenjë e qartë se shteti ynë ka hyrë në një fazë të konsolidimit strategjik.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg15">Ne sot flasim për një buxhet unik prej 58,9 miliardë lekësh, me një rritje prej 12% nga viti 2025 dhe për herë të parë arrijmë masën 2,12% të prodhimit të brendshëm bruto. Ky buxhet nuk është vetëm i madh në vlerë, por edhe më i qartë në drejtim. Ai përcakton 5 prioritete, po aq parakushte për një mbrojtje moderne të qendrueshme në shërbim të qytetarit, 5 shtylla që e bëjnë këtë buxhet ndryshe.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg16">Shkurtimisht, prioriteti i parë është kapitali njerëzor, pasi në qendër të çdo reforme që kemi ndërmarrë qëndron kapitali njerëzor. Garantojmë përmes këtij projektbuxheti 13 miliardë lekë, jo vetëm për pagat dhe mirëqenien e personelit, por sigurojmë edhe vijimin e rritjes së pagave drejt mesatares së NATO-s, që, siç e dini, ia kemi vendosur vetes si ambicie që deri në vitin 2029 të arrijmë mesataren e pagave të NATO-s; financimin e reformës së statusit të ushtarakut, një kërkesë e hershme e të gjithë ushtarakëve, qofshin ata në rezervë, në lirim apo aktivë; financimin e forcës rezerviste; shtimin e efektivëve me 450 rekrutë të rinj vetëm për gjashtëmujorin e parë (dhe këtu dua t’ju jap një shembull të vitit korrent: praktikisht, në vitin 2025 ne kemi pasur 721 rekrutë të rinj); rikthimin në shërbim aktiv të specialistëve të kualifikuar, edhe kjo një kërkesë dhe nevojë e hershme. Ky nuk është thjesht një investim në njerëz, por edhe në dinjitetin e uniformës.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg17">Prioriteti i dytë ka të bëjë me gatishmërinë operacionale, me një fond prej 16,3 miliardë lekësh, çka do të garantojë që çdo njësi e Forcave të Armatosura do të jetë në gatishmëri të plotë, duke përfshirë mirëmbajtjen e kapaciteteve në të gjithë spektrin e luftimit, misionet ndërkombëtare, trajnimin, nga helikopterët tek anijet, nga mbrojtja kibernetike, uniformat, municionet, nga sigurimi i jetës së efektivëve te gatishmëria për çdo mision. Çdo qindarkë e këtyre shpenzimeve shkon për dinjitetin e Shqipërisë në Aleancë, për rritjen e gatishmërisë dhe rritjen e prodhimit vendas.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg18">Kjo më çon te prioriteti i tretë, që ka të bëjë me modernizimin dhe industrinë vendase. Viti 2026 është viti i modernizimit të ushtrisë sonë dhe i ringritjes së industrisë ushtarake vendase. Me 29 miliardë lekë investime kapitale, më shumë se gjysma e buxhetit, po ndërtojmë bazën për prodhimin vendas të municioneve, dronëve, mjeteve të blinduara dhe sistemeve antidronë. Kemi nisur rikthimin në funksion të komplekseve industriale, fillimisht në Tiranë, Rubik dhe Shkozet, për të vijuar me ish-komplekset e tjera në Poliçan, Gramsh dhe Mjekës. Përmes këtij buxheti do të mund të vijojmë fazën e dytë të kampusit të ri të Forcave të Armatosura në Tiranë, do të rihapim Shkollën e Aviacionit dhe do të ridimensionojmë qendrën stërvitore në Bunavi, si një qendër stërvitjeje dhe disipline ushtarake elitare.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg19">Prioriteti i katërt, që besoj se përbën interes për të gjithë ligjvënësit, është mbrojtja civile dhe siguria e komunitetit. Në çdo emergjencë, në planin tonë dhe në dëshirat tona operacionale, pa dyshim, shteti duhet të jetë i pari që mbërrin. Kemi dedikuar 4,3 miliardë lekë për emergjencat civile, afërsisht 8% të buxhetit, një fond i kushtëzuar i cili përfshin 1 miliard lekë në mbështetje të njësive të vetëqeverisjes vendore, një fond që do të donim që në vitin 2026, edhe me ndihmën tuaj, të shpërndahet në mënyrë më të drejtë, sipas riskut dhe zonave që janë më të prekura nga fatkeqësitë natyrore. Po ashtu, 1 miliard janë për projektet në infrastrukturën parandaluese të fatkeqësive, një kërkesë kjo e vazhdueshme e bashkive, dhe 300 milionë për vijimin e programit kombëtar të rehabilitimit të digave. Këtu kemi edhe një risi, që është ngritja e dy qendrave rajonale të emergjencave civile, nga 4 që synojmë në katërvjeçar, dy prej të cilave, ajo e Bushatit dhe e Kranesë, janë të financuara nga ky projektbuxhet, duke mundësuar forcimin e zinxhirit të reagimit të shpejtë dhe duke plotësuar mangësitë aktuale të pushtetit vendor, sa i përket menaxhimit të emergjencave civile.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg20">Element tjetër i rëndësishëm është financimi i ngritjes së sistemit të numrit kombëtar dhe europian 112, një prioritet tjetër kyç dhe një detyrim praktikisht në kuadër të anëtarësimit në Bashkimin Europian.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg21">Parashikohet, gjithashtu, financimi i fazës së parë të një flote të re mjetesh zjarrfikëse dhe të kalueshmërisë së lartë, një hap tjetër për t’i përgatitur më mirë pushtetin vendor dhe atë qendror në çdo emergjencë natyrore apo humanitare.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg22">Pika e fundit ka të bëjë me digjitalizimin dhe inovacionin. Po investojmë në sisteme të integruara komandim-kontrolli, në rrjete të sigurta komunikimi, dronë inteligjentë analitikë, të avancuar për vendimmarrje në kohë reale. Në industrinë vendase po nxisim partneritetin me universitetet tona publike dhe me kompani teknologjike për zgjidhje, qoftë në kuadër të zhvillimeve për inteligjencën artificiale, qoftë të simulimeve dhe trajnimeve virtuale.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg23">Praktikisht, mbrojtja po bëhet më e zgjuar, më e shpejtë, më e hapur ndaj inovacionit. Është një transformim që po e ndërtojmë hap pas hapi, nga një forcë që më përpara thjesht reagonte, në një forcë që parashikon dhe parandalon.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg24">Në konkluzion, dëshiroj të ndalem pak te vlerësimi që kemi për impaktin ekonomik që industria, e cila po rilind, pritet të ketë që në vitin e parë, në vitin 2026. Përmes kompanisë shtetërore KAYO parashikojmë 3,8 milionë euro të ardhura direkte, 8 milionë të ardhura indirekte dhe 326 vende të reja pune. Industria ushtarake po bëhet një instrument i riindustrializimit të vendit, duke lidhur përvojën ushtarake me kapacitetet ekonomike dhe teknologjike, që i shërben jo vetëm sektorit të mbrojtjes, por edhe sektorit civil.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg25">Në përfundim, dua të them se ky buxhet është një mesazh jo vetëm për qytetarët dhe aleatët, por edhe për të shkurajuar kërcënimet ndaj vendit, qofshin këto të natyrës hibride; është buxheti i një shteti që mbron, nderon ushtarakët dhe investon në besimin e aleatëve.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg26">Duke e theksuar edhe një herë gatishmërinë që të mund të detajoj aspekte të caktuara të projektbuxhetit, ju ftoj ta miratoni atë.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg27">Faleminderit, zoti kryetar!</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u3" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg28">Faleminderit, zoti Ministër, dhe urime për kapërcimin e pragut 2% të GDP-së së buxhetit të mbrojtjes! Shpresoj që shumë shpejt do të kapim edhe angazhimet që kemi në NATO!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg29">Pa humbur kohë, ia kaloj fjalën relatores së projektligjit, për të kaluar pastaj te pyetjet dhe diskutimet.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u4" ana="#regular" who="#AL_PERS_OltaXhaçka">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg30">Faleminderit, kryetar!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg31">Mirë se vini, zoti Ministër!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg32">Në kuadër të shqyrtimit të projektbuxhetit të shtetit për vitin 2026, paraqesim sot për diskutim buxhetin e Ministrisë së Mbrojtjes, i cili synon, siç thatë edhe ju, zoti ministër, forcimin e kapaciteteve mbrojtëse, rritjen e qëndrueshmërisë së vendit dhe përmbushjen e detyrimeve ndaj Aleancës.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg33">Ky buxhet është hartuar në përputhje me objektivat e Strategjisë së Sigurisë Kombëtare dhe angazhimet ndërkombëtare të Shqipërisë, duke balancuar nevojat për modernizim, mirëmbajtje, por edhe investime të reja.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg34">Buxheti i vitit 2026 për Ministrinë e Mbrojtjes arrin në vlerën 58 949 milionë lekë, që përfaqëson 2,12% të prodhimit të brendshëm bruto. Ky nivel është në linjë me angazhimet tona në kuadër të NATO-s dhe parashikon një rritje progresive për të arritur, siç e thatë edhe ju, masën 3,5% të prodhimit të brendshëm bruto për vitin 2035, duke përfshirë investime për qëndrueshmëri dhe mbrojtje, sipas nenit 3 të Traktatit të Uashingtonit.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg35">Krahasuar me vitin 2025, buxheti rritet me 6 263 milionë lekë ose 12% më shumë, duke reflektuar 2,6 milionë lekë më shumë për shpenzime personeli; 2,2 milionë lekë më shumë për mallra dhe shërbime; 647 milionë lekë shtesë për investime me financim të brendshëm dhe 800 milionë lekë për investime me financim të huaj.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg36">Si strukturë buxheti, në terma shumë të përgjithshëm, shpenzimet e personelit përbëjnë rreth 22% të totalit; mallrat dhe shërbimet përbëjnë 15,8% të totalit; kontributet dhe kompensimet rreth 10,2%; transfertat ndërkombëtare 0,9%; transfertat për individ 1%; shpenzimet kapitale 50,2%, nga të cilat, po të futeshim në detaje, janë 16 584 milionë lekë ato me financim të brendshëm dhe 13 012 milionë lekë ato me financim të huaj. Duket se ky buxhet është një kombinim shumë i mirë mes nevojës për modernizim dhe përkujdesjes për personelin që përbën themelin, në fakt, të çdo force të suksesshme mbrojtëse.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg37">Prioritetet për vitin 2026, siç i përmendët edhe ju, unë i kam në mënyrë shumë të përmbledhur.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg38">Prioriteti i parë është kapitali njerëzor. Pa diskutim, vijon rritja e pagave me 2,5% për personelin ushtarak dhe civil, si dhe shtimi i 450 efektivëve të rinj. Kjo mbështetje synon motivimin dhe konsolidimin e trupës së Forcave të Armatosura në përputhje me standardet e vendeve partnere të NATO-s. Për të vijuar me modernizimin dhe infrastrukturën, pjesa më e madhe e investimeve, me sa pamë, fokusohet në modernizimin e armatimit dhe të pajisjeve sipas standardeve të NATO-s, sistemet e vëzhgimit ajror dhe detar, bazat ajrore të Kuçovës dhe Farkës, si dhe portin ushtarak të Porto Romanos, në arsimimin ushtarak, përfshirë kampusin e ri të Akademisë së Forcave të Armatosura, në projektet antidronë dhe mbrojtjes kundërajrore, që janë prioritet i ri strategjik.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg39">Po ashtu, siç e përmendët edhe ju, industria ushtarake “Made in Albania” është një element shumë i veçantë i rikthimit të industrisë ushtarake vendase, me qëllim prodhimin e uniformave, municioneve, mjeteve logjistike në vend, duke reduktuar varësinë nga importet dhe duke gjeneruar kapacitete ekonomike të qëndrueshme.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg40">Për të kaluar te prioriteti tjetër, tek emergjencat civile, edhe këtu buxheti parashikon ngritjen e dy qendrave rajonale për emergjencat civile, si dhe rritjen e fondeve për parandalimin e fatkeqësive natyrore, si dhe rehabilitimin e digave.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg41">Për herë të parë, shpërndarja e fondit, për të cilën do të doja t’ju përgëzoja, bazohet në nivel risku, sipas hartës kombëtare të risqeve. Kjo është goxha e rëndësishme dhe mund ta diskutojmë ndoshta më në thellësi.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg42">Në kontekstin strategjik të sigurisë, mjedisi aktual ndërkombëtar, i ndikuar nga agresioni rus ndaj Ukrainës dhe tensionet në Ballkanin Perëndimor, kërkon rishikim të politikave të mbrojtjes dhe rritje të kapaciteteve kombëtare. Mendoj se ky buxhet i përgjigjet kësaj situate, duke forcuar mbrojtjen ajrore dhe atë kibernetike, kapacitetet për menaxhimin e krizave dhe bashkëpunimin me NATO-n për mbrojtje kolektive. Ky buxhet mban ekuilibër midis përgjegjësisë financiare dhe nevojës për siguri kombëtare dhe, si i tillë, garanton edhe modernizimin gradual të Forcave të Armatosura, mbështet personelin ushtarak dhe civil me politika të drejta sociale, përforcon industrinë e mbrojtjes kombëtare dhe siguron gatishmërinë e shtetit shqiptar në kuadër të Aleancës së NATO-s. Në këtë kuptim, projektbuxheti për vitin 2026, në këndvështrimin tonë, është realist, është i balancuar dhe i orientuar drejt qëndrueshmërisë dhe meriton mbështetjen tonë, si investim strategjik për sigurinë, mbrojtjen dhe besueshmërinë ndërkombëtare të Shqipërisë.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg43">Faleminderit!</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u5" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg44">Faleminderit, zonja Xhaçka!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg45">Fillojmë tani me pyetjet nga kolegët.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg46">Sa për kujtesë, me Agjencinë Kombëtare të Mbrojtjes Civile ne kemi një seancë të posaçme dëgjimore, që, sipas kalendarit që miratuam dje, e kemi planifikuar për të martën, ndaj do të doja që kolegët t’i kursejnë pyetjet për Agjencinë në fjalë dhe të fokusohemi në çështjet e tjera, që kanë të bëjnë me buxhetin e Ministrisë së Mbrojtjes, në mënyrë që të mos bëjmë punë të dyfishtë.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg47">Faleminderit!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg48">Kush e do fjalën nga kolegët?</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg49">Po, zoti Mediu.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u6" ana="#regular" who="#AL_PERS_FatmirMediu">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg50">Faleminderit, zoti kryetar!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg51">Zoti, ministër, qysh në fillim dua të theksoj se jap mbështetjen time të plotë, sa i përket buxhetit të Ministrisë së Mbrojtjes, edhe me bindjen se kjo strukturë i ka kapacitetet për të bërë një analizë të mirë të të gjithë ecurisë së Forcave të Armatosura dhe të Ministrisë së Mbrojtjes në përgjithësi, por kam një vërejtje të vogël. Nuk është se buxheti e ka arritur masën 2,12% këtë vit për herë të parë, pasi në vitin 2008 ka qenë në vlerën 2,21%, por kjo nuk ka rëndësi. E rëndësishmja ndonjëherë, më tepër sesa vlera e buxhetit, është se si ne investojmë në buxhet dhe besoj se biem në të njëjtën mendje bashkë që çështja nuk është sa blen, por sa operacionale dhe e qendrueshme është në kohë ajo çka blejmë ne, sidomos në mjetet që janë tejet të kushtueshme.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg52">Ju keni ndërmarrë, po ashtu, një marrëveshje me dy vende të tjera të rajonit, që unë e shikoj si një hap pozitiv, marrëveshja me Kroacinë dhe ajo me Kosovën. Madje, do të uroja dhe shpresoja që të zgjerohet edhe më tej, edhe me vendet e tjera të NATO-s në rajonin e Ballkanit. Pyetja ime është: në politikat e reja të NATO-s për investimet në masën 5%, 3,5%, vetëm për mbrojtjen, a keni parashikuar brenda këtyre marrëveshjeve apo edhe zgjerimit të tyre mundësinë për joint procurement, për vetë faktin se, sidomos ata që e dinë se si zhvillohen investimet në Forcat e Armatosura, gjithmonë buxhetet e vendeve të vogla janë shumë të vogla ndonjëherë për të arritur atë nivel operacional që duhet, për të garantuar sovranitetin kombëtar, por edhe për të ndërtuar atë raport ndëroperacional që është i nevojshëm si vend anëtar i NATO-s? Pra, pyetja ime është: në këtë kuadër të rritjes prej 3,5%, ku jeni sot dhe ku synoni të shkoni, a keni parashikuar në politikat e investimeve edhe politikat e investimeve rajonale, për të rritur deterencën dhe nivelin ndëroperacional të përbashkët në rajonin e Ballkanit apo edhe në një rajon pak më të gjerë se kaq, sepse ndërveprimi është një element i rëndësishëm i vendeve anëtare të NATO-s?</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg53">Kam edhe një pyetje tjetër. Më tërhoqi vëmendjen fakti që ju thatë se po hapni Shkollën e Aviacionit. A mund të jeni pak më specifikë? Domethënë, kur thoni “Shkolla e Aviacionit”, flisni për përgatitjen e pilotëve të avionëve me fixed wings, apo për elemente të tjera të aviacionit? E bëj këtë pyetje nisur nga fakti se ka qenë një qëndrim i prerë qysh në atë kohë, ndoshta konjukturat ndryshojnë, por avionët me krahë fiks, nga pikëpamja e asaj çka ata ofrojnë në shpejtësi e në veprime, për sipërfaqen tonë të hapësirës ajrore në atë kohë konsideroheshin jo në plan të parë, jo të nevojshëm, qoftë nga historia që kishim, qoftë nga ajo që donim të ndërtonim, dhe më tepër u jepej rëndësi strukturave të helikopterëve, për të pasur mundësinë që të dislokonim në një kuotë të caktuar kapacitetet operacionale që donim ne.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg54">Kam edhe një pyetje të fundit dhe po e mbyll këtu. Ndoshta është thjesht një vlerësim që ka qenë gjithmonë në diskutimet me ushtarakët. Ne kemi pasur pak a shumë një ratio të përmbysur.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg55">Po nisem nga ideja juaj për të qenë më operativë sesa reaktivë, si Forcë e Armatosur. Kemi pasur një përmbysje shumë të madhe të ratio-s në faktin se sa janë forca luftimi, sa janë forca mbështetëse dhe cilat janë shërbimet. Pra, ka qenë shumë e përmbysur në raport me vendet e tjera të NATO-s. Ku jemi tani me këtë lloj ratio?</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg56">Faleminderit!</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u7" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg57">Faleminderit, zoti Mediu!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg58">Marrim edhe një grup tjetër pyetjesh nga zoti Kapri.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg59">Kishit pyetje, apo e kuptova gabim?</seg>
+        <u xml:id="ParlaMint-AL_2025-11-12-6.u2" ana="#guest" who="#AL_PERS_BesnikDervishi">
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg13">Faleminderit, zonja kryetare!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg14">Të nderuar deputetë!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg15">Është vlerësim për Zyrën e Komisionerit që të jetë para jush për të prezantuar buxhetimin për vitin 2026. Siç jeni në dijeni Zyra e Komisionerit është një institucion që bën pjesë në institucionet kombëtare të të drejtave të njeriut, dhe mbron kryesisht dy të drejta e liri themelore të njeriut, të sanksionuara në nenin 23 e 35 të Kushtetutës.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg16">Në respekt edhe të kohës që ju na orientuat, unë do të thosha se misioni i Zyrës së Komisionerit orientohet kryesisht në këto dy drejtime, por edhe në funksione të tjera, të cilat i janë ngarkuar me ligjet e tjera, siç janë të dhënat e hapura, ripërdorimi i informacionit, shqyrtimi i ankesave që vijnë për njoftimin dhe konsultimin publik apo i çështjeve që lidhen me rendin dhe sigurinë publike, duke filluar që nga përgatitja e raportit për zbatimin e marrëveshjes Eurojust, në këndvështrimin e mbrojtjes së të dhënave personale dhe fluksit të trafikut të të dhënave drejt Eurojust-it nga sistemi i prokurorisë, si dhe mjaft detyra të tjera që burojnë nga ky legjislacion, në fushën e rendit e të sigurisë publike.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg17">Përveçse një institucion kombëtar i të drejtave të njeriut, Zyra e Komisionerit konsiderohet edhe një institucion i sigurisë kombëtare. ne jemi administratorë të dy data bazave shtetërore, arsye për të cilën edhe masat që kërkohen të merren në lidhje me sigurinë e këtij institucioni janë të një niveli të lartë. Gjithashtu, në fashën e sigurisë kibernetike ne konsiderohemi një institucion i sigurisë së lartë, infrastrukturë kritike. Gjithashtu, veprimtaria e Zyrës së Komisionerit është e lidhur ngushtë edhe me procesin e integrimit, pasi në fushën e të drejtës për informim, transparenca dhe llogaridhënia përbëjnë një nga aspektet kryesore matëse të procesit të integrimit. Besoj se ju jeni dëshmitarë në vetë të parë, ndaj unë gjej rastin ta përsëris falënderimin në lidhje me realizimin e piketës së parë, ku Zyra e Komisionerit pati fatin, natyrisht edhe falë mbështetjes tuaj, personalisht tuajën si ish-kryetare e Komisionit të Integrimit, pore dhe falë mbështetjes së të gjithë deputetëve, miratimit të ligjit të ri “Për mbrojtjen e të dhënave personale”, që është një fushë tejet e rëndësishme, arsye për të cilën në kuadër të procesit të integrimit paraqet detyra tejet të rëndësishme.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg18">Tani le të flasim konkretisht për buxhetin.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg19">Po ta shikosh në përgjithësi, buxheti është shumë i mirë, ndoshta buxheti më i mirë që është prezantuar ndonjëherë, por nëse do të kthehemi te institucionet e të drejtave të njeriut, nuk e kuptoj përse në buxhet trajtohen gjithmonë si institucione të dorës së dytë apo të dorës së tretë. Nuk marr përsipër të flas këtu as për misionin e Avokatit të Popullit apo për Komisionerin për Mbrojtjen nga Diskriminimi, së bashkë me të cilët jemi tre institucionet kombëtare të të drejtave të njeriut, por do të flas për nevojat që paraqet institucioni i Zyrës së Komisionerit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg20">Ne kemi prezantuar në Ministrinë e Financave kërkesat tona buxhetore. Do të thosha se ndoshta për herë të parë është bërë një diskutim i gjerë me Ministrinë e Financave, por plotësimi i kërkesave mbetet gjithmonë në nivele modeste, që nëse do të vazhdojnë të jenë në këtë mënyrë bëhen pengesë për realizimin e objektivave dhe detyrave që ka Zyra e Komisionerit. Ndoshta këtu kemi të bëjmë me një moskuptim të zhvillimeve që ka pësuar e drejta për informim, transparenca, e veçanërisht mbrojtja e të dhënave personale.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg21">Po e filloj nga numri i punonjësve. Natyrisht, ne jemi në gjendje ta bëjmë edhe vetë një analizë të nevojave dhe kërkesave, po për të qenë më objektiv ne kemi angazhuar edhe një ekspertizë të huaj në kuadër të Permission Review, dhe një ekspert i huaj na ka paraqitur një material, sipas të cilit nevojat e zyrës së Komisionerit, sa i takon punës që ka aktualisht, nga 60 punonjës që kemi në organikë duhet të jenë të paktën 120. Duke qenë se eksperti ishte gjerman, mendoj se kërkoheshin 120 gjermanë për t’i pasur në funksion.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg22">Megjithatë, në rakordim me Ministrinë e Financave, qysh në PBA-në 2023-2025, ne i paraqitëm kërkesat të ndara në vite, kërkuam gjysmën e këtyre punonjësve: 10 për vitin 2024, 10 për vitin 2025, dhe 12 për vitin 2026. Si për vitin 2024, ashtu edhe për vitin 2025, Zyrës së Komisionerit nuk i janë akorduar punonjës.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg23">Do të zgjatem pak në këtë aspekt, sepse ky institucion ka funksionuar si Zyra e Komisionerit për Mbrojtjen e të Dhënave Personale. Në vitin 2014 është shtuar e drejta për informim. Ligji ka filluar të funksionojë menjëherë, por vetëm në vitin 2022 struktura e të Drejtës për Informim është plotësuar për burime njerëzore. Nuk do të doja të përsëritej e njëjta praktikë, që burimet njerëzore të alokohen me vite vonesë, sepse kjo e fut institucionin në ngërç, përveçse bën që të mos realizohen as funksionet dhe objektivat që përcakton ligji.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg24">Aktualisht, ne kemi në proces edhe zbatimin e ligjit “Për të dhënat e hapura dhe përdorimin e informacionit”. Nuk është alokuar asnjë punonjës, ndonëse ligji ka hyrë në fuqi që në vitin 2023.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg25">Është pikërisht kjo arsyeja pse ne kemi kërkuar shtesën e numrit. Shtohen detyrat, shtohen edhe funksionet. Natyrisht, nëse Ministria e Financave ka formulën që punët bëhen pa njerëz dhe pa lekë, le të na e japë atë formulë, sepse unë nuk kam asnjë problem për ta zbatuar, por deri më sot nuk e kemi gjetur këtë formulë, arsye për të cilën jemi të detyruar t’i paraqesim këto probleme para këtij komisioni.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg26">Sa i përket mbrojtjes së të dhënave personale, që mbetet pika kyçe, me miratimin e ligjit të ri, që në fund të fundit s’është gjë tjetër veçse transpozimi 100% i GDPR, i Rregullores së Përgjithshme të Bashkimit Europian, e që është ligji i parë i certifikuar nga Bashkimi Europian si i transpozuar 100%, mendoj se nuk duhet të zhgënjejmë as veten e as procesin e integrimit me gjëra, të cilat i kemi vetë në dorë, duke e pajisur Zyrën e Komisionerit me burimet njerëzore përkatëse e buxhetin.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg27">Duhet të kuptojmë se këto janë detyra tejet specifike. Për hir të së vërtetës nuk ka ekspertë data protection në treg. Ata pak që janë, janë super të kërkuar, kryesisht nga tregu privat, ndaj nuk është punë e lehtë t’i gjesh. Prandaj e kërkojmë këtë gjë, sepse përveç procesit të rekrutimit që ka vështirësitë e veta, ne jemi shumë të angazhuar edhe në trajnim. Kemi një marrëdhënie shumë të mirë me organizmat e Bashkimit Europian, që na ofrojnë trajnime, por nëse ne nuk kemi burime njerëzore, natyrisht që dështon edhe procesi i trajnimit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg28">Për sa i përket investimeve, për këtë vit Zyrës së Komisionerit i është alokuar një shifër prej dhjetë milionë lekë investimesh. Varet si e shikojmë. Në qoftë se e shikojmë si një institucion që ka programuar të vegjetojë në vitin 2026, në rregull, është shumë mirë. Por ne e konsiderojmë veten një institucion aktiv, një institucion që i vë vetes objektiva sfiduese. Besoj se edhe ju si komision nuk keni qenë më pak në këtë pikë në lidhje me detyrat që na keni caktuar në rezolutë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg29">Kështu që, mendoj se edhe nga pikëpamja buxhetore duhet të kemi një mbështetje më të madhe.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg30">Ne ia kemi paraqitur Ministrisë së Financave të gjitha kërkesat në këtë takimin konstruktiv që u bë, por më pas nuk patëm një feedback, nuk patëm një përgjigje se përse shumica e kërkesave që kemi paraqitur nuk është miratuar. Unë mendoj se përgjegjës për kërkesat buxhetore është institucioni që i bën ato. Nëse ne bëjmë kërkesa të arsyetuara, nuk ka pse ato të mos reflektohen në buxhet. Nëse ne bëjmë kërkesa të paarsyetuara, atëherë është përgjegjësia ime në vetë të parë, e do të mbaj unë përgjegjësi. Ama Ministria e Financave duhet të jetë këtu, përballë nesh, që të argumentojë se përse nga dhjetë kërkesa që ka bërë Zyra e Komisionerit, kanë miratuar vetëm një.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg31">Kështu i bie që për dhjetë detyra që ne kemi, unë t’ju them juve se për shkak të këtij buxhetimi do të realizojmë një. Dakord, edhe një tjetër me vullnetarizëm, por detyrat e tjera nuk realizohen, gjë që nuk është normale për funksionimin e institucioneve, që unë i konsideroj tejet të rëndësishme institucione kombëtare të të drejtave të njeriut. Sepse unë besoj se gjithçka fillon nga garantimi i të drejtave dhe lirive themelore të njeriut.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg32">Konkretisht, çfarë kemi kërkuar ne?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg33">Ne duam të ecim me hapin e kohës, ndaj kemi kërkuar digjitalizimin e programit të transparencës. Programi i transparencës është një element thelbësor, është informacioni proaktiv që japin autoritetet publike. ne të gjithë kemi perceptimin se transparenca nuk është aty ku duhet nga ana e autoriteteve publike. Nga njëra anë do të vazhdojmë të analizojmë të gjithë shërbimet, por nga ana tjetër a nuk duhet ta mbështesim një shërbim kaq thelbësor, siç është transparenca që do t’u ofrojmë qytetarëve?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg34">Ne kemi kërkuar një vlerë tejet modeste s ai përket digjitalizimit të programit të transparencës. Kjo vlen për të gjitha autoritetet publike, që bëhen rreth 370-380 autoritete publike, ndaj besoj se një vlerë prej 15 milionë lekësh nuk është e papërballueshme për buxhetin e shtetit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg35">Është detyrim ligjor krijimi i regjistrit elektronik të nëpunësve të mbrojtjes së të dhënave.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg36">Është miratuar edhe vendimi numër 347, datë 19.6.2025 për krijimin e bazës së të dhënave shtetërore, “Regjistri elektronik i nëpunësve të mbrojtjes së të dhënave”, që është detyrim që buron nga legjislacioni “Për mbrojtjen e të dhënave personale”. Si akt nënligjor është realizuar shumë mirë, por nga ana tjetër duhet edhe mbështetja buxhetore për ta realizuar.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg37">Ne kemi shfrytëzuar ato gjendje që kemi, serverat që kemi, sepse ka qenë një databazë tjetër shtetërore, që ne nuk do ta ngremë të re, pavarësisht se më e mira do të ishte të ngrihej e re, dhe kemi kërkuar një shifër po 15 milionë lekë, që është për të përshtatur këtë data bazë të vjetër që kemi, me data bazën e re. Por është një detyrim ligjor, që besoj se duhet realizuar menjëherë, e që kërkon mbështetjen buxhetore për vitin 2026, sepse edhe në procesin e integrimit mbetet një detyrë e parealizuar, në një kohë që i kemi të gjitha mundësitë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg38">Është diskutuar shumë gjerësisht për sanksionet që burojnë nga ligji “Për mbrojtjen e të dhënave personale”, dhe ju zonja kryetare, jeni njohëse në detaje e kësaj çështjeje; ne mbështetemi në punën tonë, në opinionet dhe në praktikën që krijon EDPB-ja, që është Data Protection European Board, që është Bordi Europian i Komisionerëve të Mbrojtjes së të Dhënave. Ata kanë përgatitur një aplikacion, por përshtatja e këtij aplikacioni për ta nxjerrë në mënyrë automatike, për ta përpunuar në mënyrë automatike sanksionin, që të mos jetë në dorën e komisionerit apo të një inspektori të caktuar, por të jetë një produkt sa më objektiv në këtë rast. Kjo është tashmë një praktikë e konsoliduar e Bashkimit Europian, pra e Bordit Europian të Mbrojtjes së të Dhënave, ndaj ne kemi kërkuar pikërisht edhe mbështetjen për të realizuar këtë. Është në një vlerë përsëri modeste, do të thosha, në raport me investimet e mëdha që bëhen si për sigurinë kibernetike, ashtu edhe për digjitalizimin e shërbimeve, një vlerë prej 5 milionë lekësh.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg39">Mua më vjen mirë që qeveria shqiptare, por patjetër edhe Kuvendi, kanë mbështetur shumë fort proceset për garantimin e sigurisë kibernetike e për ofrimin e shërbimeve digjitale, por mbrojtja e të dhënave personale nuk është më pak se ato, për të mos thënë se ndoshta qëndron edhe më lart, pasi lidhet drejtpërdrejt me njeriun, është e drejtë dhe liri themelore e njeriut, dhe sistemet që ne kërkojmë, janë sisteme që garantojnë pikërisht këtë gjë. Mbrojtja e të dhënave personale është e lidhur shumë fort me sigurinë kibernetike. Nëse ne marrim masa për sigurinë kibernetike dhe nuk i plotësojmë ato me mbrojtjen e të dhënave personale, me sistemet që kërkohen në lidhje me këtë pikë, atëherë nuk e kemi realizuar siç duhet objektivin. Në këtë kuadër, është një platformë për kërcënimet kibernetike në fushën e mbrojtjes së të dhënave personale, ku monitorohen disa sisteme. Është aplikuar edhe në Kosovë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg40">Ne kemi aplikuar edhe për projekte të huaja, por nuk e kemi gjetur mbështetjen. Gjithashtu, kemi kërkuar një vlerë prej 5 milionë lekësh, që është vlerë shumë e ulët, për hir të së vërtetës, por donim thjesht ta fillonim si projekt. Në vijim duke vlerësuar edhe ecurinë, do të shikonim më pas.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg41">Unë e thashë edhe më parë, që ne jemi administratorë të dy data bazave...</seg>
           <vocal type="interruption">
             <desc>Ndërhyrje pa mikrofon.</desc>
           </vocal>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg60">Jo, e ngritët dorën më parë.</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg61">Keni pyetje?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg42">Do të më jepni vetëm dy minuta kohë, ju lutem!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg43">Në bashkëpunim me Autoritetin Kombëtar të Sigurisë Kibernetike kemi bërë një vlerësim në lidhje me sigurinë e dy data bazave, dhe kërkohet një vlerë përkatëse. Gjithashtu është edhe rikonstruksioni i mjediseve dhe marrja e masave fizike, le të themi, për mbrojtjen e këtyre dy data bazave. Ne kemi paraqitur një projektligj, të cilin e kemi hartuar për shkak të një shqetësimi të vazhdueshëm që paraqitet pranë Zyrës së Komisionerit, që është projektligji “Për regjistrin e komunikimeve tregtare të pakërkuara”, që thënë më thjesht janë ato telefonatat që vijnë me orar e pa orar për shitje online të dyshekëve, që janë më klasikë në këtë pikë. Ne e kemi përgatitur projektligjin me një grup pune, ia kemi dorëzuar Ministrisë së Ekonomisë, dhe shpresojmë të vijë sa më shpejt, por edhe kjo kërkon ngritjen e data bazës së një regjistri. Natyrisht, duhet miratuar ligji. Në qoftë se miratohet ligji sa më shpejt, kërkohet edhe kjo.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg44">Zyra e Komisionerit ka një volum pune në gjithë territorin e Republikës së Shqipërisë. Ne nuk kemi pasur mbështetje buxhetore për sa i përket pajisjes me automjete për dhjetë vitet e fundit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg45">I vetmi automjet që i është dhënë Zyrës së Komisionerit nga buxheti i shtetit, daton në vitin 2015.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg46">Me ligjin e vjetër ne kemi pasur një mundësi për të marrë grante, sponsorizime, dhe të gjitha nevojat e Zyrës së Komisionerit, si në pajisje zyrash, si në pajisje teknologjike, kompjutera, si në programe, e deri në dy automjete të tjera, që i kemi sot në funksion, ne i kemi marrë me donacione e me sponsorizime. Me ligjin e ri “Për mbrojtjen e të dhënave”, për shkak të konfliktit të mundshëm të interesit, kjo mundësi është hequr, me insistim edhe të Ministrisë së Financave në këtë pikë. Në qoftë se ne nuk kemi kërkuar buxhetim në këto përmasa nga Ministria e Financave, ka qenë se kemi pasur këtë alternativë, e cila nuk funksionon më. E po ju them se donatorët e Zyrës së Komisionerit kanë qenë në raste eventesh të mëdha, që ne kemi organizuar, kompani shumë prestigjioze e shumë të mëdha, duke filluar që nga Google, One Trust apo kompani të tjera të sektorit privat, poq ë për hir të së vërtetës mund të përbëjnë raste të veçanta, edhe konflikt interesi, pavarësisht se ne kemi qenë shumë të kujdesshëm.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg47">Pra, kërkohen edhe automjete, por kërkohet së fundi edhe një fushatë ndërgjegjësuese në lidhje me ligjin “Për mbrojtjen e të dhënave personale”, e veçanërisht për rolin e DPO, Data Protection Officer, siç quhet, ose Nëpunësi i Mbrojtjes së të Dhënave, që ne e konsiderojmë tejet të rëndësishëm.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg48">Ne jemi përpjekur të aplikojmë, jemi përfitues të disa projekteve, veçanërisht në infrastrukturë. Ju e dini edhe vetë se mbështetja e BE-së nuk konsiston në mbështetje infrastrukturore, por thjesht në ngritjen e kapaciteteve, pasi trajnime e gjëra të tjera ne i realizojmë vetë nëpërmjet aplikimeve nëpër projekte.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg49">Ju kërkoj ndjesë për zgjatjen më tepër se ç’duhet, por e fundit që dua të them është: besoj se jeni njohur se është hedhur për njoftim dhe konsultim publik ligji “Për lobimin”. Është përsëri Zyra e Komisionerit ajo që caktohet si institucioni përgjegjës. Ne nuk kemi asgjë kundër, përkundrazi, detyrat e reja na e shtojnë entuziazmin, por nga ana tjetër ekziston një praktikë, e cila nuk dua të përsëritet, siç ka ndodhur me ligjin për të drejtën e informimit apo për të dhënat e hapura dhe përdorimin e informacionit, që thuhet se pasi të hyjë ligji në fuqi do të fillojmë të mendojmë për burimet. Unë mendoj se kjo është diçka e gabuar, që duhet të ndryshojë këtu në Kuvend. Sepse në qoftë se ligji sipas programit të integrimit duhet të miratohet brenda gjashtëmujorit të parë të vitit të ardhshëm, mua duhet të më jepen burimet njerëzore e financiare që tani, në moment, sepse procesi i rekrutimit zgjat gjashtë muaj. Më lejoni për shprehjen, por këta persona që do të rekrutohen duhet të mësojnë edhe “A”-në e madhe të shtypit, edhe “a”-në e vogël të shtypit të kësaj pune, sepse nuk ka ekspertë. Janë fusha tejet profesionale, arsye për të cilën nuk ka ekspertë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg50">Kësisoj, na duhet t’i kemi njerëzit, të aplikojmë për projektet, e më pas këto projekte të zhvillohen dhe punonjësit të trajnohen.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg51">Ministria e Financave, mbase me të drejtë në këndvështrimin e saj të ngushtë, thoshte se ligji nuk ka hyrë në fuqi, ndaj nuk mundet që ne të alokojmë. Por nga ana tjetër do të ndodhë ajo që ka ndodhur rëndom: që miratohet ligji, unë duhet të pres aktin normativ apo buxhetin e vitit tjetër për t’u pajisur me burimet e nevojshme njerëzore, pastaj gjashtë muaj të tjera rekrutimi, gjashtë muaj të tjera trajnimi. Kështu i bie që ligji të hyjë në fuqi dhe ne të vazhdojmë një vit, një vit e gjysmë, dy vjet, duke qënjyer njëri-tjetrin për zbatimin e tij.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg52">Pra, duhet të jemi konkretë në gjërat që diskutojmë dhe të marrim masat e nevojshme.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg53">Ju falënderoj për durimin që patët për të dëgjuar dhe ju kërkoj ndjesë për zgjatjen, natyrisht duke theksuar besimin që unë kam në lidhje me mbështetjen që do t’i jepni Zyrës së Komisionerit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg54">Faleminderit!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u8" ana="#regular" who="#AL_PERS_EraldKapri">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg62">Kam disa. Mund të bëj disa tani, disa të tjera më vonë.</seg>
+        <u xml:id="ParlaMint-AL_2025-11-12-6.u3" ana="#chair" who="#AL_PERS_JoridaTabaku">
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg55">Faleminderit, Komisioner!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg56">Ndërkohë që hapim diskutimet, unë kam disa konsiderata.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg57">Së pari, unë shpresoj shumë që ju ta respektoni pavarësinë e institucioneve, që është e shenjtë dhe duhet të jetë e shenjtë!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg58">E nisët prezantimin duke thënë se ky është buxheti më i mirë që ka ardhur ndonjëherë. Kjo është një shprehje propagandistike e qeverisë, që juve si institucion i pavarur nuk ju takon ta thoni, sepse pastaj në gjithë prezantimin tuaj u pa se për institucionin tuaj nuk ishte më i miri, duke qenë se kishit kërkesa të tjera.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg59">Thënë këtë, e mbështes shumë të gjithë diskutimin që ju bëtë, në dy aspekte:</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg60">Së pari, është e nevojshme që çdo ligj që ne miratojmë në kuadër të procesit të integrimit, të vijë me një faturë financiare, e së dyti të jetë i zbatueshëm. Ne nuk na duhet një listë ligjesh të miratuara, por na duhen norma dhe standarde të ndryshuara. E kjo ndodh vetëm nëse miratimi i këtyre ligjeve duhet t’ju ndihmojë patjetër juve, në punën tuaj të përditshme, por edhe të gjitha institucionet e tjera, e të jetë me të vërtetë i zbatueshëm.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg61">Kjo ishte pyetja ime e parë. Në lidhje me zbatimin e ligjit të ri “Për mbrojtjen e të dhënave personale”, i cili kalon përtej kuadrit të publikes, sepse kërkon detyrime edhe për bizneset private në këtë rast, a keni ndonjë informacion nëse institucionet publike kanë marrë masa për të akomoduar kërkesat që ka ky ligj për t’u zbatuar? A ka pasur shtesë në staf? Unë e kuptoj se përveç ngarkesës së institucionit tuaj, ka ngarkesë edhe në të gjitha institucionet e tjera të linjës, por edhe në sektorin privat, çka se kjo është përtej nesh sa u takon diskutimeve të këtij buxheti. Zbatimi i këtij ligji është jashtëzakonisht shumë i rëndësishëm, sepse vendos një standard të ri, por vendos njëkohësisht edhe një mënyrë të re të menaxhimit të të dhënave, por sigurisht që nga ana tjetër shoqërohet edhe me investime, pasi mbrojtja e të dhënave personale duhet të vijë patjetër ashtu siç ju e shpjeguat, edhe me investime në teknologji, me investime në mbrojtjen e databazave, e kështu me radhë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg62">Sa të sigurt jemi ne që zbatimi i këtij ligji, këtë vit, kështu siç është, do të jetë i plotë, duke pasur parasysh faktin se kërkon buxhet, kërkon investime? Që kur diskutuam bashkë këtu e më shumë se një vit më parë në lidhje me këtë ligj, ky ishte shqetësimi kryesor. A zbatohet dot ligji kështu siç është? Sepse është një nga ligjet, i cili besoj se është përafruan në nivelin më të lartë të përafrimit se të gjithë ligjet që kanë kaluar në këtë parlament, me sa mbaj mend unë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg63">Elementi i dytë. Ka pasur një rritje të limituar fondesh për institucionin tuaj, 5 % me sa po shoh, e cila është një rritje standarde, që me sa e njoh unë buxhetin i jepet çdo ministrie si rezultat i parashikimit, dhe shpërndahet me formulë. Pra nuk bazohet fare në nevojat tuaja, por shpërndahet me një formulë të caktuar, që nuk i plotëson nevojat e institucionit. Institucioni ka nevojë staf shtesë, por ka nevojë edhe për një qasje tjetër institucionale, jo vetëm për ligjin “Për mbrojtjen e të dhënave personale” që diskutuam këtu, por edhe për ligjin “Për të dhënat e hapura”, si dhe për shumë të tjera. Kjo nuk lidhet vetëm me ju, por lidhet edhe me institucione të tjera, të cilat duhet t’i zbatojnë këto ligje.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg64">Konkretisht, sa është kërkesa juaj? Me sa kuptoj, ju propozoni 15 % - 20% për sa i përket kësaj fushe, pra pjesës së investimeve, të paktën në teknologji, sepse stafi është sqaruar pak më mirë. Si parim, unë nuk mbështes kërkesat për automjete e për shpenzime të tilla, në qoftë se ka kërkesa nga pikëpamja e punës së institucionit, pra stafi, teknologjia, kapacitetet, trajnimet, pse jo pjesëmarrja juaj në institucione të tjera. Besoj se të dyja krahët e këtij komisioni, edhe djathtas edhe majtas, do t’ju sugjerojnë e do t’u mbështesin, por si rregull mua më duket se nuk i takon kësaj salle mbështetja sa i përket infrastrukturës apo gjërave të tjera, të cilat mund të konsiderohen pak më të vogla.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg65">Së dyti, a keni ju një analizë të plotë për të gjitha ligjet, se sa është kostoja totale, jo vetëm për institucionin tuaj, por në përgjithësi? Çfarë fature financiare ka ligji “Për mbrojtjen e të dhënave personale”? Çfarë fature financiare ka ligji “Për të dhënat e hapura”? Ndër ligje tjera, ju përmendët edhe lobimin tani, që duhet miratuar brenda gjashtëmujorit të parë. Të them të drejtën unë nuk e kuptoj se përse jeni juve institucioni përgjegjës, por ndoshta kështu është ndarë fusha e përgjegjësisë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg66">Procesi i integrimit, me aq sa e njoh, e me kaq sa po shohim, këtë ka si mangësi kryesore: një faturë financiare dhe zbatimin në praktikë të gjithë këtyre ligjeve. Unë besoj se duhet të nisë menjëherë, në fakt duhej të kishte nisur këtu e vite të shkuara. Sa u takon institucioneve që lidhen me këtë komision, ne duhet të bëjmë maksimumin, që të akomodohen kërkesat tuaja për gjithë këtë legjislacion, e jo vetëm këtë, po edhe për atë që do të vijë gjatë rrugës.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg67">Faleminderit!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u9" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg63">Në rregull.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u10" ana="#regular" who="#AL_PERS_EraldKapri">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg64">Faleminderit!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg65">Së pari, dua ta cek pak çështjen e emergjencave civile, pavarësisht se keni lënë seancë tjetër dëgjimore, zoti kryetar. Kësaj radhe ministri përmendi çështjen e fondeve, por dua të di se çfarë do të bëhet për pajisje moderne. Për shembull, u fol shumë për atë avionin kanadez që mund të vijë. Pra, është e nevojshme një mbështetje nga pikëpamja logjistike, nisur edhe nga situata e këtij viti me zjarret në jug të vendit. Çfarë do të bëhet më shumë për këtë pjesë, në qoftë se ka ndonjë mundësi, sidomos nga pikëpamja logjistike, se pashë që keni parashikuar fond edhe për pushtetin lokal?</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg66">Gjithashtu, duket se, falë edhe iniciativës që kemi me NATO-n dhe ndikimit të presidentit Tramp, ne do të jemi një vend që do të investojmë shumë në Forcat tona të Armatosura. Pra, realisht për një vend si yni, që të shkohet deri në 3,5% të GDP-së për një periudhë dhjetëvjeçare, është goxha e madhe. Çështja është se kemi nevojë edhe për një detajim për strategjinë tuaj, se si do të shpenzohen këto para. Për shembull, një pjesë, që nuk e kam parë, ka të bëjë me pjesën e edukimit ushtarak. Pra, përmendet që mund të rregullohet kampusi i universitetit. Gjithmonë me parimin se çdo para e investuar në siguri kthehet pesëfish më shumë për vendin më vonë, a është menduar nga ju, pse jo, që në një të ardhme të afërt të rikthejmë shërbimin, jo të detyruar ushtarak, por një shërbim më të zgjeruar? Mendoj se kemi arritur në një fazë ku edukimi ushtarak, veçanërisht tek të rinjtë në mënyrë më të gjerë, është shumë i nevojshëm, nisur edhe nga problemet e brendshme që ka shoqëria shqiptare, por edhe për nevojën që ka, sepse, realisht, shoqëritë ose shtetet, të cilat kanë një edukim më të gjerë ushtarak, kanë më pak kriminalitet dhe më shumë siguri. Pra, a keni menduar ju që kjo të shtrihet më gjerë për dhjetëvjeçarin e ardhshëm në shoqërinë shqiptare?</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg67">Kam edhe pyetje të tjera, por do t’i bëj më vonë.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u11" ana="#chair" who="#AL_PERS_BledarÇuçi">
+        <u xml:id="ParlaMint-AL_2025-11-12-6.u4" ana="#guest" who="#AL_PERS_BesnikDervishi">
           <seg xml:id="ParlaMint-AL_2025-11-12-6.seg68">Faleminderit!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg69">Zoti ministër, fjala për ju për përgjigjet e grupit të parë të pyetjeve.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg69">Kjo çështja e të qenit apo të sjellurit si i pavarur, për hir të së vërtetës duket në vendimmarrjen që ka institucioni. Në fund të fundit është edhe çështje perceptimi, por siç e kam thënë edhe herë tjetër, unë kërkoj që pavarësia e institucionit duhet të vlerësohet nga vendimmarrja e tij, e në lidhje me këtë ju garantoj se është me të vërtetë i pavarur.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg70">Sa u përket konsideratave për buxhetin, unë e përsëris atë që thashë, se mund të jetë buxheti më i mirë në tërësi, po për sa i përket konkretisht mbështetjes buxhetore për Zyrën e Komisionerit, besoj se s’mund të isha më kritik nga sa u shpreha në fjalën time.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg71">Ai plotëson ky buxhet masat që duhet të merren dhe realizimin e objektivave të ligjit “Për mbrojtjen e të dhënave” për vitin 2026, besoj se nga kërkesat që unë paraqita, do të thosha se mosplotësimi i tyre rrezikon shumë. Sepse ne nuk mund të themi se do të ecim dhe nuk do të ndodhë asgjë. Ne duhet të jemi të parapërgatitur. Janë masat parandaluese ato që duhet të marrim.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg72">Ne nuk duhet të mësohemi të marrim masa pasi ndodh diçka, pasi godina bie, por duhet të marrim masa parandaluese. Duke marrë këto masa parandaluese, patjetër që mund të ketë edhe gjëra të tjera të paparashikuara. Por këto janë masat që duhet të merren. Mbase është e pamundur të realizohen brenda vitit 2026. Në rregull, por në qoftë se nga ana juaj do të më kërkohet prioritizimi i tyre brenda PBA-së, pra brenda tre vjetëve, ejani të ulemi e të flasim. Ama ky proces duhet të fillojë patjetër.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg73">Për t’iu përgjigjur drejtpërdrejt pyetjes suaj, ashtu siç e thashë edhe në fjalinë e parë, po, mungesa e mbështetjes buxhetore e rrezikon jashtëzakonisht shumë zbatimin e ligjit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg74">Sa kërkohet? Ne ju kemi dërguar edhe një relacion ditën e djeshme, ndoshta pak me vonesë, dhe po të shikoni shifrat...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg75">Po të shikoni shifrat, ne kërkojmë dyfishin e buxhetit që na është alokuar. Këto janë kërkesat. Patjetër që ne mund të kemi edhe objektiva të tjera, por mendojmë se këto janë kërkesa realiste, që i përkasin stadit në të cilin ndodhemi. Jua thashë: ne nuk mund të ecim nga njëra anë me digjitalizimin 100 % të shërbimeve ndaj qytetarëve, e nga ana tjetër të ecim me shkrim me dorë me një shërbim shumë të rëndësishëm, siç është fjala vjen e drejta për informim apo mbrojtja e të dhënave personale. Nëse bëjmë digjitalizimin në sektorë të caktuar, atëherë edhe ky është një sektor njëlloj i rëndësishëm, njëlloj pararojë, që duhet mbështetur po njëlloj.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg76">Po ta shikoni, investimet kryesore i kërkojmë pikërisht në fushën e teknologjisë dhe digjitalizimit. Nga ana tjetër, duhet marrë në konsideratë edhe ai handikap që është krijuar. Unë jua thashë: ne i kemi plotësuar nevojat me donacione. Edhe unë jam parimisht kundër kërkesës së automjeteve, por në qoftë se inspektorët e mi nuk do të kenë automjete për të shkuar dhe bërë një inspektim në Gjirokastër, në Kukës, në Shkodër apo në Korçë, do t’i nevojiteshin të paktën dy ditë pune. Sepse në fund fare gjithçka përkthehet në kosto. Çdo gjë zgjidhet brenda ditës. Ne jemi të detyruar të shkojmë në çdo autoritet publik, për sa i përket të drejtës për informim, nga ministritë, te bashkitë e deri në degët e institucioneve qendrore në nivel vendor, në çdo cep të republikës.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg77">Nga ana tjetër, mbrojtja e të dhënave është jashtëzakonisht më e gjerë, sepse përveç kontrolluesve publikë përfshin edhe çdo entitet privat, çdo subjekt privat. Ne kemi një fluks inspektimesh shumë të gjerë, por kjo nuk do të thotë se prioriteti ynë është automjeti, por është po njëlloj i nevojshëm për grupet e inspektimit. Ne kemi kërkuar dy: një për Mbrojtjen e të Dhënave, një për të Drejtën për Informim. Është shumë e thjeshtë. Jua thashë, deri më tani i kemi siguruar me donacione.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg78">Edhe në lidhje me faturën financiare, jua thashë se sa është. gati-gati është dyfishi.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg79">Megjithatë, ne jemi të gatshëm të ulemi e të prioritizojmë kërkesat, nëse ju do ta vlerësoni si të nevojshme.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u12" ana="#regular" who="#AL_PERS_PirroVengu">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg70">Faleminderit, zoti kryetar!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg71">Atëherë, po i marr me radhë pyetjet.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg72">Pyetja e parë e zotit Mediu lidhet me marrëveshjen trilaterale Kosovë-Kroaci-Shqipëri.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg73">I nderuar deputet, një aspekt themelor i kësaj marrëveshjeje është edhe prokurimi i përbashkët, madje edhe zhvillimi i kapaciteteve të përbashkëta, me synim që ne t’i adresojmë përmes industrisë shqiptare. Ç’ është e vërteta, pas nënshkrimit të marrëveshjes ne kemi miratuar gjithashtu, pavarësisht se nuk është bërë gjerësisht publik, një plan masash që të tria ministritë e mbrojtjes do të ndjekin për të zhvilluar kapacitete të përbashkëta dhe kemi propozuar edhe zhvillimin e një kapaciteti mjetesh të blinduara të prodhuara në vendin tonë. Ka marrë parimisht pëlqimin e dy vendeve aleate dhe do të ecim sipas këtij plani. Pa dyshim që joint procurement, prokurimi i përbashkët, në shqip, siç e përmendët, është një praktikë që ne duam ta ndjekim me Kroacinë dhe me Kosovën dhe është pjesë themelore e kësaj marrëveshjeje.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg74">Për sa i përket planit afatmesëm ose afatgjatë të një dekade, praktikisht për të arritur atë synim dhe atë angazhim që kemi marrë në Samitin e Hagës, 3,5% të prodhimit të brendshëm bruto, për të financuar kapacitete tërësisht ushtarake dhe 1,5% për kapacitete që lidhen me sigurinë dhe mbrojtjen, ç’ është e vërteta, besoj se Shqipëria gjendet sot shumë e avancuar për sa i përket 1,5%-shit, sidomos për sa u përket investimeve në mbrojtjen kibernetike, qoftë në spektrin ushtarak, qoftë në atë civil. Nga ana tjetër, vlera 2,12% besoj se është një hap i qëndrueshëm. Praktikisht, kemi një parashikim progresiv për të kapur vlerën 3,5% në vitin 2035, jo vetëm sipas shtyllave që përmenda, por mund ta detajoj edhe për sa u përket elementeve të tjera që lidhen me shkurajimin e kërcënimeve.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg75">Besoj se Shqipëria ka edhe një dimension tjetër, përveç hinterland-it ballkanik, për sa u përket bashkëpunimeve, aleancave, qoftë edhe për mënyrën se si operon në zonat e përgjegjësisë së përbashkët të NATO-s dhe të Bashkimit Europian.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg76">Dua të theksoj se në momentin që flasim 500 ushtarakë aktivë janë në misione të NATO-s dhe të Bashkimit Europian jashtë vendit, çdo ditë. Është një shifër rekord, që me shumë gjasa mund të rritet në muajt në vijim, sipas nevojave të Aleancës apo të Bashkimit Europian. Për pasojë, na lind nevoja që edhe këto bashkëpunime mund t’i financojmë jo vetëm për efekt të pagave të personelit dhe benefiteve të tyre, por edhe për efekt të kapaciteteve që ne duam të shtojmë si Shqipëri, pra jo vetëm me personel, por edhe me kapacitete luftimi, me mjete, me sisteme. Pa dyshim, kjo vlen për KFOR-in, i cili është një mision i Aleancës që ka nevojë për shtim kapacitetesh. Ne duam të bëhemi një vend që kontribuon jo vetëm me personel, por edhe në mjete dhe kapacitete.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg77">Besoj se në strategjinë tonë afatgjatë është sanksionuar edhe elementi detar, i cili ka qenë ndoshta i nënfinancuar në vitet pararendëse, për efekt të kostos së lartë që ka, por gjykoj se në rishikimin strategjik të mbrojtjes, që ministria po bën aktualisht (do doja të shfrytëzoja rastin që përmes kryetarit t’i bëja një ftesë Komisionit që të angazhohemi në mënyrë të përbashkët për përmbylljen e rishikimit strategjik të mbrojtjes, i cili nuk është bërë që prej vitit 2019 dhe ka ardhur koha ta bëjmë), duam të theksojmë elemente që lidhen edhe me zona të tjera përgjegjësie, si Adriatiku dhe Joni, ku besoj se Shqipëria, përmes aleancave më të konsoliduara me Italinë apo me Kroacinë, mund të luajë një rol shumë të rëndësishëm, për sa u përket kapaciteteve të infrastrukturës kritike nënujore, monitorimit të hapësirave detare e kështu me radhë.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg78">Shkolla e Aviacionit, për çfarë? Atëherë, që prej vitit 2007 Shqipëria nuk ka fluturuar asnjë avion ushtarak. Shkolla e Aviacionit në Vlorë është mbyllur. Në vitin 2007 është kryer fluturimi i fundit, të paktën këto janë të dhënat e mia. Ju keni qenë në atë periudhë dhe ndoshta e dini më mirë. Ne synojmë ta ringremë Shkollën e Aviacionit në Vlorë, atje ku ka qenë, fillimisht me kapacitete për pilotët e helikopterëve, sepse kjo është nevoja që kemi. Afërsisht kemi nevojë për 30 pilotë dhe për 50 kontrollorë ajrorë ushtarakë deri në vitin 2030. Nevojat janë të ngutshme, ndaj edhe kemi arritur në konkluzionin që duhet ringritur ai kapacitet, përmes një partneriteti me një kompani izraelite, të cilën e kemi bërë publike në pranverën e kaluar dhe ka filluar zbatimi i këtij projekti. Përmes këtij projektbuxheti, kemi financuar edhe ndërtimin e infrastrukturës përkatëse, qoftë të akomodimit të helikopterëve për stërvitje, qoftë të akomodimit të pilotëve që do të stërviten.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg79">Përmendët nevojën ose jo, sipas jush, të avionëve me krahë fiks, pra mjeteve, siç thuhet në gjuhën teknike. Ne synojmë ta ringremë këtë kapacitet në Shqipëri, i nderuar deputet, duke filluar me blerjen e dy avionëve zjarrfikës, dhe i jap përgjigje, njëkohësisht, kolegut Kapri. Asnjëherë nuk kemi thënë se do të blejmë mjete candair, të cilat janë jo vetëm shumë të kushtueshme, por prodhimi i tyre nënkupton marrjen e tyre në vitin 2029, me ritmet aktuale të prodhimit në Europë dhe në Kanada.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg80">Kemi ndjekur një strategji pak më modeste për blerjen e dy avionëve zjarrfikës. Është nisur procedura, e kam thënë edhe publikisht, e ka theksuar edhe Kryeministri, dhe do të ndërmarrim të gjithë hapat ligjorë dhe financiarë për ta konkluduar atë proces. Do të prodhohen posaçërisht për Shqipërinë dhe brenda kësaj kontrate prodhimi nënkuptohet edhe stërvitja e pilotëve që do t’i operojnë këto mjete zjarrfikëse, mjete të cilat janë me manovrueshmëri shumë më të mirë dhe të përshtatshme për situatat e emergjencave civile në Shqipëri.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg81">Praktikisht, Shkolla e Aviacionit do të fillojë me pilotët e helikopterëve dhe do të vijojë me mirëmbajtjen e kapaciteteve për pilotët e avionëve.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg82">Për sa i përket strukturës së Forcave të Armatosura, pyetje shumë me vend, unë mund të jap disa elemente. Për herë të parë, qysh prej muajit janar të vitit 2025, mund të themi se kemi një piramidë të Forcave të Armatosura me bazë të gjerë. Nuk ka qenë një piramidë me bazë të gjerë, ka qenë një piramidë me më shumë oficerë dhe me më pak ushtarë, sot jemi me bazë të gjerë. Siç e theksova, rekrutimet kanë qenë domethënëse: 721 rekrutë të rinj vetëm për këtë vit. Besoj se mund të tejkalohen vitin që vjen dhe buxheti e mundëson, të paktën për gjashtëmujorin e parë, rekrutimin e 450 prej tyre.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg83">Struktura po forcohet kryesisht në kapacitetet e luftimit dhe jo vetëm në kapacitetet mbështetëse apo të emergjencave civile. Do të rrisim kapacitetin e forcave speciale, ky është synimi parësor. Praktikisht, e kemi synim të ngremë një regjiment të lehtë të mekanizuar përmes industrisë së mjeteve të blinduara që do të krijojmë, duke krijuar edhe një dislokim më të gjerë në vend, jo vetëm në Poshnjë dhe në Vaun Dejës, siç i kemi kryesisht tani, por të mund të zgjerohemi në tërësinë e batalioneve në jug dhe në veri të vendit, për të mbuluar tërësinë e territorit, ndaj janë të nevojshme edhe këto shtime forcash.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg84">Kjo ishte për sa i përket elementit të personelit.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg85">Zoti Kapri, përveç avionëve, përmendi edhe nevojën për mjete. E theksova, ndoshta nuk kishit mbërritur në atë moment, që ky projektbuxhet financon edhe fazën e parë të rinovimit të Flotës Kombëtare të Emergjencave Civile të prodhuara në Shqipëri, përmes një partneriteti të shoqërisë shtetërore KAYO me një investitor privat, dhe mund ta demonstrojmë edhe publikisht brenda këtij viti fillimin e linjës së atij prodhimi. Synimi është që fundi i gjashtëmujorit të parë i vitit që vjen të na gjejë me një sërë mjetesh të rinovuara, të cilat Agjencia Kombëtare e Mbrojtjes Civile mund t’ua transferojë bashkive.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg86">Për sa i përket arsimit ushtarak, po ashtu, e theksova se nuk po ndërtojmë vetëm Akademinë si infrastrukturë. Akademia në vetvete është bërë një institucion shumë tërheqës i arsimit të lartë, aktualisht me programe master, që përbëjnë thelbin e formimit të specialiteteve në Forcën tonë.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg87">Gjithashtu, kemi nisur edhe programe diplomash të dyfishta. Para pak javësh nisi masteri i përbashkët për industrinë e armatimit me dy degë: navale dhe aviacion, në bashkëpunim me Universitetin e Vlorës, dhe jemi në prag finalizimi të një marrëveshjeje të ngjashme me Universitetin Politeknik të Tiranës. Të gjitha këto elemente financohen përmes këtij projektbuxheti.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg88">Shërbimi ushtarak është një pyetje që rikthehet shpesh. Ia vlen të theksohet për publikun se shërbimi ushtarak nuk është anuluar asnjëherë ligjërisht, është i sanksionuar qoftë në Kushtetutë, qoftë në legjislacionin e zbatueshëm sot. Ajo që ka ndodhur është se me një vendim të qeverisë është pezulluar zbatimi i tij. Kjo nënkupton që në çdo moment është i mundur rikthimi, sipas nevojave, kërcënimeve, vlerësimeve, sigurisht brenda një komponenti që është NATO-ja dhe siguria kolektive brenda Aleancës. Mund të them se ne kemi ndjekur disa hapa të tjerë.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg89">Së pari, është futja e shërbimit rezervist, që synojmë ta zbatojmë përmes këtij projektbuxheti. Jo më vonë se sot në mëngjes, qeveria miratoi edhe aktin e fundit të paketës së akteve nënligjore për shërbimin rezervist. Kjo nënkupton se dhjetori mund të na gjejë në hapat e parë të krijimit të kësaj force, pikërisht për të tërhequr sa më shumë njerëz, sa më shumë civilë, të cilët mund të japin kontribut dhe mund të paguhen për këtë kontribut, praktikisht, në ofrimin e herëpashershëm javor, mujor apo disavjeçar pranë Forcave të Armatosura.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg90">Për sa u përket elementeve që shkojnë përtej kësaj, patjetër është një element që besoj se ia vlen të diskutohet në forume të tjera dhe, pa dyshim, jemi në dispozicion të Komisionit për ta bërë.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg91">Faleminderit, zoti kryetar!</seg>
+        <u xml:id="ParlaMint-AL_2025-11-12-6.u5" ana="#chair" who="#AL_PERS_JoridaTabaku">
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg80">Kemi dy kërkesa për pyetje.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg81">Në fillim është Bardeli, e në mbyllje zonja Luarasi.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u13" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg92">Faleminderit, ministër!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg93">Zonja Xhaçka ka disa pyetje.</seg>
+        <u xml:id="ParlaMint-AL_2025-11-12-6.u6" ana="#regular" who="#AL_PERS_GretaBardeli">
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg82">Faleminderit, kryetare!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg83">E ndoqa me vëmendje relacionin e paraqitur për buxhetin e institucionit tuaj. në fakt, ju thatë diçka me shumë vlerë: që në lidhje me projektligjin për lobimet nuk ka një buxhet të specifikuar sa i takon eficiencës që mund të japë më pas kjo si strukturë, që tashmë është atashuar pranë institucionit tuaj.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg84">A keni bërë ju një faturë financiare buxhetore në lidhje me pagat e administratës, në lidhje me shpenzimet që do të ketë, në lidhje me trajtimet. Sepse ju thatë se kërkohen edhe ekspertë të jashtëm. Nëse nuk e kam kuptuar gabim. A keni bërë ju pak a shumë një parashikim buxhetor se sa mund të shkojë e gjithë kjo? Kjo duke e nisur nga organigrama e administratës dhe shpenzimet e tjera në lidhje me trajnimin, me eficiencën, me rritjen e kapaciteteve të brendshme të administratës.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u14" ana="#regular" who="#AL_PERS_OltaXhaçka">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg94">Faleminderit!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg95">Në kontekstin e përgjithshëm të sigurisë, si e ndikon ndryshimi i mjedisit të sigurisë në Europë, por edhe në rajon, përcaktimin e prioriteteve të këtij buxheti? Cilat janë kapacitetet e reja që planifikohen të ngrihen për mbrojtjen kundërajrore dhe kundër dronëve gjatë vitit 2026? Si do të reflektohet procesi i rishikimit strategjik të mbrojtjes në strukturën buxhetore, jo vetëm të 2026-ës, por edhe të viteve në vijim? Si e keni planifikuar?</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg96">Folët pak për planet e krijimit të një komponenti rezervist aktiv, siç folët edhe për financimin e reformës së ushtarakëve në rezervë. A ka plane konkrete? Pra, a është parashikuar një buxhet që mund të ndihmojë në përmirësimin dhe në trajtimin e përfitimeve për ushtarakët në rezervë apo për familjet e tyre? Komponenti rezervist aktiv është parashikuar në modelin e një force, e cila mbahet gjallë nëse do të ketë kërcënime, apo mund t’u bashkëngjitet edhe strukturave të tjera, si mbrojtjes civile, pra të ketë një funksion të dyfishtë?</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg97">Për sa i takon industrisë ushtarake, a ka pasur apo ka bashkëpunim dhe interes nga kompani partnere ndërkombëtare për bashkëprodhim apo për investime të përbashkëta në këtë sektor?</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg98">Kam një pyetje. Në fakt, kryetari me të drejtë thotë se me Agjencinë e Mbrojtjes Civile do të kemi një seancë të dedikuar, ku do të kemi mundësi të ndërveprojmë. Marr pak shkas nga pyetja e zotit Kapri, më shumë për buxhetin sesa për detajet e gjësë. Duke pasur parasysh faktin se ligji “Për mbrojtjen civile” parashikon që çdo institucion të alokojë jo më pak se 4% të buxhetit për përballimin e emergjencave, pra edhe pushteti vendor dhe të gjitha institucionet publike duhet të dedikojnë të paktën 4% të buxhetit për përballimin e emergjencave civile, të fatkeqësive natyrore e të tjera, unë dua t’ju përgëzoj, sepse Ministria e Mbrojtjes, me sa pashë, ka parashikuar dyfishin e kësaj për emergjencat civile, por, duke qenë se koordinimi ndërinstitucional është thelbësor në parandalimin dhe menaxhimin e fatkeqësive natyrore, të emergjencave e kështu me radhë, dua të di nëse Ministria e Mbrojtjes i ka marrë masat, përmes Agjencisë Kombëtare të Mbrojtjes Civile, për ta bashkërenduar punën me të gjitha institucionet, qofshin ato të pushtetit vendor, qofshin institucionet e tjera publike, për t’i bashkuar fondet, pra këtë 4%-shin si minimum që ato kanë në buxhetet e tyre, për të standardizuar reagimin, por edhe për të rritur efektivitetin në parandalimin dhe menaxhimin e emergjencave. Kjo të shihet, ndoshta, edhe si një mundësi për t’i mbledhur të gjitha mundësitë financiare dhe për të krijuar një model financimi edhe për ato mjete që asnjë institucion nuk i merr dot vetë, por duke u orientuar nga nevojat për t’i plotësuar kapacitetet nga Agjencia e Mbrojtjes Civile apo nga Ministria e Mbrojtjes, pra një mënyrë e koordinuar për t’i rritur kapacitetet atje ku duhen, por e orientuar dhe e udhëhequr prej jush. A ka një plan të tillë?</seg>
+        <u xml:id="ParlaMint-AL_2025-11-12-6.u7" ana="#guest" who="#AL_PERS_BesnikDervishi">
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg85">Faleminderit për pyetjen!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg86">Projektligji për lobimin sapo është hedhur për konsultim publik. Pra, është një projektligj...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg87">Pikërisht, unë kësaj i parapriva. Natyrisht, në relacionin e tij do të jetë e llogaritur edhe fatura financiare. Ne do të japim kontributin tonë. Kemi filluar analizën tonë, që do t’ia paraqesim ministrit përgjegjës, që do ta propozojë projektligjin, dhe aty do të jenë të reflektuara numri i punonjësve që duhen, patjetër, si dhe kërkesat buxhetore e nevojat për trajnim. Megjithatë, ne i kemi paraprirë, dhe në relacionin e dorëzuar, që nuk ka qenë e mundur ta dorëzonim në Ministrinë e Financave, pasi procesi i dorëzimit të buxhetit 2026 ka përfunduar para se ne të viheshim në dijeni në lidhje me projektligjin “Për lobimin”, por në relacionin që ju keni prezent në tavolinë e kemi përfshirë edhe këtë problematikë.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u15" ana="#chair" who="#AL_PERS_BledarÇuçi">
+        <u xml:id="ParlaMint-AL_2025-11-12-6.u8" ana="#chair" who="#AL_PERS_JoridaTabaku">
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg88">Zonja Luarasi!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-12-6.u9" ana="#regular" who="#AL_PERS_IrisLuarasi">
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg89">Shumë faleminderit, zonja kryetare!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg90">Në fakt, kam një pyetje për fondet e veçanta: a keni parashikuar ju fonde të veçanta, që do të jenë para këtij buxheti, për pjesën që ka të bëjë jo vetëm me projektin e edukimit, por veçanërisht me atë pjesë që ka lidhje me informimin publik? Sepse kjo ishte një nga detyrimet që kishte edhe rezoluta. E tha edhe zonja Tabaku, që është e veçantë pjesa që, para një muaji mblidhemi për të përcaktuar rezolutën, ndërsa pas një muaji flasim për buxhetin. Do të doja një përgjigje në lidhje me këtë. Buxheti nuk është miratuar, prandaj bëhet kjo seancë, por do të doja të dija nëse keni planifikuar, kur keni bërë buxhetin tuaj, se si do të përmirësohet edhe infrastruktura teknologjike në kuadrin e këtij buxheti? Sepse ne e dimë se ndër gjërat e rëndësishme janë sfidat financiare, që janë identifikuar në të gjitha raportet e mëparshme, kur bie fjala për Komisionerin për Mbrojtjen e të Dhënave. Si ndikon kjo në gjithë këtë proces? Kaq.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg91">Faleminderit!</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2025-11-12-6.u10" ana="#guest" who="#AL_PERS_BesnikDervishi">
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg92">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg93">Ju ngritët dy çështje tejet delikate. E para është ajo që ka të bëjë me ndërgjegjësimin. Për të qenë korrekt, në shpenzimet operative na janë rritur dy milionë lekë të reja, të cilat patjetër që mund t’i alokojmë në këtë drejtim, duke i konsideruar si rezervë. Kur të bëjmë detajimin e buxhetit, patjetër që ne do të ndajmë një pjesë, por unë e thashë, por e keni edhe në relacion, që është i pamjaftueshëm. Është i pamjaftueshëm për të realizuar objektivat, së paku në dy sferat kryesore: të drejtën për informim, që lidhet me krijimin e një kulture transparence. Sepse, në fund të fundit është pikërisht kjo që mungon: kultura e transparencës. Kjo kulturë e transparencës kërkon një shkollë. Në lidhje me këtë shkollë ne vihemi në dispozicion. Ne i kemi shkelur të gjitha autoritetet publike, në të gjithë territorin e vendit, por nevojiten edhe mjetet dhe mundësia për ta realizuar sa më mirë këtë objektiv.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg94">Nga ana tjetër është mbrojtja e të dhënave. Është një ligj i ri, një ligj i vështirë. Është një ligj, i cili ka hasur vështirësi në vendet më të zhvilluara të Europës, në Gjermani, në Francë, në Itali. natyrisht, ne nuk mendojmë se bota rrotullohet rreth Zyrës së Komisionerit, por duke qenë se Bashkimi Europian i ka dhënë një rëndësi kaq të madhe, ne e kuptojmë se edhe kësaj i duhet dhënë shumë rëndësi. Jo vetëm në këtë territorin tonë të vogël, por duke parë pak më larg, në atë që besoj se është objektivi i të gjithëve ne. Nesër do të jemi pjesë e BE-së, shpresojmë që kjo ditë të jetë sa më afër, sepse besoj se ky është objektivi i të gjithëve ne, ndaj duhet të jemi të përgatitur.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg95">Për hir të së vërtetës, deri më sot, me ligjin e vjetër ne kemi mbajtur ritmin e duhur. Të tillë jemi vlerësuar. Në qoftë se nuk do të ndodhë ky hop cilësor, siç ka ndodhur në legjislacion, edhe në mbështetjen që duhet të ketë Zyra e Komisionerit, vështirë se do të ruhet ky ritëm.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg96">Besoj se kjo është përgjigja për të dyja problemet që ju ngritët. Pra, është shumë e thjeshtë: burime njerëzore, burime financiare, që kryesisht do të shkojnë për trajnime, për forcimin e kapaciteteve, jo vetëm të stafit të Zyrës së Komisionerit. Sepse edhe ne kemi nevojë për trajnime.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg97">Por, sikundër e ngriti edhe kryetarja, kanë nevojë për trajnime të gjithë nëpunësit e Mbrojtjes së të Dhënave Personale të ministrive, të institucioneve qendrore, që quhen kontrollues publikë.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg98">Natyrisht, do t’i plotësojnë me burimet e tyre, por edhe Zyra e Komisionerit ka nevojë për të kontraktuar trajnerë në lidhje me këtë drejtim. Pastaj në lidhje me zhvillimet teknologjike, siç e thashë, pika kyçe është ajo që bën diferencën midis bërjes së një pune dhe të ndenjurit duke pritur me shpresë, me sytë nga Zoti, që të mos ndodhë diçka.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-12-6.seg99">Faleminderit!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg100">Marrim edhe pyetjet e zotit Rexha.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u16" ana="#regular" who="#AL_PERS_BujarRexha">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg101">Së pari, falënderoj Ministrinë e Mbrojtjes që na ka sjellë një buxhet dinjitoz për trajtimin e Forcave të Armatosura dhe për investimet në të gjitha fushat, sidomos në industrinë ushtarake.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg102">Pyetjet e mia janë në lidhje me industrinë ushtarake.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg103">Zoti ministër, a ka filluar investimi për ringritjen e industrisë ushtarake? Cilat janë kompanitë e huaja në partneritet me kompaninë tonë shtetërore KAYO? A janë këto kompani me origjinë nga aleatët tanë strategjikë?</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg104">Pyetja tjetër: a do t’i kemi pilotët nga Forcat tona të Armatosura në momentin kur do të marrim në dorëzim avionët zjarrfikës?</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg105">Një pyetje tjetër përsëri në lidhje me emergjencat: cilat do të jenë ndërhyrjet parandaluese të emergjencave civile për raste të fatkeqësive natyrore dhe a i keni përcaktuar këto zona me risk?</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg106">Faleminderit!</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u17" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg107">Fjalën e kanë zoti Malaj dhe pastaj zoti Bido, për pyetje.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u18" ana="#regular" who="#AL_PERS_AgronMalaj">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg108">Zoti ministër, në një pikë shikoj rikthimin në shërbimin aktiv të ish-ushtarakëve të specialiteteve të caktuara. Në çfarë kriteresh konsiston kjo?</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u19" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg109">Zoti Bido ka një pyetje.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u20" ana="#regular" who="#AL_PERS_ArditBido">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg110">Së pari, dua t’ju përgëzoj në lidhje me një qasje të re të buxhetimit të mbrojtjes, si një ndër sektorët më të rëndësishëm të shtetit, veçanërisht sa i përket industrisë ushtarake, rivitalizimit të saj dhe të mundësisë që në të ardhmen ajo të gjenerojë të ardhura, të cilat do të shkojnë sërish për mbrojtjen, por edhe për vetë fuqizimin e sektorit të mbrojtjes përmes produkteve “Made in Albania”.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg111">Në fakt, pyetja që dua të ngre, nuk ka të bëjë në thelb me emergjencat civile, sepse, siç tha edhe kryetari, do të diskutojmë veçmas për të, por, në vijimësi të pyetjes së zonjës Xhaçka në lidhje me 4%-shin e parë, për pushtetin vendor, që është në tekstin e projektligjit “Për buxhetin e shtetit”, ne kemi realitetin që ka bashki me të ardhura më të larta, siç mund të jenë Tirana, bashkitë bregdetare apo bashki me popullsi më të lartë, të cilat marrin një buxhet më të lartë se sa bashkitë që kanë risk më të lartë, që kanë hapësira më të mëdha rurale, pyjore e kështu me radhë, ku emergjencat civile janë parësore. A gjykoni se ka ardhur çasti që të bëjmë një ndryshim të përcaktimit ligjor në këtë drejtim dhe ta zhvendosim nga numri i popullsisë drejt të ardhurave dhe riskut?</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg112">Faleminderit!</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u21" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg113">Zoti Buzali, keni fjalën për pyetjet, pastaj kalojmë te përgjigjet.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u22" ana="#regular" who="#AL_PERS_HysenBuzali">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg114">Faleminderit, zoti kryetar!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg115">Zoti ministër, përgëzime edhe një herë për buxhetin!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg116">Kam një pyetje shumë të thjeshtë. Ndër të tjera, ju përmendët edhe uzinën e Poliçanit. A mund të kemi diçka më konkrete, se çfarë do të bëhet me këtë uzinë? E shtroj këtë pyetje, se të gjithë jemi dëshmitarë që ai vend atje bazohet në këtë uzinë. Kjo do të kishte shumë interes për publikun.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg117">Faleminderit!</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u23" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg118">Po, zoti ministër, në mënyrë të përmbledhur, sepse, me sa dëgjova, ka pyetje të përbashkëta.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u24" ana="#regular" who="#AL_PERS_PirroVengu">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg119">Faleminderit, zoti kryetar!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg120">Të nderuar kolegë,</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg121">Po e nis me mjedisin e sigurisë. Pa dyshim, janë vlerësimi i kërcënimeve dhe mjedisi i sigurisë që përcaktojnë edhe nevojat operacionale. Në këtë mënyrë është përcaktuar edhe paketa e kapaciteteve të NATO-s për vitin 2025, që na shoqëron të paktën për 5 vjetët e ardhshëm. Në fakt, ky është buxheti që i financon këto paketa, këto kapacitete të NATO-s, të cilat janë nevoja të vendit, nga njëra anë, por, pa dyshim, edhe mënyra se si Aleanca sheh kontributin e Shqipërisë në sigurinë kolektive, duke futur për herë të parë edhe elementet e mbrojtjes antidron. Është një kërcënim në mbarë vendet europiane, në mbarë vendet e Aleancës; është një kërcënim nga i cili Shqipëria nuk është e përjashtuar, për pasojë kemi ecur me një kontratë të industrisë me KAYO-n, me një partner izraelit dhe një partner vendas për prodhimin e këtyre sistemeve antidronë brenda vitit 2026. Synimi ynë është që, qoftë për mjetet e blinduara, qoftë për sistemet antidronë, qoftë për dronët e survejimit taktik, qoftë për dronët luftarakë, të gjitha këto kapacitete të jenë në gatishmëri në momentin kur Shqipëria do të jetë mikpritëse e samitit të NATO-s në vitin 2027, ndaj kemi ecur me përparësi me këto kapacitete, të cilat janë edhe nevoja kombëtare, edhe vlerësime të mjedisit të sigurisë dhe të paketës së kapaciteteve të NATO-s. Për sa i përket rishikimit strategjik të mbrojtjes, si artikulohet ai në buxhetet afatmesme?</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg122">Ky është një projektbuxhet, i cili të gjitha elementet që përmenda, kapitalin njerëzor, industrinë, infrastrukturën, emergjencat civile dhe digjitalizimin, i financon në tërësinë e projektbuxhetit afatmesëm. Pra, po flasim për një projektbuxhet trevjeçar, ku të gjitha këto nevoja dhe këto projekte janë me financim të plotë. E kemi theksuar disa herë, edhe në programin qeverisës, që në kushtet kur kërkohet një rritje e buxheteve të mbrojtjes, synimi ynë është që sa herë shpenzojmë qoftë edhe një lek të mund të adresojmë njëkohësisht një nevojë ushtarake dhe një nevojë civile.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg123">Këto janë gjëra të ndërlidhura.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg124">Përmendët me të drejtë nenin 3 të Traktatit të Uashingtonit, i cili parashikon detyrimin e vendeve të përgatiten në komponentin civil dhe në komponentin ushtarak. Pra, është e gjithë paketa e qëndrueshmërisë e cila bën që buxhetin e emergjencave civile ta konsiderojmë si një buxhet qëndrueshmërie, jo vetëm një shpërndarje fondesh për bashkitë.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg125">Për sa u përket rezervistëve, projektbuxheti financon minimalisht rekrutimin e një kompanie, idealisht dy kompanish rezervistësh. Teknikisht, për ta theksuar për deputetët, një kompani ka afërsisht 125 ushtarakë nën komandimin e një strukture. Projektbuxheti financon inkuadrimin e këtyre civilëve, të cilët mund të jenë ekspertë kibernetikë, inxhinierë, pa dyshim edhe ish-ushtarakë që dëshirojnë të angazhohen në një format rezervisti. Ligji parashikon rekrutime që shkojnë nga dy javë në vit në kontrata dyvjeçare më të plota dhe u jep të drejtën këtyre njerëzve, që vijnë nga specialitete të caktuara, siç është inxhinieria, shkencat e teknologjisë e të tjera, të angazhohen dhe të kontribuojnë. Logjika është, kjo është e sanksionuar në dokumentet strategjike vendase, që komponenti rezervist edhe të mund të dislokohet. Pra, të kemi kompani të cilat mund të kontribuojnë në misionet tona, qoftë në NATO, qoftë në BE, por për këtë duhet patjetër të stërviten dhe të inkuadrohen në një hierarki ushtarake të mirëfilltë. Pa dyshim, keni të drejtë që synimi ynë operacional është që kompanitë rezerviste të mund t’i angazhojmë në misione dhe patjetër të paguhen për këtë element.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg126">Lidhur me industrinë ushtarake (përfitoj nga rasti që me të njëjtën pyetje t’u përgjigjem të gjithë kolegëve), në një vit, nga momenti i krijimit të bazës ligjore, kemi pasur 25 shprehje interesi, kemi pasur praktikisht inicimin e shtatë negociatave, ku pesë prej tyre janë finalizuar. Pra, ka hyrë në fuqi kontrata e prodhimit të municioneve të kalibrit të vogël dhe të mesëm, e cila do të ndodhë në Rubik; ka hyrë në fuqi kontrata e prodhimit të mjeteve të blinduara, mjeteve taktike, mjeteve të emergjencave civile, të cilat do të ndodhin në ish-Uzinën e Autotraktorëve, ku për pak ditë do të mund ta inaugurojmë atë komponent; ka hyrë në fuqi prodhimi i sistemeve antidronë, që do të ndodhë po ashtu në Tiranë; ka hyrë në fuqi komponenti i dronëve taktikë, qoftë për survejim, qoftë edhe për ngarkesa ushtarake, dhe, siç e dini, ka hyrë në fuqi edhe kontrata për prodhimin e uniformave dhe pajisjeve personale. Pra, ky është spektri që ka hyrë në fuqi.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg127">Për sa u përket partnerëve, të gjithë e bëtë pyetjen. Për uniformat është një konsorcium vendas dhe europian, por me siguri kontratash dhe blerjesh edhe nga Shtetet e Bashkuara. Për komponentin e municioneve është një linjë prodhimi nga Europa Qendrore, nga Çekia, por me një zbatues vendas. Për sa u përket sistemeve dronë dhe antidronë, partneriteti është me kompani izraelite dhe me një bashkëprodhim vendas. Jemi në negociata me partnerë italianë, me partnerë turq, me partnerë nga Lindja e Mesme, përkatësisht me Emiratet e Bashkuara Arabe dhe patjetër jemi ende në vlerësimin e shprehjeve të interesit që na vijnë qoftë nga Europa Perëndimore, qoftë nga Europa Qendrore. Kemi edhe një kërkesë nga Shtetet e Bashkuara të Amerikës, sa u përket kompanive të teknologjisë, sepse i gjithë tregu atje po shkon kryesisht në investime kapitali për startup-e të mbrojtjes.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg128">Lidhur me mbrojtjen civile, siç e thatë dhe ju falënderoj, zonja deputete, 8% e këtij buxheti i dedikohet mbrojtjes civile. Me Agjencinë Kombëtare të Mbrojtjes Civile ne kemi vlerësuar atë që thatë dhe konstatimi është i saktë që financimet nga pushteti qendror nuk mjaftojnë dhe zbatimi nga pushteti vendor është problematik. Përfitoj t’i jap njëkohësisht përgjigje edhe zotit Bido, sepse pyetja është e njëjtë. Nga vlerësimi i riskut dhe vlerësimi i hartës së riskut, ne gjykojmë se ka një relacion jo të drejtë midis popullsisë dhe riskut për fatkeqësi natyrore në territor. Pa dyshim, në zona urbane ka më pak risqe për zjarre masive, por ka risqe për zjarre urbane, zjarre të përditshmërisë, sikundër në zona me më pak popullsi risku për zjarre masive është shumë herë më i lartë. Ndaj, kryetar, kërkoj mbështetjen tuaj dhe përmes jush edhe të kolegëve të tjerë që të mund të konsiderojmë në këtë projektbuxhet një shpërndarje më të drejtë me bazë risku.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg129">Po jap një shembull: Bashkia e Fushë Arrzit, bazuar në alokimin e 4%-shit të fondit të kushtëzuar, ka shumë pak fonde emergjencash civile, të cilat janë tërësisht të pamjaftueshme për mbulimin e nevojave të saj. Ne gjykojmë se është një Bashki me risk të lartë, qoftë për efekt të zjarreve, qoftë për efekt të fatkeqësive të tjera natyrore, dhe do të donim që me metodologjinë e sanksionuar dhe të propozuar nga Agjencia e Mbrojtjes Civile të mund të kishim më shumë fonde për bashki të tilla. Kjo vlen për Delvinën dhe për një numër të konsiderueshëm bashkish, që konsiderohen të vogla nga ana e popullsisë, por kanë një shpërndarje territoriale më të madhe.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg130">Për sa u përket investimeve, besoj se jemi në linjë me çka propozuat në këtë projektbuxhet.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg131">Ne nuk po shpërndajmë fonde për blerje mjetesh zjarrfikëse nga bashkitë. Mjetet do të prodhohen përmes kontratave të partneritetit publik-privat dhe do të shpërndahen nga Agjencia dhe nga Ministria e Mbrojtjes. Ndërkohë, këto fonde do t’i rialokojmë për infrastrukturë parandaluese, ndaj edhe fondi në shpërndarjen e totalit të emergjencave civile për infrastrukturat parandaluese është shtuar me gati 5 milionë euro, i cili na jep mundësinë t’i vijojmë projektet për digat, pritat lumore, apo urat në zona me akses të vështirë, që janë një kërkesë e vazhdueshme e mbarë bashkive të vendit. Agjencia do ta vazhdojë këtë program dhe shumë shpejt, me miratimin e projektbuxhetit, synojmë të bëjmë thirrjen e projekteve për digat, pritat lumore apo infrastrukturën parandaluese që do t’i financojmë për vitin 2026.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg132">Zoti Rexha, besoj se ju dhashë përgjigje lidhur me pyetjen nëse ka filluar dhe cilat janë kompanitë dhe vendet aleate.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg133">Për sa u përket pilotëve, patjetër në kontratën e blerjes së dy mjeteve zjarrfikëse është edhe kontrata e stërvitjes së pilotëve aktualë, në mënyrë që të licencohen për atë kapacitet. Pra, janë gjëra që shkojnë bashkë.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg134">Lidhur me ndërhyrjet e emergjencave civile, siç e thashë, do të bëjmë thirrjen për projekte në momentin e duhur dhe besoj se edhe ju keni interes, sepse jeni në terren vazhdimisht dhe ka kërkesa nga pushteti vendor për këtë komponent.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg135">Zoti Malaj, për VKM-në e rikthimit të ushtarakëve, ju, si ish-ushtarak, e dini më mirë se unë që kemi një sërë kërkesash nga ushtarakë të cilët janë larguar nga shërbimi aktiv, qoftë për efekt vokacioni, qoftë për efekt të rrogave më të ulëta në të kaluarën, dhe e vërteta është se kemi një rritje të kërkesave për rikthim në shërbim aktiv. Pra, ky nuk është komponent rezervist, por është shërbim aktiv. Ne e kemi përqafuar këtë qasje, e cila është e sanksionuar në ligj, tashmë është e financuar që këtë vit dhe do të vazhdojë të jetë e financuar edhe për vitin 2026. Në qoftë se nuk gaboj, po flas nën kontrollin e ekspertëve që janë këtu, kemi më shumë se 218 kërkesa për rikthim, nga të cilat kemi financuar 48 për vitin 2025 dhe pjesa tjetër do të jetë për vitin 2026. Këtu bëhet fjalë për ish-oficerë, që mund të jenë ende në aftësi të plotë e në gjendje të plotë për të kontribuar në struktura komandimi apo në struktura teknike, kontrollorë ajrorë, pilotë anijesh e kështu me radhë. Pra, ka një sërë kërkesash, gjë që besoj se është për t’u vlerësuar.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg136">Zoti Bido foli për fondin e kushtëzuar, kështu që nuk po e zgjas këtë pjesë.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg137">Lidhur me Poliçanin, është e vërtetë që në Poliçan ka qenë një kombinat shumë i rëndësishëm për municionet. Kanë shprehur interes dy kompani. Jemi në negociata e sipër me një kompani italiane, kompani lider në këtë fushë, që ka shprehur interes, ku jemi duke ndjekur hapat ligjorë për vlerësimin e propozimit financiar. Siç e dini, ligji ynë parashikon mundësinë që të jetë një bashkëthemelim. Pra, kompania shtetërore KAYO bashkëthemelon një kompani prodhuese me privatin, ku shteti është aksioner, është partner edhe në të ardhura, faktikisht. Ai proces nuk është finalizuar ende, por, sapo të kem të reja për këtë komponent, do t’jua bëj me dije. Vlen të theksohet se të njëjtën gjë po ndjekim edhe për Gramshin, edhe për Mjekësin, por unë përmenda vetëm ish-kapacitetet që po rehabilitohen, për të cilat ne kemi kontrata efektive, si Rubiku, Tirana, Shkozeti, kurse të tjerat janë në negociata e sipër.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u25" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg138">Faleminderit, zoti ministër, për përgjigjet shteruese!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg139">Kalojmë në diskutime.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg140">Zoti Balliu, fjala për ju.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u26" ana="#regular" who="#AL_PERS_KlevisBalliu">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg141">Duke dëgjuar relacionin dhe të gjitha të tjerat, edhe Amerika do të na kishte zili. I kemi zgjidhur të gjitha.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg142">T’u referohemi pak shifrave. Ju thoni se kemi kaluar mesataren e kërkuar nga NATO-ja, ndërkohë ky është një mashtrim me shifra, për hir të së vërtetës, sepse aty keni futur edhe emergjencat civile, por vendet anëtare të NATO-s as nuk i kanë fare në projektbuxhetin e mbrojtjes.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg143">I keni shtuar aty, pikërisht për të thënë që e kapëm edhe këtë pikë.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg144">Së dyti, ju deklaruat për KAYO-n. Zoti ministër, KAYO, më shumë sesa një shoqëri që do të na zgjidhë punë, duket si një shoqëri e cila është e përfshirë direkt në afera korruptive. Unë po ju tregoj sot dy tendera që keni bërë për KAYO-n, njëri është 4 milionë euro, i bërë në datën 3.11.2025, dhe tjetri është 6 milionë euro, i bërë në datën 28.10.2025. Shoqëria që e ka marrë këtë është “Timak Defence”. Këtë të dhënë e kemi marrë nga ju, për tenderët që i keni dhënë kësaj kompanie. Çfarë është kjo kompani që e ka fituar?! “Timak Defence” është një shoqëri e pompuar nga qeveria, e cila së bashku me KAYO-n e kanë krijuar këtë shoqëri së cilës ju i jepni tenderin, sipas VKM-së që ka sjellë Belinda Balluku, urdhrit që ka dhënë Belinda Balluku, ku thuhet për miratimin e kushteve, të gjitha të tjerat, të negocimit që KAYO të formojë kompani të tjera me kompani private. Kjo është firma e zonjës Balluku. Kompania “Timak Defence”, të cilës ju i keni dhënë këtë tender, është një kompani që ka xhiro vjetore miliona euro, merr miliona euro tendera dhe i shet aksionet për 450 euro. Unë nuk di nëse ka ndonjë sens logjik që një kompani me xhiro vjetore miliona euro, që merr tendera miliona euro, të shesë 50% të aksioneve me 450 euro. Kjo është një kompani që do të merret me një çështje shumë të rëndësishme, siç e thatë edhe ju, me prodhimin e armëve, jo montimin, sepse do të dalim dhe atje. Prodhimi është një gjë dhe montimi një gjë tjetër, pra të blihen pjesë nëpër botë e të vijnë t’i montojnë këtu. Kjo kompani bën këto kontrata fiktive, kjo është kontrata që ka bërë kompania me mikun e Kryeministrit, Ron Jefet, ku Arjeta Puca dhe Ron Jefet firmosin që të shiten për 450 euro rreth 50% e aksioneve. Si mund t’i japësh tender 6 milionë euro për mbrojtjen, 4 milionë euro katër ditë përpara dhe 6 milionë euro pas katër ditëve, një kompanie me një fiktivitet të tillë, e cila është për t’u hetuar dhe jo për t’i dhënë tender?! Unë nuk mendoj se siguria e vendit mund të zgjidhet me afera korruptive. Këto këtu janë afera korruptive. Kompani me fiktivitete të tilla në çdo vend të botës hetohen, nuk u jepet siguria kombëtare.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg145">Gjithashtu, në ato që ju keni prezantuar flisni edhe për emergjencat civile, diskutimin për të cilat Kryetari thotë se do ta bëjmë në një moment tjetër. Nuk mund ta bëjmë në një moment tjetër, për sa kohë ju e shisni sikur është arritur buxheti i NATO-s, me emergjencat civile. Ne duhet ta flasim sot. Ne kemi Kryeministrin që lëviz me charter, ndërkohë, siç pamë në verë, ne s’fiknim dot zjarret. Fikeshin zjarret me shkurre. Edhe ato zjarrfikëse që janë nëpër bashki, nëpër rrethe, duket se janë blerë në kohën e “qoftëlargut”, s’ndizen një herë, s’ndizen dy herë, një herë nuk punon pompa dhe në disa raste nuk ka fare. Kjo, për hir të së vërtetës, nuk ndodh vetëm në rrethe, ju e dini më mirë se unë që këtë problem e kemi edhe në Tiranë. Jemi katastrofë. Sa herë bie shi, kalojmë në përmbytje, nuk kemi se çfarë të bëjmë; sa herë është vapë, marrim flakë. Kur mund të punojë shteti?! Sa duhet të jetë temperatura që të funksionojmë ne, si shtet? Të mos flasim pastaj që, kur kjo qeveri është vënë në provë për tërmetet, ka dështuar për t’u ardhur në ndihmë qytetarëve shqiptarë, por kurrë nuk dështoi për të gjetur një mundësi për të vjedhur prapë.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg146">Prandaj, zoti ministër, unë mendoj se do të ishte në dinjitetin e Ministrisë që ju përfaqësoni që, së pari, këto kontrata fiktive që bëhen me “Timak Defence” dhe me Ron Jefet, për të vjedhur para dhe për t’i çuar te miqësitë ndërkombëtare të Edi Ramës, të anulohen. Nuk mund të japim dronë fiktivë ne. Ku janë këto shifra, sepse do të dalin dokumente të tjera, ku tenderët tanë janë me dyfishin e çmimit të atyre nëpër botë?! Si dalin këto shifra të këtyre? A kemi një përllogaritje se sa e kemi ne dhe sa e kanë këta? Në të gjitha rastet, zoti ministër, do të duhej që kompanitë, të cilat janë në fiktivitet, të mos afrohen fare te Ministria e Mbrojtjes. Ndërkohë, të mos bëjmë sikur nuk e dimë arsyen pse i merr kjo kompani, nuk ndodh rastësisht. KAYO ka krijuar tri kompani me të cilat ka një problem të madh. VKM-ja që ka nxjerrë Belinda Balluku kërkon që ato kompani të kenë një buxhet të caktuar për të bërë marrëveshjen me Ardi Veliun. Të tria kompanitë kanë 35 mijë euro buxhet. Me 35 mijë euro do ta shkëlqejmë ne prodhimin e armëve?! 35 mijë euro buxhet ka çdo kompani, i keni në kontrata. Edhe vetë VKM-ja e zonjës Balluku kërkon që çdo kompani të ketë 15 milionë euro. Si e bën kontratën me 35 mijë euro Ardi Veliu?! E bën, sepse kjo qeveri nuk ka plan të ndihmojë shtetin, por ka një plan tjetër, një projekt tjetër për të vjedhur. Kjo është e vërteta dhe kjo vërtetohet që nga miku i Kryeministrit. A ka ndonjë tjetër këtu që aksionet e një kompanie me miliona euro xhiro vjetore t’i blejë për 450 euro?</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg147">Faleminderit!</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u27" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg148">Faleminderit!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg149">Po, zoti Ministër, keni të drejtën e replikës, por t’i dëgjojmë edhe diskutimet e tjera dhe mund t’i përmblidhni të gjitha pastaj.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg150">Zoti Noka, fjala për ju!</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u28" ana="#regular" who="#AL_PERS_FlamurNoka">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg151">Faleminderit!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg152">E dëgjova me shumë vëmendje fjalën e zotit ministër. Sigurisht, Ministria e Mbrojtjes është një ministri me rëndësi të jashtëzakonshme, sidomos në kushtet kur Shqipëria ka pak vite që është anëtare e NATO-s dhe NATO-ja kërkon ndërveprim, kontribut dhe pjesëmarrje për sigurinë e përbashkët.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg153">Në fakt, ajo që dëgjova unë dhe të gjithë shqiptarët nuk është kontribut për sigurinë e përbashkët, nuk është asgjë tjetër përveçse një mashtrim. Po, qeveria juaj me këtë buxhet, përpos se mashtron shqiptarët, mashtron edhe NATO-n. E tha edhe zoti Balliu, realisht në këtë buxhet ju nuk i jepni mbrojtjes 2% të prodhimit të brendshëm bruto, sepse po ta analizosh buxhetin që ju keni paraqitur, mbrojtja merr 1,55%, ku 0,45% janë emergjencat, skema sociale, shëndetësia dhe administrata, të cilën ju e fryni herë pas here, sipas interesave elektorale. Pra, e gjitha kjo që ju e paraqisni si buxhet, 2% i arritur në kuadër të kërkesave të NATO-s, është identike me atë mashtrim që Kryeministri bëri në fushatë: sapo të vijë vera do të kemi një flotilë avionësh për të shuar zjarrin dhe pastaj dolët ju dhe thatë se nuk e blini dot, sepse nuk kemi pilotë.</seg>
+        <u xml:id="ParlaMint-AL_2025-11-12-6.u11" ana="#chair" who="#AL_PERS_JoridaTabaku">
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg100">Faleminderit, Komisioner!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg101">Ne do të zhvillojmë një mbledhje në fund të raportimeve, edhe për të bërë një përmbledhje të kërkesave buxhetore që kanë të gjitha institucionet që varen nga ky komision, për të diskutuar edhe pjesën tuaj.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg102">Dua t’ju falënderoj për raportimin, si dhe për informacionin që ka ardhur në komision, të cilin kemi nevojë ta shohim pak, sepse erdhi dje, në momentet e fundit. besoj se të dyja palët e komisionit mbështesin idenë, por edhe faktin se i gjithë ky legjislacion i ri duhet të vijë patjetër me një kosto financiare, që të mund të bëjë edhe zbatimin e tij.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg103">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg104">Ne kemi edhe një pikë tjetër në rendin e ditës, që është “Të tjera”.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg105">Pak ditë më parë ne miratuam grupin e punës për Paketën e Medias. Grupi i punës për Paketën e Medias ka lidhje me një punë kryesore që ky komision do të zhvillojë gjatë javëve dhe muajve në vijim. Unë marr spunto për t’i kërkuar stafit të komisionit që t’u përgatisë të gjithë deputetëve edhe një përmbledhje nga progresraporti në lidhje me fushat që mbulon ky komision, jo vetëm për të drejtat e njeriut, po edhe për mjetet e informimit. Pra, një informacion, të cilin ne ta kemi edhe si orientues të punës në vijim, por që të mund të shohim pak edhe detyrimet që kemi.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg106">Komisioni ka një ngarkesë shumë të madhe nga pikëpamja e ligjeve që janë të nevojshme të miratohen. Situata e medias është një nga situatat më kritike, një situatë e cila është vlerësuar negativisht në çdo progresraport, po njëkohësisht edhe në vlerësimet e Reporterëve pa Kufij.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg107">Platforma e Medias i ka dorëzuar këtij komisioni një paketë të tërë masash që janë të nevojshme të merren. Nga ana tjetër ka edhe detyrime, të cilat kanë një afat të caktuar kohor. Ne ngritëm një grup pune për komisionin, ku do të jetë kryesia e komisionit, unë, zonja Luarasi, zoti Bido, dhe sot do t’i propozojmë Byrosë së Kuvendit një listë me ekspertë të jashtëm, që do të asistojnë këtë grup pune për shqyrtimin, analizimin, hartimin e legjislacionit dhe bërjen gati të këtij legjislacioni, duke pasur parasysh edhe kalendarin e detyrimeve.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg108">Grupi i punës që ne kemi propozuar përbëhet nga zoti Mark Marku, i cili ka drejtuar platformën, e që besoj se është personi që e njeh më mirë edhe pjesën e detyrimeve; zonja Klodiana Kapo, që është e medias, një zë i fortë edhe në lidhje me të drejtat e gazetarëve; zoti Neritan Sejamini, një ekspert komunikimi shumë i mirë, i cili e njeh situatën dhe problematikën e mediave; zoti Koloreto Cukali, i cili është jo vetëm aktivist, por dhe njohës shumë i mirë i të gjithë problematikave që ka ndër vite media shqiptare.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg109">Unë dua t’ju siguroj vetëm në lidhje me diçka, që për sa kohë unë dhe kolegët e mi të opozitës do të luajmë një rol aktiv këtu, kërkesa jonë do të jetë një dhe vetëm një: çdo legjislacion që do të miratohet dhe do të kalojë për fushën e integrimit, duhet të ketë patjetër një periudhë konsultimi, duhet të ketë gjithëpërfshirje, duhet patjetër të përfshihen të gjithë ekspertët e fushës, si dhe duhet të krijojmë patjetër edhe një debat publik. Ka detyrime që lidhen me dekriminalizimin e shpifjes, me detyrime sa u përket padive Slapp kundër gazetarëve, sa i përket institucionit të AMA-s, Radiotelevizionit Shqiptar. Pra, është një gamë shumë e gjerë fushash, për të cilën kanë interes jo vetëm publik, por që nga ana tjetër janë edhe çështje sensitive të diskutuara ndër vite.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg110">Ne do t’i kërkojmë byrosë një periudhë tremujore, me të drejtë shtyrjeje, ndërkohë që stafi i Kuvendit do të angazhojë këshilltarët e shërbimit të komisioneve, dhe me mbështetjen e Këshillit të Europës. Është një punë që ka filluar, e që presim të kulmojë e të finalizohet.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg111">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg112">Në qoftë se s’ka diçka tjetër për të shtuar nga kolegët, unë dua t’ju falënderoj...</seg>
           <vocal type="interruption">
             <desc>Ndërhyrje pa mikrofon.</desc>
           </vocal>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg154">Po, për mungesë pilotësh nuk u plotësua. Ndërkohë Shqipëria digjej, për turpin e qeverisë dhe tuajin, i latë emergjencat civile, duke e fikur zjarre me gjethe pemësh. Domethënë, ju po flisni për një Shqipëri që shkon në NATO, ndërkohë që zjarret fiken si në epokën e gurit, me degë dhe gjethe pemësh. Ky është buxheti real që ju i jepni mbrojtjes. Keni përpiluar një buxhet në letra 2%, por nuk keni zbatuar absolutisht metodologjinë e NATO-s në hartimin e buxheteve. Keni zbatuar një metodologji alla Rilindje, mbush e mbush, thjesht që të plotësojmë disa shifra, pra një 2%-ësh në letër. Ndërkohë, ju e dini shumë mirë që NATO-ja është duke avancuar në kërkesa që buxheti të jetë 5% e prodhimit të brendshëm bruto. Pra, 3,5% do të planifikohet shumë shpejt, që të jetë hard defense, dhe më pas 1,5% për infrastrukturë dhe siguri të zgjeruar. Ndërsa këtu është bërë zakon që të luhet me klasifikime, e të tjera.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg155">Tani, ju dëgjova që folët edhe për dinjitetin e Shqipërisë dhe ju pretendoni se përqindja e buxhetit që po kalon sot dhe po u paraqitet sot shqiptarëve do t’i japë dinjitet vendit tonë. Në fakt, NATO-ja ka nevojë për dinjitet dhe të shkosh drejt NATO-s me dinjitet do të thotë, pikë së pari, të mos mashtrosh, por të jesh real. Pra, të mos i shkosh NATO-s me shifra fake, të mos i shkosh NATO-s me një ministër që është narkoministër dhe kur them narkoministër...</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg113">Po. Për propozimin që unë bëra, për vendimin që do t’u kalojmë ekspertëve:</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg114">Pro? Kundër? Abstenim?</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg115">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg116">Nëse nuk ka diçka tjetër, dua t’ju njoftoj se ditën e hënë, në orën 17:00 do të kemi dëgjesë për Komisionerin e Antidiskriminimit. Nuk ka orare të tjera Kuvendi. Në orën pesë mbasdite do të jetë një dëgjesë e hapur publike.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg117">Ju kërkoj ndjesë, por të gjitha komisionet janë me buxhetin...</seg>
           <vocal type="interruption">
             <desc>Ndërhyrje pa mikrofon.</desc>
           </vocal>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg156">Lutu sa duash, këtu e kam radhën unë.</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg157">Këtu e kam radhën unë. Kur të mbaroj unë, flisni ju.</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg158">Tani, porti i Durrësit, që ju e keni drejtuar, njihet botërisht si porti i narkosit, nga ku furnizohet Europa me drogë.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg159">Ju keni qenë drejtor prej shumë kohësh...</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u29" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg160">Zoti Noka, ju lutem, të ruajmë etikën!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg161">Ju lutem, të përqendrohemi te buxheti!</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u30" ana="#regular" who="#AL_PERS_FlamurNoka">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg162">Zoti kryetar, të shkosh me dinjitet në NATO do të thotë të mos shkosh si ministër me emërim të kartelit, sepse në tryezën e NATO-s nuk mund të ulen kartelet në emër të Shqipërisë.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u31" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg163">Ju lutem, mos ofendoni edhe ruani etikën, se e kemi ruajtur deri tani shumë mirë.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u32" ana="#regular" who="#AL_PERS_FlamurNoka">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg164">Të shkosh me dinjitet në NATO do të thotë të mos shkosh me një ministër të akuzuar për tenderin e Porto Romanos.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u33" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg165">Nuk ka ministër të akuzuar dhe, ju lutem, ruani etikën. Kaloni te buxheti.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u34" ana="#regular" who="#AL_PERS_FlamurNoka">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg166">Po ka një dosje të korrikut të vitit 2024 për tenderin e Porto Romanos pas së cilit fshihet kompania Royal Haskin DHV, dhe ministri e di shumë mirë.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u35" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg167">Vazhdoni për buxhetin e Mbrojtjes.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u36" ana="#regular" who="#AL_PERS_FlamurNoka">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg168">I është dhënë me procedurë me negocim të drejtpërdrejtë, në kundërshtim dhe në shkelje të rregullave të prokurimit publik. Pra, po ju them...</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u37" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg169">Vazhdoni te buxheti, ju lutem, zoti Noka!</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u38" ana="#regular" who="#AL_PERS_FlamurNoka">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg170">A po flasim për dinjitet?</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg171">Me dinjitet shkohet kështu drejt NATO-s dhe jo siç po shkoni ju.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u39" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg172">Dinjitet ka buxheti i Mbrojtjes më shumë se në asnjë vit...</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u40" ana="#regular" who="#AL_PERS_FlamurNoka">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg173">Nuk ju kam kërkuar të jeni sufler, ju menaxhoni dhe administroni seancën e komisionit.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u41" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg174">Ju lutem shumë, unë jam këtu për të menaxhuar dhe për të ruajtur etikën!</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u42" ana="#regular" who="#AL_PERS_FlamurNoka">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg175">Unë këtu kam të drejtën të flas dhe etika është...</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u43" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg176">Pa diskutim, por jo të akuzoni për gjëra që nuk qëndrojnë.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u44" ana="#regular" who="#AL_PERS_FlamurNoka">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg177">Ju të gjithë këtu përfaqësoni narkosin dhe nuk përfaqësoni shqiptarët.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u45" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg178">Jo, ju lutem, do t’ju ndërpres fjalën!</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u46" ana="#regular" who="#AL_PERS_FlamurNoka">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg179">Unë kam të drejtën e fjalës ...</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u47" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg180">Ti ke të drejtën e fjalës për të folur brenda etikës, por jo të akuzosh pa fakte.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u48" ana="#regular" who="#AL_PERS_FlamurNoka">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg181">A do fakte ti? Dëgjoji faktet.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg182">Drejtori i portit, nga ku droga shkon drejt Europës...</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u49" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg183">Jo pa fakte, ju lutem...</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg184">Dil atje në konferencë për shtyp dhe thuaj çfarë të duash, këtu jemi në Komisionin e Sigurisë për buxhetin e Ministrisë së Mbrojtjes.</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg185">Këtu nuk jemi as në sallë gjyqi, as në prokurori, as në forumet e partisë.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u50" ana="#regular" who="#AL_PERS_FlamurNoka">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg186">Unë do të flas për dinjitet.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u51" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg187">Flisni për dinjitet institucional dhe brenda etikës.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u52" ana="#regular" who="#AL_PERS_FlamurNoka">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg188">Etika është ajo pse ju jeni të ngjyer të gjithë nga i pari tek i fundit. Ju e doni bërjen e narkosit, por nuk doni t’ju themi se jeni narkos. Kjo është puna juaj dhe përgjegjësia juaj.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u53" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg189">A mund të vazhdojmë, ju lutem, me buxhetin?</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u54" ana="#regular" who="#AL_PERS_FlamurNoka">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg190">Kështu, të lutem, mos bëj më gabim të më fikësh mikrofonin.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u55" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg191">A mund të vazhdojmë?</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u56" ana="#regular" who="#AL_PERS_FlamurNoka">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg192">Jo, nuk mund të vazhdojmë pa vazhduar unë. Pra, do të vazhdoj unë, pastaj do të vazhdosh ti.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u57" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg193">Po pra, do të vazhdosh ti, por brenda etikës.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u58" ana="#regular" who="#AL_PERS_FlamurNoka">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg194">Të lutem shumë se etikën e di unë, përgjigjem unë.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u59" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg195">Po nuk ka nevojë për epitete tani...</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u60" ana="#regular" who="#AL_PERS_FlamurNoka">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg196">Unë e di që ka nevojë. Narkosi sot qeveris...</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u61" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg197">Jo, nuk e lejoj, nuk e lejoj...</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg198">Pse e prishni kot, se ishim shumë mirë me...</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg199">Po si me këtë gjuhë?! Nuk është gjuhë për komision kjo.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u62" ana="#regular" who="#AL_PERS_FlamurNoka">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg200">Sepse me këtë sjellje qeverisni ju...</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u63" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg201">Edhe një herë, zoti Noka, ju tërheq vëmendjen për etikën dhe për fjalorin.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg202">Ju lutem shumë, të vazhdojmë me buxhetin?</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg203">Në rregull, vazhdoni me buxhetin.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u64" ana="#regular" who="#AL_PERS_FlamurNoka">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg204">Zotëri, po i shkoni NATO-s me KAYO-n. Çfarë është KAYO, zoti kryetar? Duhet të ishte një ndërmarrje që ka nxjerrë bija sa të duash, e cila duhej të ishte shëmbëlltyra e dinjitetit të shtetit, sepse po flitet për një vend anëtar të NATO-s. Por të vendosësh në krye të KAYO-s Ardi Veliun, një njeri i ardhur nga skutat e mafies shqiptare...</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg205">Po, po, nga skutat e mafies. Një njeri që partnerët nuk e qasin askund, sepse është i zhytur në krim dhe në prishje të provave, në vrasje dhe në afera kriminale. Një njeri që...</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg206">Më fal, por nuk mund t’i shkosh NATO-s me Ardi Veliun, që kur ishte drejtor i policisë bashkiake në Vlorë flitet se iu vodhën 600 mijë euro në shtëpi. Një njeriu, një nëpunësi i nivelit të tretë, siç ishte ai në bashki, i vidhen 600 mijë euro dhe ju e vetëm e ngrini në detyrë?! Pse?! Për aferat kriminale.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u65" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg207">Kjo nuk ka lidhje me buxhetin.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u66" ana="#regular" who="#AL_PERS_FlamurNoka">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg208">Jo, ka lidhje, ka lidhje.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u67" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg209">Jo, ju lutem shumë, zoti Noka.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u68" ana="#regular" who="#AL_PERS_FlamurNoka">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg210">Pra, a e dini se çfarë do të thotë kjo? Kjo do të thotë t’i varësh ujkut mëlçitë në qafë, pra t’i japësh sot KAYO-n Ardi Veliut.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u69" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg211">Ju lutem shumë, këtu nuk jemi për themelimin e KAYO-s, jemi për buxhetin e shtetit.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u70" ana="#regular" who="#AL_PERS_FlamurNoka">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg212">Zotëri, edhe fytyra e Ardi Veliut e vendosur atje është absolutisht shëmbëlltyra e narkosit në pushtet, meqë e keni me merak ju.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u71" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg213">Në qoftë se ke ndonjë gjë për të, çojeni në prokurori dhe denoncojeni në qoftë se keni prova që ka vjedhur, por këtu s’mund të bëjmë gjyqe publike, se jemi në komisionin...</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u72" ana="#regular" who="#AL_PERS_FlamurNoka">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg214">Zotëri, jua tha zoti Balliu, kompani që bëjnë aktivitete me miliona euro...</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u73" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg215">Ajo është tjetër gjë, përgjigjet ministri për atë.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u74" ana="#regular" who="#AL_PERS_FlamurNoka">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg216">...dhe që shiten për 450 euro, tregon qartësisht që mbrapa atyre ka një skemë mafioze. Skemë mafioze dhe këta e dinë. Këto skema bëhen vetëm në kompanitë e plehrave nga mafia siciliane. Nuk ka asnjë shtet që harton skema të tilla mafioze dhe ia shet NATO-s si arritje. Vetëm narkosi ka këto gjëma, sepse narkosi shkon paralelisht me mafien kudo dhe ja ku jemi në këtë situatë, prandaj mos u përpiqni të qënjeni NATO-n. Nuk jeni ju për të shkuar dhe për të përfaqësuar Shqipërinë në NATO, ju përfaqësoni Troplinët këtu, por NATO-n kurrë. Kështu që, të jesh i qartë për këtë që po them unë, se nuk ka gjë më të rëndë për shtetin shqiptar që të shkojnë kartelet dhe të ulen në tryezën e NATO-s. Kjo është ajo që kërkon Shqipëria, jo dokrra dhe përralla.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u75" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg217">A mund të vazhdojmë me buxhetin?</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u76" ana="#regular" who="#AL_PERS_FlamurNoka">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg218">Për dinjitetin e shtetit shqiptar ti nuk mund rrije në atë karrige, sepse ti...</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u77" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg219">Jo akuza të kota.</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg220">Atëherë, vazhdojmë.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg221">Zoti Ministër, ju lutem shumë, një replikë për faktet që sollën kolegët e opozitës edhe si qëndron e vërteta në lidhje me këto denoncime.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u78" ana="#regular" who="#AL_PERS_PirroVengu">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg222">Faleminderit, zoti kryetar!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg223">Atëherë, u përmend një arsye, që është mirë ta shpjegojmë për qytetarët, në fakt, pse fondet e emergjencave civile përshihen në fondet e Mbrojtjes. Kjo gjë ndodh për një sërë vendesh të Aleancës, nuk është Shqipëria vendi i parë dhe as i fundit që e bën këtë gjë. Po e ilustroj me një shembull shumë të afërt. Para pak javësh, zoti ish-ministër, Franca themeloi brigadën e katërt të emergjencave civile brenda Forcave të Armatosura. Çdo të thotë kjo? Kjo do të thotë se edhe një vend, pjesë e G7-s, pjesë e Këshillit të Sigurimit të OKB-së, fuqi nukleare, e vlerëson të nevojshme, të dobishme dhe absolutisht të arsyeshme që mbrojtja dhe mbrojtja civile të jenë kapacitete të integruara.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg224">Shqipëria nuk jeton më në epokën e errët kur nuk kishim as fonde të paguanim ushtarakët, nuk jeton më në epokën e errët (u largua ish-ministri këtu), ku u pezulluan fluturimet e avionëve dhe tani na duhet të investojmë në blerje avionësh, na duhet të investojmë në kapacitete pilotësh, por Shqipëria ekziston, vepron dhe buxheton në kuadër të një mekanizmi sigurie kolektive.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg225">Metodologjinë jua bëra të qartë, i nderuar, dhe ju thashë që sa herë i kërkojmë taksapaguesve buxhete për mbrojtjen ne do të sigurojmë dy gjëra:</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg226">E para, do të sigurojmë që sa herë të bëhet një shpenzim të kemi një mbulim kapacitetesh civile dhe ushtarake, dhe, e dyta, do të sigurojmë që sa herë shpenzojmë ne lemë vlerë të shtuar ekonomike përmes industrisë ushtarake këtu dhe besoj se jua dëshmova për sa u përket shifrave të të ardhurave të pritshme, qofshin këto indirekte, tatimore, qofshin këto direkte për sa i përket kompanisë KAYO.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg227">Nuk është mashtrim fare, zoti Balliu, për sa u përket buxheteve të emergjencave civile. Ju thashë ka shembuj të tjerë brenda Aleancës që bëjnë të njëjtin buxhetim dhe synimi është integrimi i kapaciteteve dhe jo ndarja e kapaciteteve.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg228">Për sa i përket asaj që ju përmendët, tenderat korruptivë, duhet të kuptoni që ligji për industrinë ushtarake nuk është një ligj për tendera. Ne nuk bëjmë tendera, zotëri, dhe fakti që juve keni gjetur kontratat është sepse këto kontrata janë të hapura, transparente, nuk janë sekrete, nuk kemi bërë kontrata sekrete dhe prandaj janë aty në mexhlis për t’u komentuar, në qoftë se t’i komentojmë, por edhe për t’u vlerësuar, sepse besoj se e meritojnë të vlerësohen. Pse? E meritojnë të vlerësohen, sepse janë instrumente për të tërhequr investime të huaja në industrinë vendase dhe themelimin e kompanive të përbashkëta, ku shteti është aksioner. Shteti është aksioner mazhoritar për prodhimin e uniformave, jo vetëm për ushtarakët, se nuk e përmendët këtë të uniformave nuk e di pse, por ndoshta keni ndonjë tropizëm që preferoni disa kontrata dhe jo disa të tjera apo preferoni aktorë vendas dhe jo aktorë të huaj. Unë nuk jam këtu që të bëj një diferencë...</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg229">Unë nuk jam këtu për të bërë diferencë dhe të përdor emra dhe epitete, unë jam përfaqësues i qeverisë shqiptare, zotëri, dhe unë jam i detyruar të zbatoj ligjin dhe të vlerësoj çdo kërkesë serioze që i paraqitet qeverisë shqiptare nga momenti që është brenda kuadrit ligjor dhe brenda prioriteteve tona.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg230">Patjetër, prioritetet tona janë për të investuar në prodhim mjetesh të blinduara, të cilat që gjatë qeverisjes suaj i çuat për skrap. Patjetër, do të investojmë në sisteme antidronë, sepse e kërkon dhe legjitimohet nga kërcënimet aktuale, jo vetëm në Europë, por në mbarë vendet e NATO-së, përfshirë dhe në Shqipëri. Për një gjë të jeni të sigurt: ne nuk bëjmë tendera, unë nuk merrem me tendera. Në qoftë se ju merreni me tendera, ju uroj shumë suksese dhe vazhdoni merruni me tendera. Unë nuk merrem me tendera, por merrem me prioritetet e qeverisë shqiptare, zotëri, dhe këta tenderat korruptivë mund t’i çoni në prokurori dhe jam krejt i gatshëm të jap llogari, siç kam dhënë gjithë jetën time, sepse funksionari publik është i gatshëm të japë llogari për çdo vendimmarrje.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg231">Përmendët kompaninë për mjetet e emergjencave civile. Po, shteti është aksioner në masën 20% në këtë kompani dhe shteti sa herë do të prodhojë mjete emergjencash civile, mjete të blinduara, mjete taktike, do të sigurojmë që ka të ardhura që vijnë në buxhet të shtetit, në mënyrë që të çlirojmë presionin e buxheteve të mbrojtjes dhe të mundësojmë kapacitete financiare dhe fiskale në buxhetin e shtetit për prioritete të tjera dhe mbrojtja të mund të vetëfinancohet. Kjo është strategji, kjo është metodologji dhe unë prisja këtu që mbrojtja të përbënte konsensus kombëtar dhe jo të përbënte elemente përçarjeje që vijnë nga errësira e një të kaluare. Përmendët vite që nuk ishin fare dinjitoze për vendin, përmendët vite të Gërdecit, përmendët buxhete të vitit 2007, ku kemi pezulluar fluturimet, kemi mbyllur baza ajrore, kemi sakatuar kapacitetet operacionale dhe këtë e thotë një ish-ministër i Brendshëm, i cili, mesa kuptoj, nuk e di se çfarë është siguria kombëtare, si funksionon një port, çfarë nënkupton mbikëqyrja e kufirit, çfarë bën Policia Kufitare apo çfarë bën një port tregtar.</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg232">Shumë mirë!</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg233">Juve mund të qeshni...</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg234">Argëtuesi kryesor këtu je ti, zotëri, por ke humbur shansin për të heshtur dhe për t’u bërë pjesë e një konsensusi për sigurinë kombëtare. Vetëm shanse humbet në karrierë.</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg235">Po, trimëria jote e fundit është mundësia për të vijuar me Sali Berishën. Kjo është trimëria jote e fundit dhe do të gjykojmë siç të kanë gjykuar qytetarët gjithë këtë periudhë.</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u79" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg236">Zoti Noka, lëreni të mbarojë ministri.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg237">Vazhdoni, zoti Ministër.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u80" ana="#regular" who="#AL_PERS_PirroVengu">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg238">Kontributin real unë besoj se e kemi dëshmuar me shifra dhe me prova për sa i përket jo vetëm mënyrës se si shpenzohen lekët e taksapaguesve për pagat, për benefitet, për statusin e ushtarakut, për mirëqenien e familjeve të e ushtarakëve. Besoj se do të ishte më e dobishme ndoshta që të flisnim për mirëqenien e familjeve të ushtarakëve dhe jo vetëm për elementë akuze të pabazuar. Pra, metodologjinë e sqarova.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg239">Për sa i përket dinjitetit, sepse përmendët dinjitetin, patjetër që është prioritet dinjiteti i uniformës, zotëri, dhe unë prisja që të më kërkonit sa më shumë masa për dinjitetin e personave, efektivëve tanë dhe familjeve të tyre. Unë mund të them një gjë: në 10 vjetët e fundit është dhjetëfishuar buxheti për benefitet dhe për familjet e ushtarakëve. Parashikimet tona për të arritur pikërisht ato që kërkohet nga aleanca për kapitalin njerëzor është që të dyfishohen përsëri deri në 2035. Kjo besoj se duhet përqafuar nga të gjithë pa përjashtim ideologjik.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg240">Për sa u përket elementeve që përmendët, dinjiteti besoj se sanksionohet nga vendimmarrja e NATO-s, që të realizohet samiti i 2027-ës në vendin tonë. Nuk ka certifikim më të mirë për sa i përket dinjitetit të vendit në këtë aleancë dhe besoj se do të keni mundësinë të angazhoheni bashkë me mua për mbarëvajtjen e këtij samiti jo vetëm si një ish-ministër, por edhe një anëtar i respektuar i këtij komisioni.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg241">Për sa i përket portit të Durrësit, jam krejt në gjendje t’ju përgjigjem një më një. Flasin vetë shifrat për sa i përket rolit në transportin detar dhe në infrastrukturën rajonale të këtij porti, jo vetëm si një port i Shqipërisë, por një port i mbarë rajonit. Jam krejtësisht i gatshëm që të më thërrisni nëpër komisione për të dhënë sqarime, sepse jam shumë krenar për atë periudhë të ushtrimit të funksioneve të mia publike.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg242">Faleminderit, zoti kryetar!</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u81" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg243">Faleminderit, zoti Ministër!</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg244">Ju lutem ta mbaroj, një minutë.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg245">Meqë ishim tek takimet me partnerët e NATO-s, ju nesër keni një takim kokë më kokë me ministrin e Mbrojtjes së Italisë, që është një nga partnerët kryesor të NATO-s, kështu që për këtë komision do të ishte me shumë interes të dinim sa marrëveshje do të nënshkruani nesër me këtë partner? A do t’i jepni dorën, edhe për merak të kolegëve të opozitës? Pra, sa marrëveshje do të nënshkruani nesër, çfarë përfaqësojnë këto marrëveshje dhe si lidhen me buxhetin?</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg246">Fjala për ju zoti Ministër.</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u82" ana="#regular" who="#AL_PERS_KlevisBalliu">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg247">Për procedurë, për procedurë...</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg248">A mund ta marrim fjalën për procedurë ne?</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u83" ana="#regular" who="#AL_PERS_PirroVengu">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg249">Faleminderit, zoti kryetar!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg250">Shkurtimisht, për sa i përket pyetjes që bëtë me të drejtë, është e vërtetë që nesër do të kemi një takim ndërqeveritar, i pari i këtij niveli të lartë, në fakt, me Italinë, duke zbatuar marrëveshjen e partneritetit strategjik mes dy vendeve. Një komponent i rëndësishëm i këtij takimi ndërqeveritar janë edhe takimet bilaterale të ministrave me homologët, përshirë edhe takimin me homologun Krozeto, i cili ka qenë edhe një partner i fuqishëm për sa i përket të gjithë mbështetjes që aleanca jep për Shqipërinë, por edhe për sa i përket ndarjes së përgjegjësive sidomos në komponentin detar në Adriatik dhe Jon.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg251">Ne do të kemi disa marrëveshje në fushën e mbrojtjes dhe të mbrojtjes civile, Projektbuxheti parashikon mundësinë që të kemi edhe financim të huaj për sa u përket nevojave të emergjencave civile dhe kjo do të sanksionohet përmes një marrëveshjeje me shtetin italian për të financuar të gjithë komponentin e ngritjes së sistemit 112, pra sistemit të numrit europian të emergjencave që, siç e thashë, është një detyrim dhe një nevojë relativisht urgjente.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg252">Kemi një marrëveshje për sa i përket bashkëpunimit në fushën e industrisë ushtarake dhe praktikisht kemi ngritur nivelin e partneritetit në mbrojtje dhe në siguri, sepse marrëveshja e fundit ishte e bërë në fillim të viteve ‘90 dhe praktikisht gjërat kanë ecur për sa i përket bashkëpunimit me Italinë dhe ishte e nevojshme që të bënim një përditësim, sidomos në nivelin e bashkëpunimit në teknologji, në inteligjencë artificiale dhe prodhim të përbashkët. Siç e thashë, kompanitë italiane janë të interesuara për të investuar në vendin tonë dhe na duhet që ta lehtësojmë dhe ta përqafojmë këtë mundësi.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg253">Elementi i tretë ka të bëjë edhe me bashkëpunimin ndërmjet dy forcave detare për sa i përket dhurimit të tre mjeteve, një i bërë publik edhe më përpara gjatë këtij viti, për një anije luftarake dhe dy anije patrulluese, të cilat do të sanksionohen përmes një marrëveshjeje dhurimi ditën e nesërme dhe do të kem mundësi pastaj t’ju jap sqarime për sa i përket përmbajtjes së këtyre marrëveshjeve.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg254">Gjithashtu, ka edhe një marrëveshje granti shumë të rëndësishme. Përfituesit kryesorë janë emergjencat civile në nivel qendror dhe në nivel vendor. Praktikisht, i gjithë sistemi ynë i emergjencave civile është ngritur në bazë të një partneriteti të fortë me Italinë, sepse shpeshherë përmendet si shembull dhe është një shembull eficienca në sistemin e emergjencave civile dhe këtë model po ndjekim edhe ne.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg255">Faleminderit, kryetar!</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u84" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg256">Faleminderit, zoti Ministër!</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg257">Mirë, për replikë, zoti Noka.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u85" ana="#regular" who="#AL_PERS_FlamurNoka">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg258">Vetëm 30 sekonda.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg259">Tani, zoti Ministër, realiteti duhet parë siç është dhe jo me sy rozë. Unë e kuptoj, ju i shikoni me syze rozë.</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg260">Me ligjin që keni kaluar ju, nuk e di se kujt i përkisni, ndërsa unë njihem si burrë. Në çdo aspekt mbahem për burrë.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u86" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg261">Zoti Noka, ju lutem!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg262">Flasim për buxhetin tani!</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u87" ana="#regular" who="#AL_PERS_FlamurNoka">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg263">Burrë i mirë apo burrë i keq, nuk di ta them, por mbahem për burrë.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u88" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg264">Zoti Noka, për buxhetin!</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg265">Zoti Ministër!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg266">Zoti Noka, vazhdoni!</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u89" ana="#regular" who="#AL_PERS_FlamurNoka">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg267">Syzet rozë nuk mund t’ju bëjnë ta shihni realitetin të errët. Çfarë dua të them?! Ju tregoni...</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg268">12 ngjyra i njihni ju, ne nuk njohim 12.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg269">Pusho, se po flas unë tani!</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u90" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg270">Zoti Ministër, të lutem, ta mbarojë!</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u91" ana="#regular" who="#AL_PERS_FlamurNoka">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg271">Po flas unë, nuk po flet narkosi, kur të flasë narkosi...</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg272">Pusho, të flas unë!</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u92" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg273">Ju lutem, përfundoni!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg274">Zoti Ministër, ta mbarojë!</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u93" ana="#regular" who="#AL_PERS_FlamurNoka">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg275">Do të pushosh, apo jo?</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg276">I thoni të pushojë!</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg277">Pavarësisht ngjyrave që e shikoni ju me syzet rozë, po ju them se është ajo qeveri që ju duket e errët, e cila, falë reformave dhe vizionit, e anëtarësoi Shqipërinë në NATO dhe sot ti ke mundësi të kakarisësh nga aty ku je.</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg278">Dëgjo!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg279">E dyta, nuk ka gjë më të turpshme se t’u paraqesësh shqiptarëve si sukses një kompani të cilën ia keni dhënë me një VKM një sekseri mashtrues ndërkombëtar, si Ron Yeffet, i keni dhënë ekskluzivitet. Ai ka vetëm një qëllim, është miku i Kryeministrit dhe të gjitha këto para, djersë e taksapaguesve shqiptarë, po i shkojnë atij, sepse ai ka një mision, t’i bëjë PR-in Kryeministrit tuaj dhe në botë e në Europë t’i fshijë gjurmët narkosit dhe t’u thotë ndërkombëtarëve që nuk është narkos. Kaq është dhe për këtë po ju them se kjo është skemë mafioze. Nuk do të jetë e largët dita që kësaj skeme do t’i dalë boja. Ju mbajeni mend të gjithë, ja ku jemi! Do ta shikosh, por mos u nervozo dhe mos u mërzit! Je produkt karteli. Karriera jote vjen nga kartelet, kjo nuk duhet të të bëjë të mërzitesh, por është realitet.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u94" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg280">Faleminderit, zoti Noka!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg281">Fjala për zotin Malaj.</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg282">Një këtej, një andej. E morët replikën, pra.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u95" ana="#regular" who="#AL_PERS_AgronMalaj">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg283">Faleminderit, kryetar!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg284">Zoti Ministër, të falënderoj për buxhetin më të madh të këtyre 3 dekadave, me një rritje prej 2,12 %, kur edhe PPB-ja u rrit 4%, ku investimet në burimet njerëzore në funksion të mbrojtjes, që janë shumë të rëndësishme, janë goxha të mëdha. Të përgëzoj edhe për Samitin e NATO-s. Kjo tregon stabilitetin e Shqipërisë në Ballkanin Perëndimor, në të gjithë komponentët e sigurisë, por dua t’u them edhe këtyre zotërinjve të opozitës se Shqipërinë e futën në NATO-n Shtetet e Bashkuara të Amerikës, partneri ynë strategjik. Ju do të njiheni vetëm për një të keqe të madhe që i bëtë ushtrisë shqiptare, do të njiheni si qeveria që e dogjët, e shkatërruat dhe e çuat në degradimin më të madh ushtrinë shqiptare. Nëse sot jemi në këto kapacitete, është falë punës së madhe që ne kemi bërë në këtë dekadë për ushtrinë shqiptare.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg285">Ju falënderoj pa masë!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg286">Dua të kujtoj edhe buxhetin e NATO-s që bënin këta në atë kohë, ku përfshinin edhe pagat e ish- ushtarakëve në rezervë. Për të plotësuar pjesën e buxhetit të NATO-s, në atë kohë përfshinin edhe pagat e ish-ushtarakëve. Pra, është për të ardhur keq, se si i trajtojnë gjërat dhe si dalin, por populli shqiptar nuk mund ta harrojë kurrë degradimin dhe shkatërrimin e ushtrisë shqiptare, pikërisht, nga këta. Sot flasin me terma të paimagjinueshme. Nëse ka një stabilitet apo një ushtri që është me të vërtetë më e veçanta në Ballkanin Perëndimor, ajo është ushtria shqiptare.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg287">Ju falënderoj pa fund, pa masë, sepse për herë të parë edhe pas 3 dekadave vazhdon prodhimi i armatimeve, municioneve ushtarake dhe kjo është një nismë shumë e mirë. Megjithatë, këta e kanë zakon të përbaltin gjithçka. Këta e ngrenë llumin dhe mbulojnë gjithçka, por harrojnë se çfarë i kanë bërë kësaj ushtrie dhe këtyre njerëzve me bëmat e tyre.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg288">Faleminderit!</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u96" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg289">Faleminderit!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg290">Po, zoti Balliu.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u97" ana="#regular" who="#AL_PERS_KlevisBalliu">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg291">Zoti Ministër, keni një problem. Unë ndoshta jam gabim, por ma thoni ju!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg292">Te kjo që lexoj këtu thuhet: Ministria e Mbrojtës, (a jeni ju ministër i Mbrojtjes? A mbani përgjegjësi?), reparti ushtarak nr. 3001, Tiranë, shpenzim për rritjen e AQT-së, mjete dhe pajisje të tjera teknike, “Timak Defence” 6,8 milionë euro, data 28.10.2025”</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg293">Po, pra, tenderin e keni bërë publik. Edhe një herë, ju thatë se nuk bëni tenderë. Është Ministria jote, zotëri, dhe Ministria jote ia ka dhënë shokut të ngushtë të Kryeministrit, që është nën hetim në të gjithë Afrikën për afera korruptive, Ron Yeffet-it, dhe ti i jep Ministrinë e Mbrojtjes, i jep armatimin. A do t’i prodhosh armët me Ron Yeffet-in, që e blen 450 euro kompaninë? Këtë të tregova. Nëse do të ishe i interesuar të bëje diçka për shtetin, eja të të mbështesim të gjithë, eja të të bashkohemi të gjithë! Ama, të paktën duhet të thuash: një sekondë, çfarë është kjo kontratë 450 euro dhe ne i japim 6 milionë euro dronë atij?! Si ka mundësi?!</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg294">Ju thatë që Ministria e Mbrojtjes nuk merret me tenderë, por këtë e keni bërë publike vetë, siç thoni ju, e keni bërë publike. Po, pra, Ministria e Mbrojtjes e ka bërë publike.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg295">E dyta, folët për portet dhe aeroportet. I ke të gjitha në hetim. Pilotët ku do t’i mësoni, tek aeroporti i Vlorës?! E shikoni që po pezullohet? Porti i Durrësit për të cilin po flasim ne...</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg296">Mos më ndërprit, se, po të jetë puna për të ndërprerë, këtu nuk i bie radha njeriu për të folur!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg297">Portin e Durrësit nuk ta përmendim ne, që është një pikë nevralgjikë, është çështje e sigurisë kombëtare, portin e Durrësit dhe aeroportet nuk t’i përmendim ne, zotëri. Dje ishte një zonjë aty që na thoshte bashkë me kolegët e tu se Shqipëria është vendi më i sigurt dhe në aeroport, 10 minuta pasi u largua nga këtu, u bë atentati mafioz i radhës. Tani edhe ju vini këtu për të bërë propagandë, për të bërë zhurmë. Ne ju tregojmë dokumentet dhe, nëse ndonjë nga këto dokumente nuk është i vërtetë, unë tërhiqem. Ju bini dakord me faktin se është normale që një kompani fiktive, pa buxhet të mjaftueshëm, të marrë tenderë miliona eurosh? Ju keni ardhur për të kërkuar buxhet, po për çfarë t’jua japim buxhetin, kur ju ia çoni Ron Yeffet-it, me kompani e shokë që nuk i kanë kapacitetet për ta bërë? E ka buxhetin 35 mijë euro dhe VKM-ia e lubi Ballukut kërkon që ta ketë 15 milionë euro. 15 milionë euro me 35 mijë janë njësoj?!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg298">Tjetra, përmendët këtu të kaluarën. Po, zotëri, mund ta përmendni gjithë ditën të kaluarën.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg299">Këtu folët për shifra, thatë se jemi me NATO-n, po plotësojmë NATO-n, por në NATO nuk na futët ju, në NATO na futi qeveria e Partisë Demokratike. T’ju vijë mirë apo t’ju vijë keq, na futi qeveria e Partisë Demokratike. Keni ish- ministra të Mbrojtjes këtu. Ja ku e ke zonjën Xhaçka!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg300">Duhet të plotësosh një seri kriteresh që të futesh në NATO, se në të kundërt i merrnin të gjithë nëpër rrugë. Ato kritere lidhen edhe me sigurinë, lidhen edhe me kapacitetet, lidhen edhe me arsimin ku sot e ke 6 mesataren, ndërkohë në kohën tonë ka qenë shumë herë më lart. Është një realitet që nuk e mohon dot, se e ke në raportin e bërë nga Ministria e Mbrojtjes.</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg301">Po, pra, arsimi ushtarak. E ke në raportin e bërë nga Ministria e Mbrojtjes. Unë jua sjell edhe atë, por realisht unë isha me idenë se do të bëhej një diskutim e do të flisnim për një kompani, e cila nuk i plotëson kriteret minimale, as ato që keni caktuar ju në VKM, jo ju, por Balluku, se edhe 15 milionë euro janë përsëri pak. Mendova se, po t’jua tregoja këtë, do të thoshit: dakord, ta shikojmë se si ka mundësi që i merr kjo kompani dhe pse i merr të gjitha kjo kompani. Ju thatë se kishit hallin e uniformave. Jepjani kujt të doni, por tenderët plotësohen sipas kritereve!</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg302">Nuk më intereson fare.</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg303">Si qenkan të paligjshëm ndërkombëtarët?! Jo, jo mos bëj shpifje, zotëri!</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u98" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg304">Zoti Ministër, sa të mbarojë dhe vazhdoni!</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u99" ana="#regular" who="#AL_PERS_KlevisBalliu">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg305">Ti, zotëri, mos e di gjë nga Franca Arjeta Pucan?! Kompani shqiptare është.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg306">Arjeta Puca që ka lidhur me ty kontratën ka kompani shqiptare. Si po më thua e huaj? Ardi Veliu mos të duket francez ty?! Cilës kompani të huaj ia ke dhënë, që më flet për kompani? Ti jepja kujtdo kompanie, por po të them se duhet të plotësojë kriteret! Kriteret që ka caktuar në VKM Belinda Balluku nuk t’i plotëson, se e ka kontratën me një kompani që është 35 mijë euro.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg307">Për portet që diskutuam, porti i Durrësit, zotëri, është sot nën hetim për afera të shumta të trafikut të drogës.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg308">A nuk keni ju interes për një pikë nevralgjike, si aeroporti? A nuk ka rënë siguria në aeroport, kur bëhet atentati në mes të ditës? A nuk mbrohet nga ushtria? A nuk mbrohet nga Forcat Speciale? A nuk mbrohet nga Inteligjenca? Për këto po flasim. Më thoni dhe, nëse jam gabim, tërhiqem, nuk e kam problem, por flas me fakte! Më thuaj: zoti Balliu, këtu je gabim, se kjo kontratë është e pavërtetë! Unë tërhiqem dhe të kërkoj ndjesë.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u100" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg309">T’i dëgjojmë shpjegimet e ministrit.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg310">Zoti Ministër, fjala për ju.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u101" ana="#regular" who="#AL_PERS_PirroVengu">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg311">Faleminderit, zoti kryetar!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg312">Faleminderit, zoti Balliu!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg313">Në rrëfimin tuaj, pavarësisht se ishte pak i gjatë, po riktheheni në sensin e një bashkëveprimi dhe një konsensusi kombëtar për çështjet e mbrojtjes. Nuk thashë që Ministria e Mbrojtjes nuk bën gara publike, unë thashë që unë nuk bëj gara publike. Ministria e Mbrojtjes e ka për detyrë, përshkrim pune dhe mirë bën që bën gara publike.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg314">Për sa u përket VKM-ve, ato nuk janë një instrument nominal, i nderuar, por janë vendime të Këshillit të Ministrave, të rakorduara, të vlerësuara dhe të bëra publike. Për sa i përket transparencës së këtyre kontratave janë tërësisht të disponueshme dhe ju u referoheni shifrave të Thesarit, shifrave publike. Unë nuk kam asnjë merak për sa u përket elementeve publike të këtyre kontratave. Patjetër, ka edhe elemente operacionale që lidhen me ushtrimin e kapaciteteve të Forcave të Armatosura dhe jam krejt i gatshëm, ndoshta edhe në një mbledhje të mbyllur, të klasifikuar (nuk e di nëse dispononi certifikatë sigurie, me siguri që po), pra jam krejt i gatshëm që edhe në rrethana të mbyllura, larg medieve, të jap llogari, madje ju ftoj më datën 19 të inaugurojmë së bashku Uzinën e Autotraktorëve, ku do të prodhohen mjetet e emergjencave civile, mjetet e blinduara, si dhe mjetet taktike, kaq të nevojshme prej dekadash.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg315">Për sa i përket arsimit, mund t’ju vë në dispozicion shifra të këtij viti. Në Akademinë e Forcave të Armatosura kemi pasur për vetëm 80 vende 1413 aplikime. Është ndoshta niveli më selektiv i raportit aplikim-rekrutim. Notat mesatare nuk janë ato që thatë ju, më rezulton se ne po rekrutojmë nxënës që dalin me mesatare mature 9,5 dhe me një mesatare totale më të lartë se 7,9.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg316">Po krijojmë institucione të arsimit të lartë që duhet të jenë instrumente krenarie kombëtare. Edhe një herë, ju ftoj në çeljen e radhës të vitit akademik, ku pse jo të mbani fjalën e rastit, siç ju takon, si një anëtar i nderuar i këtij Komisioni shumë të rëndësishëm.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg317">Kështu që, këto kisha për të thënë.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg318">Për sa i përket faktit nëse jam i gatshëm të shprehem dhe të jap llogari për të gjitha funksionet publike që kam pasur në të kaluarën, jo vetëm që jam krejt i gatshëm, por edhe krejtësisht në dispozicion, i nderuar. Nëse keni fakte të tjera, ka organe ky vend, ka institucione ky vend, ku mund të shprehni të gjitha narrativat që ju synoni, por kjo narrativë nuk besoj se duhet të mbizotërojë, sidomos në këtë tryezë, e cila duhet të jetë një tryezë konsensusi kombëtar. Po flasim për mbrojtjen, për sigurinë. Patjetër, Shqipëria është krenare që e keni anëtarësuar në NATO, edhe ju duhet të jeni krenarë që ne po ringremë industrinë ushtarake për të pasur një samit të NATO-s totalisht në respekt të të gjitha normave të sigurisë.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg319">Ju faleminderit, zoti kryetar!</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u102" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg320">Faleminderit, zoti Ministër!</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg321">Zoti Balliu, nuk morët përgjigje për diçka? Si është puna?</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u103" ana="#regular" who="#AL_PERS_KlevisBalliu">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg322">Po, për këtë çështje. Unë ju pyeta nëse juve, Ministrisë së Mbrojtjes, ju shqetëson ky fakt për këtë tender. Ju mund të mos e dini fare që është bërë tenderi. Unë po them që ju nuk dini asgjë dhe po bie dakord me ju me çdo gjë.</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg323">Dakord. Ju thatë që këto janë procedura dhe unë po bie dakord me çka thoni ju. Si ministër i Mbrojtjes, ky tender është bërë në këtë Ministri dhe ka rezultuar nga hetimet se është bërë tenderi dhe është transparent, por se kush është ky që e ka marrë nuk është transparente. Transparencën e kam sjellë unë, po deshët jua jap ta merrni me vete, ta hetoni, si ministër i Mbrojtjes, të shikoni se si ka mundësi që e ka marrë kjo kompani, çfarë kriteresh plotëson. Qartazi, buxhetin jo, qartazi, ka një pikëpyetje të madhe pse shitet për 450 euro dhe pastaj eja ta diskutojmë përsëri me dyer të mbyllura dhe të hapura! Ky është tender publik, ju keni tenderë sekretë, ato do t’i diskutojmë me dyer të mbyllura.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u104" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg324">Po, zoti Ministër.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u105" ana="#regular" who="#AL_PERS_PirroVengu">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg325">Kam përshtypjen se deputeti i nderuar u referohet vlerave të kapitalit, kur kompanitë themelohen dhe regjistrohen në QKB. Patjetër, këto vlera janë modeste, sepse janë modeste edhe për kompani shumëmiliardëshe dhe kjo ndodh në mbarë botën, jo vetëm në Republikën e Shqipërisë. Kjo nuk duhet fare të na shokojë, sepse ka të bëjë me vlerën e kapitalit themeltar të një kompanie të sapokrijuar, e cila nuk duhet t’i paragjykojë si vlerë kapacitet financiare të kompanive bashkëthemeluese, që në rastin konkret janë KAYO dhe një kompani private.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg326">Për sa u përket transaksioneve mes aksionerëve, këto janë të drejta të sanksionuara në Kodin Civil, në të Drejtën Tregtare Shqiptare, të mirësanksionuara, dhe nuk shoh asnjë vend për shqetësim apo arsye për pikëpyetje, nga momenti kur këto janë të mirësankisonuara në ligjet e Republikës së Shqipërisë. Nëse ju keni elemente konkrete dyshimi, spekulimesh, shqetësime që ju vijnë nga taksapaguesit shqiptarë, patjetër, jam krejt i gatshëm, në një seancë që ju mund ta konsideroni për raportime, lidhur me industrinë, t’ju jap sqarime të dedikuara. Nëse keni dyshime që shkojnë përtej kufirit të së drejtës civile, në të drejtën penale, patjetër organet janë aty.</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u106" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg327">Ta dha përgjigjen!</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u107" ana="#regular" who="#AL_PERS_KlevisBalliu">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg328">Nuk ma dha përgjigjen, madje e shtrembëroi informacionin.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg329">VKM-ja së cilës ju i referoheni nuk është për buxhetin e themelimit. Për shkak se krijohet nga një kompani shtetërore, të cilën e keni themeluar ju, që është KAYO, dhe një kompani private tjetër, këto dy kompani do të krijojnë një kompani të tretë që është kompania “Timak Defence”, janë krijuar 3 të tilla. Sipas VKM-së suaj, jo vetëm që buxheti nuk është për kompaninë që po themelohet, por edhe kompania që do të bashkëveprojë dhe do të bashkëthemelojë me KAYO-n ka një buxhet të caktuar, që duhet ta ketë, të cilin këto kompani nuk e plotësojnë.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u108" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg330">E sqaruat këtë.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u109" ana="#regular" who="#AL_PERS_KlevisBalliu">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg331">Jo.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg332">Ajo që ju thashë për bashkëveprimin dhe kontratën është e vërtetë, ka hapësira ligjore që t’i bëjnë këto. Unë ju thashë: ju duket normale juve që një njeri t’i japë një personi 50% të kompanisë së tij dhe, ndërkohë që ajo kompani ka miliona euro xhiro vjetore, ta shesë për 450 euro? Mua nuk më duket normale. Ngrihet një alarm, aq më tepër kur personi që e ka blerë është aktualisht në hetim.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2025-11-12-6.u110" ana="#chair" who="#AL_PERS_BledarÇuçi">
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg333">Zoti Balliu, e kuptuam dhe besoj se edhe ministri e dha qartë përgjigjen, se ku qëndron ajo.</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg334">Sigurisht, keni të drejtën ta çoni ku të doni, por, nëse ky Komision do sqarime më të imëta, specifike për këtë gjë, mund të lëmë një seancë dëgjimore vetëm për industrinë e mbrojtjes që ka krijuar Ministria e Mbrojtjes. Mund ta bëjmë këtë gjë në një kohë kur ta shikojmë të arsyeshme, për të marrë të gjitha shpjegimet e duhura, edhe ligjore, edhe teknike, edhe strategjike, të gjitha çfarë të doni, ku mund të flasim në lidhje me këtë gjë.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg335">Sa i takon buxhetit, sot besoj se ishim plotësisht shterues në të gjithë komponentët e tij.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg336">Falënderojmë edhe një herë zotin Ministër për këtë buxhet ambicioz dhe për kapërcimin e 2%-shit të GDP-së, sepse në vlerë absolute është absolutisht buxheti më i lartë i Ministrisë së Mbrojtjes, si vend anëtar i NATO-s, kjo vlen për t’u theksuar.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg337">Ju faleminderit!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg338">Mbledhja tjetër do të jetë nesër në orën 10:00.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg339">Falënderojmë edhe opozitën që na sqaroi disa aspekte më në detaje në lidhje me buxhetin.</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg340">Këtu mbyllet mbledhja.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg118">Për Komisionerin e ri të Antidiskriminimit. Do të jenë dëgjesa me kandidatët për Komisionerin e ri të Antidiskriminimit.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg119">Stafit të Komisionit i kemi kërkuar raportimet e dy ministrive, që do të vijnë këtu për çështje të buxhetit: Ministria e Shëndetësisë dhe Ministria e Drejtësisë. Ne duam standardin e përfaqësimit të ministrit, sepse është fjala për buxhetin.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg120">Zonja Luarasi do të na ndihmojë me institucionet, stafi i Kuvendit do të diskutojë me kabinetet, ndërsa ne, të paktën ne përfaqësuesit e opozitës, do të insistojmë që këtu të vijnë ministrat. Nuk ka përgjegjësi më të madhe se programi i qeverisë dhe buxheti.</seg>
+          <seg xml:id="ParlaMint-AL_2025-11-12-6.seg121">Faleminderit!</seg>
           <note type="comment">MBYLLET MBLEDHJA</note>
         </u>
       </div>

@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-12-02-2" xml:lang="sq" ana="#parla.sitting #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-12-02-2" xml:lang="sq" ana="#parla.committee.standing #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2025-12-02</title>
-        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2025-12-02</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Çështjet Ligjore dhe Administratën Publike, 2025-12-02</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Legal Affairs and Public Administration, 2025-12-02</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_CLAP" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -192,13 +192,13 @@
         <u xml:id="ParlaMint-AL_2025-12-02-2.u15" ana="#regular" who="#AL_PERS_ErjonaIsmaili">
           <seg xml:id="ParlaMint-AL_2025-12-02-2.seg80">deputete nismëtare</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-02-2.u16" ana="#regular" who="#AL_PERS_AdelaTagani">
+        <u xml:id="ParlaMint-AL_2025-12-02-2.u16" ana="#guest" who="#AL_PERS_AdelaTagani">
           <seg xml:id="ParlaMint-AL_2025-12-02-2.seg81">inspektore në ILDKPKI</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-02-2.u17" ana="#regular" who="#AL_PERS_MajlindaThomaj">
+        <u xml:id="ParlaMint-AL_2025-12-02-2.u17" ana="#guest" who="#AL_PERS_MajlindaThomaj">
           <seg xml:id="ParlaMint-AL_2025-12-02-2.seg82">inspektore në ILDKPKI</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-02-2.u18" ana="#regular" who="#AL_PERS_FloraBeqiraj">
+        <u xml:id="ParlaMint-AL_2025-12-02-2.u18" ana="#guest" who="#AL_PERS_FloraBeqiraj">
           <seg xml:id="ParlaMint-AL_2025-12-02-2.seg83">inspektore në ILDKPKI</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-12-02-2.u19" ana="#chair" who="#AL_PERS_UlsiManja">
@@ -326,7 +326,7 @@
           <seg xml:id="ParlaMint-AL_2025-12-02-2.seg170">Lidhur me sa tha relatori, edhe për pyetjen që shtroi relatori, ka ndonjë koment nga ILDKPKI-ja në lidhje me projektligjin në tërësi? Sepse, që të jemi të qartë, unë sot kam kërkuar, dhe gjatë të gjitha seancave, këtu do të duhet të jetë prezente Inspektoria e Lartë e Kontrollit dhe Deklarimit të Pasurive, por edhe ata që janë marrë me projektligjin. Formalizimi i nismës ka qenë nga deputetet, koleget tona Aulona Bylykbashi dhe Erjona Ismaili, por drafti që ne kemi hedhur sot për diskutim në këtë komision është drafti që është punuar nga ILDKPKI-ja me ekspertët dhe stafin e vet. Pra, ju jeni dhe organi përgjegjës që mbikëqyrni ligjin ekzistues të konfliktit të interesit, por edhe draftin e ri për të cilin ne sapo kemi hapur diskutimin këtu. Keni një opinion për draftin e projektligjit?</seg>
           <seg xml:id="ParlaMint-AL_2025-12-02-2.seg171">Ju lutem, prezantohuni!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-02-2.u36" ana="#regular" who="#AL_PERS_AdelaTagani">
+        <u xml:id="ParlaMint-AL_2025-12-02-2.u36" ana="#guest" who="#AL_PERS_AdelaTagani">
           <seg xml:id="ParlaMint-AL_2025-12-02-2.seg172">Përshëndetje!</seg>
           <seg xml:id="ParlaMint-AL_2025-12-02-2.seg173">Unë jam Adela Tagani, inspektore.</seg>
           <seg xml:id="ParlaMint-AL_2025-12-02-2.seg174">Në fakt, siç po e shikoni, ky është varianti i draftit të fundit që po punohet, por për disa muaj janë punuar disa drafte. Realisht kemi bërë komente për të gjitha draftet, por, fatmirësisht, ky është i fundit. Në fakt, ka akoma punë për t’u bërë nga ana jonë në lidhje me rekomandimet e fundit të Këshillit të Europës në këtë draft, por parimisht, patjetër që ligjit të konfliktit të interesit i kishte ardhur koha të rishikohej apo të bëhej një ligji ri. Gjithsesi, konflikti i interesit ai është.</seg>
@@ -402,7 +402,7 @@
           <seg xml:id="ParlaMint-AL_2025-12-02-2.seg216">Faleminderit, zonja Bylykbashi!</seg>
           <seg xml:id="ParlaMint-AL_2025-12-02-2.seg217">Një përgjigje nga ILDKPKI-ja.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-02-2.u45" ana="#regular" who="#AL_PERS_AdelaTagani">
+        <u xml:id="ParlaMint-AL_2025-12-02-2.u45" ana="#guest" who="#AL_PERS_AdelaTagani">
           <seg xml:id="ParlaMint-AL_2025-12-02-2.seg218">Jo, vetëm për të bërë një sqarim në lidhje këtë.</seg>
           <seg xml:id="ParlaMint-AL_2025-12-02-2.seg219">Dua të sqaroj konceptin e përkufizimeve që bën ligji për sa i përket zyrtarit publik, ku janë parashikuar zyrtari publik deklarues dhe zyrtari publik jodeklarues. Për zyrtarin publik deklarues është e qartë që mbart një detyrim. Të gjithë zyrtarët, që, në bazë të ligjit nr. 9049, bëjnë deklarimin e tyre para fillimit të detyrës, periodik vjetor dhe pas largimit nga funksioni, kufizimet dhe kontrolli që bën ILDKPKI-ja është për sa i përket konfliktit të tyre të vazhdueshëm, që kanë kufizimet ose ndalimet që i parashikon vetë ligji. Kurse për zyrtarët publikë jodeklarues janë ata zyrtarë, që nuk mbartin detyrimin për deklarim, në bazë të ligjit nr. 9049, por mbartin detyrimin për të deklaruar interesat privatë, sipas formularit për deklarimin e interesave pranë njësisë përgjegjëse të autoritetit përgjegjës ku punojnë. Ky formular është një formular që është për konfliktin e vazhdueshëm dhe për konfliktin rast pas rasti. Konflikti rast pas rasti është vetëm në ato raste kur kemi të bëjmë me vendimmarrjen e zyrtarit në ndonjë komision të posaçëm, siç mund të jetë në Komisionin e Vlerësimit të Ofertave apo në njësitë e prokurimit, kur ka konflikt interesi në rastin e prokurimeve, por formulari plotësohet çdo vit nga zyrtari...</seg>
           <vocal type="interruption">
@@ -419,7 +419,7 @@
           <seg xml:id="ParlaMint-AL_2025-12-02-2.seg223">Formulari është vjetor i konfliktit të interesit. Deklarimin e pasurisë e kuptova unë, kategoria e deklarimit të pasurisë është të tjetër gjë.</seg>
           <seg xml:id="ParlaMint-AL_2025-12-02-2.seg224">Populli i thjeshtë, më fal se, po flas me terma, njeriu i thjeshtë, punonjësi i thjeshtë i administratës shtetërore, që merr një rrogë publike, se kështu është, pra një specialist, a ka detyrimin të plotësojë një formular vjetor të konfliktit, pra të deklarimit të interesave privatë, që potencialisht mund të çojnë në konflikt interesi, po, apo jo?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-02-2.u47" ana="#regular" who="#AL_PERS_AdelaTagani">
+        <u xml:id="ParlaMint-AL_2025-12-02-2.u47" ana="#guest" who="#AL_PERS_AdelaTagani">
           <seg xml:id="ParlaMint-AL_2025-12-02-2.seg225">Aktualisht ligji e ka që çdo zyrtar me marrjen e fillimit të detyrës brenda 30 ditësh, duhet të deklarojë interesat e tij privatë pranë njësisë përgjegjëse ku ai punon. Flasim për zyrtarët jodeklarues, sepse deklaruesit i hoqëm mënjanë. Pra, brenda 30 ditëve dhe, sa herë që ai ka ndryshime të këtyre interesave privatë, duhet përsëri t’i deklarojë. Kur ka ndryshim...</seg>
           <vocal type="interruption">
             <desc>Ndërhyrje pa mikrofon.</desc>
@@ -435,14 +435,14 @@
         <u xml:id="ParlaMint-AL_2025-12-02-2.u49" ana="#chair" who="#AL_PERS_UlsiManja">
           <seg xml:id="ParlaMint-AL_2025-12-02-2.seg228">Po.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-02-2.u50" ana="#regular" who="#AL_PERS_AdelaTagani">
+        <u xml:id="ParlaMint-AL_2025-12-02-2.u50" ana="#guest" who="#AL_PERS_AdelaTagani">
           <seg xml:id="ParlaMint-AL_2025-12-02-2.seg229">E reja që duhet të synojmë nëpërmjet këtij projektligji, është fuqizimi i rolit aktiv të njësive përgjegjëse që funksionojnë pranë administratës publike.</seg>
           <seg xml:id="ParlaMint-AL_2025-12-02-2.seg230">Për sa i përket përbërjes së njësive, për të rritur kompetencat e këtyre, është edhe krijimi i një regjistri, i cili do të administrohet... Pra, si do bëhet regjistri, do të jetë regjistër lokal apo në nivel qendror, për t’u administruar rast pas rasti që ti të kontrollosh interesat privatë të këtyre zyrtarëve?</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-12-02-2.u51" ana="#regular" who="#AL_PERS_UliManja">
           <seg xml:id="ParlaMint-AL_2025-12-02-2.seg231">Më fal, se prezantimin në parim kemi. Me sa po e kuptoj unë, ju kërkoni të spostoni një pjesë përgjegjësie nga ILDKPKI-ja sot, si njësi qendrore përgjegjëse, që nuk mund ta monitoroni dhe ta mbikëqyrni vazhdimisht konfliktin periodik të interesit, në njësitë e brendshme të çdo institucioni. Nuk po flas për interesat vjetorë. Pra, kërkoni ta ndani këtë gjë. Ata të jenë mbikëqyrësit e konfliktit periodik të interesit.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-02-2.u52" ana="#regular" who="#AL_PERS_AdelaTagani">
+        <u xml:id="ParlaMint-AL_2025-12-02-2.u52" ana="#guest" who="#AL_PERS_AdelaTagani">
           <seg xml:id="ParlaMint-AL_2025-12-02-2.seg232">Gjithmonë flasim se njësia është ajo që bie në kontakt drejtpërdrejt me një vendimmarrje që kryhet aty për aty. Jo se duam që ta ndajmë, sepse ne jemi në bashkëpunim dhe autoritet qendror edhe për ato. Domethënë, njësia edhe për ato raste kur do ta zhvillojë vetë hetimin administrativ për sa i përket vendimmarrjes, duhet të konsultohet me Inspektoratin.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-12-02-2.u53" ana="#chair" who="#AL_PERS_UlsiManja">
@@ -488,7 +488,7 @@
           <seg xml:id="ParlaMint-AL_2025-12-02-2.seg257">Thatë qëparë se keni punuar mbi disa drafte, unë dua të di, ju, si institucion, me çfarë drafti keni punuar? M’i lini mënjanë këto punët e drafteve të tjera!</seg>
           <seg xml:id="ParlaMint-AL_2025-12-02-2.seg258">Drafti për ILDKPKI-në është drafti i fundit, thatë ju, mbi të cilin ju keni punuar, por keni dhënë komente dhe sugjerime edhe për drafte të tjera, unë dua të rri te ky draft. Kur ka nisur puna reale e institucionit tuaj, për të pasur një projektligj të ri për konfliktin e interesit, vetëm këtë dua të di? Pra, kur lindi nevoja te ju?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-02-2.u60" ana="#regular" who="#AL_PERS_AdelaTagani">
+        <u xml:id="ParlaMint-AL_2025-12-02-2.u60" ana="#guest" who="#AL_PERS_AdelaTagani">
           <seg xml:id="ParlaMint-AL_2025-12-02-2.seg259">Siç e tha edhe parafolësja, në vitin 2021 ka qenë projektligji i parë, që është depozituar në Komisionin e Ligjeve.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-12-02-2.u61" ana="#chair" who="#AL_PERS_UlsiManja">
@@ -544,7 +544,7 @@
           <seg xml:id="ParlaMint-AL_2025-12-02-2.seg283">Buka dhe nderi nuk përmenden.</seg>
           <seg xml:id="ParlaMint-AL_2025-12-02-2.seg284">Po, zonja Tagani.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-02-2.u72" ana="#regular" who="#AL_PERS_AdelaTagani">
+        <u xml:id="ParlaMint-AL_2025-12-02-2.u72" ana="#guest" who="#AL_PERS_AdelaTagani">
           <seg xml:id="ParlaMint-AL_2025-12-02-2.seg285">Gjithsesi, edhe në ligj është parashikuar që me akt nënligjor nga inspektorati do të dalë edhe vlera e dhuratës apo kushtet e tjera të marrjes apo dhënies së dhuratave.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-12-02-2.u73" ana="#chair" who="#AL_PERS_UlsiManja">
@@ -685,7 +685,7 @@
           </vocal>
           <seg xml:id="ParlaMint-AL_2025-12-02-2.seg369">Bëji të dyja bashkë, sepse bashkë i bëjmë gjithmonë.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-02-2.u85" ana="#regular" who="#AL_PERS_FloraBeqiraj">
+        <u xml:id="ParlaMint-AL_2025-12-02-2.u85" ana="#guest" who="#AL_PERS_FloraBeqiraj">
           <seg xml:id="ParlaMint-AL_2025-12-02-2.seg370">Unë e ceka edhe më parë, sapo filluam këtë si seancë, këtë ligj, që ndoshta i erdhi koha, sepse kishte 20 vjet si ligj. Kanë ndryshuar në drejtim të lehtësimit për zyrtarët ca masa, në drejtim të forcimit ca masa të tjera, në mënyrë që të ishim në bashkërendim me ndërkombëtarët, me Këshillin e Europës, me sugjerimet dhe rekomandimet e tyre, sepse, nëse do të ishte një ligj i parregulluar në kohë, i bie që do të ishte i vjetër si ligj. Edhe krijimi i institucioneve të reja të drejtësisë bëri që edhe ata të kenë pikën e apo nenin e vet. Edhe sugjerimi që na është dhënë neve për ndarjen e zyrtarëve deklarues për të qenë më gjithëpërfshirës në ligj pjesa e vetëdeklarimit të tyre të interesave privatë pranë institucioneve, bëri që të dalim me një ligj të ri dhe jo të arnojmë ligjin e vjetër.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-12-02-2.u86" ana="#regular" who="#AL_PERS_GentStrazimiri">
@@ -697,7 +697,7 @@
           <seg xml:id="ParlaMint-AL_2025-12-02-2.seg373">Dakord.</seg>
           <seg xml:id="ParlaMint-AL_2025-12-02-2.seg374">Në eksperiencën që unë kam si ligjvënës dhe si ish-anëtar i ekzekutivit, sa herë përfshihen ekspertiza, ku merr një copë këtu, një copë atje, kjo është më arnë se çdo arnë tjetër që i bëhet ligjit, duke e pasuruar një ligj që kemi pasur. Secili prej vendeve, që miraton një legjislacion, ka disa probleme shumë specifike të veta dhe i përshtatet atyre, ku Suedia ka të vetat, Gjermania ka të vetat, Anglia ka të vetat dhe Franca ka të vetat. Pra, në qoftë se ne marrim nga një prej secilit prej këtyre vendeve vetëm për faktin që t’ju bëjmë qejfin, ne s’jemi në asnjë pikëpamje si këto vende. Kjo ndodh dhe është sëmundje e kësaj administrate shqiptare që merr elemente t’u bëjë qejfin të gjithëve, t’u bëjmë të gjithëve nga një qokë dhe në fund fare nxjerrim ligje komplekse, të pazbatueshme për realitetin shqiptar, sepse nuk lidhen me realitetin shqiptar. Dhe çfarë nxjerrim si përfundim?! Një ligj që ka ardhur bazuar në realitetin shqiptar, në propozimet që ju keni bërë dhe që është pasuruar vazhdimisht, quhet i vjetruar. Unë kuptova që, në përpjekje për të unifikuar, për të bërë një harmonizim më të mirë të mekanizmave, këtu ka një çharmonizim dhe një paqartësi shumë herë më të madhe. A është ky ndikim që na sjell këtë kakofoni nga neni në nen?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-12-02-2.u87" ana="#regular" who="#AL_PERS_FloraBeqiraj">
+        <u xml:id="ParlaMint-AL_2025-12-02-2.u87" ana="#guest" who="#AL_PERS_FloraBeqiraj">
           <seg xml:id="ParlaMint-AL_2025-12-02-2.seg375">Nuk mendoj se është kështu siç thoni ju, sepse ky ligj ka pasur përkushtimin e shumë aktorëve dhe faktorëve që kanë punuar për të. Vërtet mund të ketë ndonjë përplasje diku midis neneve, por nuk është se kemi arritur në përfundim. Unë që në fillim thashë që akoma janë pa u shqyrtuar deri në fund rekomandimet e draftit të dytë, që është parë nga Këshilli i Europës, pritet nga Bashkimi Europian apo nuk e di kush tjetër. Kështu që, nuk është një variant përfundimtar i mundshëm, por në tërësinë e tij ligji ka ecur, ka evoluuar, në krahasim me atë që ishte. Nuk është në të keqen e zyrtarëve, por ka synuar që të përcaktojë kufijtë që gjithkush të dijë ku i ka kufijtë e vet, sepse është më e lehtë për t’u zbatuar.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-12-02-2.u88" ana="#regular" who="#AL_PERS_DamianGjiknuri">

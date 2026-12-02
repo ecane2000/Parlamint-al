@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2026-01-21-8" xml:lang="sq" ana="#parla.sitting #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2026-01-21-8" xml:lang="sq" ana="#parla.committee.standing #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2026-01-21</title>
-        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2026-01-21</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Bujqësinë, Ushqimin dhe Zhvillimin Rural, 2026-01-21</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Agriculture, Food and Rural Development, 2026-01-21</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_BUZH" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -21,10 +21,10 @@
         <edition>5.0</edition>
       </editionStmt>
       <extent>
-        <measure unit="speeches" quantity="9" xml:lang="sq">9 fjalime</measure>
-        <measure unit="speeches" quantity="9" xml:lang="en">9 speeches</measure>
-        <measure unit="words" quantity="2116" xml:lang="sq">2116 fjalë</measure>
-        <measure unit="words" quantity="2116" xml:lang="en">2116 words</measure>
+        <measure unit="speeches" quantity="19" xml:lang="sq">19 fjalime</measure>
+        <measure unit="speeches" quantity="19" xml:lang="en">19 speeches</measure>
+        <measure unit="words" quantity="2286" xml:lang="sq">2286 fjalë</measure>
+        <measure unit="words" quantity="2286" xml:lang="en">2286 words</measure>
       </extent>
       <publicationStmt>
         <publisher>Kuvendi i Shqipërisë; CLARIN ERIC</publisher>
@@ -39,7 +39,7 @@
       <sourceDesc>
         <bibl>
           <title type="main" xml:lang="sq">Procesverbal i Kuvendit të Shqipërisë</title>
-          <idno type="URI">https://kuvendiwebfiles.blob.core.windows.net/webfiles/202609171312069288Procesverbal N.komision Audit - 21.1. 2026.pdf</idno>
+          <idno type="URI">https://kuvendiwebfiles.blob.core.windows.net/webfiles/202610091126051916Procesverbal datë 21.1.2026%2C ora 13%3B00.pdf</idno>
           <date when="2026-01-21">2026-01-21</date>
         </bibl>
       </sourceDesc>
@@ -54,9 +54,9 @@
           <tagUsage gi="text" occurs="1" />
           <tagUsage gi="body" occurs="1" />
           <tagUsage gi="div" occurs="1" />
-          <tagUsage gi="note" occurs="1" />
-          <tagUsage gi="u" occurs="9" />
-          <tagUsage gi="seg" occurs="43" />
+          <tagUsage gi="u" occurs="19" />
+          <tagUsage gi="seg" occurs="71" />
+          <tagUsage gi="vocal" occurs="6" />
         </namespace>
       </tagsDecl>
     </encodingDesc>
@@ -81,67 +81,132 @@
   <text ana="#reference">
     <body>
       <div type="debateSection">
-        <u xml:id="ParlaMint-AL_2026-01-21-8.u1" ana="#regular" who="#AL_PERS_GazpërGjeluci">
-          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg1">përfaqësues i NDI-t</seg>
+        <u xml:id="ParlaMint-AL_2026-01-21-8.u1" ana="#chair" who="#AL_PERS_BlendiKlosi">
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg1">Mirëdita, të nderuar kolegë!</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg2">Fillojmë mbledhjen e komisionit, me rendin e ditës si vijon: miratimi i procesverbaleve të datave 28.10.2025, 3.11.2025, 10.11.2025 dhe 11.11.2025; miratimi i kalendarit të punimeve të komisionit për periudhën 19 janar-6 shkurt 2026, si dhe projektligji “Për aderimin e Republikës së Shqipërisë në traktatin për pronësinë intelektuale, burimet gjenetike dhe njohuritë tradicionale të lidhura me to, bërë në Gjenevë, më 24 maj 2024”. Komisioni ynë është komision për dhënie mendimi. Relator është kolegu Saimir Hasalla.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg3">Për të paraqitur ligjin përkatës dhe për ta mbrojtur atë në emër të qeverisë, nga Ministria e Ekonomisë dhe Inovacionit kemi prezentë zotin Martin Kajo, zëvendësministër, zonjën Rudina Bollano, drejtore e Përgjithshme e DPPI-së, dhe zotin Darian Suli, përgjegjës i Sektori dhe i Pritjes së Informacionit në DPPI.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg4">Fillojmë me miratimin e procesverbale.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg5">A keni ndonjë vërejtje, kolegë?</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg6">Kalojmë në votim.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg7">Të gjithë janë dakord.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg8">Sa i takon kalendarit të punimeve të komisionit për periudhën 19 janar-6 shkurt 2026, do të jetë një periudhë intensive për të gjithë Parlamentin dhe për shumë komisionet, ku edhe komisioni ynë është i përfshirë në disa projektakte për dhënie mendimi, ku, natyrisht, prioritet të jashtëzakonshëm do të ketë miratimi i ligjeve që përbëjnë agjendën tonë të përafrimit me Bashkimin Europian.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg9">Kush është dakord me kalendarin? Kundër? Nuk ka. Abstenim? Nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg10">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg11">Kalojmë te projektligji “Për aderimin e Republikës së Shqipërisë në traktatin për pronësinë intelektuale, burimet gjenetike dhe njohuritë tradicionale të lidhura me to, bërë në Gjenevë, më 24 maj 2024”.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg12">Fjala për ju, zoti zëvendësministër.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-01-21-8.u2" ana="#regular" who="#AL_PERS_VildanPlepi">
-          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg2">përfaqësues i NDI-t HAPET MBPEDHJA</seg>
+        <u xml:id="ParlaMint-AL_2026-01-21-8.u2" ana="#regular" who="#AL_PERS_MartinKajo">
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg13">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg14">I nderuar zoti kryetar,</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg15">Të nderuar anëtarë të komisionit,</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg16">Sot paraqesim për shqyrtim projektligjin “Për aderimin e Republikës së Shqipërisë në traktatin për pronësinë intelektuale, burimet gjenetike dhe njohuritë tradicionale, bërë në Gjenevë, më 24 maj të vitit 2024”. Projektligji që propozojmë është një akt me domethënie të drejtpërdrejtë për mënyrën se si një shtet modern mbron pasuritë e veta natyrore, kulturore dhe njohuritë tradicionale, në një ekonomi globale, e cila po mbështetet gjithnjë e më shumë tek inovacioni, kërkimi shkencor dhe pronësia intelektuale. Traktati që po diskutojmë sot, adreson një problem real dhe të njohur të sistemit ndërkombëtar të patentave, rastet kur janë dhënë patenta për shpikje që bazohen në burime gjenetike ose në njohuri tradicionale pa transparencë në biologjinë e këtyre burimeve dhe pa njohje të kontributit të komuniteteve ose vendeve burimore. Ky është një debat që ka zgjatur për më shumë se dy dekada në nivel ndërkombëtar dhe ka përfunduar me konsensus në Organizatën Botërore të Pronësisë Intelektuale.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg17">Vetë fakti që ky traktat u miratua me konsensus, tregon rëndësinë dhe balancën që ai synon të vendosë mes inovacionit dhe mbrojtjes së burimeve. Traktati vendos një kërkesë deklarimi në aplikimet për patentë, kur shpikjet pretendohen se bazohen në burime gjenetike ose në njohuri tradicionale të lidhura me to. Traktati nuk ndalon patentat, nuk pengon kërkimin shkencor, nuk penalizon inovacionin apo biznesin, përkundrazi, rrit cilësinë, besueshmërinë dhe ndershmërinë e sistemit të pronësisë intelektuale. Ai synon të shmangë dhënien e patentave për shpikje, që në thelb nuk janë as të reja dhe as relativisht inovative, por janë ripërdorime ose riinterpretim i njohurive ekzistuese tradicionale apo i burimeve biologjike të njohura prej kohësh.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg18">Për Shqipërinë ky aderim ka një rëndësi të veçantë. Ne jemi një vend me biodiversitet të pasur, me tradita bujqësore, mjekësore dhe kulturore të trashëguara ndër breza, me njohuri lokale, që janë përdorur dhe ruajtur nga komunitetet për dekada, madje edhe për shekuj. Ky traktat na ndihmon që këto pasuri të mos përvetësohet padrejtësisht, por të jenë pjesë e një sistemi të drejtë dhe ndërkombëtar, ku transparenca dhe njohja e origjinës janë parimet themelore.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg19">Nga ana tjetër, aderimi i Shqipërisë në këtë traktat e forcon më tej sistemin tonë të pronësisë intelektuale, rrit besueshmërinë e tij dhe e vendos vendin tonë në të njëjtin nivel standardesh me vendet që kanë sisteme të konsoliduara të mbrojtjes së inovacionit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg20">Aderimi në këtë traktat nuk krijon detyrime financiare për buxhetin e shtetit, nuk cenon sovranitetin ligjor të Republikës së Shqipërisë dhe zbatohet përmes institucioneve ekzistuese të pronësisë industriale, pa pasur nevojë për struktura të reja apo kosto shtesë administrative. Në të njëjtën kohë, ai vendos standarde më të qarta dhe më të përgjithshme në sistemin e patentave, duke sjellë përfitime konkrete, si: detyrimin për shpalljen e origjinës së burimeve gjenetike në aplikimet për patentë; rritjen e kujdesit ligjor para patentimit, përmes dokumentimit të përdorimit të materialeve biologjike dhe njohurive tradicionale; forcimin e marrëdhënieve të besimit ndërmjet subjekteve private dhe vendeve apo komuniteteve burimore, si dhe krijimin e një klime më të qëndrueshme dhe më të besueshme për investimet afatgjata në kërkim, inovacion dhe zhvillim.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg21">Për këtë arsye propozohet miratimi i këtij projektligji.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg22">Faleminderit!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-01-21-8.u3" ana="#chair" who="#AL_PERS_IgliCara">
-          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg3">Atëherë, mirëdita të nderuar kolegë deputetë!</seg>
-          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg4">E deklaroj të hapur mbledhjen e parë të Nënkomisionit për Auditimin e Sektorit Publik.</seg>
-          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg5">Është kënaqësi dhe njëkohësisht përgjegjësi e veçantë të kem drejtimin e këtij Nënkomisioni, i cili është ngritur me vendimin nr. 104/2025 të Kuvendit të Shqipërisë, si më poshtë vijon:</seg>
-          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg6">Igli Cara, kryetar, Antoneta Dhima, nënkryetare, Ermal Elezi, Lediana Aliolli, Zamira Sinaj, Elda Hoti, Besart Xhaferi, Saimir Hasalla dhe Adi Qose, anëtarë, kurse anëtarë zëvendësues janë Xhelal Mziu dhe Onid Bejleri.</seg>
-          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg7">Me këtë rast dua t’ju uroj suksese të gjithëve për këtë detyrë, gjithashtu të shpreh besimin tim që, pavarësisht pozicionimit politik që kemi, do të bëjmë më të mirën në këtë Nënkomision.</seg>
-          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg8">Gjatë këtij mandati puna e Nënkomisionit do të përqendrohet në përmbushjen e detyrimeve të parashikuara në rregulloren e miratuar dhe në vijimin e linjës së konsoliduar të punës së mëparshme të tij. Gjithashtu, dua të shpreh mirënjohje dhe të falënderoj në mënyrë të veçantë anëtarët e Nënkomisionit të kaluar, kryetaren, zonjën Emilja Koliqi, zëvendëskryetaren, zonjën Enslemvera Zake, në mënyrë të veçantë edhe asistencën e NDI-t, me përfaqësuese zonjën Ana Kovacevic, gjithashtu Gazpër Gjelucin dhe Vildan Plepin, që dhe sot janë të pranishëm në këtë hapje. Faleminderit!</seg>
-          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg9">Pavarësisht kohëzgjatjes së shkurtër të këtij Nënkomisioni, funksionimi i tij u konsiderua i dobishëm dhe efikas në raportet ndërkombëtare, përfshirë raportin e Komisionit Europian dhe vlerësimet e SIGMA-s dhe OECD-së. Këto dokumente nënvizojnë rëndësinë e strukturuar dhe të vazhdueshme të mbikëqyrjes parlamentare në financat publike, si dhe kontributin e drejtpërdrejtë të Nënkomisionit në këtë proces. Një komponent i rëndësishëm është monitorimi i zbatimit të rekomandimeve të lëna nga Nënkomisioni i legjislaturës së kaluar.</seg>
-          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg10">Paralelisht, Nënkomisioni do të ushtrojë funksionet e veta përmes shqyrtimit të raporteve të Kontrollit të Lartë të Shtetit në të gjitha format e auditimeve që ai kryen, ndjekjes së zbatimit të rekomandimeve të auditimeve të KLSH-së dhe kërkesës për masa korrigjuese aty ku identifikohen vonesa apo mospërmbushje, shqyrtimit të buxhetit të vetë KLSH-së dhe të procesit të auditimit të llogarive vjetore, zhvillimit të vizitave monitoruese pranë institucioneve të audituara kur kjo konsiderohet e nevojshme për të plotësuar analizën e Nënkomisionit.</seg>
-          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg11">Gjithashtu, në këtë moment duhet të theksoj se një nga pikat kryesore, që është edhe në vendimin e Kuvendit, është edhe monitorimi i zbatimit të buxhetit të shtetit gjatë vitit buxhetor dhe vlerësimit të treguesve të programeve buxhetore. Kjo është një pikë që, në fakt, pas diskutimeve paraprake që bëmë, por edhe takimeve që patëm me ekspertë të fushës dhe të NDI-t, mendojmë se ndoshta do të analizohet përsëri, sepse mund t’i ngelet përsëri Komisionit të Ekonomisë dhe jo Nënkomisionit. Gjithsesi, do ta vendosim në vazhdim. Gjithashtu, pa ndërhyrë në mënyrë absolute në integritetin e Kontrollit të Lartë të Shtetit, mendoj se Nënkomisioni mund të sugjerojë drejtime dhe objektiva për t’u audituar nga KLSH-ja në vitet në vazhdim. Gjithashtu, e theksoj përsëri, pa ndërhyrë në integritetin institucional të Kontrollit të Lartë të Shtetit, Nënkomisioni mund të sugjerojë drejtime dhe objektiva për t’u audituar nga Komisioni, duke synuar një orientim të fokusit të punës audituese, në mënyrë që njësitë e qeverisjes vendore të mos auditohen në mënyra të njëtrajtshme dhe të shpeshta çdo vit, por të rritet pesha e auditimeve ndaj shoqërive aksionare shtetërore dhe njësive qendrore që administrojnë fonde të konsiderueshme buxhetore dhe kanë ndikim të drejtpërdrejtë në buxhetin e shtetit dhe në mirëqenien e qytetarëve.</seg>
-          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg12">Në mbledhjet vijuese do të kemi të pranishëm edhe përfaqësuesit e Kontrollit të Lartë të Shtetit, në mënyrë që të mundësohet përzgjedhja e raporteve të veçanta të auditimit që Nënkomisioni do të marrë në shqyrtim. Kjo do të garantojë një proces të koordinuar dhe të strukturuar, në përputhje me detyrimet e Nënkomisionit dhe me praktikat e mira të mbikëqyrjes parlamentare. Puna e Nënkomisionit do të zhvillohet në bashkëpunim të rregullt me KLSH-në, duke respektuar (e përsëris) pavarësinë institucionale dhe kufijtë e qartë të kompetencave të përcaktuara me ligj.</seg>
-          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg13">Qëllimi ynë është të sigurojmë një mbikëqyrje të rregullt, të dokumentuar dhe të matshme, në përputhje me standardet që kërkohen, si në nivel të brendshëm, ashtu edhe në vlerësimet ndërkombëtare. Duke i falënderuar paraprakisht të gjithë anëtarët e institucionit që do të bashkëpunojnë me Nënkomisionin gjatë këtij mandati, shpreh gatishmërinë për të zhvilluar një proces pune të qartë, të sistemuar dhe të orientuar drejt përmbushjes së detyrimeve që burojnë nga vendimi i Kuvendit dhe Rregullorja përkatëse.</seg>
-          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg14">Paraprakisht, ju uroj punë të mbarë dhe suksese!</seg>
-          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg15">Gjithashtu, tani dua të ndaj me ju faktin që me Antonetën dhe me specialistët biseduam pak më parë dhe mendoj se do të ndjekim disa hapa. Pikë së pari, vendosëm të lëmë takimin e radhës dhe t’ju përcjellim rregulloren e këtij Nënkomisioni, që edhe ju të keni mundësinë të jepni mendimin tuaj, nëse keni ndonjë korrigjim për këtë rregullore, e cila do të jetë baza e punës sonë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg16">Pra, do t’jua përcjellim pak më vonë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg17">Si pikë e dytë e rendit të ditës është edhe raporti, të cilin Antoneta do të na e pasqyrojë tani dhe, pasi të mbarojë me raportin e vitit 2025, do të kalojë edhe në 3 pika të tjera sa i përket programit.</seg>
-          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg18">Po, Ermal.</seg>
+        <u xml:id="ParlaMint-AL_2026-01-21-8.u3" ana="#chair" who="#AL_PERS_BlendiKlosi">
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg23">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg24">Fjalën e ka kolegu Saimir Hasalla.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-01-21-8.u4" ana="#regular" who="#AL_PERS_ErmalElezi">
-          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg19">Unë dua t’ju falënderoj dhe t’ju uroj juve, kryetar, për drejtimin e këtij Nënkomisioni, dhe të gjithë kolegët anëtarë. Uroj që ky të na shërbejë si një forum ku do të prevalojë një vullnet i mirë bashkëpunimi midis mazhorancës dhe opozitës, edhe për shkak të rolit që merr në këtë Nënkomision. Besoj shumë te fjalët tuaja, që puna jonë të bazohet profesionalisht tek evidencat, te raportet dhe te standardet e Bashkimit Europian. Dua thjesht të nënvizoj edhe një herë që për këtë pjesë gjendem në të njëjtën hapje dhe në të njëjtën qasje që ju shihni, kështu që faleminderit dhe na priftë e mbara!</seg>
+        <u xml:id="ParlaMint-AL_2026-01-21-8.u4" ana="#regular" who="#AL_PERS_SaimirHasalla">
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg25">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg26">Ky projektligj ka për qëllim aderimin e Republikës së Shqipërisë në traktatin për pronësinë intelektuale, burimet gjenetike dhe njohuritë tradicionale të lidhura me to, i cili trajton mbrojtjen e pronësisë intelektuale lidhur me burimet gjenetike dhe njohuritë tradicionale të lidhura me këto burime. Qëllimi i këtij traktati është të përmirësojë efikasitetin, transparencën dhe cilësinë e sistemit të patentave, në mënyrë që aplikimet për patenta, që lidhen me burimet gjenetike dhe njohuritë tradicionale, të trajtohen në mënyrë të drejtë e të përgjegjshme, si dhe të parandalojë dhënien e patentave në mënyrë të gabuar për shpikje që nuk janë as të reja dhe as inovative, për shkak të mungesës së njohjes dhe keqinterpretimit të informacionit tradicional apo të burimeve gjenetike ekzistuese.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg27">Zoti zëvendësministër ishte shumë shterues në fjalën e tij, ndaj nuk po hyj në çështje teknike të këtij projektligji. I ftoj kolegët, duke marrë parasysh edhe rëndësinë e këtij aderimi, ta votojnë atë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg28">Faleminderit!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-01-21-8.u5" ana="#chair" who="#AL_PERS_IgliCara">
-          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg20">Faleminderit, Ermal, për fjalët dhe për vlerësimet! Jam i sigurt që do të shkojmë në rrugën e duhur.</seg>
-          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg21">Antoneta, fjala është për ju.</seg>
+        <u xml:id="ParlaMint-AL_2026-01-21-8.u5" ana="#chair" who="#AL_PERS_BlendiKlosi">
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg29">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg30">Kalojmë te pyetjet për zëvendësministrin.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg31">Në fakt, nëse kolegët nuk kanë, kam vetë një pyetje: cila pjesë e këtij traktati ka të bëjë me bujqësinë dhe zhvillimin rural, por sidomos me bujqësinë dhe sektorin e ushqimit? Realisht, mendoj se ka ardhur koha që shumë nga ato çfarë e bëjnë autentike bujqësinë shqiptare të kenë një mbrojtje më të mirë dhe të jenë më tepër të evidentuara. Ne, si deputetë, kur shkojmë nëpër zonat tona, e ndiejmë gjithnjë shqetësimin se një ndër problematikat më të mëdha që kanë fermerët shqiptarë është mospasja e patentave në këtë sistem, sidomos në kultivimet e reja që bëjnë bizneset e fermerëve, të cilat, realisht, kanë nevojë për mbështetje, pasi shpesh tradhtohen apo gjenden përpara faktit që janë me problematika të caktuara. A ka ky traktat lidhje me këtë pjesë të bujqësisë, pra me mbrojtjen e patentave shqiptare?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-01-21-8.u6" ana="#regular" who="#AL_PERS_AntonetaDhima">
-          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg22">Faleminderit, zoti kryetar!</seg>
-          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg23">Të nderuar kolegë deputetë,</seg>
-          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg24">Në cilësinë e nënkryetares së Nënkomisionit për Auditimin e Sektorit Publik dhe njëkohësisht si pjesë e vazhdimësisë institucionale të këtij mekanizmi parlamentar, pasi unë kam qenë pjesë e Nënkomisionit të mëparshëm, kam kënaqësinë të prezantoj veprimtarinë e Nënkomisionit për periudhën korrik 2024 - korrik 2025, duke falënderuar edhe një herë të gjithë anëtarët e Nënkomisionit të mëparshëm, të cilët kanë bërë një punë shumë të mirë nën drejtimin e zonjës Emilja Koliqi. Kjo periudhë përfaqëson një fazë të rëndësishme konsolidimi të rolit të Nënkomisionit, si një strukturë e specializuar e Kuvendit, e ngritur për të forcuar mbikëqyrjen parlamentare në përdorimin e fondeve publike dhe për të ndërtuar një marrëdhënie funksionale të qëndrueshme dhe të institucionalizuar me Kontrollin e Lartë të Shtetit. Nënkomisioni nuk është konceptuar si një strukturë formale shtesë, por si një instrument real mbikëqyrjeje dhe njëkohësisht llogaridhënieje.</seg>
-          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg25">Gjatë periudhës raportuese, pavarësisht kohës relativisht të kufizuar në dispozicion dhe ndërprerjes për shkak të zgjedhjeve, Nënkomisioni ka zhvilluar një aktivitet intensiv dhe të strukturuar. Konkretisht, janë zhvilluar 10 mbledhje, janë organizuar 4 seanca dëgjimore parlamentare dhe janë shqyrtuar 6 raporte auditimi të Kontrollit të Lartë të Shtetit. Si rezultat i këtij procesi, Nënkomisioni ka miratuar 4 raporte, ka dhënë 16 rekomandime konkrete dhe ka përcjellë 11 shkresa zyrtare, drejtuar institucioneve publike, duke ushtruar në mënyrë aktive funksionin e tij mbikëqyrës. Veprimtaria e Nënkomisionit ka qenë e fokusuar jo vetëm në analizat e gjetjeve të auditimit, por mbi të gjitha në ndjekjen e zbatimit të rekomandimeve, një element kyç që prej vitesh është identifikuar si hallka më e dobët e kontrollit parlamentar. Në këtë drejtim seancat dëgjimore me institucionet e audituara kanë shërbyer si një mekanizëm presioni institucional dhe transparence, duke vendosur për herë të parë, në shumë raste, përgjegjësinë e drejtpërdrejtë të drejtuesve përpara Kuvendit.</seg>
-          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg26">Një moment i rëndësishëm dhe i veçantë ka qenë edhe angazhimi i Nënkomisionit në zbatimin për herë të parë të detyrimeve ligjore për përzgjedhjen e audituesve të pavarur, të cilët do të auditojnë pasqyrat financiare të Kontrollit të Lartë të Shtetit, një kompetencë e parashikuar qysh në vitin 2014, por e pazbatuar deri tani. Ky hap, edhe pse i papërfunduar plotësisht, vendosi shtyllat kryesore të praktikës mbi të cilat do të mbështetet puna në vijim e Nënkomisionit të kësaj legjislature, me fokus forcimin e kontrollit të ndërsjellë institucional dhe rritjen e besueshmërisë së sistemit të auditimit publik.</seg>
-          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg27">Puna e Nënkomisionit është vlerësuar pozitivisht edhe nga partnerët tanë ndërkombëtarë dhe gjej rastin t’i falënderoj përfaqësuesit që janë sot në këtë mbledhje. NDI, në vlerësimin e tij për forcimin e rolit të Parlamentit në luftën kundër korrupsionit, e ka konsideruar ngritjen dhe funksionimin e këtij Nënkomisioni si një hap të rëndësishëm drejt adresimit të mangësive strukturore në ndjekjen parlamentare të raporteve të auditimit. Është theksuar se institucionalizimi këtij mekanizmi krijon mundësi reale për rritjen e llogaridhënies, për përmirësimin e menaxhimit financiar dhe forcimin e rolit mbikëqyrës të Kuvendit, duke rekomanduar vijimësisht edhe fuqizimin e tij në legjislaturën aktuale. Ne sot bëjmë thjesht konstituimin e Nënkomisionit për Auditimin e Sektorit Publik dhe në vijimësi, patjetër, do t’i ushtrojmë të gjitha kompetencat, sipas fushës së veprimtarisë së tij. Në këtë kuadër, përvoja e kësaj periudhe dëshmon se Nënkomisioni për Auditimin e Sektorit Publik nuk është thjesht një strukturë procedurale, por është një instrument me potencial të qartë, për të ndikuar në përmirësimin e qeverisjes, në rritjen e transparencës dhe në forcimin e besimit të publikut tek institucionet.</seg>
-          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg28">Sfida jonë e përbashkët mbetet konsolidimi i këtij roli, sigurimi i vijueshmërisë së tij dhe thellimi i kulturës së përgjegjshmërisë institucionale në administratën publike.</seg>
-          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg29">Uroj suksese për të gjithë kolegët, anëtarë të këtij Nënkomisioni, i cili sapo e ka startuar punën e tij në këtë legjislaturë, me besimin dhe shpresën që ne do të bëjmë më të mirën për të përmbushur detyrimet sipas fushës së veprimtarisë së këtij Nënkomisioni.</seg>
-          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg30">Faleminderit, zoti kryetar! Na priftë e mbara!</seg>
+        <u xml:id="ParlaMint-AL_2026-01-21-8.u6" ana="#regular" who="#AL_PERS_MartinKajo">
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg32">Po ia kaloj fjalën drejtoreshës së Përgjithshme të Pronësisë Industriale për disa shpjegime më teknike, sepse kanë të bëjnë më shumë me origjinën dhe me ruajtjen e identitetit, pra me terma praktikë.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-01-21-8.u7" ana="#chair" who="#AL_PERS_IgliCara">
-          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg31">Faleminderit, Antoneta! Gjithashtu, edhe për ju!</seg>
-          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg32">Diskutime të tjera nuk ka. Atëherë, unë mendoj se duhet të përcaktojmë disa pika. Unë e përmenda edhe në fjalën time që duhet të bëjmë miratimin e rregullores së organizimit dhe funksionimit të Nënkomisionit, që do t’ju shpërndahet, por nuk e di nëse 2 ditë janë të mjaftueshme. Ndoshta lëmë edhe një takim ditën e premte, për të miratuar rregulloren.</seg>
-          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg33">Gjithashtu, në mbledhjen e ardhshme mendoj të shpallim edhe procedurën për përzgjedhjen e audituesve ligjorë, siç e përmendëm edhe unë, edhe Antoneta në fjalën tonë, sepse e kemi detyrim, të cilët do të auditojnë llogaritë financiare të Kontrollit të Lartë të Shtetit. Po ashtu, kryesia e Nënkomisionit duhet të përcaktojë një plan 1-vjeçar pune, i ndarë sipas sesioneve, sepse mendojmë ta ndajmë në dy 6-mujorë, pikërisht për 6 raportet e evaduara nga KLSH-ja, që do t’i përcaktojmë bashkë. Pastaj do të vendosim për planin. Sipas memorandumit të përcaktuar në takimin që patëm edhe me përfaqësuesit e NDI-t, menduam që mbledhjet e Nënkomisionit minimalisht duhet të jenë 2 herë në muaj, pra një herë në 2 javë, kjo në varësi edhe të angazhimit.</seg>
-          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg34">Gjithashtu, unë dhe Antoneta këto ditë do të kemi kontakt edhe me kryetarin e Kontrollit të Lartë të Shtetit, sepse, duke filluar nga mbledhja e ardhshme, ata duhet të jenë të pranishëm në mbledhjet e Nënkomisionit, sepse pikërisht këtu konsiston edhe ngritja e këtij Nënkomisioni, pra në bashkëpunimin me KLSH-në për rekomandimet që ata japin, për zbatueshmërinë, për performancën e me radhë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg35">Atëherë, nëse jemi dakord, t’i vendosim këto 3 pika që unë thashë si plan pune dhe më pas vendosim për ditën e premte. Kuptohet, nëse do të ketë përsëri ndryshime, ne do të jemi në kontakt.</seg>
-          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg36">Keni ndonjë gjë tjetër?</seg>
+        <u xml:id="ParlaMint-AL_2026-01-21-8.u7" ana="#regular" who="#AL_PERS_RudinaBollano">
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg33">Përshëndetje! Ky traktat, duke u nisur edhe nga titulli, ka të bëjë me burimet gjenetike, të cilat, përveç të tjerave, gjenden te bimët dhe kafshët. Ky traktat u vendos detyrim aplikuesve, të cilët vijnë në zyrat e patentave për të marrë një patentë, që (në fjalë të përgjithshme, i bën monopol), kur aplikojnë për një patentë dhe kanë të përdorur një burim gjenetik ose njohuri tradicionale, që lidhen me një burim gjenetik, ta bëjnë të ditur atë, pasi kjo ndikon më pas në dhënien e patentës. Kjo do të thotë se, kur jepet një patentë, një nga kushtet e patentueshmërisë është që ajo duhet të jetë e re. Nëse dikush në aplikimin e tij, kur kërkon të marrë një patentë, pra të bëhet monopol në treg, ka përdorur njohuri tradicionale tonat, që është pronë e të gjithëve ose burime gjenetike të marra nga vendi ynë, ai nuk mund të bëhet monopol dhe nuk mund ta zotërojë atë si pronë të vetën. Ky traktat e vendos këtë si detyrim në aplikimin për patentë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg34">Zyrat e patentave nuk e kanë detyrim për të trajtuar vërtetësinë e këtij deklarimi, por më pas, në qoftë se lindin konflikte, ajo shërben si një fakt për të parë më pas vlefshmërinë e patentës.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg35">Siç e tha edhe zoti zëvendësministër, kjo vendos transparencë në procedurë, pra detyrimin e deklarimit. Gjithashtu, ka të bëjë edhe me vendosjen e drejtësisë në dhënien e të drejtave.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-01-21-8.u8" ana="#regular" who="#AL_PERS_BesartXhaferi">
-          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg37">Edhe unë, zoti kryetar, dua t’ju falënderoj për konstituimin e këtij Nënkomisioni. U uroj edhe kolegëve suksese në këtë detyrë!</seg>
-          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg38">Patjetër, edhe për qytetarët shqiptarë duhet të jemi të qartë se çfarë do të bëjë ky Nënkomision, i cili e ka pasur të shkurtër jetëgjatësinë në mandatin e kaluar. Tashmë do të jetë mandati i parë i plotë në të cilin duhet ta bëjmë punën me një seriozitet shumë të lartë. Për t’jua thjeshtuar, ne duhet të jemi amplifikimi i të gjitha raporteve që ka gjetur KLSH-ja. Ne vuajmë nga sëmundja e “korrupsionit”, vuajmë nga sëmundja e “keqpërdorimit të buxhetit”, vuajmë nga mungesa e shkuarjes në destinacion, me qëllim që t’u shërbejmë problemeve që kanë qytetarët, në investimet që bëhen. Patjetër, detyra e këtij Nënkomisioni është t’i identifikojë dhe pastaj të ndihmojë edhe instancat e tjera ligjzbatuese, për të bërë ndërhyrje dhe për të rritur eficiencën e menaxhimit të buxhetit të Shqipërisë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg39">Na priftë e mbara dhe patjetër të jemi në lartësinë e detyrës!</seg>
-          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg40">Faleminderit!</seg>
+        <u xml:id="ParlaMint-AL_2026-01-21-8.u8" ana="#chair" who="#AL_PERS_BlendiKlosi">
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg36">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg37">Po për sektorin e bujqësisë, si është gjendja aktuale, jashtë këtij traktati? A kemi patenta të mbrojtura për prodhimet tona bujqësore?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-01-21-8.u9" ana="#chair" who="#AL_PERS_IgliCara">
-          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg41">Atëherë, nëse nuk ka diskutime të tjera, ju falënderoj edhe një herë! Punë të mbarë dhe suksese Nënkomisionit!</seg>
-          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg42">Faleminderit, përfaqësuesve të NDI-t!</seg>
-          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg43">Mbledhjen e deklaroj të mbyllur.</seg>
-          <note type="comment">MBYLLET MBLEDHJA</note>
+        <u xml:id="ParlaMint-AL_2026-01-21-8.u9" ana="#regular" who="#AL_PERS_RudinaBollano">
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg38">Në dijeninë time, nuk kemi aplikime shqiptare, por ka aplikime nga kompani të huaja, të cilat vijnë dhe i mbrojnë, kryesisht për farërat. Pjesa më e madhe e patentave të regjistruara në zyrën tonë, janë patenta të garantuara, të cilat janë ekzaminuar dhe u është dhënë vlefshmëria nga Organizata Europiane e Patentave, në të cilën ne jemi pjesë që nga viti 2010, si dhe kemi marrëveshje me Zyrën e Patentave që nga viti 1995. Kryesisht janë patenta farmaceutike, por jo aplikime kombëtare, nga aplikantë vendas.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-01-21-8.u10" ana="#chair" who="#AL_PERS_BlendiKlosi">
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg39">Për shembull, panxhari i sheqerit i Maliqit, që është autentik, nuk është i mbrojtur?</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg40">Si ka mundësi?!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-01-21-8.u11" ana="#regular" who="#AL_PERS_RudinaBollano">
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg41">Duhet të bëjmë dallimin, sepse kjo marrëveshje flet për çështjen e patentimit të shpikjeve, ndërsa në lidhje me panxharin e sheqerit të Maliqit apo produkte...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg42">...të tjera, të gjitha këto mund të regjistrohen si tregues gjeografikë. Treguesit gjeografikë janë emrat e produkteve, të cilat e kanë origjinën nga një vend i caktuar gjeografik dhe cilësitë kryesore të këtyre produkteve varen nga origjina gjeografike e tyre, por edhe nga e gjithë njohuria tradicionale që zona ka krijuar për këtë produkt të caktuar. Pra, këto lidhen ngushtësisht me zonën, jo vetëm për shkak të kushteve natyrore, por edhe të traditave të zonës, dhe regjistrohen te ne si tregues gjeografikë. Ne të gjitha rastet ne kemi si detyrë të bëjmë promovimin e pronësisë industriale dhe regjistrimin e treguesve gjeografikë, por është e vështirë (në të gjithë botën, por në Shqipëri problemi është edhe më frekuent), sepse treguesit gjeografikë nuk janë një pronë personale e një subjekti tregtar të vetëm, por janë pronë e të gjithë komunitetit. Është shumë e vështirë që tregtarët e zonave të bëhen bashkë për një objektiv të caktuar. Në disa raste e kemi realizuar me projekte, por ende jemi duke punuar shumë.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-01-21-8.u12" ana="#regular" who="#AL_PERS_MartinKajo">
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg43">Aktualisht kemi 29 tregues gjeografikë të regjistruar në Republikën e Shqipërisë dhe kemi 3 aplikime në vit për tregues gjeografikë nga tregues shqiptarë. Kjo tregon se ka një potencial shumë të madh dhe të pashfrytëzuar, siç po e evidentoni edhe ju, për produktet bujqësore tradicionale dhe zhvillimin rural në Shqipëri.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-01-21-8.u13" ana="#chair" who="#AL_PERS_BlendiKlosi">
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg44">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg45">Kolegë, keni ndonjë koment?</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg46">Po, zoti Pendavinji, fjala për ju.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-01-21-8.u14" ana="#regular" who="#AL_PERS_IlirjanPendavinji">
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg47">Kam një pyetje: a keni ju një numër të patentave për pronësinë intelektuale, që janë regjistruar në Shqipëri si shpikje shqiptare? Po ta keni, edhe të ndarë sipas fushave, zbulime shkencore...</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-01-21-8.u15" ana="#regular" who="#AL_PERS_MartinKajo">
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg48">Aktualisht në Republikën e Shqipërisë kemi të regjistruar 7528 patenta, nga të cilat 7455 janë patenta europiane, pra të dhëna në vende të tjera anëtare të Bashkimit Europian dhe të njohura në Republikën e Shqipërisë, dhe 73 patenta kombëtare, patenta që janë regjistruar nga shpikës shkencëtarë shqiptarë dhe që njihen.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg49">Në vitin 2024 ka pasur 742 aplikime, 12 aplikime kombëtare nga shtetas shqiptarë dhe 730 patenta europiane, që kërkojnë mbrojtje në Shqipëri. Pra, sistemi funksionon, por duhet të bëjmë akoma më shumë për të nxitur kërkimin shkencor ose, më saktë, për të informuar që kërkimi shkencor të kthehet, të patentohet dhe të mbrohet, sepse është shumë e rëndësishme mbrojtja e pronësisë sonë industriale, në mënyrë që të mund të komercializohet.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-01-21-8.u16" ana="#chair" who="#AL_PERS_BlendiKlosi">
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg50">Faleminderit!</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-01-21-8.u17" ana="#regular" who="#AL_PERS_IlirjanPendavinji">
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg51">...pronësisë intelektuale, kam idenë se firma “Skënderbeu” është e patentuar në Shqipëri, por ndoshta nuk e kam të saktë. Ka disa produkte të firmës “Skënderbeu” që janë të patentuara. A e kam të saktë?</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-01-21-8.u18" ana="#regular" who="#AL_PERS_MartinKajo">
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg52">...informacion i përgjithshëm, që e kam përgatitur paraprakisht. Drejtoria e Përgjithshme e Pronësisë Intelektuali është institucioni i vetëm nëpërmjet të cilit shteti shqiptar njeh dhe garanton të drejtat mbi patentat, markat tregtare, dizenjot industriale dhe treguesit gjeografikë (janë kategori të ndryshme, jo të gjitha janë patenta). Përveç patentës, që është teknike, inovatore, pra proces dhe produkt, kemi edhe markat. Në rastin konkret është mbrojtja e markës tregtare, që është një produkt inovativ, pa identitetit të mbrojtur, nuk diferencohet... Marka e lidh inovacionin me reputacionin, si në rastin konkret, krijon besnikëri te konsumatorët dhe i rrit vlerën kompanisë përtej vetë produktit. DPPI-ja garanton që emri, logoja dhe shenja dalluese të mos përdoren nga të tjerët, duke i dhënë biznesit siguri për të investuar në cilësi dhe marketing.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg53">Inspektorati Shtetëror i Mbikëqyrjes së Tregut kryen më pas inspektime gjatë vitit dhe sheh nëse janë origjinale ose jo, pikërisht për t’i mbrojtur. Mund t’ju dërgojmë një...</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg54">Po, patjetër, sepse i kemi të gjitha këto informacione.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg55">Aktualisht në Shqipëri kemi 63 456 marka tregtare aktive, nga të cilat 15 448 janë marka kombëtare shqiptare dhe 48 mijë janë marka ndërkombëtare, sipas sistemit të Madridit. Kemi rreth 4500 aplikime në vit; 2000 janë aplikime kombëtare. Të dhënat e fundit që po ju parashtroj janë të vitit 2024 dhe, po t’i krahasojmë me ato të vitit 2023, kemi një rritje me 16,8% të kërkesave për regjistrim të markave tregtare. Me rëndësi janë edhe dizenjot industriale, pra mbrojtja e një ambalazhimi dhe e një forme, pasi edhe kjo mbrohet. Edhe për këtë kemi numra, si brenda, ashtu edhe jashtë Shqipërisë. Këto janë katër kategoritë e mëdha dhe më pas janë treguesit gjeografikë.</seg>
+          <vocal type="interruption">
+            <desc>Ndërhyrje pa mikrofon.</desc>
+          </vocal>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg56">Patjetër, e kemi gati dhe në dispozicion. Shteti prandaj punon, që të informojë organet e tjera dhe popullin.</seg>
+        </u>
+        <u xml:id="ParlaMint-AL_2026-01-21-8.u19" ana="#chair" who="#AL_PERS_BlendiKlosi">
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg57">Faleminderit, zoti zëvendësministër!</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg58">Kalojmë te procesi i votimit, nëse nuk ka më diskutime.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg59">Kush është dakord në parim me projektligjin? Kundër? Nuk ka. Abstenim? Nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg60">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg61">Kalojmë në votimin nen për nen.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg62">Neni 1. Pro? Kundër? Abstenim?</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg63">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg64">Neni 2. Pro? Kundër? Abstenim?</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg65">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg66">Kush është dakord me projektligjin në tërësi? Kundër? Nuk ka. Abstenim? Nuk ka.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg67">Miratohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg68">Faleminderit, zoti zëvendësministër!</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg69">Faleminderit, kolegë!</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg70">Mbledhja mbyllet këtu.</seg>
+          <seg xml:id="ParlaMint-AL_2026-01-21-8.seg71">Sekretar Përgjegjësja e Shërbimit të Redaktorëve Saimir Hasalla Euzheni Pengili Koordinator i Komisionit Iridion Bahiti</seg>
         </u>
       </div>
     </body>

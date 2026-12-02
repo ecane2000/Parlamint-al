@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2026-01-20-5" xml:lang="sq" ana="#parla.sitting #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2026-01-20-5" xml:lang="sq" ana="#parla.committee.standing #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2026-01-20</title>
-        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2026-01-20</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Kulturën, Turizmin dhe Diasporën, 2026-01-20</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Culture, Tourism and Diaspora, 2026-01-20</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_KKTD" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -132,7 +132,7 @@
         <u xml:id="ParlaMint-AL_2026-01-20-5.u3" ana="#regular" who="#AL_PERS_EnkelejdMusabelliu">
           <seg xml:id="ParlaMint-AL_2026-01-20-5.seg41">zëvendësministër i Ekonomisë dhe Inovacionit,</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-01-20-5.u4" ana="#regular" who="#AL_PERS_MejvisBejollari">
+        <u xml:id="ParlaMint-AL_2026-01-20-5.u4" ana="#guest" who="#AL_PERS_MejvisBejollari">
           <seg xml:id="ParlaMint-AL_2026-01-20-5.seg42">drejtoreshë e Përgjithshme e Politikave Nxitëse të Biznesit dhe Çështjeve të Tregtisë në Ministrinë e Ekonomisë dhe Inovacionit,</seg>
         </u>
         <u xml:id="ParlaMint-AL_2026-01-20-5.u5" ana="#regular" who="#AL_PERS_AlketaVejseli">

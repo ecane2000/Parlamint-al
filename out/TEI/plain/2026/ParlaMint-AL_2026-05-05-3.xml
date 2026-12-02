@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2026-05-05-3" xml:lang="sq" ana="#parla.sitting #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2026-05-05-3" xml:lang="sq" ana="#parla.committee.standing #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2026-05-05</title>
-        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2026-05-05</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Evropën dhe Punët e Jashtme, 2026-05-05</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Europe and Foreign Affairs, 2026-05-05</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_KEPJ" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -367,7 +367,7 @@
         <u xml:id="ParlaMint-AL_2026-05-05-3.u36" ana="#regular" who="#AL_PERS_EnkelejdJoti">
           <seg xml:id="ParlaMint-AL_2026-05-05-3.seg197">zëvendësministër i Mbrojtjes</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-05-05-3.u37" ana="#regular" who="#AL_PERS_VilmaTomço">
+        <u xml:id="ParlaMint-AL_2026-05-05-3.u37" ana="#guest" who="#AL_PERS_VilmaTomço">
           <seg xml:id="ParlaMint-AL_2026-05-05-3.seg198">drejtore e Përgjithshme tek Autoriteti Shtetëror për Informacionin Gjeohapësinor</seg>
         </u>
         <u xml:id="ParlaMint-AL_2026-05-05-3.u38" ana="#chair" who="#AL_PERS_IgliHasani">
@@ -552,10 +552,10 @@
           <seg xml:id="ParlaMint-AL_2026-05-05-3.seg325">Bora Muzhaqi, Albana Vokshi, Taulant Balla, Romina Kuko, Tomor Alizoti dhe Agron Shehaj.</seg>
           <seg xml:id="ParlaMint-AL_2026-05-05-3.seg326">Të ftuar:</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-05-05-3.u64" ana="#guest" who="#AL_PERS_AndiMehmeti">
+        <u xml:id="ParlaMint-AL_2026-05-05-3.u64" ana="#regular" who="#AL_PERS_AndiMehmeti">
           <seg xml:id="ParlaMint-AL_2026-05-05-3.seg327">zëvendësministër i Financave</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-05-05-3.u65" ana="#guest" who="#AL_PERS_EridanaÇano">
+        <u xml:id="ParlaMint-AL_2026-05-05-3.u65" ana="#regular" who="#AL_PERS_EridanaÇano">
           <seg xml:id="ParlaMint-AL_2026-05-05-3.seg328">drejtore e Përgjithshme tek Agjencia Shtetërore e Programimit Strategjik dhe Koordinimit të Ndihmës</seg>
         </u>
         <u xml:id="ParlaMint-AL_2026-05-05-3.u66" ana="#regular" who="#AL_PERS_ValbonaKosova">
@@ -564,7 +564,7 @@
         <u xml:id="ParlaMint-AL_2026-05-05-3.u67" ana="#guest" who="#AL_PERS_RandoKote">
           <seg xml:id="ParlaMint-AL_2026-05-05-3.seg330">përgjegjës Sektori te Drejtoria e Konvergjencës dhe Kohezionit me BE-në, Agjencia Shtetërore e Programimit Strategjik dhe Koordinimit të Ndihmës</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-05-05-3.u68" ana="#guest" who="#AL_PERS_AnteaKushti">
+        <u xml:id="ParlaMint-AL_2026-05-05-3.u68" ana="#regular" who="#AL_PERS_AnteaKushti">
           <seg xml:id="ParlaMint-AL_2026-05-05-3.seg331">këshilltar i Drejtorit të Përgjithshëm tek Agjencia Shtetërore e Programimit Strategjik dhe Koordinimit të Ndihmës</seg>
         </u>
         <u xml:id="ParlaMint-AL_2026-05-05-3.u69" ana="#guest" who="#AL_PERS_KlevinPlaku">
@@ -574,7 +574,7 @@
           <seg xml:id="ParlaMint-AL_2026-05-05-3.seg333">Atëherë, fillojmë me pikën tjetër të rendit të ditës, me shqyrtimin e projektligjit “Për ratifikimin e marrëveshjes ndryshuese nr. 2, me shkëmbim letrash, të marrëveshjeve të financimit ndërmjet Republikës së Shqipërisë, përfaqësuar nga Këshilli i Ministrave të Republikës së Shqipërisë, Malit të Zi dhe Komisionit Evropian, për programin IPA të bashkëpunimit ndërkufitar Mali i Zi – Shqipëri 2021 – 2027, ratifikuar me ligjin nr. 9/2024”.</seg>
           <seg xml:id="ParlaMint-AL_2026-05-05-3.seg334">Ne jemi komision për dhënie mendimi. Kemi të ftuar përfaqësuesit e Këshillit të Ministrave, të cilëve do t’jua jap menjëherë fjalën në mënyrë që mos të vonohemi.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-05-05-3.u71" ana="#guest" who="#AL_PERS_EridanaÇano">
+        <u xml:id="ParlaMint-AL_2026-05-05-3.u71" ana="#regular" who="#AL_PERS_EridanaÇano">
           <seg xml:id="ParlaMint-AL_2026-05-05-3.seg335">Përshëndetje të gjithëve.</seg>
           <seg xml:id="ParlaMint-AL_2026-05-05-3.seg336">I nderuar kryetar i Komisionit Të nderuar deputetë, anëtarë të Komisionit, ju falënderoj për mundësinë për të paraqitur projektligjin “Për ratifikimin e marrëveshjes ndryshuese nr. 2 të marrëveshjes së financimit ndërmjet Republikës së Shqipërisë, Republikës së Malit të Zi dhe Komisionit Evropian, në kuadër të programit IPA, bashkëpunimi ndërkufitar Mali i Zi-Shqipëri 2021-2027, ratifikuar me ligjin nr. 9/2024”. Kjo nismë ka një karakter kryesisht juridik dhe procedural dhe synon të sigurojë një bazë të qëndrueshme ligjore për vijimin e zbatimit të programit, deri në përmbylljen e tij, në përputhje me legjislacionin kombëtar dhe rregullat e Bashkimit Evropian për administrimin e fondeve IPA 3.</seg>
           <seg xml:id="ParlaMint-AL_2026-05-05-3.seg337">Ndryshimi nr. 2 lidhet me përditësimin e kushteve të veçanta, duke synuar thjeshtimin e procedurave për miratimin e angazhimeve buxhetore. Konkretisht, kalon nga praktika e shkëmbimit të letrave në një procedurë më të drejtpërdrejtë, që është njoftim me shkrim nga Komisioni Evropian.</seg>

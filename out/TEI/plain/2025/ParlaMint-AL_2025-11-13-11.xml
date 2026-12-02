@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-11-13-11" xml:lang="sq" ana="#parla.sitting #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-11-13-11" xml:lang="sq" ana="#parla.committee.standing #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2025-11-13</title>
-        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2025-11-13</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Shëndetësinë dhe Mirëqenien Sociale, 2025-11-13</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Health and Social Welfare, 2025-11-13</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_KSMS" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -110,7 +110,7 @@
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg13">Fillojmë me zotin Eduard Shehu, koordinator.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg14">Fjala është për ju.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-11.u2" ana="#regular" who="#AL_PERS_EduardShehu">
+        <u xml:id="ParlaMint-AL_2025-11-13-11.u2" ana="#guest" who="#AL_PERS_EduardShehu">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg15">Faleminderit për ftesën dhe për mundësinë që na dhatë për të shprehur disa opinione!</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg16">Shqetësimi im kryesor, natyrisht, ka qenë aftësia e kufizuar, sepse ky është edhe fokusi i punës sonë, por ne kemi punuar fort dhe kemi menduar që është shumë e domosdoshme të ngrihet një problem, i cili ka të bëjë me familjen, bëhet fjalë kryesisht për nënat, të cilat luajnë rolin e ndihmësit personal për fëmijët me aftësi të kufizuara. Kohët e fundit nga Ministria është miratuar një strategji për mbrojtjen e fëmijëve dhe atje e kemi ngritur si shqetësim. Nuk mund të kemi një mbrojtje të fëmijëve nëse nuk mendojmë edhe për ndihmësit personalë që në shumicën dërrmuese, të mos themi që në 100% të rasteve, është gjithmonë një familjar dhe kryesisht janë nënat, të cilat luajnë rolin e ndihmësit personal. Këto nëna, këto ndihmëse personale marrin një pagesë, e cila, natyrisht, nuk është e mjaftueshme, rrotullohet diku te 16 mijë lekë, dhe gjithsecili mund ta mendojë se sa e mjaftueshme mund të jetë kjo për një nënë që qëndron 24 orë pranë fëmijës së saj.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg17">Natyrisht, kjo nuk është e mjaftueshme, por ajo që ne kemi kërkuar, është që periudha që kjo nënë shërben si ndihmëse personale, të njihet si vite pune. Ne gjithmonë kemi kërkuar që shteti të marrë përsipër pagesën e sigurimeve shoqërore, gjë që deri tani nuk është realizuar dhe ne kemi kaq kohë që luftojmë, marrim edhe premtime për këtë gjë. Të gjithë biem dakord që po, është e domosdoshme, por deri tani akoma nuk është bërë. Natyrisht, probleme ka shumë, por ky është shqetësimi kryesor që ne kemi disa vjet që e kemi ngritur dhe përsëri insistojmë me të madhe që këtyre nënave, kryesisht nëna, sepse ato luajnë edhe rolin e ndihmësit personal. Kështu që, ne kërkojmë që atyre t’u njihen si vite pune vitet që shërbejnë për fëmijët e tyre, sepse, derisa shteti nuk është në gjendje t’u sigurojë një ndihmës tjetër, atëherë këtë rol e kryejnë nënat, por kjo është një punë që e bëjnë nënat, pavarësisht se e bëjnë me shumë pasion, se e kanë detyrim, se i kanë fëmijët e tyre, por ajo duhet të bëhet nga shteti. Derisa shteti nuk e ka marrë përsipër këtë gjë, atëherë të paktën atyre duhet t’u njihen sigurimet shoqërore, sepse do të vijë një ditë që këto nëna do të kenë nevojë edhe për atë pension. Kështu që, vështirësitë ekonomike të familjes do të rriten ndjeshëm dhe kjo do të përbëjë me të vërtetë një shqetësim për të ardhmen e këtyre familjeve.</seg>
@@ -123,7 +123,7 @@
             <desc>Ndërhyrje pa mikrofon.</desc>
           </vocal>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-11.u4" ana="#regular" who="#AL_PERS_EduardShehu">
+        <u xml:id="ParlaMint-AL_2025-11-13-11.u4" ana="#guest" who="#AL_PERS_EduardShehu">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg21">Natyrisht, do të ishte shumë mirë që edhe pagesa si ndihmës personal të rishikohej, por ajo që kemi kërkuar dhe është shumë e domosdoshme, është marrja përsipër e pagesës së sigurimeve shoqërore nga ana e shtetit, në mënyrë që t’u njihen si vite pune, sepse, kur vjen mosha e pensionit, ata mbeten pa pension, sepse nuk kanë paguar sigurimet shoqërore.</seg>
           <vocal type="interruption">
             <desc>Ndërhyrje pa mikrofon.</desc>
@@ -147,7 +147,7 @@
         <u xml:id="ParlaMint-AL_2025-11-13-11.u6" ana="#regular" who="#AL_PERS_EduardShalsi">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg29">Thjesht për t’u njohur pak më mirë. Pra, edhe një herë, bëhet fjalë për kërkesën tuaj për pagesën e sigurimeve për të gjithë ata ndihmësit personalë. Pagesa e një ndihmësi personal është 16 000 lekë të rinj në muaj. Pra, kërkesa është që edhe kjo të rritet, nëse është e mundur, dhe të sigurohet pagesa e sigurimeve shoqërore. Ndërkohë, bëhet fjalë për një numër që është...</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-11.u7" ana="#regular" who="#AL_PERS_EduardShehu">
+        <u xml:id="ParlaMint-AL_2025-11-13-11.u7" ana="#guest" who="#AL_PERS_EduardShehu">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg30">Natyrisht, Ministria e ka numrin, kështu që nuk mund t’ju jap një shifër ekzakte, sepse nuk bëhet fjalë vetëm për një qark, por për të gjithë Shqipërinë, pra ky është një shqetësim që ekziston në mbarë vendin.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-11-13-11.u8" ana="#regular" who="#AL_PERS_EduardShalsi">
@@ -168,7 +168,7 @@
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg39">Dakord.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg40">Atëherë, fjala për ju, zoti Umuri.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-11.u12" ana="#regular" who="#AL_PERS_AbdullahOmuri">
+        <u xml:id="ParlaMint-AL_2025-11-13-11.u12" ana="#guest" who="#AL_PERS_AbdullaOmuri">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg41">Përshëndetje të gjithëve!</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg42">Së pari, ju falënderoj për seancën dëgjimore, sepse një herë në vit...</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg43">Në kohën e monizmit kur pyetën njërin sa herë hante mish, ai u tha: “Bajram e më Bajram, Bajram e më Bajram”. Kjo do të thotë: shyqyr që takohemi një herë në vit, se herë tjetër nuk ndodh.</seg>
@@ -307,7 +307,7 @@
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg107">Është mirë të kërkosh falje ndonjëherë, sepse detyrohemi të ndërrojmë trotuarin.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg108">Po, zoti Omuri.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-11.u34" ana="#regular" who="#AL_PERS_AbdullahOmuri">
+        <u xml:id="ParlaMint-AL_2025-11-13-11.u34" ana="#guest" who="#AL_PERS_AbdullaOmuri">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg109">Duke ju falënderuar, unë kam një kërkesë, të cilën mund ta shikoni më vonë si komision. Flitet përditë për informalitetin dhe ju mund të thoni se çfarë më intereson mua informaliteti, por si qytetar, si njeri, si intelektual, që e njoh mjaft mirë çështjen e punësimit dhe të sigurimeve shoqërore, Komisioni i Punës, Çështjeve Sociale dhe Punësimit duhet të marrë në konsideratë një seancë dëgjimore me fakte.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg110">Faleminderit!</seg>
         </u>
@@ -315,7 +315,7 @@
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg111">Faleminderit, zoti Omuri!</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg112">A ka nga kolegët pyetje? Atëherë, ia kalojmë fjalën zotit Jonid Ferhati nga Shoqata e të Verbërve të Shqipërisë.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-11.u36" ana="#regular" who="#AL_PERS_JonitFerhati">
+        <u xml:id="ParlaMint-AL_2025-11-13-11.u36" ana="#guest" who="#AL_PERS_JonitFerhati">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg113">I nderuar kryetar, zoti Spahia, I nderuar nënkryetar, zoti Shalsi, Të nderuar anëtarë të komisionit, Faleminderit për këtë takim, edhe pse do të duhej të ishin më të shpeshta dhe kërkesat tona të merreshin parasysh!</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg114">Unë jam Jonid Ferhati, president i Shoqatës së të Verbërve të Shqipërisë. Sot do të doja të ndalesha në dy çështje imediate. Që prej vitit 2010, përjashto indeksimin, që realisht është bërë, pagesa e individëve të verbër, e qytetarëve të verbër në Republikën e Shqipërisë nuk ka pësuar asnjë ngritje. Pra, praktikisht sot, duke përfshirë indeksimin, një qytetar i verbër merr 147 mijë lekë të vjetër. Realisht, kjo pagesë, e cila është për shanse të barabarta, a ofron vërtet shanse të barabarta, që një qytetar i verbër dhe një qytetar jo i verbër të jetojnë në mënyrë të barabartë? A e kompenson kjo pagesë vërtet shqisën e munguar të shikimit? Ftoj gjithsecilin prej jush t'i mbyllë sytë për pak sekonda dhe të mendojë. Absolutisht, po në të njëjtën masë është edhe pagesa e shoqëruesit të një individi të verbër, i cili është grupi i parë. A do të punonte dikush, që është në këtë sallë, ose që na dëgjon, për 147 mijë lekë të vjetër, i lidhur pas dikujt gjatë gjithë kohës dhe jo vetëm 8 orë? As vetëm për 8 orë nuk do të punonte dikush me këtë lloj pagese.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg115">Themi që sot paga minimale, me siguracione, ka shkuar 400 mijë lekë. A është kjo pagesë, a është kjo lëmoshë, apo çfarë është kjo për atë që është shoqëruesi i një individi të verbër?</seg>
@@ -335,7 +335,7 @@
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg125">Zoti Ferhati, përmendët diçka për godinën, a mund ta elaburoni pak për çfarë bëhet fjalë? Pra, si është historia dhe çfarë meraku keni?</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg126">Nëse do të drejtoje tri kërkesa Komisionit të Shëndetësisë, cilat do të ishin ato.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-11.u39" ana="#regular" who="#AL_PERS_JonitFerhati">
+        <u xml:id="ParlaMint-AL_2025-11-13-11.u39" ana="#guest" who="#AL_PERS_JonitFerhati">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg127">Fatmirësisht, zoti Shalsi, ju dikur keni qenë në godinë. Unë kam qenë atëherë dhe e mbaj mend këtë gjë. Godina është një qendër me pajisje rreth 2 milionë euro brenda, të cilave po u ikën koha, sepse, për shkak të mospërdorimit, mund të kenë pësuar defekte të ndryshme dhe nuk po përdoren. Është Qendra Kombëtare e Rehabilitimit të të Verbërve, ashtu siç e përmenda që ka rreth 120 shtretër, rreth 23 klasa për kurse të ndryshme; ka salla konferencash prej 80 vetash; ka edhe një sallë të madhe konferencash për 300 veta. Është kjo qendër, e cila që në inaugurimin e saj, fatkeqësisht, nuk është vënë në funksion, sepse kërkon një financim.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg128">Financimet tona, sepse ne jemi me zero buxhet nga shteti, ashtu sikurse u tha edhe më parë, janë thjesht për administrimin e shoqatës; ka qenë 16 milionë dikur, tani është rreth 12-13 milionë, pra ka shkuar në regres, ndërsa shërbimet kanë filluar që në vitin 2004 dhe janë financuar deri në vitin 2014 dhe më pas nuk janë financuar më. Edhe pse ligji e thotë qartë se duhet të ofrohen, ne, fatkeqësisht, në ligjin e ri nuk është se jemi të përfshirë (në ligjin nr. 121/2016). Na thuhet se jemi të përfshirë, por shërbime nuk ka. Pra, edhe nëse do të ishim të përfshirë, fakti që nga viti 2016 deri në vitin 2025 ne nuk kemi asnjë shërbim që ta marrim sot nga shteti, do të thotë që nuk funksionon. Decentralizimi i shërbimeve është diçka e bukur dhe është krejt virtuale kur bëhet fjalë për shërbime të posaçme. Sot as Bashkia e Tiranës, e cila është bashkia më e madhe në vend, asnjë nga 60 bashkitë e tjera, pra të 61 bashkitë, nuk ofrojnë dot asnjë shërbim të specializuar. Kjo ndodh vetëm këtu te ne, por në vende të tjera, qoftë në rajon, qoftë në botë krijohen qendra të specializuara që ofrojnë shërbime. Për shembull, Italia që normalisht është më e madhe qoftë në numër, qoftë në shtrirje gjeografike e të tjerë, ka tri qendra të tilla, që ofrojnë shërbime në të gjithë vendin. Ne këtu kërkojmë që t’i ofrojmë në 61 bashki, që fatkeqësisht është e pamundur.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg129">Për sa u përket kërkesave, unë thashë që kërkesa imediate janë dy: të rishikohet pagesa e qytetarëve të verbër në Republikën e Shqipërisë, pasi nuk ka pësuar asnjë rritje reale që nga viti 2010; të rishikohet financimi i shërbimeve në Qendrën Kombëtare të Rehabilitimit të të Verbërve, pasi pa shërbime dhe pa një standard të jetesës normale, nuk mund të shkojmë dot në Bashkimin Europian.</seg>
@@ -348,7 +348,7 @@
         <u xml:id="ParlaMint-AL_2025-11-13-11.u41" ana="#regular" who="#AL_PERS_IlirjanPendavinji">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg133">Zoti Ferahti, thatë që jeni mbështetur nga viti 2004 deri në vitin 2014, çfarë lloj mbështetje ka qenë deri në atë kohë, si ka funksionuar kjo mbështetje që jepte shteti për atë qendër?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-11.u42" ana="#regular" who="#AL_PERS_JonitFerhati">
+        <u xml:id="ParlaMint-AL_2025-11-13-11.u42" ana="#guest" who="#AL_PERS_JonitFerhati">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg134">Atëherë, mbështetja ka qenë për sa u përket shërbimeve të të verbërve.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg135">Pavarësisht se në atë periudhë ka pasur vështirësitë e veta, pasi qendra nuk ishte ndërtuar akoma, por këto ofroheshin në ambiente të marra me qira kurse të ndryshme, duke filluar nga kurset e gatimit, kurset e kompjuterit. Gjithashtu, personave të verbër u shpërndaheshin pajisje të ndryshme ndihmëse për kohën, ndërsa ata që ishin në shkollë pajiseshin me libra.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg136">Sot, për shkak të këtyre problematikave, por ndoshta edhe për shkak të problematikave shtesë, situata ka ndryshuar. Nëse dikur në arsimin e lartë shkonin nga 40 deri në 60 persona të verbër në vit, sot ky numër ka rënë në 4 deri në 6 persona në vit, për të mos thënë edhe më pak.</seg>
@@ -361,7 +361,7 @@
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg141">A ka pyetje nga kolegët? A ka ndonjë ndërhyrje?</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg142">Atëherë, do të vazhdojmë me zotin Ndrec Ismailaj, përfaqësues i Shoqatës së Invalidëve Para-Tetraplegjikë të Shqipërisë.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-11.u44" ana="#regular" who="#AL_PERS_NdrecIsmailaj">
+        <u xml:id="ParlaMint-AL_2025-11-13-11.u44" ana="#guest" who="#AL_PERS_NdrecIsmailaj">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg143">I nderuar kryetar,</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg144">Të nderuar deputetë,</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg145">Faleminderit për ftesën!</seg>
@@ -390,7 +390,7 @@
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg164">Faleminderit edhe për praninë, edhe për çështjet!</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg165">Sa i përket repartit ushtarak, ju thatë se ju është premtuar se ka një projekt që do të financohet, ndërkohë ju nuk e keni parë të pasqyruar në buxhet. A e keni idenë se cili është sektori që merret me këtë çështje në Bashkinë e Tiranës? Cili është personi që keni pasur kontakt atje, që është familjarizuar me këtë çështje?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-11.u47" ana="#regular" who="#AL_PERS_NdrecIsmailaj">
+        <u xml:id="ParlaMint-AL_2025-11-13-11.u47" ana="#guest" who="#AL_PERS_NdrecIsmailaj">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg166">Ishte Drejtoria e Projekteve që e mori përsipër...</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-11-13-11.u48" ana="#regular" who="#AL_PERS_EduardShalsi">
@@ -427,7 +427,7 @@
         <u xml:id="ParlaMint-AL_2025-11-13-11.u51" ana="#chair" who="#AL_PERS_BardhSpahia">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg183">Edhe një herë fjala për ju, zoti Ismailaj.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-11.u52" ana="#regular" who="#AL_PERS_NdrecIsmailaj">
+        <u xml:id="ParlaMint-AL_2025-11-13-11.u52" ana="#guest" who="#AL_PERS_NdrecIsmailaj">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg184">Dua të ndërhyj pak në lidhje me atë që tha zoti Shalsi.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg185">Problemi i karrocave me rrota është pak i ndërlikuar, sepse karrocat me rrota janë si puna e këpucëve, secili person ka nevojë për karrocën e tij. Në botë, në Ballkan, në Europë kjo është zgjidhur me operatorë. Nëse fondacioni të sjell karroca, të sjell ato karroca që i ka përdorur dikush tjetër dhe më pas nuk ka dashur më, shpeshherë vijë gjysmake, vijnë të konsumuara, madje kohët e fundit na kanë ardhur disa kineze apo turke, që nuk i duhen as dreqit. Kështu që, zgjidhja më imediate është që Ministria e Shëndetësisë dhe Mbrojtjes Sociale duhet të kërkojë operatorë që e ofrojnë këtë shërbim. Nuk janë shumë, bëhet fjalë për 500 deri në 700 karroca në vit, sepse ato nuk ndërrohen çdo vit, por pas 3 apo 5 vjetësh.</seg>
           <vocal type="interruption">
@@ -463,7 +463,7 @@
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg201">Faleminderit, zonja Xhixho!</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg202">Fjala përsëri për ju, zoti Ismailaj.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-11.u56" ana="#regular" who="#AL_PERS_NdrecIsmailaj">
+        <u xml:id="ParlaMint-AL_2025-11-13-11.u56" ana="#guest" who="#AL_PERS_NdrecIsmailaj">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg203">Bashkia na ndihmon duke na i marrë taksat çdo vit sikur të jemi biznes!</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg204">Pra, taksën e kam si biznes, edhe dritat i paguaj si biznes, ndërkohë e ka me ligj që duhet të më japë zyra. Ka dalë vendimi i Gjykatës Administrative që bashkia duhet t’i restaurojë zyrat shumë shpejt, por nuk ka asnjë zyrë përmbarimi që të përballet me Bashkinë së Tiranës. Ata e sorollatin, duke e çuar sa në një zyrë projektimi, sa në një tjetër, dhe që nga viti 2018 deri më sot, 7 vjet rresht, unë jam pa zyra.</seg>
         </u>
@@ -591,7 +591,7 @@
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg276">Ju mund ta keni edhe 10,3, por nuk ka lidhje. Po ju them se si e keni buxhetin, për korrektesë ndaj jush dhe ndaj publikut.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg277">Zoti Shehu.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-11.u66" ana="#regular" who="#AL_PERS_EduardShehu">
+        <u xml:id="ParlaMint-AL_2025-11-13-11.u66" ana="#guest" who="#AL_PERS_EduardShehu">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg278">Do ta falënderoj zotin Ismaili për komentin që bëri në lidhje me marrjen e KEMP-ve! Mund të deklaroj se, duke qenë anëtar i Këshillit Administrativ të Institutit të Sigurimeve Shoqërore, KEMP-et janë të blinduara, duhet të kalojë 7 procedura që dikush të marrë KEMP-in, por, i dashur deputet, fjala juaj në këtë mënyrë stonon shumë që edhe ai, i cili ka nevojë, nuk e merr pastaj.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-11-13-11.u67" ana="#chair" who="#AL_PERS_BardhSpahia">
@@ -635,7 +635,7 @@
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg300">Nga kolegët kemi pyetje ose diskutime? Nuk ka.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg301">Fjala për ju zoti Shehu.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-11.u70" ana="#regular" who="#AL_PERS_EduardShehu">
+        <u xml:id="ParlaMint-AL_2025-11-13-11.u70" ana="#guest" who="#AL_PERS_EduardShehu">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg302">Faleminderit, zoti kryetar!</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg303">Në diskutimin tim, në fillim të takimit, ngrita vetëm një çështje, sepse mendoj që është koha, vendi i duhur dhe është emergjencë që të futet në buxhetin e vitit të ardhshëm. Mbase koha nuk mund të jetë e përshtatshme, por jam i bindur se ky është vendi i përshtatshëm për të ngritur një shqetësim tjetër, që lidhet me fëmijët e diagnostikuar me diabet. Shqetësimi kryesor i tyre ka qenë matja e glicemisë dhe kam luftuar shumë për këtë gjë, mbi 10 apo 15 vjet, natyrisht jo vetëm, por bashkë me shoqatën, dhe më në fund u arrit që fishat e glicemisë të jenë falas për këta fëmijë.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg304">Shoqata herë pas here ka ngritur një shqetësim në lidhje me fondet që janë në dispozicion të kësaj kategorie, duke kërkuar që në Shqipëri të futet shërbimi i cili ka të bëjë me pompat insulinike. Po bëj një shpjegim të vogël, natyrisht jo për ju që jeni mjekë, por për pjesëtarët e tjerë të këtij takimi, vendosja e një pompe insulinike për një fëmijë që ka diabet do të thotë që ai të mos jetë më i sëmurë. Pra, pompa insulinike është një pankreas i jashtëm, por për të kaluar te kjo ka një hallkë të ndërmjetme, aktualisht janë disa çipa elektronikë, që me një pajisje shumë të vogël, me një minitelefon, mund ta kalosh te krahu dhe të bësh matjen e glicemisë 200 apo 250 herë në ditë, që nuk është e nevojshme ta bësh në këtë masë, por ama ky është një aparat që i ndihmon shumë këta fëmijë për ta mbajtur nën kontroll gliceminë e tyre dhe kostoja e tij, në qoftë se e blen në treg të lirë, është diçka te 60 euro për dy javë ose 120 euro në muaj. Pra, këto janë disa pajisje që prodhohen në Francë dhe për fat të keq nuk mund t’i blesh në mënyrë online në Shqipëri. Ata që e kanë këtë problem, detyrohen t’i blejnë jashtë dhe më pas t’i sjellin këtu. Pra, në qoftë se do të kishte një kontratë të shtetit shqiptar me prodhuesin, natyrisht që kostoja do të ishte shumë më e ulët sesa 120 euro. Po të kemi parasysh koston e fishave të glicemisë për një person diabetik, plus pagesën që u jepet, mendoj se është më e lartë sesa kjo - 120 euro, dhe kjo mënyrë matjeje e glicemisë dhe e mbajtjes në kontroll është shumë më e lehtë sesa shpimi që mund të bëhet me anë të fishave. Pra, a nuk është një zgjidhje shumë praktike dhe ndoshta me më pak kosto për fëmijët diabetikë? Kjo ishte periudha kalimtare që mendoj.</seg>
@@ -678,13 +678,13 @@
         <u xml:id="ParlaMint-AL_2025-11-13-11.u77" ana="#chair" who="#AL_PERS_BardhSpahia">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg322">Pikërisht, mos hyni, sepse kjo është e shkruar e zeza mbi të bardhë dhe nuk ka justifikim. Pa diskutuar që jemi shumë larg atij premtimit të vitit 2013, që bëri Kryeministri Rama, për të arritur 5%-shin e GDP-së, pa ju thënë këtu se jemi poshtë gjysmës së disa vendeve të rajonit, ku para nesh është Mali i Zi, Maqedonia e Veriut, Kosova, Serbia dhe nuk po flas për vendet e Bashkimit Europian. Kështu që t’i lëmë këto diskutime, sepse ndodhemi aty ku është e paimagjinueshme. Ne, edhe në vitin 2013, kemi qenë më shumë në raport me prodhimin e brendshëm bruto, që ta dini. Sot, pas 12 vjetësh, në vend që të ecim para, shkojmë pas.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-11.u78" ana="#regular" who="#AL_PERS_NertilaTopulli">
+        <u xml:id="ParlaMint-AL_2025-11-13-11.u78" ana="#guest" who="#AL_PERS_NertilaTopulli">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg323">Unë jam Nertila Topulli, drejtoreshë e Përkujdesit Social. Duke qenë se të gjitha pyetjet kanë një lloj ndërtimi të dinamikës, nuk do të doja që t’i kishim tek e tek për të kthyer një përgjigje, në lidhje me programin për mbështetjen me sigurime shoqërore apo shëndetësore dhe mendoj që t’i përmbledhim të gjitha pyetjet dhe ditën e hënë t’ju kthejmë përgjigje me shkrim në lidhje me të gjitha kërkesat që patëm nga të gjitha organizatat.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-11-13-11.u79" ana="#chair" who="#AL_PERS_BardhSpahia">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg324">Zonja Topulli, nuk është çështja e përgjigjeve që mund t’i marrim ne me shkrim. Çështja është që personat e ftuar këtu janë për të dëgjuar këndvështrimin dhe sqarimet tuaja si përfaqësuese e Ministrisë së Shëndetësisë. Prandaj, jo vetëm në respekt të kolegëve të mi deputetë, por edhe të ftuarve, për të cilët është organizuar kjo mbledhje, ju sugjeroj të vazhdojmë me përgjigjet.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-11.u80" ana="#regular" who="#AL_PERS_NertilaTopulli">
+        <u xml:id="ParlaMint-AL_2025-11-13-11.u80" ana="#guest" who="#AL_PERS_NertilaTopulli">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg325">Në lidhje me pyetjet që u adresuan nga shoqata “MEDPAK” për kontributin e sigurimeve të nënave që janë ndihmëse personale të fëmijëve me aftësi të kufizuar, ne kemi pasur kërkesa për këtë çështje, por jemi fokusuar te dinamikat që vijnë nga vlerësimet që bëhen në komisionet biopsikosociale, për të cilat sot jemi në dijeni që kemi ndryshim të sistemit të vlerësimit. Referencat kanë qenë në zgjerimin apo ekspansionin më të madh të shërbimeve që duhen për këtë kategori.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg326">Jemi të bindur që sot, nëpërmjet mekanizmit të fondit social, kemi një rritje gati 20% krahasuar me buxhetin e vitit që shkoi. Shërbimet për aftësitë e kufizuara, duke filluar edhe nga shërbimet që sot i konsiderojmë të suksesshme, kanë arritur deri në 28 shërbime mobile. Nuk është se nuk jemi duke e vlerësuar këtë skenar për të parë numrin e rreth 4 000 nënave, meqenëse ju specifikuat vetëm nënat, por ne nuk do të donim që të kishim politikë diskriminuese, ku të kemi kontribut vetëm për nënat, por duhet parë në tërësi, për të futur kontributet e sigurimeve shoqërore për të gjithë ndihmësit personalë për personat me aftësi të kufizuara.</seg>
           <vocal type="interruption">
@@ -694,23 +694,23 @@
         <u xml:id="ParlaMint-AL_2025-11-13-11.u81" ana="#chair" who="#AL_PERS_BardhSpahia">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg327">Prezantohuni, të lutem, sepse, për efekt të rekordit, kemi nevojë për emrin!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-11.u82" ana="#regular" who="#AL_PERS_EduardShehu">
+        <u xml:id="ParlaMint-AL_2025-11-13-11.u82" ana="#guest" who="#AL_PERS_EduardShehu">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg328">Unë jam Eduard Shehu, përfaqësues i shoqatës “MEDPAK”. Rritja e shërbimeve që ne kemi kërkuar, që mund të shtohen në sasi dhe të përmirësohen në cilësi nuk e zbut këtë problem. Shqetësimi ka të bëjë vetëm me nënat. Nuk po flisja për zgjerimin e shërbimeve, por vetëm për pagesën e sigurimeve shoqërore. Sado që mund të shtohen shërbimet, ato mbeten pa pagesë të sigurimeve shoqërore, çka do të thotë që kur t’u vijë mosha e pensionit nuk do të kenë. Kjo është periudhë pune, nënat nuk punojnë, por merren me fëmijët e tyre. Kjo është punë, pasi nuk e bën dikush tjetër, por e bëjnë nënat.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-11.u83" ana="#regular" who="#AL_PERS_NertilaTopulli">
+        <u xml:id="ParlaMint-AL_2025-11-13-11.u83" ana="#guest" who="#AL_PERS_NertilaTopulli">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg329">Zoti Eduard, unë e kisha në lidhje me prioritizimin që u kemi dhënë disa programeve dhe politikave specifike, që unë kam si Drejtori e Përkujdesit Social.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg330">Nuk është një nga gjërat më pak të rëndësishme, pa diskutim, është një nga gjërat që ne vlerësojmë. Ne jemi duke parë dhe vlerësuar edhe pjesën e skenarit të rritjes së pagesave për fëmijët me aftësi të kufizuar, por njëkohësisht edhe këtë lloj skenari në lidhje me mbulimin e kontributeve të sigurimeve shoqërore për ndihmësit personalë për fëmijët me aftësi të kufizuar.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-11-13-11.u84" ana="#chair" who="#AL_PERS_BardhSpahia">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg331">A janë parashikuar në projektbuxhet?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-11.u85" ana="#regular" who="#AL_PERS_NertilaTopulli">
+        <u xml:id="ParlaMint-AL_2025-11-13-11.u85" ana="#guest" who="#AL_PERS_NertilaTopulli">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg332">Jo, nuk e kemi të parashikuar në këtë projektbuxhet këtë lloj programi.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-11-13-11.u86" ana="#chair" who="#AL_PERS_BardhSpahia">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg333">Atëherë nuk është parashikuar.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-11.u87" ana="#regular" who="#AL_PERS_NertilaTopulli">
+        <u xml:id="ParlaMint-AL_2025-11-13-11.u87" ana="#guest" who="#AL_PERS_NertilaTopulli">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg334">Në lidhje me kërkesat e zotit Omuri, kolegët e mi të shëndetësisë do t’i plotësojnë.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg335">Në lidhje me Shoqatën e të Verbërve të Shqipërisë, një nga pretendimet e zotit Ferhati është aktivizimi apo vënia në funksion e Qendrës Kombëtare të të Verbërve. Është një komunikim i vazhdueshëm dhe proces, për të cilin kemi treguar se si mund të financohet ky shërbim, duke treguar qasjen që ka ministria në lidhje me decentralizimin dhe deinstitucionalizimin e të gjitha shërbimeve shoqërore.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg336">Ne sot nuk jemi për të pasur shërbime të centralizuara në një qendër kombëtare, pasi, të themi të vërtetën, jemi në kuadër të të gjitha proceseve integruese, ku na kërkohet deinstitucionalizimi. Angazhimet tona janë konkrete në këtë pikë. Nëpërmjet...</seg>
@@ -722,13 +722,13 @@
         <u xml:id="ParlaMint-AL_2025-11-13-11.u88" ana="#chair" who="#AL_PERS_BardhSpahia">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg338">Meqë jemi në këtë pikë, ta sqarojmë pak: çfarë nënkupton ministria me deinstitucionalizim dhe decentralizim?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-11.u89" ana="#regular" who="#AL_PERS_NertilaTopulli">
+        <u xml:id="ParlaMint-AL_2025-11-13-11.u89" ana="#guest" who="#AL_PERS_NertilaTopulli">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg339">Decentralizim do të thotë që kërkesat duhet të vijnë siç kemi edhe mekanizmin e fondit social, i cili mbështet ngritjen e shërbimeve në nivel qarku apo bashkie. Vetë bashkitë dhe qarqet kanë planet e tyre sociale, vendore, ku i kanë të klasifikuara edhe ngritjen e shërbimeve, kanë nevojat për të gjithë targetgrupet...</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-11-13-11.u90" ana="#chair" who="#AL_PERS_BardhSpahia">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg340">Pra, kalimin e këtij shërbimi kryesisht te pushteti lokal?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-11.u91" ana="#regular" who="#AL_PERS_NertilaTopulli">
+        <u xml:id="ParlaMint-AL_2025-11-13-11.u91" ana="#guest" who="#AL_PERS_NertilaTopulli">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg341">Po.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg342">Njëkohësisht ne e kemi dhënë edhe propozimin tonë, për ta parë të shpërndarë këtë shërbim, që nuk është vetëm një shërbim shoqëror, pra nuk jemi brenda kuadrit dhe suazës së zbatimit të ligjit nr. 121, të cilin e kam përgjegjësi për ta zbatuar, por shkon përtej kësaj. Është një shërbim ndërsektorial, pasi kemi të bëjmë me kurset e kualifikimit, me formim profesional. Këto janë gjëra që shkojnë përtej ministrisë sonë, mund të kalojnë edhe brenda Ministrisë së Ekonomisë dhe Inovacionit, apo Ministrisë së Arsimit, siç mund të kërkojë Shoqata e të Verbërve të Shqipërisë.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg343">E gjithë zgjidhja dhe propozimi ynë ka qenë: ju lutem, referohuni apo shkoni nëpër qarqe, ku ju keni interesin apo ndarjen më të madhe të personave që nuk shikojnë dhe mund të vijnë me propozime konkrete nëpërmjet qarkut për ta ngritur këtë shërbim. Ne jemi shumë të interesuar për ta financuar.</seg>
@@ -741,7 +741,7 @@
         <u xml:id="ParlaMint-AL_2025-11-13-11.u92" ana="#chair" who="#AL_PERS_BardhSpahia">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg346">Meqë jemi te kjo çështje, pasi më intereson sqarimi, dua të dëgjoj zotin Ferhati.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-11.u93" ana="#regular" who="#AL_PERS_JonitFerhati">
+        <u xml:id="ParlaMint-AL_2025-11-13-11.u93" ana="#guest" who="#AL_PERS_JonitFerhati">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg347">Përshëndetje!</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg348">Unë jam Jonit Ferhati, përfaqësues i Shoqatës së të Verbërve të Shqipërisë.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg349">Sa i përket çështjes që zonja Topulli foli pak më parë, e vërteta është që ne mund të themi këtu se kemi 80, 800 apo 8 000 shërbime, por fakti është se shërbimet për të verbrit janë zero, gjë e cila herë pranohet e herë nuk pranohet.</seg>
@@ -767,7 +767,7 @@
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg361">Faleminderit, zoti Ferhati!</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg362">Fjala për ju, zonja Topulli.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-11.u95" ana="#regular" who="#AL_PERS_NertilaTopulli">
+        <u xml:id="ParlaMint-AL_2025-11-13-11.u95" ana="#guest" who="#AL_PERS_NertilaTopulli">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg363">I nderuar kryetar,</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg364">Unë nuk do të doja ta vazhdoja përsëri këtë diskutim.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg365">Ka një ngërç për të cilin jam shumë e qartë, 84 shërbime nuk janë 84 shërbime, por janë të financuara vetëm nga fondi social dhe ju thashë, janë të financuara si shërbime të cilat shkojnë sa më pranë individit. Nuk është e nevojshme që sot në këtë periudhë ne të flasim për shërbime, të cilat na kërkojnë kosto ekstra, dhe nuk po flas për shërbime të specializuara, siç kërkoni ju si shoqatë kombëtare.</seg>
@@ -778,7 +778,7 @@
         <u xml:id="ParlaMint-AL_2025-11-13-11.u96" ana="#chair" who="#AL_PERS_BardhSpahia">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg369">Zoti Ferhati shumë shkurt, që ta ezaurojmë këtë çështje.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-11.u97" ana="#regular" who="#AL_PERS_JonitFerhati">
+        <u xml:id="ParlaMint-AL_2025-11-13-11.u97" ana="#guest" who="#AL_PERS_JonitFerhati">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg370">Që në fillim, kur bëra prezantimin e çështjeve imediate që ne kemi nevojë, fola për shërbime të specializuara. Qendra që ne flasim ofron shërbime, të cilat janë të nevojshme për t’u ofruar, siç janë kurse që mund të kenë një afat të gjatë, prandaj ka kapacitetin e fjetjes, gjithashtu, përmenda që ka 23 klasa.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg371">Për sa u përket shërbimeve të tjera, për shembull: shpërndarja e materialeve të aksesueshme, shpërndarja e pajisjeve për një jetë më të pavarur, siç mund të jenë orët, termometrat, shkopinjtë e bardhë, të cilët është e turpshme të themi që nuk shpërndahen sot që flasim, pra kur them që ka zero shërbime, e them me kompetencë të plotë, duke përfshirë edhe pajisjet ndihmëse ose teknologjinë ndihmëse dhe, në këtë aspekt, shpërndarja shkon drejt te qytetari nëpërmjet degëve tona lokale.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg372">Për sa u përket nevojave dhe bërjes gati të materialeve të nevojshme e të tjera, normalisht që është e nevojshme të jetë një qendër e specializuar, ashtu siç ka qenë deri në vitin 2014. Siç e thashë, atëherë kemi pasur vështirësi për çështje ambientesh, sepse shërbimet kishin kosto më të lartë, për shkak se ofroheshin ambiente me qira, duhet të lëviznim herë pas here e të tjera, por qendra nuk përdoret më që nga ajo kohë e deri më tani, dhe kjo është fatkeqësia më e madhe. Këto shërbime nuk mund të bëhen nga fondi social, edhe pse ne vit pas viti nuk kemi hequr dorë, por i kemi çuar kërkesat tona në bashki, në qarqe dhe, nëse dëshironi, mund t’ia vëmë në dispozicion të gjitha materialet komisionit, të gjitha kërkesat, mund t’ua nisim më vonë me email, por problemi është që nuk kemi marrë ndonjëherë përgjigje, përveç këtyre fjalëve që morëm sot, ndërkohë që shërbimet vazhdojnë të mbeten zero. Gjithashtu, kemi thënë: për çfarë duhet të aplikojmë te fondi social? Me cilin do të konkurrojmë? Këto janë shpenzime që mbahen me financim, sepse kërkojnë qëndrueshmëri dhe jo një vit po e një vit jo, sepse nuk mundemi kështu. Kjo është jetike dhe shpresojmë të gjejmë një zgjidhje, të paktën për vitin 2026, nëse jo, fatkeqësia do të jetë më e madhe se deri më sot.</seg>
@@ -786,22 +786,22 @@
         <u xml:id="ParlaMint-AL_2025-11-13-11.u98" ana="#chair" who="#AL_PERS_BardhSpahia">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg373">Faleminderit, zoti Ferhati!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-11.u99" ana="#regular" who="#AL_PERS_NertilaTopulli">
+        <u xml:id="ParlaMint-AL_2025-11-13-11.u99" ana="#guest" who="#AL_PERS_NertilaTopulli">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg374">Kam një pyetje në lidhje me sigurimin e mjeteve lëvizëse, karriget me rrota dhe mjetet asistive. Ne kemi një shërbim kombëtar, i cili financohet nëpërmjet fondit social dhe siguron 500 deri në 700 karrige me rrota të personalizuara për individët. Këto karrige përshtaten sipas nevojës, gjatësisë dhe peshës. Ndoshta nuk është e mjaftueshme, që të plotësojmë vetëm këtë lloj mjeti dhe ndoshta tipologjia e mjeteve të tjera mund të jetë edhe më shumë e larmishme. Në këtë pikë jam dakord dhe mund ta shikojmë këtë çështje, sepse, krahas financimit që i bëjmë Fondacionit Shqiptar për të Drejtat e Personave me Aftësi të Kufizuara, mund të kërkojmë pikërisht që të kemi edhe tipologji të tjera të mjeteve.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-11.u100" ana="#regular" who="#AL_PERS_NdrecIsmailaj">
+        <u xml:id="ParlaMint-AL_2025-11-13-11.u100" ana="#guest" who="#AL_PERS_NdrecIsmailaj">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg375">Fondacionin e financon...</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-11-13-11.u101" ana="#chair" who="#AL_PERS_BardhSpahia">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg376">Më falni, për efekt regjistrimit, ju thashë: kërkoni fjalën dhe bëni prezantimin. Të mos ndërhyjmë kur dikush është duke folur Të mbarojë përfaqësuesja e ministrisë dhe më pas mund të flisni.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-11.u102" ana="#regular" who="#AL_PERS_NertilaTopulli">
+        <u xml:id="ParlaMint-AL_2025-11-13-11.u102" ana="#guest" who="#AL_PERS_NertilaTopulli">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg377">Nga viti 2020 e deri në vitin 2025 ky fondacion ka marrë mbështetje financiare nga buxheti i përkujdesit social, me 44 milionë lekë për të pasur këtë shërbim, i cili deri dje ka qenë, pak a shumë, i pambuluar në nivel vendi.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-11-13-11.u103" ana="#chair" who="#AL_PERS_BardhSpahia">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg378">Ju lutem, bëni prezantimin për efekt regjistrimi.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-11.u104" ana="#regular" who="#AL_PERS_NdrecIsmailaj">
+        <u xml:id="ParlaMint-AL_2025-11-13-11.u104" ana="#guest" who="#AL_PERS_NdrecIsmailaj">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg379">Quhem Ndrec Ismailaj, kryetari i Shoqatës së Invalidëve Paraplegjikë dhe Tetraplegjikë të Shqipërisë.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg380">Ju thoni që për të verbrit nuk ke ku e kap ligjin...</seg>
           <vocal type="interruption">
@@ -809,16 +809,16 @@
           </vocal>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg381">Po, kështu the.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-11.u105" ana="#regular" who="#AL_PERS_NertilaTopulli">
+        <u xml:id="ParlaMint-AL_2025-11-13-11.u105" ana="#guest" who="#AL_PERS_NertilaTopulli">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg382">Ky financohet nga qarku i Tiranës.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-11.u106" ana="#regular" who="#AL_PERS_NdrecIsmailaj">
+        <u xml:id="ParlaMint-AL_2025-11-13-11.u106" ana="#guest" who="#AL_PERS_NdrecIsmailaj">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg383">Po qarku i Tiranës, ai fond social, gjithmonë jepet...</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-11.u107" ana="#regular" who="#AL_PERS_NertilaTopulli">
+        <u xml:id="ParlaMint-AL_2025-11-13-11.u107" ana="#guest" who="#AL_PERS_NertilaTopulli">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg384">Bëhet kërkesë vit pas viti dhe qarku i Tiranës ....</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-11.u108" ana="#regular" who="#AL_PERS_NdrecIsmailaj">
+        <u xml:id="ParlaMint-AL_2025-11-13-11.u108" ana="#guest" who="#AL_PERS_NdrecIsmailaj">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg385">Të flisni për karrocë, do të thotë: më nxirrni mua jashtë dhe flisni për karrocë. Për karrocë flas unë. Ajo karrocë nuk i duhet as dreqit. Të bëni karroca prej hekuri në vitin 2025, kur Europa po i bën prej titaniumi dhe fibra karboni... Ndërkohë, ju keni nxjerrë një model: financoni një fondacion, kur në gjithë botën fondacionet japin fonde për shoqatat dhe të varfrit, ndërkohë që te ne shteti financon një fondacion. Ai fondacion është një këshill ndrikullash, që ka punësuar veten me një rrogë marramendëse dhe më thotë mua: hajde merre karrocën.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg386">Bardhylka vetë nuk e merrte tek ai fondacion, sepse nuk i duhet, është prej hekuri, e rëndë, mosfunksionale dhe e di e gjithë bota që, kur një saldim hekuri del i ngrohtë, ai thyhet. Pra, thjesht keni gjetur një mënyrë për t’i dhënë fonde fondacionit.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg387">Së dyti, nuk bëjnë karroca speciale, bën një model karroce dhe i blen pjesët në Kinë, Turqi dhe i monton në Shqipëri dhe thotë: merre karrocën. Pra, ju keni gjetur modelin dhe thoni: Ndrec, ja ku e ke gruan, kjo është gruaja jote, por jo, kjo nuk është gruaja ime, sepse gruan time e gjej unë. Ti duhet të më ofrosh shërbimin dhe disa modele karrocash dhe të më thuash që ke X mundësi financiare për një karrocë. Në qoftë se gjen një karrocë më speciale, shtoje në buxhet, siç e ka bota, por modelin kryesor e ke për detyrë të ma sjellësh. Hiqeni nga mendjen, se keni 20 e ca vjet me ADRIF-in, me fondet për prodhim karrocash, dhe në karrocë mbrapa e është e shkruar: nga Zonja e Këshillit të Mirë...</seg>
@@ -1064,7 +1064,7 @@
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg485">Faleminderit!</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg486">Po, prezantohu, të lutem, dhe sa më konciz.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-11.u171" ana="#regular" who="#AL_PERS_AbdullaOmuri">
+        <u xml:id="ParlaMint-AL_2025-11-13-11.u171" ana="#guest" who="#AL_PERS_AbdullaOmuri">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg487">Atëherë, jam Abdulla Omuri, përfaqësues i Shoqatës së Invalidëve të Punës së Shqipërisë. Zonja doktoreshë, më vjen shumë keq që ju flisni nga problemet e zyrës. Unë po ju jap garanci në sytë e këtyre njerëzve këtu. Hajde të të çoj me makinën time tek ofiçina (ti rri përjashta) dhe në qoftë se më thotë që nuk ka material, atëherë do të jeni fajtore ju. Në qoftë se më thonë që kemi material, unë s’dal më që të më shikojnë këta njerëz dhe jap dorëheqje si përfaqësues i 70 mijë vetave. E nderuar zonjë, unë jam këtu jo si rrogëtar, por jam si përfaqësues dhe jam përfitues.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg488">Të mos bëjmë lojëra. Këmbën time e kam bërë në Pogradec, sepse këtu nuk ka materiale.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg489">Aq më keq, meqë tani më nxore diçka tjetër, që përbri ofiçinës së shtetit është ofiçina tjetër private.</seg>
@@ -1081,13 +1081,13 @@
         <u xml:id="ParlaMint-AL_2025-11-13-11.u172" ana="#chair" who="#AL_PERS_BardhSpahia">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg493">Zoti Omuri, më fal! Me qetësi.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-11.u173" ana="#regular" who="#AL_PERS_AbdullaOmuri">
+        <u xml:id="ParlaMint-AL_2025-11-13-11.u173" ana="#guest" who="#AL_PERS_AbdullaOmuri">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg494">Unë sa ajo kam fëmijët. Të më thotë se qënjej ...</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-11-13-11.u174" ana="#chair" who="#AL_PERS_BardhSpahia">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg495">Dakord. Përfundoni fjalën tuaj.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-11.u175" ana="#regular" who="#AL_PERS_AbdullaOmuri">
+        <u xml:id="ParlaMint-AL_2025-11-13-11.u175" ana="#guest" who="#AL_PERS_AbdullaOmuri">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg496">Nuk është e saktë në ato që thotë.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg497">Ka ofiçina që i bëjnë, si ajo që ndodhet në Pogradec.</seg>
           <vocal type="interruption">
@@ -1120,7 +1120,7 @@
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg512">Faleminderit, zonja Lahi!</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg513">Po, shumë shkurt edhe sa më konciz.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-11.u181" ana="#regular" who="#AL_PERS_EduardShehu">
+        <u xml:id="ParlaMint-AL_2025-11-13-11.u181" ana="#guest" who="#AL_PERS_EduardShehu">
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg514">Kam një pyetje dhe pastaj, në varësi të përgjigjes, një koment të shkurtër.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-11.seg515">Pyetja është për përfaqësuesit e ministrisë. Thatë që është ngritur një grup pune në lidhje me ligjin mbi aksesueshmërinë. A mund të na thoni diçka ku ka çaluar ai aktuali dhe çfarë …</seg>
           <vocal type="interruption">

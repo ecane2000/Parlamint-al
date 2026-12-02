@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-10-02-2" xml:lang="sq" ana="#parla.sitting #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-10-02-2" xml:lang="sq" ana="#parla.committee.standing #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2025-10-02</title>
-        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2025-10-02</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Çështjet Ligjore dhe Administratën Publike, 2025-10-02</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Legal Affairs and Public Administration, 2025-10-02</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_CLAP" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -425,7 +425,7 @@
         <u xml:id="ParlaMint-AL_2025-10-02-2.u51" ana="#regular" who="#AL_PERS_SofjanJaupaj">
           <seg xml:id="ParlaMint-AL_2025-10-02-2.seg154">ministër i Mjedisit</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-10-02-2.u52" ana="#regular" who="#AL_PERS_AthanasKaraja">
+        <u xml:id="ParlaMint-AL_2025-10-02-2.u52" ana="#guest" who="#AL_PERS_AthanasKaraja">
           <seg xml:id="ParlaMint-AL_2025-10-02-2.seg155">drejtor i Përgjithshëm i Drejtorisë Rregullatore dhe Përputhshmërisë në Turizëm dhe Mjedis, në Ministrinë e Mjedisit</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-10-02-2.u53" ana="#regular" who="#AL_PERS_EnerietaTarelli">
@@ -434,7 +434,7 @@
         <u xml:id="ParlaMint-AL_2025-10-02-2.u54" ana="#regular" who="#AL_PERS_ElvanaRamaj">
           <seg xml:id="ParlaMint-AL_2025-10-02-2.seg157">drejtore e Ekonomisë Qarkulluese në Ministrinë e Mjedisit</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-10-02-2.u55" ana="#regular" who="#AL_PERS_XhuliaGjoka">
+        <u xml:id="ParlaMint-AL_2025-10-02-2.u55" ana="#guest" who="#AL_PERS_XhuliaGjoka">
           <seg xml:id="ParlaMint-AL_2025-10-02-2.seg158">këshilltare e ministrit të Mjedisit</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-10-02-2.u56" ana="#chair" who="#AL_PERS_UlsiManja">

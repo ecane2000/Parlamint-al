@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-06-02-8" xml:lang="sq" ana="#parla.sitting #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-06-02-8" xml:lang="sq" ana="#parla.committee.standing #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2025-06-02</title>
-        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2025-06-02</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Evropën dhe Punët e Jashtme, 2025-06-02</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Europe and Foreign Affairs, 2025-06-02</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_KEPJ" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -82,10 +82,10 @@
   <text ana="#reference">
     <body>
       <div type="debateSection">
-        <u xml:id="ParlaMint-AL_2025-06-02-8.u1" ana="#regular" who="#AL_PERS_SofjanJaupaj">
+        <u xml:id="ParlaMint-AL_2025-06-02-8.u1" ana="#guest" who="#AL_PERS_SofjanJaupaj">
           <seg xml:id="ParlaMint-AL_2025-06-02-8.seg1">zëvendësministër i Turizmit dhe Mjedisit</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-02-8.u2" ana="#regular" who="#AL_PERS_KlodianaMarika">
+        <u xml:id="ParlaMint-AL_2025-06-02-8.u2" ana="#guest" who="#AL_PERS_KlodianaMarika">
           <seg xml:id="ParlaMint-AL_2025-06-02-8.seg2">drejtoreshë e Drejtorisë e Natyrës dhe Pyjeve në Ministrinë e Turizmit dhe Mjedisit</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-06-02-8.u3" ana="#chair" who="#AL_PERS_MimiKodheli">
@@ -93,7 +93,7 @@
           <seg xml:id="ParlaMint-AL_2025-06-02-8.seg4">Të ftuar për këtë projektligj kemi përfaqësues të Ministrisë së Turizmit dhe Mjedisit: zotin Jaupaj, zëvendësministër, mikeshën tonë të vjetër, zonjën Marika, drejtoreshë në Drejtorinë e Natyrës dhe Pyjeve. Mirë se keni ardhur! Nuk mund të ketë profesion më të bukur sesa ky, drejtoreshë, çfarë mrekullie! Dikush është me fat në këtë jetë.</seg>
           <seg xml:id="ParlaMint-AL_2025-06-02-8.seg5">Zëvendësministër, fjala për ju për projektligjin.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-02-8.u4" ana="#regular" who="#AL_PERS_SofjanJaupaj">
+        <u xml:id="ParlaMint-AL_2025-06-02-8.u4" ana="#guest" who="#AL_PERS_SofjanJaupaj">
           <seg xml:id="ParlaMint-AL_2025-06-02-8.seg6">Shumë faleminderit, zonja kryetare!</seg>
           <seg xml:id="ParlaMint-AL_2025-06-02-8.seg7">Ky projektligj synon ratifikimin e marrëveshjes sipas konventës së Kombeve të Bashkuara për të drejtën e detit për ruajtjen dhe përdorimin e qëndrueshëm të diversitetit biologjik detar të zonave përtej juridiksionit kombëtar. Nisur nga nevoja për të trajtuar në mënyrë koherente dhe bashkëpunuese humbjen e degradimit të biodiversitetit biologjik, për shkak të disa ndikimeve të ndryshimeve klimatike në ekosistemet detare, si ngrohja dhe deoksigjenimi i oqeanit apo edhe acidifikimi i oqeanit, ndotja e të tjera, është e nevojshme, në përputhje me dispozitat e konventës së Kombeve të Bashkuara për legjislacionin detar, të biem dakord që të bashkëpunojmë për përmbushjen e tyre ndërkombëtare në lidhje me mbrojtjen dhe ruajtjen e mjedisit detar.</seg>
           <seg xml:id="ParlaMint-AL_2025-06-02-8.seg8">Objektiv i kësaj marrëveshjeje është të sigurojë ruajtjen dhe shfrytëzimin e vazhdueshëm të biodiversitetit detar të zonave, përtej juridiksionit kombëtar aktualisht dhe në afatgjatë nëpërmjet zbatimit efektiv të dispozitave përkatëse të konventës dhe bashkëpunimit e koordinimit të mëtejshëm.</seg>
@@ -115,19 +115,19 @@
           <seg xml:id="ParlaMint-AL_2025-06-02-8.seg18">E vlerësoj komentin tuaj.</seg>
           <seg xml:id="ParlaMint-AL_2025-06-02-8.seg19">Zëvendësministër, kam një koment, nëse mundem, dhe një pyetje. Po filloj nga pyetja: a ka detyrime financiare shteti shqiptar, kur bëhet pjesë e konventës?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-02-8.u8" ana="#regular" who="#AL_PERS_SofjanJaupaj">
+        <u xml:id="ParlaMint-AL_2025-06-02-8.u8" ana="#guest" who="#AL_PERS_SofjanJaupaj">
           <seg xml:id="ParlaMint-AL_2025-06-02-8.seg20">Po, ka kontribut financiar. Kontributet financiare vjetore të kërkuara varen nga disa faktorë, duke përfshirë nevojat e identifikuara për zbatimin efektiv, mekanizmat e veçantë të krijuar për financim dhe kapacitetet ekonomike të shteteve nënshkruese. Duke qenë se marrëveshja është një kornizë relativisht e re dhe në zhvillim, detyrimet dhe kontributet e sakta financiare për secilin vend nuk janë specifikuar ende.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-06-02-8.u9" ana="#chair" who="#AL_PERS_MimiKodheli">
           <seg xml:id="ParlaMint-AL_2025-06-02-8.seg21">Po, marrëveshja është e re.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-02-8.u10" ana="#regular" who="#AL_PERS_SofjanJaupaj">
+        <u xml:id="ParlaMint-AL_2025-06-02-8.u10" ana="#guest" who="#AL_PERS_SofjanJaupaj">
           <seg xml:id="ParlaMint-AL_2025-06-02-8.seg22">Javën tjetër bëhet edhe mbledhja e parë në Nisë të Francës, me kërkesën e Francës dhe të Kosta Rikës për të filluar procesin e kësaj marrëveshjeje.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-06-02-8.u11" ana="#chair" who="#AL_PERS_MimiKodheli">
           <seg xml:id="ParlaMint-AL_2025-06-02-8.seg23">Kam edhe një pyetje tjetër, përmendët: “peshkim i qëndrueshëm”, mund të ma zbërtheni nocionin e “peshkimit të qëndrueshëm”?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-02-8.u12" ana="#regular" who="#AL_PERS_SofjanJaupaj">
+        <u xml:id="ParlaMint-AL_2025-06-02-8.u12" ana="#guest" who="#AL_PERS_SofjanJaupaj">
           <seg xml:id="ParlaMint-AL_2025-06-02-8.seg24">Po!</seg>
           <seg xml:id="ParlaMint-AL_2025-06-02-8.seg25">Duke qenë se konventa një nga detyrimet ka edhe krijimin e zonave të mbrojtura detare, një nga elementet kryesore të zonave të mbrojtura detare është peshkimi i qëndrueshëm, në sensin e përdorimit të mjeteve ekologjike për peshkim, por edhe kuota e peshkimit në këto zona është shumë më e vogël se sa në zonat e tjera të përcaktuara për peshkim, në mënyrë që rasatet e peshqve të tjerë të jenë të tilla që të ruajnë sistemin biologjik të kësaj zone.</seg>
         </u>
@@ -138,7 +138,7 @@
           <seg xml:id="ParlaMint-AL_2025-06-02-8.seg27">Faleminderit, kryetare!</seg>
           <seg xml:id="ParlaMint-AL_2025-06-02-8.seg28">Në fakt, më tepër u nxita nga pyetja juaj në lidhje me peshkimin. Zëvendësministër, ju folët në vija të përgjithshme se cilat mund të jenë përfitimet e Shqipërisë, nëse do të aderojë në këtë marrëveshje, do të doja diçka më konkrete: cilat do të jenë përfitimet praktike dhe afatgjata që pritet të ketë Shqipëria në fushën e turizmit, në fushën e peshkimit, siç tha kryetarja, apo edhe në ruajtjen e mjedisit detar, që edhe ne ta kuptojmë, por edhe dëgjuesit që na ndjekin?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-02-8.u15" ana="#regular" who="#AL_PERS_SofjanJaupaj">
+        <u xml:id="ParlaMint-AL_2025-06-02-8.u15" ana="#guest" who="#AL_PERS_SofjanJaupaj">
           <seg xml:id="ParlaMint-AL_2025-06-02-8.seg29">Një nga përfitimet e konventës është detyrimi i saj së bashku me konventën e biodiversitetit për të pasur 30% të territorit të Republikës zonë të mbrojtur deri në vitin 2030. Kur flasim për zonë të mbrojtur, flasim edhe për zonat e mbrojtura detare, ku turizmi nënujor është një nga elementet kryesore që u japin një lloj atraktiviteti këtyre zonave të mbrojtura detare. Duke ruajtur ekosistemin detar, nga pikëpamja turistike kemi një nga kontributet apo një nga elementet që mund të promovojmë për turistët që vijnë në vendin tonë. Ndërkohë që nga ana mjedisore ka të bëjë me mbrojtjen e ekosistemeve nënujore, pra numri i florës dhe i faunës të vazhdojë të jetë i njëjtë, në mos reduktohet nga përdorimi i tepërt i zonave detare.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-06-02-8.u16" ana="#chair" who="#AL_PERS_MimiKodheli">

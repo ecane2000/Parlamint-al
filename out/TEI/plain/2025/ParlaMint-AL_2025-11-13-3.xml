@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-11-13-3" xml:lang="sq" ana="#parla.sitting #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-11-13-3" xml:lang="sq" ana="#parla.committee.standing #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2025-11-13</title>
-        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2025-11-13</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Ekonominë, Punësimin dhe Financat, 2025-11-13</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Economy, Employment and Finance, 2025-11-13</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_KEPF" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -233,7 +233,7 @@
         <u xml:id="ParlaMint-AL_2025-11-13-3.u19" ana="#regular" who="#AL_PERS_EnkelejdaMuçaj">
           <seg xml:id="ParlaMint-AL_2025-11-13-3.seg94">Unë jam e gatshme ta ekonomizojmë edhe më shumë kohën.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-3.u20" ana="#regular" who="#AL_PERS_MilvaEkononi">
+        <u xml:id="ParlaMint-AL_2025-11-13-3.u20" ana="#chair" who="#AL_PERS_MilvaEkonomi">
           <seg xml:id="ParlaMint-AL_2025-11-13-3.seg95">Ju lutem, a mund ta përmblidhni diskutimin tuaj që t’u japim hapësirë pyetjeve?</seg>
           <seg xml:id="ParlaMint-AL_2025-11-13-3.seg96">Ne do të kemi edhe një ministri tjetër për dëgjesë, kështu që do të na duhet të vazhdoni me shpejtësi.</seg>
         </u>
@@ -1142,25 +1142,25 @@
         <u xml:id="ParlaMint-AL_2025-11-13-3.u100" ana="#regular" who="#AL_PERS_OrjanaOsmani">
           <seg xml:id="ParlaMint-AL_2025-11-13-3.seg520">zëvendësministre e Arsimit</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-3.u101" ana="#regular" who="#AL_PERS_ArmelaBaka">
+        <u xml:id="ParlaMint-AL_2025-11-13-3.u101" ana="#guest" who="#AL_PERS_ArmelaBaka">
           <seg xml:id="ParlaMint-AL_2025-11-13-3.seg521">zëvendësministre e Arsimit</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-11-13-3.u102" ana="#regular" who="#AL_PERS_ErzenTola">
           <seg xml:id="ParlaMint-AL_2025-11-13-3.seg522">sekretar i Përgjithshëm i Ministrisë së Arsimit</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-3.u103" ana="#regular" who="#AL_PERS_MirelaCami">
+        <u xml:id="ParlaMint-AL_2025-11-13-3.u103" ana="#guest" who="#AL_PERS_MirelaÇami">
           <seg xml:id="ParlaMint-AL_2025-11-13-3.seg523">drejtoreshë e Përgjithshme në Drejtorinë e Zhvillimit të Arsimit Parauniversitar në Ministrinë e Arsimit</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-3.u104" ana="#regular" who="#AL_PERS_VangjushStavro">
+        <u xml:id="ParlaMint-AL_2025-11-13-3.u104" ana="#guest" who="#AL_PERS_VangjushStavro">
           <seg xml:id="ParlaMint-AL_2025-11-13-3.seg524">drejtor i Përgjithshëm në Drejtorinë e Zhvillimit të Arsimit të Lartë dhe Kërkimit Shkencor në Ministrinë e Arsimit</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-11-13-3.u105" ana="#regular" who="#AL_PERS_MirelaBimo">
           <seg xml:id="ParlaMint-AL_2025-11-13-3.seg525">drejtoreshë në Drejtorinë e Buxhetit dhe Menaxhimit Financiar në Ministrinë e Arsimit</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-3.u106" ana="#regular" who="#AL_PERS_ShpëtimShehu">
+        <u xml:id="ParlaMint-AL_2025-11-13-3.u106" ana="#guest" who="#AL_PERS_ShpëtimShehu">
           <seg xml:id="ParlaMint-AL_2025-11-13-3.seg526">këshilltar i ministrit për Buxhetin dhe Financat në Ministrinë e Arsimit</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-13-3.u107" ana="#regular" who="#AL_PERS_ErjonUka">
+        <u xml:id="ParlaMint-AL_2025-11-13-3.u107" ana="#guest" who="#AL_PERS_ErjonUka">
           <seg xml:id="ParlaMint-AL_2025-11-13-3.seg527">këshilltar i ministrit për Medien dhe Komunikimin në Ministrinë e Arsimit</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-11-13-3.u108" ana="#regular" who="#AL_PERS_RenaldPetriti">

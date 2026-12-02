@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-02-25-3" xml:lang="sq" ana="#parla.sitting #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-02-25-3" xml:lang="sq" ana="#parla.committee.standing #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2025-02-25</title>
-        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2025-02-25</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Çështjet Ligjore dhe Administratën Publike / Komisioni për të Drejtat e Njeriut dhe Mjetet e Informimit Publik, 2025-02-25</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Legal Affairs and Public Administration / Committee on Human Rights and Public Information Media, 2025-02-25</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_CLAP #AL_ORG_PARL_COM_DNJM" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -82,7 +82,7 @@
   <text ana="#reference">
     <body>
       <div type="debateSection">
-        <u xml:id="ParlaMint-AL_2025-02-25-3.u1" ana="#regular" who="#AL_PERS_EduartNdreca">
+        <u xml:id="ParlaMint-AL_2025-02-25-3.u1" ana="#chair" who="#AL_PERS_EduardNdreca">
           <seg xml:id="ParlaMint-AL_2025-02-25-3.seg1">Mirëmëngjesi, kolegë!</seg>
           <seg xml:id="ParlaMint-AL_2025-02-25-3.seg2">Fillojmë mbledhjen e sotme të Komisionit të Ligjeve me këto çështje në rendin e ditës: shqyrtimi aktit normativ nr. 1, datë 5.2.2025 “Për një shtesë në ligjin nr. 8668, datë 23.10.2000 “Për pajisjen e shtetasve shqiptarë me pasaportë për jashtë shtetit”, të ndryshuar””, shqyrtimi i aktit normativ nr. 2, datë 5.2.2025 “Për një shtesë në ligjin nr. 8952, datë 10.10.2002 “Për letërnjoftimin elektronik të shtetasve shqiptarë”, të ndryshuar””; shqyrtimi i projektligjit “Për disa shtesa dhe ndryshime në ligjin nr.92, datë 24.7.2014 “Për tatimin mbi vlerën e shtuar në Republikën e Shqipërisë”, i ndryshuar””, nismë e kolegut Braçe; shqyrtimi i projektligjit “Për disa ndryshime dhe shtesa në ligjin nr. 10416, datë 7.4.2011 “Për materialin mbjellës dhe shumëzues bimor”, si dhe shqyrtimi i projektvendimit “Për miratimin e strukturës, organikës dhe klasifikimin e pagave të personelit me kohë jo të plotë pune në mbështetje të procesit të votimit nga jashtë territorit të Republikës së Shqipërisë për Zgjedhjet për Kuvend 2025”.</seg>
           <seg xml:id="ParlaMint-AL_2025-02-25-3.seg3">Pa humbur kohë, fillojmë me pikën e parë të rendit të ditës, shqyrtimin e aktit normativ nr. 1, datë 5.2.2025 “Për një shtesë në ligjin nr. 8668, datë 23.10.2000 “Për pajisjen e shtetasve shqiptarë me pasaportë për jashtë shtetit”, të ndryshuar””. Këtu mendoj, nëse jemi dakord, t’i prezantoj të dyja nismat...</seg>
@@ -733,7 +733,7 @@
         <u xml:id="ParlaMint-AL_2025-02-25-3.u76" ana="#regular" who="#AL_PERS_ArianJaupllari">
           <seg xml:id="ParlaMint-AL_2025-02-25-3.seg313">zëvendësministër i Bujqësisë dhe Zhvillimit Rural</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-02-25-3.u77" ana="#regular" who="#AL_PERS_BlediMile">
+        <u xml:id="ParlaMint-AL_2025-02-25-3.u77" ana="#guest" who="#AL_PERS_BlediMile">
           <seg xml:id="ParlaMint-AL_2025-02-25-3.seg314">drejtor i Përgjithshëm në Drejtorinë Rregullatore dhe të Përputhshmërisë në Bujqësi, Ushqim dhe Zhvillimin Rural</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-02-25-3.u78" ana="#regular" who="#AL_PERS_BesmirBeja">
@@ -918,10 +918,10 @@
         <u xml:id="ParlaMint-AL_2025-02-25-3.u104" ana="#regular" who="#AL_PERS_ArianJaupllari">
           <seg xml:id="ParlaMint-AL_2025-02-25-3.seg427">zëvendësministër i Bujqësisë dhe Zhvillimit Rural</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-02-25-3.u105" ana="#regular" who="#AL_PERS_BlediMile">
+        <u xml:id="ParlaMint-AL_2025-02-25-3.u105" ana="#guest" who="#AL_PERS_BlediMile">
           <seg xml:id="ParlaMint-AL_2025-02-25-3.seg428">drejtor i Përgjithshëm në Drejtorinë Rregullatore dhe e Përputhshmërisë në Bujqësi, Ushqim dhe Zhvillim Rural</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-02-25-3.u106" ana="#regular" who="#AL_PERS_ValdeteBuca">
+        <u xml:id="ParlaMint-AL_2025-02-25-3.u106" ana="#regular" who="#AL_PERS_ValdeteBuça">
           <seg xml:id="ParlaMint-AL_2025-02-25-3.seg429">drejtoreshë e Politikave të Shëndetit te Bimëve, Farërave, Fidanëve dhe Plehrave</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-02-25-3.u107" ana="#regular" who="#AL_PERS_AlbanIsufi">
@@ -986,13 +986,13 @@
         <u xml:id="ParlaMint-AL_2025-02-25-3.u115" ana="#regular" who="#AL_PERS_AnilaRuço">
           <seg xml:id="ParlaMint-AL_2025-02-25-3.seg473">drejtoreshë në Drejtorinë e Burimeve Njerëzore dhe Shërbimeve Mbështetëse në KQZ</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-02-25-3.u116" ana="#regular" who="#AL_PERS_JonaJosifi">
+        <u xml:id="ParlaMint-AL_2025-02-25-3.u116" ana="#guest" who="#AL_PERS_JonaJosifi">
           <seg xml:id="ParlaMint-AL_2025-02-25-3.seg474">drejtoreshë në Drejtorinë për Votimin nga Jashtë në KQZ</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-02-25-3.u117" ana="#regular" who="#AL_PERS_PavlinaDoçaj">
           <seg xml:id="ParlaMint-AL_2025-02-25-3.seg475">drejtoreshë në Drejtorinë e Ligjshmërisë në KQZ</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-02-25-3.u118" ana="#regular" who="#AL_PERS_VilmaCausholli">
+        <u xml:id="ParlaMint-AL_2025-02-25-3.u118" ana="#guest" who="#AL_PERS_VilmaÇausholli">
           <seg xml:id="ParlaMint-AL_2025-02-25-3.seg476">përgjegjëse sektori në Drejtorinë e Analizës dhe Programimit Buxhetor, Drejtoria e Përgjithshme e Buxhetit në Ministrinë e Financës</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-02-25-3.u119" ana="#chair" who="#AL_PERS_EduardNdreca">
@@ -1000,7 +1000,7 @@
           <seg xml:id="ParlaMint-AL_2025-02-25-3.seg478">Kanë konfirmuar pjesëmarrjen nga KQZ-ja, zonja Anila Ruco, drejtoreshë në Drejtorinë e Burimeve Njerëzore dhe Shërbimeve Mbështetëse, mirë se erdhët, zonja Jona Josifi, drejtoreshë në Drejtorinë për Votimin nga Jashtë dhe zonja Pavlina Docaj, drejtoreshë në Drejtorinë e Ligjshmërisë. Nga Ministria e Financave nuk ka përfaqësues.</seg>
           <seg xml:id="ParlaMint-AL_2025-02-25-3.seg479">Kush nga ju do ta prezantojë shkurtimisht, pasi ne jemi në dijeni dhe në gatishmëri për ta miratuar?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-02-25-3.u120" ana="#regular" who="#AL_PERS_AnilaRuco">
+        <u xml:id="ParlaMint-AL_2025-02-25-3.u120" ana="#regular" who="#AL_PERS_AnilaRuço">
           <seg xml:id="ParlaMint-AL_2025-02-25-3.seg480">Përshëndetje!</seg>
           <seg xml:id="ParlaMint-AL_2025-02-25-3.seg481">Projektvendimin do ta relatoj unë, Anila Ruco, drejtoreshë e Burimeve Njerëzore.</seg>
           <seg xml:id="ParlaMint-AL_2025-02-25-3.seg482">Në mbështetje të nenit 19, pika 1, shkronja "m", Komisioneri Shtetëror i Zgjedhjeve, në zbatim të dispozitave të Kodit Zgjedhor, i përcjell për miratim strukturën dhe organikën e administratës së Komisionit Qendror të Zgjedhjeve me kohë të plotë pune.</seg>

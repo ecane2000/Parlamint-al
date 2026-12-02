@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2026-02-16-2" xml:lang="sq" ana="#parla.sitting #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2026-02-16-2" xml:lang="sq" ana="#parla.committee.standing #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2026-02-16</title>
-        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2026-02-16</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Edukimin, Shkencën dhe Sportet, 2026-02-16</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Education, Science and Sports, 2026-02-16</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_KESS" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -101,10 +101,10 @@
           </vocal>
           <seg xml:id="ParlaMint-AL_2026-02-16-2.seg8">Nuk ndodhet.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-02-16-2.u4" ana="#regular" who="#AL_PERS_EriksenMersinllari">
+        <u xml:id="ParlaMint-AL_2026-02-16-2.u4" ana="#guest" who="#AL_PERS_EriksenMersinllari">
           <seg xml:id="ParlaMint-AL_2026-02-16-2.seg9">specialist kurrikule TIK, Erida Koleci – specialiste kurrikule, Gjuha Shqipe, Evis Mastori – specialiste kurrikule, Gjeografi, Ines Todhe – specialiste kurrikule, Histori,</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-02-16-2.u5" ana="#regular" who="#AL_PERS_AlbanaMarkja">
+        <u xml:id="ParlaMint-AL_2026-02-16-2.u5" ana="#guest" who="#AL_PERS_AlbanaMarkja">
           <seg xml:id="ParlaMint-AL_2026-02-16-2.seg10">shefe e Sektorit të Zhvillimit Profesional të Mësuesve.</seg>
           <seg xml:id="ParlaMint-AL_2026-02-16-2.seg11">Mirë se keni ardhur!</seg>
           <seg xml:id="ParlaMint-AL_2026-02-16-2.seg12">Kjo seancë është e rëndësishme jo vetëm për komisionin tonë, po edhe për publikun. Në fakt, unë personalisht jam njohur rastësisht, nëpërmjet mediave, me faktin se Ministria e Arsimit i ka hyrë detit më këmbë, po e themi figurativisht, në kuptimin pozitiv të fjalës, s’dua ta ngarkoj negativisht, për të bërë një ndryshim shumë të madh në kurrikulat e në tekstet shkollore. Duke qenë ky një aksion kaq i madh, u habita që nuk ka informacion, nuk ka komunikim të ministrisë me komisionin përkatës të arsimit, dhe sipas verifikimeve të mia nuk ka komunikim as në shkolla, as për mësuesit. Mungon transparenca për atë çka do të bëhet, cilat janë qëllimet e reformës, ku ndërhyhet në kurrikul, sa tërësore janë ndërhyrjet, çfarë aspektesh përfshin, cilat janë grupet që hartojnë tekstet, cilët janë specialistët, dhe cilat janë objektivat, pse ndryshohet një tekst?</seg>
@@ -617,7 +617,7 @@
             <desc>Ndërhyrje pa mikrofon.</desc>
           </vocal>
         </u>
-        <u xml:id="ParlaMint-AL_2026-02-16-2.u60" ana="#regular" who="#AL_PERS_LucianoBoçi">
+        <u xml:id="ParlaMint-AL_2026-02-16-2.u60" ana="#chair" who="#AL_PERS_LuçianoBoçi">
           <seg xml:id="ParlaMint-AL_2026-02-16-2.seg176">Nuk kemi asgjë.</seg>
           <vocal type="interruption">
             <desc>Ndërhyrje pa mikrofon.</desc>
@@ -1335,13 +1335,13 @@
           </vocal>
           <seg xml:id="ParlaMint-AL_2026-02-16-2.seg435">Faleminderit dhe mirë u takofshim!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-02-16-2.u175" ana="#regular" who="#AL_PERS_GertiJanaqi">
+        <u xml:id="ParlaMint-AL_2026-02-16-2.u175" ana="#guest" who="#AL_PERS_GertiJanaqi">
           <seg xml:id="ParlaMint-AL_2026-02-16-2.seg436">Kryetar, vetëm një mesazh, nëse është e mundur!</seg>
         </u>
         <u xml:id="ParlaMint-AL_2026-02-16-2.u176" ana="#chair" who="#AL_PERS_LuçianoBoçi">
           <seg xml:id="ParlaMint-AL_2026-02-16-2.seg437">Drejtor, shumë faleminderit!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-02-16-2.u177" ana="#regular" who="#AL_PERS_GertiJanaqi">
+        <u xml:id="ParlaMint-AL_2026-02-16-2.u177" ana="#guest" who="#AL_PERS_GertiJanaqi">
           <seg xml:id="ParlaMint-AL_2026-02-16-2.seg438">Vetëm një mesazh të shkurtër.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2026-02-16-2.u178" ana="#chair" who="#AL_PERS_LuçianoBoçi">

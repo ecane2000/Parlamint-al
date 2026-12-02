@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-11-03-6" xml:lang="sq" ana="#parla.sitting #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-11-03-6" xml:lang="sq" ana="#parla.committee.standing #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2025-11-03</title>
-        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2025-11-03</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Edukimin, Shkencën dhe Sportet, 2025-11-03</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Education, Science and Sports, 2025-11-03</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_KESS" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -23,8 +23,8 @@
       <extent>
         <measure unit="speeches" quantity="184" xml:lang="sq">184 fjalime</measure>
         <measure unit="speeches" quantity="184" xml:lang="en">184 speeches</measure>
-        <measure unit="words" quantity="33261" xml:lang="sq">33261 fjalë</measure>
-        <measure unit="words" quantity="33261" xml:lang="en">33261 words</measure>
+        <measure unit="words" quantity="33242" xml:lang="sq">33242 fjalë</measure>
+        <measure unit="words" quantity="33242" xml:lang="en">33242 words</measure>
       </extent>
       <publicationStmt>
         <publisher>Kuvendi i Shqipërisë; CLARIN ERIC</publisher>
@@ -39,7 +39,7 @@
       <sourceDesc>
         <bibl>
           <title type="main" xml:lang="sq">Procesverbal i Kuvendit të Shqipërisë</title>
-          <idno type="URI">https://kuvendiwebfiles.blob.core.windows.net/webfiles/202601221029262769Komisioni i Edukimit date 03.11.2025.pdf</idno>
+          <idno type="URI">https://kuvendiwebfiles.blob.core.windows.net/webfiles/202601221029578061Komisioni i Edukimit date 4.11.2025.pdf</idno>
           <date when="2025-11-03">2025-11-03</date>
         </bibl>
       </sourceDesc>
@@ -55,7 +55,7 @@
           <tagUsage gi="body" occurs="1" />
           <tagUsage gi="div" occurs="1" />
           <tagUsage gi="u" occurs="184" />
-          <tagUsage gi="seg" occurs="784" />
+          <tagUsage gi="seg" occurs="783" />
           <tagUsage gi="vocal" occurs="161" />
         </namespace>
       </tagsDecl>
@@ -317,7 +317,7 @@
             <desc>Ndërhyrje pa mikrofon.</desc>
           </vocal>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-03-6.u20" ana="#regular" who="#AL_PERS_LaçianoBoçi">
+        <u xml:id="ParlaMint-AL_2025-11-03-6.u20" ana="#chair" who="#AL_PERS_LuçianoBoçi">
           <seg xml:id="ParlaMint-AL_2025-11-03-6.seg148">Evis, këtu duhet të vendosim disa rregulla, se nuk e kuptoj këtë ndërhyrje.</seg>
           <vocal type="interruption">
             <desc>Ndërhyrje pa mikrofon.</desc>
@@ -372,7 +372,7 @@
           </vocal>
           <seg xml:id="ParlaMint-AL_2025-11-03-6.seg181">Unë do t’ia kaloj fjalën drejtoreshës së Agjencisë Kombëtare të Arsimit, Formimit Profesional dhe Kualifikimit, për një përgjigje më shteruese se ajo që ne kishim përgatitur si informacion i përgjithshëm për të gjithë komponentët e arsimit profesional.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-03-6.u26" ana="#regular" who="#AL_PERS_EjvisGishti">
+        <u xml:id="ParlaMint-AL_2025-11-03-6.u26" ana="#guest" who="#AL_PERS_EjvisGishti">
           <seg xml:id="ParlaMint-AL_2025-11-03-6.seg182">Faleminderit!</seg>
           <seg xml:id="ParlaMint-AL_2025-11-03-6.seg183">Përshëndetje!</seg>
           <seg xml:id="ParlaMint-AL_2025-11-03-6.seg184">Për sa u përket kurrikulave në arsim dhe formim profesional, duhet të parashtroj faktin se kurrikulat shqiptare flasin me ato europiane që nga momenti kur Korniza Shqiptare e Kualifikimeve është referencuar me atë europiane. Kjo do të thotë se të gjithë mekanizmat e hartimit apo rishikimit të kurrikulave flasin me metodologjitë më të mira europiane. Në këtë këndvështrim, të gjitha kualifikimet shqiptare rishikohen çdo 4 vjet. Madje, vitet e fundit, e keni parë edhe në raport, po ngrihen komitete sektoriale, që janë platforma të dialogut social, ku marrin pjesë jo vetëm institucionet arsimore apo institucionet që lidhen me ekonominë, por edhe biznese konkrete, sindikatat, pra që kanë një zë te zhvillimi i aftësive. Informacionet që na vijnë nga këto komitete dhe të tjera që do të ngrihen, përkthehen në kualifikime të reja apo rishikim të kualifikimeve ekzistuese. Pra, në çdo moment kurrikulat të rishikohen çdo 4 vjet. Realiteti i këtij viti shkollor është që janë rishikuar dhe hartuar 30 kurrikula për këtë vit shkollor, nga të cilat 6 janë të reja. Pra, janë nevoja të reja të tregut dhe këto vijnë në sektorë si ekonomia, ndërtimi apo hoteleria, pra janë sektorë të ndryshëm të ekonomisë që kanë kërkuar aftësi të reja për stafet e tyre, që, në fakt, përkthehen në kurrikulat që aktualisht po ofrohen në sistemin shqiptar për këtë vit shkollor.</seg>
@@ -874,7 +874,7 @@
           </vocal>
           <seg xml:id="ParlaMint-AL_2025-11-03-6.seg445">Për kurrikulat, patjetër.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-03-6.u67" ana="#regular" who="#AL_PERS_EjvisGishti">
+        <u xml:id="ParlaMint-AL_2025-11-03-6.u67" ana="#guest" who="#AL_PERS_EjvisGishti">
           <seg xml:id="ParlaMint-AL_2025-11-03-6.seg446">Lidhur me materialet mësimore, shikoj një artikulim nga ju që, në fakt, merret me arsimin në tërësi dhe jo me arsimin profesional.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-03-6.seg447">Në arsimin profesional kemi tekste mësimore për kulturën e përgjithshme dhe politikat e teksteve mësimore vijnë nga Ministria e Arsimit, që do të thotë se ndiqet e njëjta logjikë në parim dhe në procese; kemi materiale mësimore edhe për pjesën e kulturës profesionale. Nga një inventar që kemi në agjenci, në bashkëpunim edhe me partnerët që ne operojmë, kemi mbi 460 tituj, që janë të publikuar në faqen e internetit të agjencisë, janë të publikuar edhe në platformën elektronike “Mëso vetë”, e cila është platformë digjitale për mësimdhënien, që përdoret nga shkollat profesionale. Kjo do të thotë se ky është një bagazh që realisht ne ua vëmë në dispozicion të gjitha shkollave profesionale. Në material ju shikoni që ka një kapacitet të mësuesve të shkollave dhe aty është një program, që është baza e didaktikës moderne, pedagogjisë moderne. Një nga modulet e trajnimit 30-ditor është: si të aftësohen mësimdhënësit e kulturës profesionale që të hartojnë materiale mësimore...</seg>
           <vocal type="interruption">
@@ -1568,7 +1568,7 @@
           <seg xml:id="ParlaMint-AL_2025-11-03-6.seg722">Për shifrat e detajuara ne jemi shumë të kujdesshëm që të kenë kuptim stilistikisht, sepse flasim për anketime dhe vlerësime që janë sipas standardeve të hartimit të statistikave.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-03-6.seg723">Për sa i përket pjesës së braktisjes, ne do ta sjellim edhe me shkrim, por duhet të theksojmë se një nga sfidat e arsimit profesional është që një pjesë e madhe e studentëve nuk janë me rezultate akademike të larta dhe kjo përbën një sidë edhe për braktisjen për të vazhduar të gjithë ciklin 4-vjeçar arsimor. Vitin e kaluar janë ngritur mekanizma për sistemin e parandalimit të hershëm, ku kemi marrë edhe praktikat më të mira të Bashkimit Europian. Për t’u përballur sa më mirë me këtë sfidë, janë miratuar edhe udhëzimet përkatëse, në mënyrë që nxënësit të ritrajtohen dhe ata që duan një shans të dytë, pse jo, të regjistrohen sërish në vitin e parë dhe kjo ndodh në mënyrë sistematike.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-11-03-6.u158" ana="#regular" who="#AL_PERS_EjvisGishti">
+        <u xml:id="ParlaMint-AL_2025-11-03-6.u158" ana="#guest" who="#AL_PERS_EjvisGishti">
           <seg xml:id="ParlaMint-AL_2025-11-03-6.seg724">A mundem?</seg>
           <seg xml:id="ParlaMint-AL_2025-11-03-6.seg725">Po e filloj pak me atë kurrikulën që ishte konstatim, vetëm për sqarim. Unë, kur përgjigjem, përgjigjem vetëm për pyetjen. Pra, nuk preferoj të jap shumë...</seg>
           <vocal type="interruption">
@@ -1714,7 +1714,6 @@
         <u xml:id="ParlaMint-AL_2025-11-03-6.u184" ana="#chair" who="#AL_PERS_LuçianoBoçi">
           <seg xml:id="ParlaMint-AL_2025-11-03-6.seg782">Pjesën më të madhe po, por ato që duan një përgjigje më teknike shpresoj të na i sillni në kohën dhe momentin e duhur. Besoj se i keni adresat e e-mail-it.</seg>
           <seg xml:id="ParlaMint-AL_2025-11-03-6.seg783">Faleminderit!</seg>
-          <seg xml:id="ParlaMint-AL_2025-11-03-6.seg784">MBYLLLET MBLEDHJA Sekretar i Komisionit Hatixhe Konomi Përgjegjëse e Shërbimit të Redaktorëve Euzheni Pengili Koordinatore e Komisionit Marjeta Gjelaj</seg>
         </u>
       </div>
     </body>

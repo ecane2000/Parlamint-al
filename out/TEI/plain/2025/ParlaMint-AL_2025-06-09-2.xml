@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-06-09-2" xml:lang="sq" ana="#parla.sitting #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-06-09-2" xml:lang="sq" ana="#parla.committee.standing #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2025-06-09</title>
-        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2025-06-09</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Ekonominë, Punësimin dhe Financat, 2025-06-09</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Economy, Employment and Finance, 2025-06-09</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_KEPF" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -230,7 +230,7 @@
         <u xml:id="ParlaMint-AL_2025-06-09-2.u16" ana="#regular" who="#AL_PERS_MirelaBimo">
           <seg xml:id="ParlaMint-AL_2025-06-09-2.seg109">drejtoreshë e Financave dhe Buxhetit në Ministrinë e Arsimit dhe Sportit</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-09-2.u17" ana="#regular" who="#AL_PERS_GentianOpre">
+        <u xml:id="ParlaMint-AL_2025-06-09-2.u17" ana="#guest" who="#AL_PERS_GentianOpre">
           <seg xml:id="ParlaMint-AL_2025-06-09-2.seg110">drejtor i Drejtorisë së Analizës dhe Programimit Buxhetor në Ministrinë e Financave</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-06-09-2.u18" ana="#chair" who="#AL_PERS_EduardShalsi">
@@ -432,7 +432,7 @@
         <u xml:id="ParlaMint-AL_2025-06-09-2.u31" ana="#regular" who="#AL_PERS_ArianJaupllari">
           <seg xml:id="ParlaMint-AL_2025-06-09-2.seg236">zëvendësministër i Bujqësisë dhe Zhvillimit Rural</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-09-2.u32" ana="#regular" who="#AL_PERS_GentianOpre">
+        <u xml:id="ParlaMint-AL_2025-06-09-2.u32" ana="#guest" who="#AL_PERS_GentianOpre">
           <seg xml:id="ParlaMint-AL_2025-06-09-2.seg237">drejtor në Drejtorinë e Analizës dhe Programimit Buxhetor në Ministrinë e Financave</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-06-09-2.u33" ana="#chair" who="#AL_PERS_EduardShalsi">
@@ -480,7 +480,7 @@
           <seg xml:id="ParlaMint-AL_2025-06-09-2.seg271">A ka pyetje tjera nga kolegët? Nuk ka.</seg>
           <seg xml:id="ParlaMint-AL_2025-06-09-2.seg272">Fjala për ju, zoti zëvendësministër!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-09-2.u38" ana="#regular" who="#AL_PERS_ArjanJaupllari">
+        <u xml:id="ParlaMint-AL_2025-06-09-2.u38" ana="#regular" who="#AL_PERS_ArianJaupllari">
           <seg xml:id="ParlaMint-AL_2025-06-09-2.seg273">Po, është e vërtetë që në vendin tonë ka shpërthyer Murtaja e Ruminantëve të Vegjël, e cila ka prekur disa zona. Dëmet e shkaktuara në ekonomitë e fermave nga kjo sëmundje janë të konsiderueshme. Nuk paraqet ndonjë rrezik për shëndetin e njeriut, por sëmundja përhapet me kontakt direkt, nëpërmjet çobanëve, veterinerëve, makinave etj. Ne i kemi marrë të gjitha masat dhe kemi ndaluar lëvizjen e kafshëve, sipas planit të kontigjencës, në zonën 3 e dhjetë kilometra, e po vazhdojmë ta bëjmë këtë pas çdo rasti e pas çdo vatre. Sot presim që të na konfirmojnë vatrën e tretë. Tani do të shkojmë të mbledhim përsëri qendrën e krizës, të cilën e drejtoj unë personalisht, si zëvendësministër. Ne po ndjekim gjurmueshmërinë, për të kuptuar se nga ka ardhur. Kemi njoftuar edhe Komisionin Europian. Po shikojmë se cili është shtami dhe origjina e shtamit, nëse është nga Greqia apo Serbia. Këtë do ta bëjmë nëpërmjet laboratorëve që na ka rekomanduar Komisioni Europian.</seg>
           <seg xml:id="ParlaMint-AL_2025-06-09-2.seg274">Nëse do të vazhdojë të ketë përsëri shenja dhe përhapje të sëmundjeve në vatra të tjera, ose nëse do të kalojë nga Veriu në vende të tjera, atëherë do të na duhet të ndalojmë lëvizjen e kafshëve në gjithë territorin e Republikës së Shqipërisë. Kjo është masa më ekstreme. Ndërkohë, po mendojmë që në fazën tjetër të kryejmë edhe vaksinimin e bagëtive të imta. Do të jetë një dëm i konsiderueshëm për blegtorinë tonë. Fatkeqësisht, në Greqi kjo sëmundje ka shkaktuar një dëm shumë të madh.</seg>
         </u>

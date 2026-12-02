@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2026-01-28-3" xml:lang="sq" ana="#parla.sitting #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2026-01-28-3" xml:lang="sq" ana="#parla.committee.standing #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2026-01-28</title>
-        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2026-01-28</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Çështjet Ligjore dhe Administratën Publike, 2026-01-28</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Legal Affairs and Public Administration, 2026-01-28</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_CLAP" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -249,16 +249,16 @@
         <u xml:id="ParlaMint-AL_2026-01-28-3.u14" ana="#regular" who="#AL_PERS_GuriLekloti">
           <seg xml:id="ParlaMint-AL_2026-01-28-3.seg124">drejtor kabineti pranë Ministrit të Shtetit për Marrëdhëniet me Parlamentin</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-01-28-3.u15" ana="#regular" who="#AL_PERS_ErisjanBregu">
+        <u xml:id="ParlaMint-AL_2026-01-28-3.u15" ana="#guest" who="#AL_PERS_ErisjanBregu">
           <seg xml:id="ParlaMint-AL_2026-01-28-3.seg125">specialist politik pranë Ministrit të Shtetit për Marrëdhëniet me Parlamentin</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-01-28-3.u16" ana="#regular" who="#AL_PERS_KlajdiDemko">
+        <u xml:id="ParlaMint-AL_2026-01-28-3.u16" ana="#guest" who="#AL_PERS_KlajdiDemko">
           <seg xml:id="ParlaMint-AL_2026-01-28-3.seg126">drejtor i Konvergjencës dhe Kohezionit në Drejtorinë e Përgjithshme të Agjencisë Shtetërore të Programimit Strategjik dhe Koordinimit të Ndihmës (SASPAC)</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-01-28-3.u17" ana="#regular" who="#AL_PERS_ValbonaKosova">
+        <u xml:id="ParlaMint-AL_2026-01-28-3.u17" ana="#guest" who="#AL_PERS_ValbonaKosova">
           <seg xml:id="ParlaMint-AL_2026-01-28-3.seg127">përgjegjëse e Sektorit të Bashkëpunimit Ndërrajonal në Drejtorinë e Përgjithshme të Agjencisë Shtetërore të Programimit Strategjik dhe Koordinimit të Ndihmës (SASPAC)</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-01-28-3.u18" ana="#regular" who="#AL_PERS_AnteaKushti">
+        <u xml:id="ParlaMint-AL_2026-01-28-3.u18" ana="#guest" who="#AL_PERS_AnteaKushti">
           <seg xml:id="ParlaMint-AL_2026-01-28-3.seg128">koordinatore e drejtorit të Përgjithshëm në Drejtorinë e Përgjithshme të Agjencisë Shtetërore të Programimit Strategjik dhe Koordinimit të Ndihmës (SASPAC)</seg>
         </u>
         <u xml:id="ParlaMint-AL_2026-01-28-3.u19" ana="#chair" who="#AL_PERS_UlsiManja">
@@ -290,7 +290,7 @@
           </vocal>
           <seg xml:id="ParlaMint-AL_2026-01-28-3.seg141">Ajo shihet në përputhje me Rregulloren.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-01-28-3.u24" ana="#regular" who="#AL_PERS_KlajdiDemko">
+        <u xml:id="ParlaMint-AL_2026-01-28-3.u24" ana="#guest" who="#AL_PERS_KlajdiDemko">
           <seg xml:id="ParlaMint-AL_2026-01-28-3.seg142">I nderuar zoti kryetar, faleminderit!</seg>
           <seg xml:id="ParlaMint-AL_2026-01-28-3.seg143">Të nderuar anëtarë të komisionit, do të përpiqem të jem sa më konciz.</seg>
           <seg xml:id="ParlaMint-AL_2026-01-28-3.seg144">Marrëveshja e parë, Interreg Europe, përfaqëson bazën ligjore që mundëson pjesëmarrjen e plotë të Republikës së Shqipërisë, si një nga programet më të rëndësishme të Bashkimit Europian, që ka në fokus përmirësimin e politikave publike përmes bashkëpunimit ndërrajonal, shkëmbimit të përvojave dhe transferimit të praktikave më të mira europiane.</seg>

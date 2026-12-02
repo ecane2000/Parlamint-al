@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2026-02-04-3" xml:lang="sq" ana="#parla.sitting #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2026-02-04-3" xml:lang="sq" ana="#parla.committee.standing #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2026-02-04</title>
-        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2026-02-04</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Ekonominë, Punësimin dhe Financat, 2026-02-04</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Economy, Employment and Finance, 2026-02-04</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_KEPF" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -93,7 +93,7 @@
           <seg xml:id="ParlaMint-AL_2026-02-04-3.seg8">Fjala për ju, zonja Bejtja.</seg>
           <seg xml:id="ParlaMint-AL_2026-02-04-3.seg9">Faleminderit shumë!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-02-04-3.u2" ana="#regular" who="#AL_PERS_MeritaBejtja">
+        <u xml:id="ParlaMint-AL_2026-02-04-3.u2" ana="#guest" who="#AL_PERS_MeritaBejtja">
           <seg xml:id="ParlaMint-AL_2026-02-04-3.seg10">Mirëmëngjesi!</seg>
           <seg xml:id="ParlaMint-AL_2026-02-04-3.seg11">Faleminderit, zonja kryetare!</seg>
           <seg xml:id="ParlaMint-AL_2026-02-04-3.seg12">Të nderuar deputetë,</seg>
@@ -144,7 +144,7 @@
           <seg xml:id="ParlaMint-AL_2026-02-04-3.seg44">Jo.</seg>
           <seg xml:id="ParlaMint-AL_2026-02-04-3.seg45">Zonja Bejtja, fjala për ju.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-02-04-3.u8" ana="#regular" who="#AL_PERS_MeritaBejtja">
+        <u xml:id="ParlaMint-AL_2026-02-04-3.u8" ana="#guest" who="#AL_PERS_MeritaBejtja">
           <seg xml:id="ParlaMint-AL_2026-02-04-3.seg46">Ju falënderoj për vlerësimet!</seg>
           <seg xml:id="ParlaMint-AL_2026-02-04-3.seg47">Duke iu përgjigjur pyetjeve të zonjës Dhima, doja të theksoja...</seg>
           <seg xml:id="ParlaMint-AL_2026-02-04-3.seg48">Siç e tha edhe zoti Brace, unë i rashë shkurt, sepse ky është mandati i dytë dhe unë e quaj të kaluar atë pjesë, pasi auditimi i 5 viteve të fundit ka ardhur në rrjedhën normale. Sfida më e madhe Departamentit të Auditimit ka qenë auditimi i Departamentit të Emisionit, që lidhet me emetimin dhe përpunimin e parasë, shpërndarjen dhe menaxhimin e keshit, i cili hasi periudha shumë të vështira. Në këtë departament, siç e përmendi dhe zoti Braçe, ishte e përfshirë jo vetëm njësia e keshit, por edhe Departamenti i Sigurimit dhe Mbrojtjes.</seg>

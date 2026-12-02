@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-06-03-2" xml:lang="sq" ana="#parla.sitting #reference">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-AL_2025-06-03-2" xml:lang="sq" ana="#parla.committee.standing #reference">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, procesverbal, 2025-06-03</title>
-        <title type="main" xml:lang="en">Parliament of Albania, minutes, 2025-06-03</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Edukimin, Shkencën dhe Sportet, 2025-06-03</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Education, Science and Sports, 2025-06-03</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL" ana="#parla.sitting #reference">Dita e mbledhjes</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_KESS" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -96,7 +96,7 @@
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg11">Kjo është çështja e parë që kam me ju.</seg>
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg12">Fjala është për ju, zoti Tola. Më pas, fjalën e ka zonja Kushi.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-03-2.u2" ana="#regular" who="#AL_PERS_ErzenTola">
+        <u xml:id="ParlaMint-AL_2025-06-03-2.u2" ana="#guest" who="#AL_PERS_ErzenTola">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg13">Faleminderit!</seg>
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg14">E nderuar zonja kryetare,</seg>
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg15">Të nderuar deputetë,</seg>
@@ -399,7 +399,7 @@
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg132">Para se t’ia kaloj fjalën zotit Tola, kam edhe një çështje me ju, që e kemi të gjithë, besoj, të gjithë si komision, duam një raportim në lidhje me ngjarjen e helmimit të fëmijëve në Gramsh, për të cilën ne e kemi shqetësim si prindër, si qytetarë dhe pastaj si politikanë, për të kuptuar rolin tuaj, çfarë masash keni marrë dhe cili ka qenë bashkëpunimi me bashkinë dhe sa rrezikohen fëmijët e shqiptarëve në kopshtet shqiptare me ushqimin që konsumojnë, dhe çfarë përgjegjësish ka Ministria e Arsimit në këtë drejtim.</seg>
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg133">Fjala për ju.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-03-2.u75" ana="#regular" who="#AL_PERS_ErzenTola">
+        <u xml:id="ParlaMint-AL_2025-06-03-2.u75" ana="#guest" who="#AL_PERS_ErzenTola">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg134">Në lidhje me publikimin e tezës, Ministria e Arsimit sot ka mbajtur një qëndrim zyrtar, ka bërë një publikim, ku siguron të gjithë prindërit dhe maturantët që provimi i Maturës Shtetërore, i gjuhës së huaj, sot është zhvilluar në kushte të plota sigurie dhe me transparencë të plotë për të gjithë maturantët.</seg>
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg135">Fakti i daljes së tezës pas hapjes, e theksoj pas hapjes së tezës dhe shpërndarjes së saj për t’u zgjidhur nga maturantët, është një fenomen shumëvjeçar që kur ka filluar Matura Shtetërore.</seg>
         </u>
@@ -407,20 +407,20 @@
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg136">Pse ndodh vetëm në Shqipëri, zoti Tola? Pse nuk ndodh për shembull në Itali?</seg>
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg137">A ma shpjegon dot ti pse ndodh vetëm në Shqipëri, apo është dora e zezë?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-03-2.u77" ana="#regular" who="#AL_PERS_ErzenTola">
+        <u xml:id="ParlaMint-AL_2025-06-03-2.u77" ana="#guest" who="#AL_PERS_ErzenTola">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg138">Të gjitha instrumentet ligjore janë përdorur me transparencë të plotë, sepse në të gjithë vendin është një armatë e madhe mësuesish...</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-06-03-2.u78" ana="#chair" who="#AL_PERS_InaZhupa">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg139">Po edhe në Itali janë më shumë.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-03-2.u79" ana="#regular" who="#AL_PERS_ErzenTola">
+        <u xml:id="ParlaMint-AL_2025-06-03-2.u79" ana="#guest" who="#AL_PERS_ErzenTola">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg140">...të cilët administrojnë Maturën Shtetërore dhe duhet t’i vlerësojmë dhe t’i falënderojmë për punën që bëjnë.</seg>
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg141">Dalja e tezës pas hapjes së saj për t’u zgjidhur nuk cenon asnjë nga standardet e sigurisë dhe të transparencës, sepse maturantët janë në procesin e zhvillimit të maturës dhe nuk kanë kontakt me pjesën jashtë..</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-06-03-2.u80" ana="#chair" who="#AL_PERS_InaZhupa">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg142">Nuk i cenon?! Atyre u vijnë përgjigjet në celular. Po si e nxorën tezën po nuk patën kontakt?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-03-2.u81" ana="#regular" who="#AL_PERS_ErzenTola">
+        <u xml:id="ParlaMint-AL_2025-06-03-2.u81" ana="#guest" who="#AL_PERS_ErzenTola">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg143">Ministria e Arsimit, pavarësisht kësaj, sikurse ka bërë edhe vitet e tjera, do të ndjekë të gjithë hapat ligjorë për të gjithë ata njerëz, që kryejnë këtë veprim të turpshëm për të cenuar integritetin e Maturës Shtetërore, kur kaq shumë institucione dhe kaq shumë njerëz përpiqen që ta bëjnë atë me korrektësi dhe me integritet.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-06-03-2.u82" ana="#chair" who="#AL_PERS_InaZhupa">
@@ -431,13 +431,13 @@
           </vocal>
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg146">Kështu që për aq kohë sa ti nuk e ke të evidentuar se kush është individi, ai mund të jetë kushdo. Kaq, është shumë e thjeshtë. Ti ke një problem, nuk e di fare se kush ta nxjerr dhe si ta nxjerr tezën. Më pas, na jep neve garanci, bën edhe deklaratë që ju jap garanci dhe siguri. Por kur nuk e ke fare idenë se çfarë ka ndodhur, kush e nxori, si e nxori, çfarë garancie dhe sigurie jep ti?!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-03-2.u83" ana="#regular" who="#AL_PERS_ErzenTola">
+        <u xml:id="ParlaMint-AL_2025-06-03-2.u83" ana="#guest" who="#AL_PERS_ErzenTola">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg147">Procesi zhvillohet në kushte sigurie të garantuara.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-06-03-2.u84" ana="#chair" who="#AL_PERS_InaZhupa">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg148">Si doli?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-03-2.u85" ana="#regular" who="#AL_PERS_ErzenTola">
+        <u xml:id="ParlaMint-AL_2025-06-03-2.u85" ana="#guest" who="#AL_PERS_ErzenTola">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg149">E gjithë trupa mësimore sot po zhvillon provimin e maturës dhe është në dispozicion të Maturës Shtetërore.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-06-03-2.u86" ana="#chair" who="#AL_PERS_InaZhupa">
@@ -447,7 +447,7 @@
           </vocal>
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg151">Nuk mund ta thotë, pra, sepse nuk e di.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-03-2.u87" ana="#regular" who="#AL_PERS_ErzenTola">
+        <u xml:id="ParlaMint-AL_2025-06-03-2.u87" ana="#guest" who="#AL_PERS_ErzenTola">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg152">Sigurisht që nuk e di.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-06-03-2.u88" ana="#chair" who="#AL_PERS_InaZhupa">
@@ -459,13 +459,13 @@
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg155">Zonja Kushi, nuk jemi duke folur për yjet apo për qiellin, por po flasim për probleme të arsimit dhe të edukimit që janë çështje themelore.</seg>
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg156">Unë tani po pres qëndrimin për çështjen e Gramshit.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-03-2.u89" ana="#regular" who="#AL_PERS_ErzenTola">
+        <u xml:id="ParlaMint-AL_2025-06-03-2.u89" ana="#guest" who="#AL_PERS_ErzenTola">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg157">Kam një problem që më fiket mikrofoni dhe nuk po arrij ta kuptoj pse.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-06-03-2.u90" ana="#chair" who="#AL_PERS_InaZhupa">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg158">E fik kur flas unë, sepse nuk mund të flasim të dy njëkohësisht, sepse nuk e kemi duet.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-03-2.u91" ana="#regular" who="#AL_PERS_ErzenTola">
+        <u xml:id="ParlaMint-AL_2025-06-03-2.u91" ana="#guest" who="#AL_PERS_ErzenTola">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg159">Në lidhje me kopshtin e fëmijëve në Gramsh, Ministria e Arsimit ka kontaktuar që në datën 22 të gjitha institucionet përgjegjëse për të gjithë veprimtarinë në arsimin parashkollor dhe ka komunikuar me Ministrinë e Shëndetësisë, me Institutin e Shëndetit Publik, me Autoritetin Kombëtar të Ushqimit dhe me Bashkinë e Gramshit duke kërkuar informacion për gjendjen shëndetësore të fëmijëve, si dhe për arsyet e konstatuara deri në atë moment për atë situatë. Reagimi i të gjitha institucioneve ka qenë i menjëhershëm duke e vënë nën kontroll situatën dhe duke shmangur çdo pasojë të mundshme nga kjo situatë, nëpërmjet dhënies së ndihmës së menjëhershme për të gjithë fëmijët.</seg>
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg160">Ministria e Arsimit dhe Sportit nuk ka në fushë përgjegjësie arsimin parashkollor, sepse i gjithë stafi mësimor, ndihmësmësimor dhe e gjithë infrastruktura në dispozicion të arsimit parashkollor është në varësi të njësive të vetëqeverisjes vendore. Ministria e Arsimit ka kompetencë vetëm kurrikulën e arsimor parashkollor. Por, pavarësisht kësaj, Ministria e Arsimit është e angazhuar për zbatimin rigoroz të të gjitha përgjegjësive të saj, që lidhen me arsimin parashkollor, dhe do të propozojë në vijim fuqizimin e të gjitha instrumenteve në lidhje me kujdesin shëndetësor dhe kujdesin ushqimor në arsimin parashkollor. Ndërkohë të gjitha institucionet përkatëse ligjzbatuese janë në fazën e kryerjes së hetimeve dhe do të nxjerrin përgjegjësitë përkatëse për këtë rast.</seg>
         </u>
@@ -491,7 +491,7 @@
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg171">Në rregull.</seg>
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg172">Fjalën e ka zëvendësministri, zoti Endrit Hoxha, për prezantimin e ndryshimeve që kanë sjellë për projektligjin “Për sportin”.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-03-2.u97" ana="#regular" who="#AL_PERS_EndritHoxha">
+        <u xml:id="ParlaMint-AL_2025-06-03-2.u97" ana="#guest" who="#AL_PERS_EndritHoxha">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg173">Përshëndetje të gjithëve!</seg>
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg174">Falënderoj zonjën kryetare dhe deputetët, sidomos për orarin e përshtatshëm që na keni mundësuar!</seg>
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg175">Së pari, dua t’ju falënderoj sepse, sa i takon sportit, besoj se si pozita, ashtu edhe opozita kanë miratuar së bashku që në vitin 2017, por edhe me disa përmirësime dhe ndryshime ligjore në vitin 2020, ligjin për sportin. Unë besoj se edhe sot do të kemi të gjithë mirëkuptimin tuaj.</seg>
@@ -553,7 +553,7 @@
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg218">Faleminderit, zonja Ulliri!</seg>
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg219">Fjala për ju, zoti Hoxha.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-03-2.u103" ana="#regular" who="#AL_PERS_EndritHoxha">
+        <u xml:id="ParlaMint-AL_2025-06-03-2.u103" ana="#guest" who="#AL_PERS_EndritHoxha">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg220">Faleminderit, zonja kryetare!</seg>
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg221">E nderuar deputete, në lidhje me atë që ju lexoni, unë e kam të prekur dhe të jetuar, sepse kam që 10 vjeç sportist, më pas trajner, drejtues federate, përfaqësues i Komunitetit Olimpik dhe tani zëvendësministër.</seg>
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg222">Nuk besoj se ky projektligj ka thjesht interesat e një Komiteti Olimpik, sepse në këtë projektligj ne kemi përfshirë hapjen e një komiteti paralimpik, që nuk ka lidhje me Komitetin Olimpik.</seg>
@@ -714,7 +714,7 @@
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg301">Kjo nuk është as europiane, as bashkëkohore, as ligjore dhe as në funksion të sportit.</seg>
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg302">Zoti Hoxha, fjala për ju.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-03-2.u139" ana="#regular" who="#AL_PERS_EndritHoxha">
+        <u xml:id="ParlaMint-AL_2025-06-03-2.u139" ana="#guest" who="#AL_PERS_EndritHoxha">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg303">Faleminderit, e nderuar kryetare!</seg>
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg304">Shpreh respektin për këndvështrimin tuaj, për opinionin dhe atë çfarë ju sapo ndatë për të gjitha pikat e ligjit, por do të thosha që e shikoj në një këndvështrim tjetër. Besoj se pyetjet ishin shumë të gjata, por do të përpiqem t’u përgjigjem një nga një. Nëse harroj diçka, mund të ma kujtoni ose edhe kolegët, që janë me mua, mund të shtojnë diçka tjetër.</seg>
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg305">Për sa i përket asaj që tha vajza që sapo u largua, se nuk dua ta harroj këtë pikë, ne nuk kemi sportistë të huaj vetëm rusë dhe italianë, por do të përmend: Briken Çaljen, Luiza Gegën, Izmir Smalajn, Alban Beqirin, Erkand Qerimin, Ernest Merdanajn dhe Enkelejda Carën. Kërkoj ndjesë për disa që nuk i kam përmendur, që është po brezi i ri, dhe të gjithë këta janë sportistë që vijnë me medalje bote, të Europës, të Ballkanit dhe tashmë qindra kampionatesh dhe aktivitetesh të tjera. Kështu që, nuk besoj se jemi të përqendruar vetëm të blerja e sportistëve jashtë.</seg>
@@ -732,51 +732,51 @@
         <u xml:id="ParlaMint-AL_2025-06-03-2.u140" ana="#chair" who="#AL_PERS_InaZhupa">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg313">Nuk e mbaron dot, sepse është ndotje akustike.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-03-2.u141" ana="#regular" who="#AL_PERS_EndritHoxha">
+        <u xml:id="ParlaMint-AL_2025-06-03-2.u141" ana="#guest" who="#AL_PERS_EndritHoxha">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg314">Ka letra nga ndërkombëtarët... Kjo Karta Olimpike që thjesht e përmendni dhe dy nene, që do t’i sqaroj, të cilat nuk i kemi shkelur, por i kemi respektuar...</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-06-03-2.u142" ana="#chair" who="#AL_PERS_InaZhupa">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg315">Siç ka vendim të Gjykatës së Arbitrazhit të Lozanës, që nuk e njeh zotin Ylli...</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-03-2.u143" ana="#regular" who="#AL_PERS_EndritHoxha">
+        <u xml:id="ParlaMint-AL_2025-06-03-2.u143" ana="#guest" who="#AL_PERS_EndritHoxha">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg316">Kjo nuk është e vërtetë. Nëse jeni në dijeni gjykata jonë...</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-06-03-2.u144" ana="#chair" who="#AL_PERS_InaZhupa">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg317">Është në datën 17 qershor 2024. Pra, gjykata jonë rrëzon atë të Lozanës...</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-03-2.u145" ana="#regular" who="#AL_PERS_EndritHoxha">
+        <u xml:id="ParlaMint-AL_2025-06-03-2.u145" ana="#guest" who="#AL_PERS_EndritHoxha">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg318">Sepse kjo nuk është çështje sportive...</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-06-03-2.u146" ana="#chair" who="#AL_PERS_InaZhupa">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg319">E dimë sesi funksionon gjykata jonë...</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-03-2.u147" ana="#regular" who="#AL_PERS_EndritHoxha">
+        <u xml:id="ParlaMint-AL_2025-06-03-2.u147" ana="#guest" who="#AL_PERS_EndritHoxha">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg320">Por, kur e dimë, tregon se nuk është e vërtetë ajo që sapo thamë për zotin Ylli, sepse flasin gjykatat...</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-06-03-2.u148" ana="#chair" who="#AL_PERS_InaZhupa">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg321">Është shumë e vërtetë, sepse Gjykata e Arbitrazhit vetëm në një kontekst shqiptar mund të rrëzohet nga gjykata e Tiranës. Pra, çohet gjykata e Tiranës dhe rrëzon Gjykatën e Arbitrazhit, kur në gjykatën e Tiranës janë këta gjyqtarët që marrin urdhra me telefon nga Rama dhe shokët e tij.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-03-2.u149" ana="#regular" who="#AL_PERS_EndritHoxha">
+        <u xml:id="ParlaMint-AL_2025-06-03-2.u149" ana="#guest" who="#AL_PERS_EndritHoxha">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg322">Gjykata e Tiranës e ka rrëzuar, sepse nuk është çështje sportive, por është çështje administrative...</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-06-03-2.u150" ana="#chair" who="#AL_PERS_InaZhupa">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg323">E thotë Gjykata e Arbitrazhit në Lozanë, por nuk e thotë gjykata në Tiranë!</seg>
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg324">E kupton ku kemi arritur ne?!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-03-2.u151" ana="#regular" who="#AL_PERS_EndritHoxha">
+        <u xml:id="ParlaMint-AL_2025-06-03-2.u151" ana="#guest" who="#AL_PERS_EndritHoxha">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg325">KAS-i është Këshilli i Arbitrazhit Sportiv për çështje sportive, ndërsa kjo ka qenë një çështje administrative dhe është njësoj si t’i thuash Erzenit se nuk ke lindur në Tiranë, por ke lindur në Beograd...</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-06-03-2.u152" ana="#chair" who="#AL_PERS_InaZhupa">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg326">Po, edhe mund të ketë lindur me ato politika antikombëtare që bën...</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-03-2.u153" ana="#regular" who="#AL_PERS_EndritHoxha">
+        <u xml:id="ParlaMint-AL_2025-06-03-2.u153" ana="#guest" who="#AL_PERS_EndritHoxha">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg327">Çështja e regjistrimit është regjistri shqiptar. Ti çon një çështje në KAS që nuk lidhet fare me sportin...</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-06-03-2.u154" ana="#chair" who="#AL_PERS_InaZhupa">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg328">Zoti Zëvendësministër, meqenëse more përsipër të bësh avokatin e zotit Ylli, duhet të kuptosh se, për aq kohë sa gjykata e Lozanës e ka pranuar, e ka shqyrtuar dhe ka nxjerrë një vendim, nuk do të dilni ju, zëvendësministri i Ramës, të thoni se ata e kanë bërë gabim që e kanë pranuar dhe gjykata e Tiranës e ka mirë. Kështu që, të lutem...</seg>
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg329">Fjala për ju.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-03-2.u155" ana="#regular" who="#AL_PERS_EndritHoxha">
+        <u xml:id="ParlaMint-AL_2025-06-03-2.u155" ana="#guest" who="#AL_PERS_EndritHoxha">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg330">Për sa u përket federatave, besoj që federatat i kemi dëgjuar dhe i kemi thirrur të dyja federatat e sportit shkollor dhe universitar një nga një. Ndoshta nuk e keni informacionin, sepse i kemi marrë parasysh dhe nuk kemi cenuar apo prekur asgjë, thjesht kemi shtuar, sepse besoj që në një shkollë me 400 nxënës, nëse kemi një shoqatë të një sporti: futboll, basketboll, pingpong, shah, ka hapësirë edhe për 300 e disa nxënës të tjerë për të bërë një aktivitet sportiv pas këtij procesi, që mund të jetë i organizuar nga Komuniteti Olimpik në bashkëpunim me federatat respektive dhe pse ne të mos e hapim këtë gamë, sepse shumë kundërshtime na vijnë pse nuk mendojmë. Ja po mendojmë dhe po kundërshtohemi...</seg>
           <vocal type="interruption">
             <desc>Ndërhyrje pa mikrofon</desc>
@@ -786,37 +786,37 @@
         <u xml:id="ParlaMint-AL_2025-06-03-2.u156" ana="#chair" who="#AL_PERS_InaZhupa">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg332">Ku e gjetët këtë model? Pse nuk e bëkan dot federatat edhe këtë?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-03-2.u157" ana="#regular" who="#AL_PERS_EndritHoxha">
+        <u xml:id="ParlaMint-AL_2025-06-03-2.u157" ana="#guest" who="#AL_PERS_EndritHoxha">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg333">Cilin model?</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-06-03-2.u158" ana="#chair" who="#AL_PERS_InaZhupa">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg334">Këtë modelin që duhet t’ia hiqni federatës dhe t’ia jepni KOKSH-it.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-03-2.u159" ana="#regular" who="#AL_PERS_EndritHoxha">
+        <u xml:id="ParlaMint-AL_2025-06-03-2.u159" ana="#guest" who="#AL_PERS_EndritHoxha">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg335">Nuk ia kemi hequr federatës, më vjen keq! Federata Shqiptare e Sportit Shkollor dhe Federata Shqiptare e Sportit Universitar financohen nga ne...</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-06-03-2.u160" ana="#chair" who="#AL_PERS_InaZhupa">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg336">Pse të mos e bëjë këtë funksion?</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-03-2.u161" ana="#regular" who="#AL_PERS_EndritHoxha">
+        <u xml:id="ParlaMint-AL_2025-06-03-2.u161" ana="#guest" who="#AL_PERS_EndritHoxha">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg337">Po e bën, por e bën në shkollë, ndërsa ne jemi në komunitet. Pra, Federata Shqiptare e Sportit Shkollor është një organizatë...</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-06-03-2.u162" ana="#chair" who="#AL_PERS_InaZhupa">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg338">Ju nuk e bëni në komunitet, por e bëni përsëri në shkollë...</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-03-2.u163" ana="#regular" who="#AL_PERS_EndritHoxha">
+        <u xml:id="ParlaMint-AL_2025-06-03-2.u163" ana="#guest" who="#AL_PERS_EndritHoxha">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg339">Po pse ku ta bëjmë, në rrugë?! Në shkollë do ta bëjmë...</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-06-03-2.u164" ana="#chair" who="#AL_PERS_InaZhupa">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg340">Po deri tani thatë se e bëni në komunitet, tani thua në shkollë...</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-03-2.u165" ana="#regular" who="#AL_PERS_EndritHoxha">
+        <u xml:id="ParlaMint-AL_2025-06-03-2.u165" ana="#guest" who="#AL_PERS_EndritHoxha">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg341">Është projekti i ekipeve sportive në shkolla, pra nëse ne kemi marrë një grup fëmijësh të përzgjedhur, mund të jenë 20 në një shkollë, 20 në një shkollë tjetër, por kjo shkollë ka edhe 380 nxënës të tjerë, që mund të jetë edhe Federata e Sportit të Basketbollit dhe Federata Shqiptare e Sportit Shkollor. Ekskluzivitetin e kësaj kartës, që përmendni, nuk e kemi shkelur, sepse e ka Federata Shqiptare e Sportit Shkollor dhe Universitar dhe, pasi bëhet kampionati, shkolla që del kampion, përfaqësohet ndërkombëtarisht dhe nuk përfaqësohet projekti i KOKSH-it apo i çdo federate tjetër. Kështu që, nuk kemi shkelur gjë, dhe për këtë ju garantoj.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-06-03-2.u166" ana="#chair" who="#AL_PERS_InaZhupa">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg342">E kuptoj Zëvendësministër, meraku ka qenë si t’i jepnit disa para zotit Ylli!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-03-2.u167" ana="#regular" who="#AL_PERS_EndritHoxha">
+        <u xml:id="ParlaMint-AL_2025-06-03-2.u167" ana="#guest" who="#AL_PERS_EndritHoxha">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg343">Nuk ka lidhje fare...</seg>
           <vocal type="interruption">
             <desc>Ndërhyrje pa mikrofon</desc>
@@ -826,7 +826,7 @@
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg344">I dimë çmimet që prodhohen, që nga uniformat e me radhë, zonja Kushi.</seg>
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg345">Po, zoti Zëvendësministër.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-03-2.u169" ana="#regular" who="#AL_PERS_EndritHoxha">
+        <u xml:id="ParlaMint-AL_2025-06-03-2.u169" ana="#guest" who="#AL_PERS_EndritHoxha">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg346">Për sa i përket financimit të ekipeve sportive në shkolla, nëse për 3 vjet kemi parë se si ky projekt ka dhënë benefitet e tij qoftë me angazhimin e 9 000 fëmijëve në fillim, duke shkuar në 10 000 apo në shifrën e 12 000 fëmijëve tani, pse duhet të jetë aq i pasigurt, sa të presim të kalojë akti normativ, VKM-ja? Kështu që, kemi menduar që ky projekt të jetë pjesë e këtij legjislacioni të sportit. Kjo tregon se këtë projekt duhet ta vazhdojmë jo për individë, por për sportin. Jam këtu për sportin dhe dua ta mbroj deri në fund atë që kemi si vizion dhe qëllim për sportin dhe asnjë individ tjetër.</seg>
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg347">Për sa i përket Komitetit Paralimpik dhe Olimpikut Special, që përmendët, të cilët kanë qenë që në vitet 1958 dhe 1989, dua të theksoj se këto komitete kanë qenë bashkë. Do të thotë që, nëse i lëmë si kanë qenë, tregon se ngelemi vite mbrapa, sepse Komiteti Paralimpik është parë i nevojshëm, pasi në Lojërat Olimpike në Paris 2024 nuk u përfaqësuam, sepse shoqatat dhe federatat tona nuk i kemi në statut dhe nuk i njohim, se nuk janë paralimpikë. Pra, nuk e kemi pasur, por ajo që ka qenë thjesht një organizatë që nuk ka kryer kurrë aktivitet. Ne sot, përmes këtij ligji, po i japim një hapësirë që të bëhemi ashtu siç është në Bashkimin Europian. Nëse flasim se legjislacioni ynë nuk përputhet me atë të Bashkimit Europian, besoj se jemi gabim, sepse asnjë federatë, asnjë shoqatë dhe asnjë aktivitet ndërkombëtar nuk të lejon ty dhe nuk pranohesh dot, nëse nuk je në formën e një OJF-je, siç e parashikon ligji aktualisht. Pra, thjesht kemi shtuar gamën, duke shtuar paralimpikun dhe olimpikun special, sepse kështu funksionon ndërkombëtarisht, jo sepse kështu kemi menduar ne për t’i dhënë avantazh njërit apo tjetrit.</seg>
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg348">Do të thosha që kur shprehemi se duhet të ulemi të bëjmë një ligj, unë personalisht, duke qenë se jam dashamirës i sportit, dhe si i tillë po shprehem, besoj se kemi bërë ndryshimet e duhura, prandaj duhet të biem dakord që këto përafrojnë me organizimin ndërkombëtar, BE-në dhe më gjerë.</seg>
@@ -840,13 +840,13 @@
           </vocal>
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg352">Po, po, nuk ta heq fjalën.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-03-2.u171" ana="#regular" who="#AL_PERS_EndritHoxha">
+        <u xml:id="ParlaMint-AL_2025-06-03-2.u171" ana="#guest" who="#AL_PERS_EndritHoxha">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg353">Nëse do të ishte e Komitetit Olimpik, e një individi, e presidentit apo Fidel Yllit, do të thoshte se paralimpiku do të ishte brenda Komitetit Olimpik...</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-06-03-2.u172" ana="#chair" who="#AL_PERS_InaZhupa">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg354">Sepse nuk i mjaftojnë aq sa ka.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-03-2.u173" ana="#regular" who="#AL_PERS_EndritHoxha">
+        <u xml:id="ParlaMint-AL_2025-06-03-2.u173" ana="#guest" who="#AL_PERS_EndritHoxha">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg355">Më lër ta mbaroj.</seg>
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg356">KAS-i, që ne e kemi bërë vetë, do të ishte brenda.</seg>
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg357">Ne kemi bërë një ligj që i largojmë, të pavarura nga KOKSH-i, dhe gjykohemi se pse po bëhet kjo, që është brenda kësaj. Nuk e pranojmë dot këtë gjë.</seg>
@@ -854,7 +854,7 @@
         <u xml:id="ParlaMint-AL_2025-06-03-2.u174" ana="#chair" who="#AL_PERS_InaZhupa">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg358">Është normale, nuk e pranoni dot.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-03-2.u175" ana="#regular" who="#AL_PERS_EndritHoxha">
+        <u xml:id="ParlaMint-AL_2025-06-03-2.u175" ana="#guest" who="#AL_PERS_EndritHoxha">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg359">Do të ketë një president tjetër Komiteti Paralimpik, nuk do të jetë i njëjti.</seg>
           <vocal type="interruption">
             <desc>Ndërhyrje pa mikrofon</desc>
@@ -872,13 +872,13 @@
           </vocal>
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg363">Por, sa herë që ju shpërndani paratë...</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-03-2.u177" ana="#regular" who="#AL_PERS_EndritHoxha">
+        <u xml:id="ParlaMint-AL_2025-06-03-2.u177" ana="#guest" who="#AL_PERS_EndritHoxha">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg364">Greqia e ka bashkë, brenda Komitetit Olimpik.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-06-03-2.u178" ana="#chair" who="#AL_PERS_InaZhupa">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg365">Po, por sa herë që ju shpërndani paratë...</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-03-2.u179" ana="#regular" who="#AL_PERS_EndritHoxha">
+        <u xml:id="ParlaMint-AL_2025-06-03-2.u179" ana="#guest" who="#AL_PERS_EndritHoxha">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg366">Nëse do të bëheshin bashkë, do të thoshin se e ka dy herë më shumë Fideli..</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-06-03-2.u180" ana="#chair" who="#AL_PERS_InaZhupa">
@@ -889,13 +889,13 @@
           </vocal>
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg369">Një sekondë.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-03-2.u181" ana="#regular" who="#AL_PERS_EndritHoxha">
+        <u xml:id="ParlaMint-AL_2025-06-03-2.u181" ana="#guest" who="#AL_PERS_EndritHoxha">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg370">Tani, nëse do të flasim për politikë, do të thosha që...</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-06-03-2.u182" ana="#chair" who="#AL_PERS_InaZhupa">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg371">Zoti zëvendësministër, paraja është çështja, besoj se e dini.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-03-2.u183" ana="#regular" who="#AL_PERS_EndritHoxha">
+        <u xml:id="ParlaMint-AL_2025-06-03-2.u183" ana="#guest" who="#AL_PERS_EndritHoxha">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg372">Sporti nuk ka aq shumë para, do të donim të kishte pak më tepër.</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-06-03-2.u184" ana="#chair" who="#AL_PERS_InaZhupa">
@@ -912,7 +912,7 @@
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg383">Shumë faleminderit!</seg>
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg384">Faleminderit, zëvendësministër!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2025-06-03-2.u185" ana="#regular" who="#AL_PERS_EndritHoxha">
+        <u xml:id="ParlaMint-AL_2025-06-03-2.u185" ana="#guest" who="#AL_PERS_EndritHoxha">
           <seg xml:id="ParlaMint-AL_2025-06-03-2.seg385">Faleminderit, zonja kryetare!</seg>
         </u>
         <u xml:id="ParlaMint-AL_2025-06-03-2.u186" ana="#chair" who="#AL_PERS_InaZhupa">
